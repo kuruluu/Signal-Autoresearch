@@ -1,0 +1,53 @@
+{
+  "eligible_full_sample": 1987,
+  "postissue_n": 539,
+  "postissue_coverage": 0.9981481481481481,
+  "slope": 0.018236980150366136,
+  "model_mse": 8.914684361871968e-06,
+  "historical_mean_mse": 8.945184521122238e-06,
+  "mse_gain": 0.0034096735710985593,
+  "bootstrap": [
+    {
+      "block": 5,
+      "paths": 5000,
+      "seed": 128005,
+      "slope_ci95": [
+        -0.005861647503275293,
+        0.04393121143968554
+      ],
+      "paired_raw_loss_advantage_ci95": [
+        -1.3903208775060737e-07,
+        1.9093497374541172e-07
+      ]
+    },
+    {
+      "block": 20,
+      "paths": 5000,
+      "seed": 128020,
+      "slope_ci95": [
+        -0.0025798630958878514,
+        0.04069787535601945
+      ],
+      "paired_raw_loss_advantage_ci95": [
+        -1.1562272683956037e-07,
+        1.6251433051518069e-07
+      ]
+    },
+    {
+      "block": 60,
+      "paths": 5000,
+      "seed": 128060,
+      "slope_ci95": [
+        0.0017736336776726625,
+        0.037404735705337526
+      ],
+      "paired_raw_loss_advantage_ci95": [
+        -7.63352776378001e-08,
+        1.3973322330510557e-07
+      ]
+    }
+  ],
+  "advance": false,
+  "strategy_validated": false,
+  "independent_confirmation": false
+}

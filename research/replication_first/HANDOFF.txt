@@ -1018,3 +1018,9 @@ Meaningful progress: True
 Resumed research. P128published methods recovered; rest-of-day predictor distinct from P40firsthalfhourfailed hypothesis. Cached2016-2023SIP inputs make SPYpartial test feasible; causal timing/OOSaudit required before outcomes.
 Evidence: p128_audit/METHOD_AUDIT.txt, p128_audit/INPUT_RECOVERY.txt
 Next step: Audit OOSinitialization and register single ROD SPY hypothesis with postissue test; preserve P40 failure.
+
+CYCLE 156 UPDATE
+Meaningful progress: True
+P128 registeredSPYRODpartial test fails:539postissue days,pointMSEgain.34097%,allpairedlossCIsincludezero,2/3slopeCIsincludezero. Quality passes. Synthetic001boundaryerrorpreserved and002fixed before realfeatures/outcomes.
+Evidence: p128_spy_001/ABORTED_INPUT_CHECK.txt, p128_spy_002/registration.json, p128_spy_002/quality_summary.json, p128_spy_002/results.json, p128_spy_002/DISPOSITION.txt
+Next step: Next paper; preserve uncertainty and no timing/filter rescue or order.

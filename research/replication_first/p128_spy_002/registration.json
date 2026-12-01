@@ -1,0 +1,18 @@
+{
+  "id": "P128_spy_002",
+  "utc": "2026-12-01T10:40:04.709035+00:00",
+  "paper": "Baltussenetal2021 JFE142(1),published October;onlineMay4. Native futures sample endsMay2020. Contemporary singleETF adaptation, not native replication or independent confirmation.",
+  "features": "Adjusted15:29minuteclose/previousregularsessionlastminuteclose-1; target15:59minuteclose/15:30minuteopen-1. Available predictor precedes entry; no shared endpoint. Closingauction excluded. No exact futures boundary or executable-fill claim.",
+  "input": "Existing frozen SIP2016-2023. Full09:30-16:00sessions only,390unique minutes and positive finiteprices; no filling. Nonstandard session may supply priorclose. Require95percent full-session coverage globally and postissue.",
+  "estimation": "OLS intercept plus ROD; minimum500prior eligible observations, expanding daily, no future labels. Score only2021November-2023December. Earlier forecasts diagnostics only, no timing search. Dates already used development history.",
+  "gate": "Positive postissue slope with all95percent bootstrap lowerbounds>0 at5/20/60session stationary blocks,5000paths seeds128000+block. Also raw MSEgain>0 versus expanding historical mean and all paired squared-loss advantage bootstrap lowerbounds>0 atsameblocks/seeds. Preliminary gates only; no ClarkWest adjusted significance substituted for raw payoff.",
+  "limits": "P40firsthalfhour failure preserved; related hypothesis/data create dependence. No alternative window/ETF/gamma filter/short-horizon rule after failure. Economic/account/borrow/spread/latency and project-wide confirmation still required if passes. No orders or sealed2024-2025.",
+  "hashes": {
+    "researchlab\\p128_effect.py": "0999dc7731ee9b59d8d51b2a9de7f62bdd0863aa77cb636ebe090fa77093b0a9",
+    "researchlab\\p128_sessions.py": "e5499c9f7cc675e8d3b98586c08084b981050bb5c2e00b9a69f8573665f9d931",
+    "researchlab\\p40_effect.py": "436702f31574b2fd05300c7606f1c6b9f8b8f3ac775da24479e0c036d525482d",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p40_contemporary_002\\input_manifest.json": "74abc81cfbe4bbe2e6cbb883cb021137e8a6bb3c6f9ffb9f8c0f02ab0661e5b4",
+    "research\\replication_first\\p40_contemporary_002\\calendar.json": "f64c9cdcf09edd7d6a66d9c97f49a9759a72835e1e0ed8507c947e91c617b2e2"
+  }
+}

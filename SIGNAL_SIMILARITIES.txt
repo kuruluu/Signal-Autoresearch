@@ -120,3 +120,5 @@ No validated successful-signal similarities or strategy-tier admissions establis
 P126: historical2018draft FOMC-cycle headline contrasts closely reproduce, while later registered nominal-calendar SPY timing fails even before costs. Like P125, calendar contrast is distinct from incremental payoff; preserve sample/instrument/calendar-vintage distinctions. No reverse-rule inference or posthoc COVID/calendar changes. No validated signal added.
 
 P127 commodity carry: original author SR matches NBER2013 target, later mean negative and persistence gate fails. Like historical calendar and accrual results, original reproduction does not establish current edge. No smoothing/timing/assetclass rescue; not a validated successful-signal commonality.
+
+P128 ROD-SPY partial test: point forecastMSEgain0.34% but all pairedloss confidence intervals spanzero;registered gate fails. Positive slope/pointaccuracy do not validate executable profit. Native futures/hedging mechanism not replicated. Synthetic timing error fixed before features/outcomes and preserved separately. No successful-signal similarity added.

@@ -1,0 +1,1 @@
+Synthetic boundary check failed before real feature extraction or outcome calculation: copied extractor still selected09:59 instead of registered15:29. Preserve this invalid registration; no scientific result exists. Corrected setup receives new002 registration. No return-dependent correction or gate change.
