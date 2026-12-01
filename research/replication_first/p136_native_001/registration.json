@@ -1,0 +1,17 @@
+{
+  "paper": "P136",
+  "scope": "Nativeauthorpackage pooledHA+USforecast(index1)only; notallpaper/models/newsdiffusion/economicutilityreplication",
+  "package_sha256": "96014b0ad2850a879719dd8c15c1d6ebdc2ecfff8fc07f14682810f8d30e552e",
+  "data_members": [
+    "Data_1980_2010_equity_premium_GFD.m",
+    "Data_1980_2010_equity_premium_GFD_exclude_last_day.m"
+  ],
+  "dates": "371monthlyobservations1980Feb-2010Dec; initial59months1980Feb-1984Dec;forecast312months1985Jan-2010Dec. VerifycountryorderAUS,CAN,FRA,DEU,ITA,JPN,NLD,SWE,CHE,GBR,USA usingnativeworkbook/codeheaderbeforecalculation.",
+  "model": "PooledHA_USA branchindex1 inGranger_OOS_exclude_1980_2010_GFD.m:country-specific10intercepts,onecommonUSlagcoefficient. Fitstackedten-countrytargetst=1..k-1 usingeachcountrylag-independentintercept andUSexcludedlastdayreturnt-1. Forforecasttargetk onlyuse targetobservationsstrictlybeforek; USpredictor excludedlastdaypriorcompletedmonth. Uniformcountryweight. Noownlag,bill,divyield,elasticnet,regime/countryselection.",
+  "baseline": "Eachcountryhistoricalmean usesallavailableownreturnsfromfirstmonththroughpreviousmonth; includesinitialmonthunlikelagregressiontargets. SameasFC_baseline_poolindex1.",
+  "units": "Nativearraysdecimalexcessreturns; processdecimalinternally. Authorcode*100 cancelsinMSEratio;R2OS=100*(1-MSFE_model/MSFE_mean) reportedpercentagepoints. Notrawtotalreturns,notETFfills.",
+  "numerical_target": "Authorresultsworkbook sheetOut-of-sample R-squared, pooledHAcolumnE rows3,7,11,15,19,23,27,31,35,39. DO NOTreadotherresults. RequirealltenR2OSwithin0.0051percentagepoints, permittingtwo-decimalrounding. Ifmismatchpreservebeforeinvestigation; noerrorbranch/index2fix.",
+  "effect_gate": "Aggregatemonthlypairedsquared-errorimprovementaveragedacross10countries>0, withall95%stationarybootstraplowerbounds>0 at3/12/24month10000pathsseed136000+block. Resamplemonthlyvectorsjointly,preservingcountrydependence. Thisisadditionalresearchgate,notpaperwildbootstrap/CWreplication. RequirepositiverawaggregateMSEgainandnumericalmatch. ReportcountryR2allten,notchoosebestcountry.",
+  "confirmation": "Native1985-2010forecastsarepaper-reuseddevelopment,notindependentconfirmation. Passonlypermitspreregisteredcontemporarytransfer/payoff; nosignalleaderboard/trades. Notclaimcausaltransmissionfromaccuracy.",
+  "observations": "Priorcodeinspectionviewedpre2011termspreadandlastrowsnativeequityinputs,notforecastresults. Packageall2012files1980-2010; nosealedobservations."
+}

@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": "P136",
-  "active_stage": "P136_native_package_method_audit",
+  "active_stage": "P136_native_pooledHA_registered",
   "papers": [
     {
       "id": "P24",
@@ -950,13 +950,15 @@
     {
       "id": "P136",
       "title": "International Stock Return Predictability: What Is the Role of the United States?",
-      "status": "native_package_recovered_methods_audit",
+      "status": "native_single_branch_registered_before_outcomes",
       "reproduction": "Author1980-2010data/code/README/appendixavailable; nativepooledforecastbranchpendingregistration",
       "signal": "Nooutcomecalculated; nativevsETFtiming/payoffdistinct",
       "evidence": [
         "p136_audit/completion.json",
         "p136_audit/METHOD_AUDIT.txt",
-        "p136_audit/INPUT_RECOVERY.txt"
+        "p136_audit/INPUT_RECOVERY.txt",
+        "p136_audit/ERRATA.txt",
+        "p136_native_001/registration.json"
       ]
     }
   ],
@@ -974,5 +976,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Auditcountryorder/sample/returndefinitions/TableVII target; registersinglepooledHA+USforecastbranchbeforeoutcomes,documentunrelatedindexerratum."
+  "next_action_on_resume": "ImplementnativepooledHAbranch,verifycountrylabels,syntheticprior-only/pooling/baselinemeanchecks,freezecodebeforeselectedworkbookresults."
 }
