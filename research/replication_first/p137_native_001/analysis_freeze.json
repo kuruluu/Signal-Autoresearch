@@ -1,0 +1,13 @@
+{
+  "hashes": {
+    "researchlab\\p137_native.py": "f6a3dae8f50218e25eea1998d9d391d588aee051d694e56a6a1e86057f13fc0f",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p137_native_001\\registration.json": "255ebad3c407f982eedda05c8c676452a5c22cfc1a2caaec044760cf719cab29",
+    "research\\replication_first\\p137_native_001\\engine.R": "5f64d3af1adde160e222304494514cd717f6403604b8b5f38a4c4254ad3266a0",
+    "research\\replication_first\\p137_native_001\\synthetic.R": "7a293f39b08ae82c1b157e7b802bd32c83f98896606a73e318908d85747794ba",
+    "research\\replication_first\\p137_native_001\\runtime_checks.txt": "faa6de1964cf12f998f4720a598ca72b00eab7006ba68b5ce1a425c646cc9587",
+    "research\\replication_first\\p137_native_001\\dataIndustryReturn.csv": "21b02aae60fff390484d095c032d0bd9ca12324d6a166c29f7f5eed641d1ed33",
+    "research\\replication_first\\p137_native_001\\dataCarhart.csv": "051cb009bca0d022b6e636298afab0745699211f019851453916e487ac25f028"
+  },
+  "stage": "R synthetic selection/refit/causality/tie/weight checks passed before market forecasts"
+}

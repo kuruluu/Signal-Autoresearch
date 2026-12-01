@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": "P137",
-  "active_stage": "P137_native_postLASSO_registered_runtime_ready",
+  "active_stage": "P137_frozen_native_forecasts_running",
   "papers": [
     {
       "id": "P24",
@@ -967,7 +967,7 @@
     {
       "id": "P137",
       "title": "Industry Return Predictability: A Machine Learning Approach",
-      "status": "native_postLASSO_registered_runtime_ready",
+      "status": "frozen_native_forecasts_running",
       "reproduction": "Primary2019data/Rcodeavailable, forecastselectionmethodaudited, runtimepending",
       "signal": "Noforecastorrotationperformancecalculated",
       "evidence": [
@@ -975,7 +975,9 @@
         "p137_audit/METHOD_AUDIT.txt",
         "p137_audit/quality_summary.json",
         "p137_audit/INPUT_RECOVERY.txt",
-        "p137_native_001/registration.json"
+        "p137_native_001/registration.json",
+        "p137_native_001/analysis_freeze.json",
+        "p137_native_001/quality_summary.json"
       ]
     }
   ],
@@ -993,5 +995,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Auditglmnetdefaultsandprioronlysyntheticselection/refit/rotationchecks;freezeimplementationandrunregisterednativeforecast."
+  "next_action_on_resume": "Pollsession97023; do notstartduplicaterun. Onsuccessverify564forecastoutputs thenregisteredbootstrapassessment."
 }

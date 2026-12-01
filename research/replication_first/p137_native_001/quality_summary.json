@@ -1,0 +1,23 @@
+{
+  "stage": "Syntheticchecks passed;fullnativeforecastprocessrunning",
+  "synthetic_checks": [
+    "selectedOLSrefitmatchesdirectnativefit",
+    "current/futuretargetsdoNotalterpriorforecast",
+    "nativecolumnorderstableties",
+    "equalweightlongshortzeroonidenticalassetreturns"
+  ],
+  "runtime": "R4.6.2 glmnet5.2",
+  "verified_defaults": {
+    "alpha": 1,
+    "standardize": true,
+    "intercept": true,
+    "thresh": 1e-07,
+    "type_gaussian": "covariance for30predictors",
+    "standardize_response": false,
+    "nlambda": 200
+  },
+  "full_forecasts": 564,
+  "last_observed_completed_months": 24,
+  "market_outcomes_evaluated": false,
+  "version_limit": "Original2019glmnetversionunrecorded; modernruntimecompatibilitynotexactpublishednumericcertification"
+}
