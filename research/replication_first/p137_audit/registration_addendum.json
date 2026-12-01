@@ -1,0 +1,11 @@
+{
+  "stage": "Newprimarysourceinputrecoverybeforelaterperformance, notchangehistoricalregistration",
+  "industry_capture": "20220331213929",
+  "industry_cdx_digest": "EBRHMXB6ZHOMIW74OU5JMDQPWZT2KTBI",
+  "rf_capture": "20220327064207",
+  "rf_cdx_digest": "LSRN4B5U6ZOL6K4HXVETG3GOGJ7TOKBE",
+  "factor_url": "https://web.archive.org/web/20220327064207id_/https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+  "factor_sha256": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae",
+  "industry_sha256": "89f8abc716295c048f82273f12ece488e1ec878e9f9155f0cde25a74867c1760",
+  "scope": "BothFebruary2022CRSPvintage/monthlyfiles; nofuturefinancialobservations, no forecastresults viewed. Needparse/overlap/revisionchecksandfreeze separatelaterregistration."
+}

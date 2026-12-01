@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": "P137",
-  "active_stage": "P137_historical_rotation_pass_later_inputs_pending",
+  "active_stage": "P137_primary_later_inputs_recovered_registration_pending",
   "papers": [
     {
       "id": "P24",
@@ -967,7 +967,7 @@
     {
       "id": "P137",
       "title": "Industry Return Predictability: A Machine Learning Approach",
-      "status": "historical_rotation_gate_pass_later_inputs_pending",
+      "status": "historical_pass_primary_later_inputs_recovered",
       "reproduction": "Primary2019data/Rcodeavailable, forecastselectionmethodaudited, runtimepending",
       "signal": "Historicalgross7.33percentannualarithmetic,allCIpositive;later/cost/accountvalidationpending",
       "evidence": [
@@ -979,7 +979,9 @@
         "p137_native_001/analysis_freeze.json",
         "p137_native_001/quality_summary.json",
         "p137_native_001/results.json",
-        "p137_native_001/DISPOSITION.txt"
+        "p137_native_001/DISPOSITION.txt",
+        "p137_audit/registration_addendum.json",
+        "p137_audit/AUDIT.txt"
       ]
     }
   ],
@@ -997,5 +999,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Recoverboundedpre2024laterindustryhistory/provenance;freezecontemporarypostpublicationtestbeforeoutcomes. Preserveoriginal7.33percentgrossspreadpasswithouttradingpromotion."
+  "next_action_on_resume": "Registerseparateconsistent202202vintagepostpublication2019Aug-2022Feb31monthtest;preserveshortsamplerevisionlimitsandnativepassbeforeoutcomes."
 }

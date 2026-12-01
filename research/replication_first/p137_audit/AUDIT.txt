@@ -1,0 +1,14 @@
+{
+  "industry_months": 1148,
+  "industry_count": 30,
+  "first": "1926-07",
+  "last": "2022-02",
+  "rf_aligned": true,
+  "columns_match_native": true,
+  "overlap_months": 1086,
+  "historical_vintage_max_abs_revision_percentage_points": 10.31,
+  "historical_vintage_mean_abs_revision_percentage_points": 0.04158195211786371,
+  "postpublication_months_available": 31,
+  "later_performance_computed": false
+}
+Newprimary202202CRSPvintageindustry/RFfromWayback. Historicaloverlaprevisionsreal: max10.31percentagepoints,meanabs.04158ppacrossall1926-2016industrycells. Do notspliceoldnativehistorywithnewlaterobservationsorclaimexact2019vintage. Needseparateregister consistent202202vintagepanel,keepnativebranchuntouched. All31postpublicationmonths2019Aug-2022Feb mustbeused; no30industrycrosssection-to930independentsampleclaim. Risk/cost/current2023coverageunresolved. Nooutcomecomputed.
