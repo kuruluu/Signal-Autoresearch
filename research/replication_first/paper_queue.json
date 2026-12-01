@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "P134_external_later_gate_failed",
+  "active_paper": "P135",
+  "active_stage": "P135_external_effect_pass_liquidity_pending",
   "papers": [
     {
       "id": "P24",
@@ -929,6 +929,19 @@
         "p134_external_001/results.json",
         "p134_external_001/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P135",
+      "title": "Share Issuance and Cross-sectional Returns",
+      "status": "external_gross_effect_pass_liquidity_pending",
+      "reproduction": "External12monthsortdiffersnative11monthlog/regression; noexactreplication",
+      "signal": "Latergross10.75percentannualarithmetic/allCIpositive; liquidity/costs/accountuntested",
+      "evidence": [
+        "p135_audit/METHOD_AUDIT.txt",
+        "p135_external_001/registration.json",
+        "p135_external_001/results.json",
+        "p135_external_001/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -945,5 +958,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextdistinctpaper; preservepositivebutinconclusiveMaxRetexternalresult withoutvariants."
+  "next_action_on_resume": "RegisterfixedNYSE20marketcapShareIss1Yscreenbeforeoutcomes; thenexecutionfeasibilityifpasses."
 }

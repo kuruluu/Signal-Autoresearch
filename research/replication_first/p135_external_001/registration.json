@@ -1,0 +1,21 @@
+{
+  "id": "P135_external_001",
+  "utc": "2026-12-01T22:08:03.275551+00:00",
+  "scope": "External ShareIss1Y low-minus-high EW quintiles, annual June assignment, nextmonth lag. 12month simple adjusted-share growth from t-18 to t-6 differs from native11month logged issuance and native main FamaMacBeth regressions. Exact breakpoints/vintage unreconstructed. Sign=-1. No alternative 5year or timing branch.",
+  "windows": {
+    "original": [
+      "1970-01",
+      "2003-12"
+    ],
+    "later": [
+      "2008-05",
+      "2022-12"
+    ]
+  },
+  "gate": "Positiveannualarithmeticmean andall95%lowerbounds>0 at3/12/24month10000stationarypaths,seeds1350000+windowindex100+block,bothwindows. Noalpha/CAGR/accountclaim. Percentdivide100,zero-investmentnoRFsubtraction. Noothersignal/endpointsearch. Passonlyexecutionaudit.",
+  "hashes": {
+    "researchlab\\p135_external.py": "6df3399cc4af77de5896c826a362a21e07baedf5e9c7b726fc25ef6d649d3998",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+  }
+}

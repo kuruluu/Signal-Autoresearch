@@ -1114,3 +1114,9 @@ Meaningful progress: True
 P134publishedMAXmethodsandOSAPpredictor/sign/weightmetadataaudited; registeredbeforeselectedcolumnoutcomes. Originalexternalgrossspread10.56percentannualarithmetic/allCIpositive;later2011Mar-2022Dec7.10percent/allCIcrosszero. Persistencegatefails; no variants,liquidscreen ororders.
 Evidence: p134_audit/METHOD_AUDIT.txt, p134_external_001/registration.json, p134_external_001/results.json, p134_external_001/DISPOSITION.txt
 Next step: Nextdistinctpaper; distinguishpositiveexternalpointestimatefromvalidatednetedge.
+
+CYCLE 172 UPDATE
+Meaningful progress: True
+P135nativevsOSAPformula/regressiondifferencesaudited. RegisteredexternalShareIss1Ybeforeoutcomes:originalgross7.43percentannualarithmetic andlater10.75percent/all3CIpositive. Initialeffectpasses; nextfixedliquiduniversegatebeforecost/accountclaims. Noorders/ranks.
+Evidence: p135_audit/METHOD_AUDIT.txt, p135_external_001/registration.json, p135_external_001/results.json, p135_external_001/DISPOSITION.txt
+Next step: StayonP135:registerfixedNYSE20capliquidscreenbeforeoutcomes; thenexecutionfeasibilityonlyifpasses.
