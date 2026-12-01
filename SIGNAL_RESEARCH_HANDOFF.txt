@@ -1042,3 +1042,9 @@ Meaningful progress: True
 P129ETFpairscode syntheticchecks5/5pass andfrozen beforeoutcomes.2017-2023grossmarkedPnL-$524.03on10000base,annualarithmetic-.7486%,allCIsincludezero;gatefails. Entry/exitledgerbalanced.
 Evidence: p129_etf_001/analysis_freeze.json, p129_etf_001/results.json, p129_etf_001/quality_summary.json, p129_etf_001/DISPOSITION.txt, ../../tests/test_p129_pairs.py
 Next step: Nextpaper; no pairs/threshold/normalization rescue, no rankings/orders.
+
+CYCLE 160 UPDATE
+Meaningful progress: True
+P130 audited2012 momentum working version; monthly12month relative/absolute rule and native indices distinguished from later revisions. Existing equity ETF proxies available; bounded cash total-return input still needed before registration. No performance viewed.
+Evidence: p130_audit/METHOD_AUDIT.txt, p130_audit/INPUT_RECOVERY.txt
+Next step: Recover cash input without sealed observations; freeze causal equity-module adaptation before outcomes.
