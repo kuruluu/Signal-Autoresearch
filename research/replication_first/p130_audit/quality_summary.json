@@ -1,0 +1,25 @@
+{
+  "source": "Alpaca historical SIP daily",
+  "requested_start": "2016-01-01",
+  "requested_end": "2023-12-31",
+  "adjustment": "all",
+  "sha256": "95e90ac84cec92056b4587bbfde144d658ffd8f8c5b06b320e878fafb420cfb4",
+  "coverage": {
+    "SPY": {
+      "rows": 2012,
+      "first": "2016-01-04T05:00:00Z",
+      "last": "2023-12-29T05:00:00Z"
+    },
+    "EFA": {
+      "rows": 2012,
+      "first": "2016-01-04T05:00:00Z",
+      "last": "2023-12-29T05:00:00Z"
+    },
+    "BIL": {
+      "rows": 2012,
+      "first": "2016-01-04T05:00:00Z",
+      "last": "2023-12-29T05:00:00Z"
+    }
+  },
+  "purpose": "P130 contemporary proxy input; no performance evaluated"
+}

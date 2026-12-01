@@ -1,0 +1,24 @@
+{
+  "paper": "P130",
+  "version": "April23 2012 working paper",
+  "classification": "contemporary equity-module proxy, development only; not native replication",
+  "symbols": [
+    "SPY",
+    "EFA",
+    "BIL"
+  ],
+  "input": "research/replication_first/p130_inputs/bars.json",
+  "hashes": {
+    "research/replication_first/p130_inputs/bars.json": "95e90ac84cec92056b4587bbfde144d658ffd8f8c5b06b320e878fafb420cfb4"
+  },
+  "warmup": "2016-01 through2017-01",
+  "evaluation": "2017-02 first trading open through2023-12 last trading close",
+  "rule": "At each completed calendar month last session close, compute close/close12monthsago-1 for SPY,EFA,BIL. Select higher-return equity (ties SPY); hold it only if strictly greater than BIL return, otherwise BIL. Includes most recent month. First valid signal January2017. Execute next available session open. No intramonth rule changes.",
+  "accounting": "Fractional adjusted total-return units, all10000 initial capital invested at first open; unchanged units between switches; old asset bears overnight gap until next-open switch. Reinvest synthetic distributions implicit in adjusted prices. Terminal close liquidation at predetermined2023-12 boundary. No leverage or shorts. This is synthetic gross wealth, not executable raw share/cash accounting.",
+  "benchmark": "50/50 SPY/EFA at first evaluation open, rebalance at subsequent month-first opens using same old-position overnight accounting, fractional adjusted units. Do not benchmark with hindsight realized exposure weights. Also report SPY buy-and-hold descriptively, no alternate gate.",
+  "costs": "First-stage optimistic zero commission/spread/impact/fees; fund expenses embedded in adjusted price returns. No financing or borrow because unlevered long-only. No claim all-in net CAGR; if gate passes separately freeze raw-share/distribution accounting, settlement/fill/cost constraints and risk-tier benchmark comparison.",
+  "primary_gate": "Positive strategy annual log growth over BIL and positive paired annual log-growth difference versus fixed50/50 benchmark, with95% stationary bootstrap lower bounds>0 for both at every block length3/12/24 months;10000paths each,seed130000+block. Monthly paired logs preserve common timing. No rescue variants if fail; descriptive drawdown reduction does not meet this registered return-advantage gate.",
+  "reporting": "Report CAGR/gross terminal wealth, close-marked maximum drawdown (intraday DD unresolved), changes, monthly returns and confidence intervals. Historical maxDD alone never qualifies a strategy for risk rankings.",
+  "confirmation": "All data reused development; even pass not projectwide statistical confirmation or independent validation.",
+  "safety": "No sealed2024-2025 observations or live/paper orders in this experiment."
+}

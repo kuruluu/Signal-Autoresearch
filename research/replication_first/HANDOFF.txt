@@ -1048,3 +1048,9 @@ Meaningful progress: True
 P130 audited2012 momentum working version; monthly12month relative/absolute rule and native indices distinguished from later revisions. Existing equity ETF proxies available; bounded cash total-return input still needed before registration. No performance viewed.
 Evidence: p130_audit/METHOD_AUDIT.txt, p130_audit/INPUT_RECOVERY.txt
 Next step: Recover cash input without sealed observations; freeze causal equity-module adaptation before outcomes.
+
+CYCLE 161 UPDATE
+Meaningful progress: True
+Recovered bounded2016-2023 Alpaca SIP SPY/EFA/BIL adjusted daily inputs:2012sessions each. Registered one monthly12month dual-momentum ETF adaptation, causal next-open accounting, fixed50/50 benchmark, cash comparator and paired block-bootstrap gate before outcomes. No signal performance viewed.
+Evidence: p130_audit/quality_summary.json, p130_audit/INPUT_RECOVERY.txt, p130_etf_001/registration.json
+Next step: Implement and validate synthetic timing/accounting, freeze code, then evaluate registered gross hurdle.

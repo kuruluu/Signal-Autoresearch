@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": "P130",
-  "active_stage": "method_audited_inputs_pending",
+  "active_stage": "P130_ETF_registered_before_outcomes",
   "papers": [
     {
       "id": "P24",
@@ -854,12 +854,14 @@
     {
       "id": "P130",
       "title": "Risk Premia Harvesting Through Momentum",
-      "status": "method_audited_inputs_pending",
+      "status": "ETF_registered_before_outcomes",
       "reproduction": "2012 working version distinguished from later revisions; native index data missing",
       "signal": "No outcome; contemporary equity-module adaptation pending cash input and preregistration",
       "evidence": [
         "p130_audit/METHOD_AUDIT.txt",
-        "p130_audit/INPUT_RECOVERY.txt"
+        "p130_audit/INPUT_RECOVERY.txt",
+        "p130_audit/quality_summary.json",
+        "p130_etf_001/registration.json"
       ]
     }
   ],
@@ -877,5 +879,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Recover bounded cash total-return series and freeze one equity-module ETF adaptation before outcomes."
+  "next_action_on_resume": "Implement P130 frozen rule; synthetic gap/timing/benchmark checks, freeze implementation, then evaluate."
 }
