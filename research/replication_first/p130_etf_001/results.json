@@ -1,0 +1,81 @@
+{
+  "months": 83,
+  "summary": {
+    "strategy": {
+      "terminal_wealth": 14822.989907193512,
+      "gross_cagr": 0.058555447640939784,
+      "close_marked_max_drawdown": -0.33793888166449926,
+      "allocation_events": 12
+    },
+    "benchmark": {
+      "terminal_wealth": 19067.875518671637,
+      "gross_cagr": 0.09780608805089264,
+      "close_marked_max_drawdown": -0.33504329300623226,
+      "allocation_events": 83
+    },
+    "SPY": {
+      "terminal_wealth": 23367.859862909365,
+      "gross_cagr": 0.13056179296929038,
+      "close_marked_max_drawdown": -0.33793888166449937,
+      "allocation_events": 1
+    },
+    "BIL": {
+      "terminal_wealth": 11150.870406189555,
+      "gross_cagr": 0.015873945508050324,
+      "close_marked_max_drawdown": -0.001973943939991951,
+      "allocation_events": 1
+    }
+  },
+  "annual_log_advantages_cash_then_benchmark": [
+    0.041155921366050084,
+    -0.03640852935810382
+  ],
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "paths": 10000,
+      "annual_log_advantage_ci95": [
+        [
+          -0.07063652983906459,
+          -0.11267196335654796
+        ],
+        [
+          0.14362779793635372,
+          0.03327272851727704
+        ]
+      ]
+    },
+    {
+      "block_months": 12,
+      "paths": 10000,
+      "annual_log_advantage_ci95": [
+        [
+          -0.04389609285934512,
+          -0.09145216597757526
+        ],
+        [
+          0.1309887994439669,
+          0.02003722415253556
+        ]
+      ]
+    },
+    {
+      "block_months": 24,
+      "paths": 10000,
+      "annual_log_advantage_ci95": [
+        [
+          -0.02882183561420943,
+          -0.08372342362067048
+        ],
+        [
+          0.11423299965834299,
+          0.010903656762573655
+        ]
+      ]
+    }
+  ],
+  "advance": false,
+  "strategy_validated": false,
+  "independent_confirmation": false,
+  "execution_costs_measured": false
+}

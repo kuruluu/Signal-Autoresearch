@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "researchlab\\p130_momentum.py": "323227b255cd7ea6a7763fe27044eb7fe1d1eb83c57d89fc26e8e6606deb2954",
+    "tests\\test_p130_momentum.py": "ae5de422a54a80b97c5b730a7cc8d60538309d5c01355f4c21f3527490b78899",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p130_etf_001\\registration.json": "0f25784f4d0e26881b38956cb8cdb022c5ae0ab7711ea9b38e754ea3dfe49829"
+  },
+  "stage": "Synthetic accounting and timing tests passed before outcomes"
+}
