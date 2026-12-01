@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": null,
-  "active_stage": "P12_exploratory_industry_later_gate_failed",
+  "active_stage": "P133_feasibility_regime_coverage_insufficient",
   "papers": [
     {
       "id": "P24",
@@ -905,6 +905,17 @@
         "p132_partial_001/results.json",
         "p132_partial_001/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P133",
+      "title": "The Presidential Puzzle: Political Cycles and the Stock Market",
+      "status": "set_aside_contemporary_regime_coverage_insufficient",
+      "reproduction": "Publishedmethods recovered; nooutcomes/nativeclaimuntested",
+      "signal": "Laterfourcompleteterms2005-2020onlythreecontinuouspartyadministrations; no credibleprecisionclaim",
+      "evidence": [
+        "p133_audit/METHOD_AUDIT.txt",
+        "p133_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -921,5 +932,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextdistinctpaper; nativeP12stilldata-blocked, exploratoryFrench30positivebutinconclusive preservedwithoutvariants."
+  "next_action_on_resume": "Nextdistinctpaperwithrepeatedobservablepredictor; no politicaloutcometestwithoutdefensibleregimeinference."
 }

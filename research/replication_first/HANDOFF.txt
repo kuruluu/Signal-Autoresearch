@@ -1102,3 +1102,9 @@ Meaningful progress: True
 P12exploratory30industry6/6fourtiming/cohortsyntheticchecks passedbeforefreeze. Earliergrossspread5.61ppallCIpositive;later1999Sep-2018Dec4.93ppallCIincludezero,SR.284. Longonlyvsallindustriesalsoinconclusive. Registeredgatefails; nativeblockeranddataprovenancelimitpreserved.
 Evidence: p12_industry_001/analysis_freeze.json, p12_industry_001/results.json, p12_industry_001/DISPOSITION.txt, ../../tests/test_p12_industry.py
 Next step: Nextdistinctpaper; no parameter/universe rescue; no orders/ranks.
+
+CYCLE 170 UPDATE
+Meaningful progress: True
+P133publishedmethods recovered, actualregimecoverageaudit distinguishes864native monthlyreturnsfrom18elections andlaterfourterms/threeadministrations. Setasidebeforeoutcomesforcontemporaryregimeinference/powerlimits,notempiricalrejection/APIblock. Addedrare-predictorregimesafeguardtotestingscheme.
+Evidence: p133_audit/METHOD_AUDIT.txt, p133_audit/DISPOSITION.txt, TESTING_SCHEME.md
+Next step: Nextdistinctpaperwithadequaterepeatedpredictor; do notmanufacturepoliticalprecisionwithmonthlybootstrap.
