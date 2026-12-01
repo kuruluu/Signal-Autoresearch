@@ -1,0 +1,9 @@
+{
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=1986-01-01&coed=2020-12-31",
+  "sha256": "99433fee3fa1c7442788359317d70ccd0fb4ec280b1156c2bcf3d10ae1787508",
+  "rows": 9131,
+  "first": "1986-01-02",
+  "last": "2020-12-31",
+  "method": "Bounded dailyobservations; no performance computed; currentvintage notpointintime",
+  "nonmissing": 8078
+}
