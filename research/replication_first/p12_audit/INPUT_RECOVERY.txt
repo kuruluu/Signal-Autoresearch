@@ -1,0 +1,16 @@
+{
+  "source": "Thirdparty2019course-data mirror attributedtoFrench; not primarycertified",
+  "url": "https://raw.githubusercontent.com/stosia/quant.id/7b8117e6356a22c9099e6acae155a1c811fe9fc2/Notebooks/100%20-%20Portfolio%20Construction%20and%20Analysis/ind30_m_vw_rets.csv",
+  "repository_commit": "7b8117e6356a22c9099e6acae155a1c811fe9fc2",
+  "commit_date": "2019-11-28",
+  "git_blob": "89b573c0bf44b93d7844ebb7abcafa67c8f01fc7",
+  "sha256": "2eaad0f9e564a071fa3626d27e787dccbdae9892524dbe81444885b1a93b9ac6",
+  "shape": [
+    1110,
+    30
+  ],
+  "first": 192607,
+  "last": 201812,
+  "performance_viewed": false
+}
+Native20industryseries remainsblocked. This30industrycourse copy provides potentialmechanism-onlybranch. Provenanceandunitsneedprimaryreconciliation before outcome. Nosealeddata.

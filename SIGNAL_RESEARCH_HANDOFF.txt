@@ -1084,3 +1084,9 @@ Meaningful progress: True
 P1324syntheticchecks passedbeforefreeze.1986-2003partialnegativeoilpredictorslope supportedallCIs;later2008Sep-2020Dec148months slopeopposite/inconclusive andrawMSEgain-5.6134%vsprioronlymean. PairedlossimprovementCInegativeallblocks; gatefails,noexecutionexpansion.
 Evidence: p132_partial_001/analysis_freeze.json, p132_partial_001/results.json, p132_partial_001/DISPOSITION.txt, ../../tests/test_p132_oil.py
 Next step: Nextdistinctpaper; noposthoclags/oilseries/subperiodrescue; noorders/ranks.
+
+CYCLE 167 UPDATE
+Meaningful progress: True
+RevisitedP12feasibilitywithoutclaimingnativeaccesschanged. Recovered2019Git-pinned30industrymirror1110months1926Jul-2018Dec,gitblob/SHAverified. PrimaryFrenchconstructionmetadataaudited; mirrorprovenance/exactcohortdetails stillpending. Nooutcomeviewed, noquietsubstitutionfornative20industryresult orpriorS03failure.
+Evidence: p12_audit/INPUT_RECOVERY.txt, p12_audit/CONTROL_TIMING.txt
+Next step: Verifyprimaryprovenance/industryholdingmethodbeforepreregisteringdistinctmechanismbranch; otherwisepass.
