@@ -37,5 +37,11 @@
     "Meals",
     "Fin  ",
     "Other"
-  ]
+  ],
+  "runtime": "R4.6.2",
+  "glmnet": "5.2",
+  "library": "C:/Users/kuru/.cache/quant-research/R-library-4.6",
+  "runtime_verified": true,
+  "native_glmnet_version": "Unspecified in original2019code; compatibilitynotexactversionmatch",
+  "forecasts_computed": false
 }

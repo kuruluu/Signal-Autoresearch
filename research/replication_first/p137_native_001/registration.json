@@ -1,0 +1,12 @@
+{
+  "paper": "P137",
+  "scope": "Originaldata/authorforecastalgorithm singlePostLassoAicc andPMcomparison, Rglmnet5.2versioncompatibility audit required; notentirepaperreplication",
+  "package_sha256": "4dbbcb5e2191852d66646e29f14c12f08b15c98dc0044c0245142db3134e3a69",
+  "algorithm": "FollowprogramOutOfSampleForecastAicc.R selectedPostLassoAicc branch, glmnet(x,y,nlambda200)gaussian defaultsalpha1, standardizeTRUE,interceptTRUE. AICcusesglmnetdfnonzeroswithoutintercept asauthor;firstminimumviawhich.min, exactnonzerocoefficientsselectpredictors; OLSrefitincludingintercept;no-selectedfallbackhistoricalmean. Pinactualdefaultsandruntimebeforeoutcomes; noCV/hyperparamtuning.",
+  "timing": "ThirtyindustrypercentexcessreturnsrawminusCarhartRF,1959Dec-2016Dec. Targets1960Jan-2016Dec684;first120targets1960Jan-1969Decinitialtrain; expandingprioronly564forecasts1970Jan-2016Dec. Forecastcurrenttargetwithpreviousmonthallindustryreturns, fit/standardize/selectonlystrictlypriortargetobservations. Nofullsamplechosenpredictors.",
+  "portfolio": "Monthlyrankall30forecastsascending;nativeRstableorderbreaktiesoriginalcolumnorder;top6EWlong,bottom6EWshort, longshort5minus1. PMbenchmarkusesprioronlyownhistoricalmeanforecasts,exactauthorbranch; sameuniverse/quintiles/monthlyweighting. Noothermodel/country/industryselection.",
+  "gate": "Positivegrosslongshortmonthlymean andpositivepairedincrementallongshortmeanvsPMrotation,all95%stationarybootstraplowerbounds>0 at3/12/24month10000pathsseed137000+block,jointmonthlyresampling. Full1970-2016samplegate; nochoosesubperiodsafteroutcomes. ModelMSEvsPMdiagnosticonlybecausecrosssectionalrankingprofitmaydifferfrompointforecastloss.",
+  "reporting": "Annualarithmeticgrossspread/SR,allfixedbenchmarks; alphaFF6diagnosticonlyifnativealignmentverified. Published8percentalphaclaimnotnumericaltargetuntilexacttabledefinitionrecovered; noentirepaperverification. Ifpass,registerlatercontemporarymechanism/accountandcosttestseparately; no automaticriskleaderboard.",
+  "costs": "Aggregateindustryindicesnotactualholdingsorfillprices; zerocosteffectgateonly. Dollar-longspreadnot10000accountCAGR. Needborrow/fees/timing/riskaccountingbeforeedgeclaim.",
+  "safety": "Noorders orsealed2024-2025financialdata. Noindependentconfirmationfromnativehistoricalsample; allresearchhistorydevelopment."
+}
