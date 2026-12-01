@@ -1024,3 +1024,9 @@ Meaningful progress: True
 P128 registeredSPYRODpartial test fails:539postissue days,pointMSEgain.34097%,allpairedlossCIsincludezero,2/3slopeCIsincludezero. Quality passes. Synthetic001boundaryerrorpreserved and002fixed before realfeatures/outcomes.
 Evidence: p128_spy_001/ABORTED_INPUT_CHECK.txt, p128_spy_002/registration.json, p128_spy_002/quality_summary.json, p128_spy_002/results.json, p128_spy_002/DISPOSITION.txt
 Next step: Next paper; preserve uncertainty and no timing/filter rescue or order.
+
+CYCLE 157 UPDATE
+Meaningful progress: True
+P129Yale2006pairs methods recovered.12monthformation/6monthoverlappingtrading,2sigmaentry/crossingexit and committedversustradedcapital identified. Nativeinputs absent; ETFtransfer requires normalization/execution audit before outcomes.
+Evidence: p129_audit/METHOD_AUDIT.txt, p129_audit/INPUT_RECOVERY.txt
+Next step: Reconcile normalization and nearest-neighbor duplicates; freeze one causal ETF adaptation before performance.

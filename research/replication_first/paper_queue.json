@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "P128_partial_predictive_gate_failed",
+  "active_paper": "P129",
+  "active_stage": "normalization_and_committed_capital_audit",
   "papers": [
     {
       "id": "P24",
@@ -833,6 +833,17 @@
         "p128_spy_002/results.json",
         "p128_spy_002/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P129",
+      "title": "Pairs Trading: Performance of a Relative-Value Arbitrage Rule",
+      "status": "methods_recovered_normalization_pending",
+      "reproduction": "Yale2006working methods, native CRSP absent",
+      "signal": "ETFadaptation not registered or tested",
+      "evidence": [
+        "p129_audit/METHOD_AUDIT.txt",
+        "p129_audit/INPUT_RECOVERY.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -849,5 +860,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Next paper; no rest-of-day timing/filter search"
+  "next_action_on_resume": "Resolve P129 normalizedpath/sigma/pairduplication and causal execution before prospective ETF test"
 }
