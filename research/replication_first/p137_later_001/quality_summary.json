@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "months": 31,
+  "industries": 30,
+  "freeze_unchanged": true,
+  "independent_rotation_max_abs_difference_percentage_points": {
+    "post": 3.375077994860476e-14,
+    "mean": 3.9968028886505635e-15
+  },
+  "contemporary_vintage": "202202CRSPprimaryarchive",
+  "point_in_time_vintage": false,
+  "sealed_observations_accessed": false
+}

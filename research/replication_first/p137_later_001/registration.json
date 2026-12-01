@@ -1,0 +1,17 @@
+{
+  "paper": "P137",
+  "scope": "Postpublicationdevelopmenttest2019August-2022February31months withconsistent202202CRSPvintage, not2019pointintimeorindependentsealedconfirmation",
+  "hashes": {
+    "research/replication_first/p137_later_inputs/industry_monthly.csv": "236c1edbd2200a4f26a0d0abc85cd74c83be942c72121e6eb78f837d001f56e1",
+    "research/replication_first/p137_later_inputs/rf_monthly.csv": "a189652c189375c54e61c86d5ad4db17cbd68c877a62123b00f30166e410eb00",
+    "research/replication_first/p137_audit/native_package.zip": "4dbbcb5e2191852d66646e29f14c12f08b15c98dc0044c0245142db3134e3a69"
+  },
+  "input": "PrimaryFrench30VWmonthlyindustry/RFcapturesverifiedCDXdigest; allhistory202202vintage, noold/newsplice. Original2019nativebranchunchanged. Laterendpointlimitedbyavailable2022archive,2023coveragepending.",
+  "algorithm": "IdenticalauthorestimateLassoAicc/postOLS/PMbenchmarkandglmnet5.2defaults asfrozennativebranch. Thirtypriorindustryexcessreturnspercent,120initialtrainingprinciple; forlaterforecastsuseallavailabletargetmonths1960Januarythroughstrictlypreviousmonth. Standardization/lambdapath/AICcselection/refitonlytraining. No hyperparam/lag/industrytuning.",
+  "dates": "Runonly31forecasts2019Aug-2022Feb; initialtraining1960Jan-2019Jul715targets. Prior2017Jan-2019Julgapmayupdateexpandingmodelbutnotcountaspostpublicationevaluation.",
+  "portfolio": "StableRcolumnorderties,top6EWlong/bottom6EWshortmonthly; PMrotationbenchmarkfixedbeforelateroutcomes. Noactualholdings/fills,costszero.",
+  "gate": "Asnativegate: grossspreadandpairedincrementalvsPMmean>0,all95%stationarybootstraplower>0 for3/12/24monthblocks10000pathsseed137100+block. Jointmonthlyloss/payoffvectorresampling,notindependentcountrydraws.31monthsweakpower,24monthblockdiagnosticfragile; failmeansdoesnotadvance,noproofnoeffect.",
+  "reporting": "Annualarithmeticperdollarlonggrossspread/SR andincrementalPM; MSEdiagnosticonly. NoposthocCOVID/subperiodexclusion. NoaccountCAGR/validatedstrategy/riskrank.",
+  "next": "Ifpassrequirelongerboundedlaterhistoryandexecution/borrow/fees/accountDDtiers plusprojectwideconfirmation. If failpreserveandmoveonwithoutmodel/industryrescue.",
+  "safety": "Nosealed2024-2025observations,noorders."
+}

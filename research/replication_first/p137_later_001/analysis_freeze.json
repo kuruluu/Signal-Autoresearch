@@ -1,0 +1,13 @@
+{
+  "hashes": {
+    "researchlab\\p137_later.py": "31f343276c68cfded149593b656b888009c7446fc4ab3a79fcf48c4f1933ca79",
+    "researchlab\\p137_native.py": "f6a3dae8f50218e25eea1998d9d391d588aee051d694e56a6a1e86057f13fc0f",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p137_later_001\\registration.json": "fa9f611bef2a70a898b05c774b9370f75f856155a9c79b202696d60de630fb03",
+    "research\\replication_first\\p137_later_001\\engine.R": "382de7fcf4495fbc8951929324c880b60a7c9a7c9bbe883bff6b5ef9393128d4",
+    "research\\replication_first\\p137_later_001\\runtime_checks.txt": "faa6de1964cf12f998f4720a598ca72b00eab7006ba68b5ce1a425c646cc9587",
+    "research\\replication_first\\p137_later_001\\industry_monthly.csv": "236c1edbd2200a4f26a0d0abc85cd74c83be942c72121e6eb78f837d001f56e1",
+    "research\\replication_first\\p137_later_001\\rf_monthly.csv": "a189652c189375c54e61c86d5ad4db17cbd68c877a62123b00f30166e410eb00"
+  },
+  "stage": "Same native synthetic checks passed before later outcomes"
+}
