@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "researchlab\\p129_pairs.py": "cb3adce7a5df26d607e7b7927cab2afd1fc87e2282c9126ae0e74aebcbb45f07",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests\\test_p129_pairs.py": "aaee6cac6fd1e787885402810612059da3fbe2a23b1d9f2336dd6966e44fca3d",
+    "research\\replication_first\\p129_etf_001\\registration.json": "40ea3e9da291d4dff2e224f249c7bfbceda4049a5ef7a73ed34f1262df0a6234"
+  },
+  "stage": "Synthetic accounting checks passed before market outcome evaluation"
+}

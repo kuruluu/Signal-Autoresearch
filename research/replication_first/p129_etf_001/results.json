@@ -1,0 +1,42 @@
+{
+  "months": 84,
+  "annual_arithmetic_pnl_base": -0.007486073280682864,
+  "evaluation_total_pnl_usd": -524.0251296478008,
+  "max_gross_synthetic_notional_usd": 9547.73202236025,
+  "cohorts": 89,
+  "empty_slots": 0,
+  "fills": 988,
+  "bootstrap": [
+    {
+      "block": 3,
+      "paths": 10000,
+      "seed": 129003,
+      "annual_arithmetic_pnl_base_ci95": [
+        -0.021835994536869092,
+        0.006532734647637065
+      ]
+    },
+    {
+      "block": 12,
+      "paths": 10000,
+      "seed": 129012,
+      "annual_arithmetic_pnl_base_ci95": [
+        -0.020363013335958503,
+        0.006076670650164762
+      ]
+    },
+    {
+      "block": 24,
+      "paths": 10000,
+      "seed": 129024,
+      "annual_arithmetic_pnl_base_ci95": [
+        -0.020083690638002978,
+        0.0050172508887359754
+      ]
+    }
+  ],
+  "advance": false,
+  "strategy_validated": false,
+  "capital_account_simulated": false,
+  "independent_confirmation": false
+}

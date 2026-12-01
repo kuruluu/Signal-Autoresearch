@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P129",
-  "active_stage": "causal_pairs_implementation_and_synthetic_checks",
+  "active_paper": null,
+  "active_stage": "P129_ETF_gross_hurdle_failed",
   "papers": [
     {
       "id": "P24",
@@ -837,14 +837,18 @@
     {
       "id": "P129",
       "title": "Pairs Trading: Performance of a Relative-Value Arbitrage Rule",
-      "status": "ETF_scientific_protocol_frozen_implementation_pending",
+      "status": "ETF_idealized_payoff_gate_failed",
       "reproduction": "Yale2006working methods, native CRSP absent",
-      "signal": "ETFadaptation not registered or tested",
+      "signal": "Negative gross markedPnL; all intervals crosszero, no execution expansion",
       "evidence": [
         "p129_audit/METHOD_AUDIT.txt",
         "p129_audit/INPUT_RECOVERY.txt",
         "p129_audit/CONTROL_TIMING.txt",
-        "p129_etf_001/registration.json"
+        "p129_etf_001/registration.json",
+        "p129_etf_001/analysis_freeze.json",
+        "p129_etf_001/results.json",
+        "p129_etf_001/quality_summary.json",
+        "p129_etf_001/DISPOSITION.txt"
       ]
     }
   ],
@@ -862,5 +866,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Implement frozen P129 ETF protocol; synthetic gap/convergence/terminal/capital checks, hashfreeze before outcomes"
+  "next_action_on_resume": "Next paper; preserve causal ETFpairs failure without variants"
 }
