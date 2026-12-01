@@ -1,0 +1,283 @@
+{
+  "url": "https://drive.google.com/uc?export=download&id=1XXRdD0BnpA4oTDPBTLKMV_chnN7PRg1K",
+  "sha256": "4dbbcb5e2191852d66646e29f14c12f08b15c98dc0044c0245142db3134e3a69",
+  "members": [
+    {
+      "name": "DataProgramFilesJFDS2019/",
+      "size": 0,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        19,
+        45,
+        26
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/.DS_Store",
+      "size": 6148,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        51,
+        38
+      ]
+    },
+    {
+      "name": "__MACOSX/",
+      "size": 0,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        20,
+        10,
+        52
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/",
+      "size": 0,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        20,
+        10,
+        52
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._.DS_Store",
+      "size": 120,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        51,
+        38
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/programPortfolioQuintileAicc.R",
+      "size": 7868,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        47,
+        58
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._programPortfolioQuintileAicc.R",
+      "size": 266,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        47,
+        58
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/dataFamaFrench5.csv",
+      "size": 22285,
+      "zip_date": [
+        2018,
+        9,
+        6,
+        13,
+        11,
+        40
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._dataFamaFrench5.csv",
+      "size": 453,
+      "zip_date": [
+        2018,
+        9,
+        6,
+        13,
+        11,
+        40
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/programInSampleLassoAicc.R",
+      "size": 6907,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        44,
+        52
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._programInSampleLassoAicc.R",
+      "size": 334,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        44,
+        52
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/programOutOfSampleForecastAicc.R",
+      "size": 3455,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        46,
+        24
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._programOutOfSampleForecastAicc.R",
+      "size": 266,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        18,
+        46,
+        24
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/dataIndustryReturn.csv",
+      "size": 184884,
+      "zip_date": [
+        2017,
+        11,
+        4,
+        14,
+        40,
+        40
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._dataIndustryReturn.csv",
+      "size": 363,
+      "zip_date": [
+        2017,
+        11,
+        4,
+        14,
+        40,
+        40
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/dataCarhart.csv",
+      "size": 37026,
+      "zip_date": [
+        2018,
+        8,
+        20,
+        22,
+        12,
+        52
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._dataCarhart.csv",
+      "size": 363,
+      "zip_date": [
+        2018,
+        8,
+        20,
+        22,
+        12,
+        52
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/readMe.txt",
+      "size": 856,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        20,
+        0,
+        48
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._readMe.txt",
+      "size": 210,
+      "zip_date": [
+        2019,
+        5,
+        20,
+        20,
+        0,
+        48
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/dataBadTimes.csv",
+      "size": 16008,
+      "zip_date": [
+        2019,
+        5,
+        19,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._dataBadTimes.csv",
+      "size": 334,
+      "zip_date": [
+        2019,
+        5,
+        19,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "name": "DataProgramFilesJFDS2019/dataHouXueZhang.csv",
+      "size": 17582,
+      "zip_date": [
+        2018,
+        8,
+        20,
+        22,
+        54,
+        0
+      ]
+    },
+    {
+      "name": "__MACOSX/DataProgramFilesJFDS2019/._dataHouXueZhang.csv",
+      "size": 334,
+      "zip_date": [
+        2018,
+        8,
+        20,
+        22,
+        54,
+        0
+      ]
+    }
+  ],
+  "stage": "Inventoryonly"
+}

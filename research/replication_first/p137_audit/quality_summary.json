@@ -1,0 +1,41 @@
+{
+  "shape": [
+    1086,
+    31
+  ],
+  "date_min": 192607,
+  "date_max": 201612,
+  "columns": [
+    "Date",
+    "Food ",
+    "Beer ",
+    "Smoke",
+    "Games",
+    "Books",
+    "Hshld",
+    "Clths",
+    "Hlth ",
+    "Chems",
+    "Txtls",
+    "Cnstr",
+    "Steel",
+    "FabPr",
+    "ElcEq",
+    "Autos",
+    "Carry",
+    "Mines",
+    "Coal ",
+    "Oil  ",
+    "Util ",
+    "Telcm",
+    "Servs",
+    "BusEq",
+    "Paper",
+    "Trans",
+    "Whlsl",
+    "Rtail",
+    "Meals",
+    "Fin  ",
+    "Other"
+  ]
+}
