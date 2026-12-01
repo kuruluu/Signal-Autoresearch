@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "researchlab\\p131_january.py": "e7e0836a5294add2cf5d19b1fe2030d30ae3f7eaf285bcc9da17e6777a5d92bb",
+    "tests\\test_p131_january.py": "2f3a0587b0d28afe957da4ff650511a64d9e70062b4b28cbba42ea7c46328aa1",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p131_partial_001\\registration.json": "3dc368800ace5e4383902949d5a93ba07ec2645cd393beb60496bd5f1a914d8f"
+  },
+  "stage": "Synthetic annualholdingreturn andmissinginput checks passed before outcomes"
+}

@@ -1,0 +1,27 @@
+{
+  "paper": "P131",
+  "classification": "CRSP VW partial replication; data vintage differs, EW and controls omitted",
+  "input": "research/replication_first/p24_inputs/author_daily_2021.csv",
+  "sha256": "0fd863ed7fbd60ca8a256c6a8e2551ec9f721d47f91cf70a3d6c7ec0bed3ae74",
+  "historical_years": [
+    1940,
+    2003
+  ],
+  "later_years": [
+    2007,
+    2020
+  ],
+  "gap": "2004-2006 excluded from postpublicationtest;2006 partialpublicationyear excluded",
+  "calculation": "Compound daily vwretd and rf separately within January and FebruaryDecember; January indicator=(market holdingreturn - billholdingreturn)>0. Ties excluded explicitly. Target=compoundmarketFebDec - compoundbillsFebDec. Difference conditionalmean target positiveJanuary minus negativeJanuary. Complete12calendar months only; finite daily inputs required; no imputation.",
+  "original_targets": {
+    "positive_n": 41,
+    "negative_n": 23,
+    "positive_mean": 0.1193,
+    "negative_mean": -0.0278,
+    "spread": 0.1471
+  },
+  "numerical_tolerance": "Counts exact and eachconditionalmean/spread within0.005 absolute (50basispoints); partialreplication not native certification",
+  "effect_gate": "Bothhistorical andlater spread>0 withall95%stationarybootstrap lowerbounds>0 at1/3/5yearblocklengths;10000paths each seed131000+block, pairedannualindicator/target resampling. Drawswithonegroup absent excluded andvaliddrawcount reported; valid>=9500eachrequired. Later14years lowpower; faildoesnotprovenoeffect.",
+  "payoff": "No strategy return inferred from conditionalspread. Ifpassesfreeze separateincrementalrule inclJanuaryholdingchoice, cash, nextopen, fees,benchmark andDD tiers.",
+  "safety": "No sealed2024-2025observations, noorders. Allhistory development, no projectwide confirmation."
+}

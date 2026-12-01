@@ -1066,3 +1066,9 @@ Meaningful progress: True
 P131 selected distinct Januaryprediction mechanism. Primarypublishedexcerpts recovered; raw/excess conditioning and11monthcompounding need exactTable1/section2 before registration. Identified annualsignal lowpower and effect/payoff distinction; avoidedduplicateP24 andsealedcurrentauthorreturns.
 Evidence: p131_audit/METHOD_AUDIT.txt, p131_audit/ACCESS_AUDIT.txt
 Next step: Recover exactmethods or preserve blocker and moveon; no guessedperformance test.
+
+CYCLE 164 UPDATE
+Meaningful progress: True
+RecoveredP131 primarysection3/Table1exactexcessconditioningandholdingreturndefinitions, registeredbeforeoutcomes,3syntheticchecks passed. Historicalcounts41/23match andpositive15.3234ppcontrast, but0.6134ppspreadmissfailstolerance. Later2007-2020contrast-4.3311pp/allCIspan0; gatefails; no tradingexpansion.
+Evidence: p131_audit/METHOD_AUDIT.txt, p131_partial_001/registration.json, p131_partial_001/analysis_freeze.json, p131_partial_001/results.json, p131_partial_001/DISPOSITION.txt
+Next step: Next distinct paper; preserve failure andsmallannualsamplelimit withoutparameterrescue.

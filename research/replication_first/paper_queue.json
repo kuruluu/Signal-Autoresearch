@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P131",
-  "active_stage": "P131_exact_method_recovery",
+  "active_paper": null,
+  "active_stage": "P131_partial_later_gate_failed",
   "papers": [
     {
       "id": "P24",
@@ -870,12 +870,16 @@
     {
       "id": "P131",
       "title": "The Other January Effect",
-      "status": "exact_method_recovery",
-      "reproduction": "Primarypublishedexcerpts found; precise conditioning/compounding unresolved",
-      "signal": "No outcomes; annualobservations and incrementalprofit distinction required",
+      "status": "partial_numerical_miss_later_gate_failed",
+      "reproduction": "Historicaldirection/countsmatch butspreadmissestolerance; notnativecertified",
+      "signal": "Later14yearcontrastnegative, allintervalsspan0; no tradingtest",
       "evidence": [
         "p131_audit/METHOD_AUDIT.txt",
-        "p131_audit/ACCESS_AUDIT.txt"
+        "p131_audit/ACCESS_AUDIT.txt",
+        "p131_partial_001/registration.json",
+        "p131_partial_001/analysis_freeze.json",
+        "p131_partial_001/results.json",
+        "p131_partial_001/DISPOSITION.txt"
       ]
     }
   ],
@@ -893,5 +897,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Recover P131 section2/Table1 exact conditioning/compounding. If inaccessible preserve method blocker and move to next paper without guessed replication."
+  "next_action_on_resume": "Next distinct paper; preserve positivehistoricalcontrast, numericalmiss and laterfailure without seasonal/monthtuning."
 }
