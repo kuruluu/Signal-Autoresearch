@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "researchlab\\p12_industry.py": "cb5eb45fa986f7ab92d5c52dec8d32829a72bfaf5d20bcec9c5cd3cc4dff6d28",
+    "tests\\test_p12_industry.py": "9723521c97a910d76196c556113f127bc3c25287e328dcb234721715bb34cd55",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p12_industry_001\\registration.json": "7f45c584ab197a0fce5007f937aeeb0eeb93e4f73e00e96d34140d78b82388ea"
+  },
+  "stage": "Synthetic six-cohort and causality tests passed before outcomes"
+}

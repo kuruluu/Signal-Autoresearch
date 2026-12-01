@@ -1,0 +1,94 @@
+{
+  "historical_overlap": {
+    "months": 374,
+    "annual_arithmetic_spread": 0.05608812834224599,
+    "annualized_spread_sharpe": 0.5092540441503546,
+    "annual_arithmetic_long": 0.1610850267379679,
+    "annual_arithmetic_short": 0.10499689839572193,
+    "annual_arithmetic_all": 0.12822224598930482,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_arithmetic_spread_ci95": [
+          0.015227933155080227,
+          0.09828636363636363
+        ],
+        "long_minus_all_annual_mean_ci95": [
+          0.011138441176470584,
+          0.05526769251336898
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_arithmetic_spread_ci95": [
+          0.020034203208556145,
+          0.0937760614973262
+        ],
+        "long_minus_all_annual_mean_ci95": [
+          0.014338441176470589,
+          0.05320727807486631
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_arithmetic_spread_ci95": [
+          0.022867069518716587,
+          0.09039771390374331
+        ],
+        "long_minus_all_annual_mean_ci95": [
+          0.014827826203208562,
+          0.0517606550802139
+        ]
+      }
+    ],
+    "effect_gate": true
+  },
+  "later": {
+    "months": 232,
+    "annual_arithmetic_spread": 0.0493091379310345,
+    "annualized_spread_sharpe": 0.2842650673472194,
+    "annual_arithmetic_long": 0.11047517241379311,
+    "annual_arithmetic_short": 0.061166034482758626,
+    "annual_arithmetic_all": 0.08900775862068966,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_arithmetic_spread_ci95": [
+          -0.025551556034482746,
+          0.12021122844827578
+        ],
+        "long_minus_all_annual_mean_ci95": [
+          -0.017621521551724133,
+          0.05916242672413792
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_arithmetic_spread_ci95": [
+          -0.015503831896551738,
+          0.10981575000000002
+        ],
+        "long_minus_all_annual_mean_ci95": [
+          -0.012373780172413796,
+          0.05259937931034479
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_arithmetic_spread_ci95": [
+          -0.008485823275862047,
+          0.1030305474137931
+        ],
+        "long_minus_all_annual_mean_ci95": [
+          -0.010122495689655179,
+          0.049161737068965525
+        ]
+      }
+    ],
+    "effect_gate": false
+  },
+  "primary_source_values_certified": false,
+  "native_replication": false,
+  "strategy_validated": false,
+  "advance_effect": false
+}
