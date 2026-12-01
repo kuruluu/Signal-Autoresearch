@@ -1,0 +1,47 @@
+{
+  "months": 564,
+  "annual_arithmetic_gross_spread": 0.0732531914893617,
+  "spread_sharpe": 0.6485919840247122,
+  "annual_arithmetic_mean_rotation": -0.02224929078014186,
+  "annual_incremental_vs_mean_rotation": 0.09550248226950356,
+  "raw_forecast_mse_gain_diagnostic": -0.03337501792432529,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "annual_arithmetic_spread_ci95": [
+        0.04230488475177306,
+        0.10410644503546097
+      ],
+      "annual_incremental_vs_mean_rotation_ci95": [
+        0.0573231560283688,
+        0.1357962854609929
+      ]
+    },
+    {
+      "block_months": 12,
+      "annual_arithmetic_spread_ci95": [
+        0.04222734042553194,
+        0.1040739893617021
+      ],
+      "annual_incremental_vs_mean_rotation_ci95": [
+        0.06119405141843973,
+        0.13044261524822692
+      ]
+    },
+    {
+      "block_months": 24,
+      "annual_arithmetic_spread_ci95": [
+        0.04470494680851065,
+        0.10242678191489366
+      ],
+      "annual_incremental_vs_mean_rotation_ci95": [
+        0.06451416666666666,
+        0.12744774822695035
+      ]
+    }
+  ],
+  "advance": true,
+  "strategy_validated": false,
+  "exact_original_package_version_replicated": false,
+  "independent_confirmation": false
+}

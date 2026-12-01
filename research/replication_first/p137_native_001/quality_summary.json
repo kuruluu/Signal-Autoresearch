@@ -1,23 +1,14 @@
 {
-  "stage": "Syntheticchecks passed;fullnativeforecastprocessrunning",
-  "synthetic_checks": [
-    "selectedOLSrefitmatchesdirectnativefit",
-    "current/futuretargetsdoNotalterpriorforecast",
-    "nativecolumnorderstableties",
-    "equalweightlongshortzeroonidenticalassetreturns"
-  ],
-  "runtime": "R4.6.2 glmnet5.2",
-  "verified_defaults": {
-    "alpha": 1,
-    "standardize": true,
-    "intercept": true,
-    "thresh": 1e-07,
-    "type_gaussian": "covariance for30predictors",
-    "standardize_response": false,
-    "nlambda": 200
+  "stage": "Native forecast engine exited0;564months verified and evaluation completed",
+  "freeze_unchanged": true,
+  "forecast_rows": 564,
+  "industry_count": 30,
+  "date_start": 197001,
+  "date_end": 201612,
+  "independent_rotation_max_abs_difference_percentage_points": {
+    "post": 3.375077994860476e-14,
+    "mean": 3.197442310920451e-14
   },
-  "full_forecasts": 564,
-  "last_observed_completed_months": 24,
-  "market_outcomes_evaluated": false,
-  "version_limit": "Original2019glmnetversionunrecorded; modernruntimecompatibilitynotexactpublishednumericcertification"
+  "runtime": "R4.6.2 glmnet5.2",
+  "version_limit": "Original2019glmnetunversioned; numericpublicationmatchnotcertified"
 }
