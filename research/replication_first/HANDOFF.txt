@@ -1126,3 +1126,9 @@ Meaningful progress: True
 P135preregisteredfixedNYSE20capscreenpasses:latergross7.2605percentannualarithmetic/SR.789,weakCI1.5943percent. Median477long472short;faithful10000accountuntestablewithoutdatedholdings/prices/borrow. Positiveexternalmechanismpreserved,executionblocked; addedfinancingthemesimilaritywithoutvalidatededgeclaim.
 Evidence: p135_liquid_001/registration.json, p135_liquid_001/results.json, p135_liquid_001/DISPOSITION.txt, p135_audit/INPUT_RECOVERY.txt
 Next step: Nextpaper; reopenP135onlynewexecutioninputs; noholdingsinvented/orders/ranks.
+
+CYCLE 174 UPDATE
+Meaningful progress: True
+P136native1980-2010authorpackage,code,README,appendixrecovered. Audited1985-2010prioronlyforecastsetupandlastdayexclusiontiming. FlaggedpooledPRbaselineindex2overwritebeforeoutcomes; proposedunaffectedpooledHAbranchrequiresregistration/targetaudit. Correctedinputviewhistoryforhistoricaltermspreadexcerpt.
+Evidence: p136_audit/completion.json, p136_audit/METHOD_AUDIT.txt, p136_audit/INPUT_RECOVERY.txt
+Next step: StayP136: auditnativecountry/sample/return/targetmetadata,registersinglepooledHA+USbranchbeforeoutcomes.

@@ -1,0 +1,872 @@
+{
+  "url": "https://guofuzhou.github.io/JF_2013_data_programs.zip",
+  "sha256": "96014b0ad2850a879719dd8c15c1d6ebdc2ecfff8fc07f14682810f8d30e552e",
+  "members": [
+    {
+      "name": "Data_1980_2010_inflation.m",
+      "size": 29733,
+      "zip_date": [
+        2012,
+        5,
+        23,
+        12,
+        0,
+        40
+      ]
+    },
+    {
+      "name": "Data_1980_2010_real_exchange_rate_growth.m",
+      "size": 31031,
+      "zip_date": [
+        2012,
+        5,
+        23,
+        16,
+        10,
+        26
+      ]
+    },
+    {
+      "name": "Data_1980_2010_real_oil_price_growth.m",
+      "size": 31750,
+      "zip_date": [
+        2012,
+        5,
+        23,
+        17,
+        6,
+        12
+      ]
+    },
+    {
+      "name": "Data_1980_2010_term_spread.m",
+      "size": 29751,
+      "zip_date": [
+        2011,
+        8,
+        23,
+        13,
+        23,
+        46
+      ]
+    },
+    {
+      "name": "Returns_international_data_1980_2010.xls",
+      "size": 13031424,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        15,
+        38,
+        24
+      ]
+    },
+    {
+      "name": "Data_1980_2010_bill.m",
+      "size": 29711,
+      "zip_date": [
+        2012,
+        3,
+        1,
+        23,
+        30,
+        32
+      ]
+    },
+    {
+      "name": "Data_1980_2010_dividend_yield.m",
+      "size": 20802,
+      "zip_date": [
+        2012,
+        3,
+        1,
+        23,
+        32,
+        4
+      ]
+    },
+    {
+      "name": "Data_1980_2010_equity_premium_GFD.m",
+      "size": 30720,
+      "zip_date": [
+        2012,
+        3,
+        1,
+        23,
+        31,
+        34
+      ]
+    },
+    {
+      "name": "Data_1980_2010_equity_premium_GFD_exclude_last_day.m",
+      "size": 30750,
+      "zip_date": [
+        2012,
+        5,
+        18,
+        10,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Data_1980_2010_equity_premium_MSCI.m",
+      "size": 30731,
+      "zip_date": [
+        2012,
+        5,
+        15,
+        14,
+        26,
+        26
+      ]
+    },
+    {
+      "name": "Data_1980_2010_equity_premium_USD.m",
+      "size": 30745,
+      "zip_date": [
+        2012,
+        2,
+        27,
+        14,
+        11,
+        8
+      ]
+    },
+    {
+      "name": "Data_1980_2010_equity_premium_USD_exclude_last_day.m",
+      "size": 30762,
+      "zip_date": [
+        2012,
+        2,
+        27,
+        14,
+        11,
+        38
+      ]
+    },
+    {
+      "name": "Data_1980_2010_industrial_production_growth.m",
+      "size": 22401,
+      "zip_date": [
+        2012,
+        5,
+        19,
+        22,
+        4,
+        10
+      ]
+    },
+    {
+      "name": "Returns_international_results_1980_2010.xls",
+      "size": 175104,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        13,
+        59,
+        0
+      ]
+    },
+    {
+      "name": "Estimate_ARDL.m",
+      "size": 1273,
+      "zip_date": [
+        2012,
+        5,
+        19,
+        22,
+        13,
+        22
+      ]
+    },
+    {
+      "name": "Estimate_benchmark_GMM.m",
+      "size": 4172,
+      "zip_date": [
+        2012,
+        5,
+        15,
+        15,
+        37,
+        52
+      ]
+    },
+    {
+      "name": "Estimate_benchmark_USA_GMM.m",
+      "size": 4198,
+      "zip_date": [
+        2012,
+        5,
+        16,
+        18,
+        6,
+        4
+      ]
+    },
+    {
+      "name": "Estimate_Granger_pairwise_GMM.m",
+      "size": 6056,
+      "zip_date": [
+        2012,
+        5,
+        18,
+        12,
+        53,
+        16
+      ]
+    },
+    {
+      "name": "Perform_YK_bias_reduction_bivariate_VAR.m",
+      "size": 1663,
+      "zip_date": [
+        2012,
+        5,
+        15,
+        15,
+        36,
+        12
+      ]
+    },
+    {
+      "name": "Perform_AHW_bias_reduction_bivariate_VAR.m",
+      "size": 2222,
+      "zip_date": [
+        2012,
+        5,
+        15,
+        15,
+        38,
+        44
+      ]
+    },
+    {
+      "name": "Perform_CW_test.m",
+      "size": 1413,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        13,
+        29,
+        32
+      ]
+    },
+    {
+      "name": "Perform_mARM_2_predictors.m",
+      "size": 2219,
+      "zip_date": [
+        2012,
+        5,
+        16,
+        18,
+        34,
+        30
+      ]
+    },
+    {
+      "name": "Perform_selection_AdENET.m",
+      "size": 2443,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        10,
+        59,
+        36
+      ]
+    },
+    {
+      "name": "Compute_objective_news_system_pool.m",
+      "size": 969,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        13,
+        1,
+        56
+      ]
+    },
+    {
+      "name": "Compute_return_exclude_last_day.m",
+      "size": 4139,
+      "zip_date": [
+        2012,
+        5,
+        18,
+        9,
+        56,
+        24
+      ]
+    },
+    {
+      "name": "Compute_bootstrap_CI_90.m",
+      "size": 1165,
+      "zip_date": [
+        2012,
+        5,
+        24,
+        15,
+        57,
+        32
+      ]
+    },
+    {
+      "name": "Compute_GMM_weight_matrix.m",
+      "size": 518,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        36,
+        38
+      ]
+    },
+    {
+      "name": "Compute_moments_news_system.m",
+      "size": 988,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        34,
+        54
+      ]
+    },
+    {
+      "name": "Compute_moments_news_system_pool.m",
+      "size": 921,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        13,
+        6,
+        8
+      ]
+    },
+    {
+      "name": "Compute_objective_news_system.m",
+      "size": 1036,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        34,
+        0
+      ]
+    },
+    {
+      "name": "Select_ARDL_lag_AIC.m",
+      "size": 1244,
+      "zip_date": [
+        2012,
+        5,
+        19,
+        22,
+        13,
+        54
+      ]
+    },
+    {
+      "name": "Benchmark_mARM_1980_2010_GFD.m",
+      "size": 6293,
+      "zip_date": [
+        2012,
+        5,
+        16,
+        18,
+        31,
+        2
+      ]
+    },
+    {
+      "name": "Benchmark_OLS_1980_2010_GFD.m",
+      "size": 4750,
+      "zip_date": [
+        2012,
+        5,
+        15,
+        17,
+        57,
+        58
+      ]
+    },
+    {
+      "name": "Benchmark_OLS_1980_2010_MSCI.m",
+      "size": 4766,
+      "zip_date": [
+        2012,
+        5,
+        17,
+        17,
+        14,
+        20
+      ]
+    },
+    {
+      "name": "Benchmark_OLS_USA_1980_2010_GFD.m",
+      "size": 4662,
+      "zip_date": [
+        2012,
+        5,
+        16,
+        18,
+        35,
+        48
+      ]
+    },
+    {
+      "name": "Benchmark_AB2007_1980_2010_GFD.m",
+      "size": 3626,
+      "zip_date": [
+        2012,
+        5,
+        15,
+        18,
+        0,
+        54
+      ]
+    },
+    {
+      "name": "Granger_IP_growth_1980_2010.m",
+      "size": 1966,
+      "zip_date": [
+        2012,
+        5,
+        19,
+        22,
+        47,
+        6
+      ]
+    },
+    {
+      "name": "Granger_pairwise_exclude_1980_2010_GFD.m",
+      "size": 5677,
+      "zip_date": [
+        2012,
+        5,
+        18,
+        11,
+        17,
+        36
+      ]
+    },
+    {
+      "name": "Generate_return_exclude_last_day.m",
+      "size": 4073,
+      "zip_date": [
+        2012,
+        5,
+        24,
+        13,
+        41,
+        2
+      ]
+    },
+    {
+      "name": "Granger_pairwise_raw_1980_2010_GFD.m",
+      "size": 5610,
+      "zip_date": [
+        2012,
+        5,
+        20,
+        20,
+        1,
+        56
+      ]
+    },
+    {
+      "name": "Granger_pairwise_raw_1980_2010_MSCI.m",
+      "size": 5626,
+      "zip_date": [
+        2012,
+        5,
+        21,
+        16,
+        15,
+        12
+      ]
+    },
+    {
+      "name": "Granger_pairwise_exclude_PC_1980_2010_GFD.m",
+      "size": 6698,
+      "zip_date": [
+        2012,
+        5,
+        31,
+        12,
+        31,
+        8
+      ]
+    },
+    {
+      "name": "Granger_pairwise_exclude_1980_2010_USD.m",
+      "size": 5075,
+      "zip_date": [
+        2012,
+        5,
+        24,
+        14,
+        16,
+        34
+      ]
+    },
+    {
+      "name": "Generate_return_USD_exclude_last_day.m",
+      "size": 4290,
+      "zip_date": [
+        2012,
+        5,
+        24,
+        13,
+        54,
+        48
+      ]
+    },
+    {
+      "name": "Granger_pairwise_exclude_futures.m",
+      "size": 12837,
+      "zip_date": [
+        2012,
+        5,
+        24,
+        15,
+        31,
+        2
+      ]
+    },
+    {
+      "name": "Granger_breaks_exclude_1980_2010_GFD.m",
+      "size": 4745,
+      "zip_date": [
+        2012,
+        5,
+        24,
+        15,
+        4,
+        52
+      ]
+    },
+    {
+      "name": "Granger_AdENET_GBR_exclude_1980_2010_GFD.m",
+      "size": 2638,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        40,
+        16
+      ]
+    },
+    {
+      "name": "Granger_AdENET_ITA_exclude_1980_2010_GFD.m",
+      "size": 2628,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        38,
+        18
+      ]
+    },
+    {
+      "name": "Granger_AdENET_JPN_exclude_1980_2010_GFD.m",
+      "size": 2648,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        38,
+        40
+      ]
+    },
+    {
+      "name": "Granger_AdENET_NLD_exclude_1980_2010_GFD.m",
+      "size": 2634,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        39,
+        8
+      ]
+    },
+    {
+      "name": "Granger_AdENET_SWE_exclude_1980_2010_GFD.m",
+      "size": 2629,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        39,
+        30
+      ]
+    },
+    {
+      "name": "Granger_AdENET_USA_exclude_1980_2010_GFD.m",
+      "size": 2577,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        35,
+        54
+      ]
+    },
+    {
+      "name": "Granger_general_pool_exclude_1980_2010_GFD.m",
+      "size": 2957,
+      "zip_date": [
+        2012,
+        5,
+        24,
+        15,
+        53,
+        38
+      ]
+    },
+    {
+      "name": "Granger_AdENET_AUS_exclude_1980_2010_GFD.m",
+      "size": 2658,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        36,
+        34
+      ]
+    },
+    {
+      "name": "Granger_AdENET_CAN_exclude_1980_2010_GFD.m",
+      "size": 2568,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        37,
+        2
+      ]
+    },
+    {
+      "name": "Granger_AdENET_CHE_exclude_1980_2010_GFD.m",
+      "size": 2634,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        39,
+        52
+      ]
+    },
+    {
+      "name": "Granger_AdENET_DEU_exclude_1980_2010_GFD.m",
+      "size": 2626,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        37,
+        52
+      ]
+    },
+    {
+      "name": "Granger_AdENET_FRA_exclude_1980_2010_GFD.m",
+      "size": 2629,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        37,
+        26
+      ]
+    },
+    {
+      "name": "Granger_USA_FRA_exclude_1980_2010_GFD.m",
+      "size": 2891,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        53,
+        34
+      ]
+    },
+    {
+      "name": "Granger_USA_GBR_exclude_1980_2010_GFD.m",
+      "size": 2900,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "name": "Granger_USA_ITA_exclude_1980_2010_GFD.m",
+      "size": 2890,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        58,
+        38
+      ]
+    },
+    {
+      "name": "Granger_USA_DEU_exclude_1980_2010_GFD.m",
+      "size": 2893,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        56,
+        10
+      ]
+    },
+    {
+      "name": "Granger_USA_JPN_exclude_1980_2010_GFD.m",
+      "size": 2766,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        0,
+        16
+      ]
+    },
+    {
+      "name": "Granger_USA_NLD_exclude_1980_2010_GFD.m",
+      "size": 2896,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        2,
+        10
+      ]
+    },
+    {
+      "name": "Granger_USA_SWE_exclude_1980_2010_GFD.m",
+      "size": 2891,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "Granger_USA_AUS_exclude_1980_2010_GFD.m",
+      "size": 2770,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        46,
+        52
+      ]
+    },
+    {
+      "name": "Granger_USA_CAN_exclude_1980_2010_GFD.m",
+      "size": 2882,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        11,
+        50,
+        38
+      ]
+    },
+    {
+      "name": "Granger_USA_CHE_exclude_1980_2010_GFD.m",
+      "size": 2896,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        8,
+        0
+      ]
+    },
+    {
+      "name": "News_diffusion_pool_GMM_1980_2010.m",
+      "size": 3796,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        13,
+        9,
+        38
+      ]
+    },
+    {
+      "name": "News_diffusion_GMM_1980_2010.m",
+      "size": 5700,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        12,
+        30,
+        40
+      ]
+    },
+    {
+      "name": "Granger_OOS_exclude_1980_2010_GFD.m",
+      "size": 9377,
+      "zip_date": [
+        2012,
+        5,
+        25,
+        13,
+        43,
+        50
+      ]
+    },
+    {
+      "name": "README_07-03-2012.pdf",
+      "size": 71246,
+      "zip_date": [
+        2012,
+        7,
+        3,
+        12,
+        9,
+        38
+      ]
+    }
+  ],
+  "stage": "Native1980-2010packageverifiedby2012README/code/memberdates; somehistoricaltermspreadinputsviewedinlisting; noforecasts/resultsviewed",
+  "data_observation_scope": "Onlypre2011termspreadexcerpt, nosealedobservations"
+}

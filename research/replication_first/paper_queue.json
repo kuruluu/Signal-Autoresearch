@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "P135_positive_external_effect_execution_blocked",
+  "active_paper": "P136",
+  "active_stage": "P136_native_package_method_audit",
   "papers": [
     {
       "id": "P24",
@@ -946,6 +946,18 @@
         "p135_liquid_001/DISPOSITION.txt",
         "p135_audit/INPUT_RECOVERY.txt"
       ]
+    },
+    {
+      "id": "P136",
+      "title": "International Stock Return Predictability: What Is the Role of the United States?",
+      "status": "native_package_recovered_methods_audit",
+      "reproduction": "Author1980-2010data/code/README/appendixavailable; nativepooledforecastbranchpendingregistration",
+      "signal": "Nooutcomecalculated; nativevsETFtiming/payoffdistinct",
+      "evidence": [
+        "p136_audit/completion.json",
+        "p136_audit/METHOD_AUDIT.txt",
+        "p136_audit/INPUT_RECOVERY.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -962,5 +974,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextpaper; retainP135positiveeffectandreopenonlyactualholdings/price/borrowinputchange."
+  "next_action_on_resume": "Auditcountryorder/sample/returndefinitions/TableVII target; registersinglepooledHA+USforecastbranchbeforeoutcomes,documentunrelatedindexerratum."
 }
