@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "paused_after_P127_carry_cycle",
+  "active_paper": "P128",
+  "active_stage": "ROD_timing_and_OOS_audit",
   "papers": [
     {
       "id": "P24",
@@ -815,10 +815,21 @@
         "p127_external_001/results.json",
         "p127_external_001/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P128",
+      "title": "Hedging Demand and Market Intraday Momentum",
+      "status": "methods_recovered_contemporary_registration_pending",
+      "reproduction": "Native futures inputs unavailable; one SPY partial test feasible",
+      "signal": "Untested ROD hypothesis; P40 first-halfhour failure preserved",
+      "evidence": [
+        "p128_audit/METHOD_AUDIT.txt",
+        "p128_audit/INPUT_RECOVERY.txt"
+      ]
     }
   ],
-  "run_status": "paused_by_user_after_cycle",
-  "resume_condition": "User reactivated goal",
+  "run_status": "active_until_user_pause_or_stop",
+  "resume_condition": "User reactivated goal December1,2026",
   "research_scope": "Find reproducible executable market edges across all instruments and horizons for10000USD initial capital. Maintain three independent risk-tier leaderboards: maximumdrawdown50%,30%,20%. DefaultbestmeanshighestrobustnetCAGR subjecttorisktier,evidenceandbenchmarkgates. Evaluate costs,financing,borrow,margin,liquidity andpath-dependentdrawdown uncertainty. PapertradingauthorizedonAlpacapaperendpointonly,with10000USDaggregatebudgetandregisteredstrategy/accountreconciliation. No liveorders. Sealed2024-2025observationsremainuntouched. Autonomous research active until user pauses or stops.",
   "alpaca_access": "Verifiedread-onlypaperaccount/calendar and historicalSIPdaily2016,minute/quotes/trades2023; smallsamplesonly",
   "research_mandate": "RESEARCH_MANDATE.json",
@@ -831,5 +842,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Only on explicit resume: next paper, no commoditycarry variant rescue"
+  "next_action_on_resume": "Audit P128 exact prior-only initialization and freeze one SPY ROD partial test before outcomes"
 }

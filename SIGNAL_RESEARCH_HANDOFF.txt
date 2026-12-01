@@ -1012,3 +1012,9 @@ Meaningful progress: True
 P127 commoditycarry originalSR.5972matches.60; later41monthsSR-.5911andnegative mean,registered persistence fails. Original-update overlap checked. User requested pause after cycle.
 Evidence: p127_external_001/registration.json, p127_external_001/results.json, p127_external_001/DISPOSITION.txt
 Next step: Paused by user after cycle. On explicit resume only: next paper, preserve carry failure.
+
+CYCLE 155 UPDATE
+Meaningful progress: True
+Resumed research. P128published methods recovered; rest-of-day predictor distinct from P40firsthalfhourfailed hypothesis. Cached2016-2023SIP inputs make SPYpartial test feasible; causal timing/OOSaudit required before outcomes.
+Evidence: p128_audit/METHOD_AUDIT.txt, p128_audit/INPUT_RECOVERY.txt
+Next step: Audit OOSinitialization and register single ROD SPY hypothesis with postissue test; preserve P40 failure.
