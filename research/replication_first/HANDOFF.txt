@@ -1120,3 +1120,9 @@ Meaningful progress: True
 P135nativevsOSAPformula/regressiondifferencesaudited. RegisteredexternalShareIss1Ybeforeoutcomes:originalgross7.43percentannualarithmetic andlater10.75percent/all3CIpositive. Initialeffectpasses; nextfixedliquiduniversegatebeforecost/accountclaims. Noorders/ranks.
 Evidence: p135_audit/METHOD_AUDIT.txt, p135_external_001/registration.json, p135_external_001/results.json, p135_external_001/DISPOSITION.txt
 Next step: StayonP135:registerfixedNYSE20capliquidscreenbeforeoutcomes; thenexecutionfeasibilityonlyifpasses.
+
+CYCLE 173 UPDATE
+Meaningful progress: True
+P135preregisteredfixedNYSE20capscreenpasses:latergross7.2605percentannualarithmetic/SR.789,weakCI1.5943percent. Median477long472short;faithful10000accountuntestablewithoutdatedholdings/prices/borrow. Positiveexternalmechanismpreserved,executionblocked; addedfinancingthemesimilaritywithoutvalidatededgeclaim.
+Evidence: p135_liquid_001/registration.json, p135_liquid_001/results.json, p135_liquid_001/DISPOSITION.txt, p135_audit/INPUT_RECOVERY.txt
+Next step: Nextpaper; reopenP135onlynewexecutioninputs; noholdingsinvented/orders/ranks.

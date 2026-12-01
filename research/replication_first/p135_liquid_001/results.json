@@ -1,0 +1,94 @@
+{
+  "windows": {
+    "original": {
+      "n": 408,
+      "long_count_min_median": [
+        265,
+        444.5
+      ],
+      "short_count_min_median": [
+        201,
+        365.5
+      ],
+      "annual_mean": 0.06391986671189509,
+      "SR": 0.7351717538467026,
+      "bootstrap": [
+        {
+          "block": 3,
+          "paths": 10000,
+          "seed": 1351003,
+          "annual_mean_ci95": [
+            0.03395134601639229,
+            0.09634079221113916
+          ]
+        },
+        {
+          "block": 12,
+          "paths": 10000,
+          "seed": 1351012,
+          "annual_mean_ci95": [
+            0.03370790596163236,
+            0.1011467213239932
+          ]
+        },
+        {
+          "block": 24,
+          "paths": 10000,
+          "seed": 1351024,
+          "annual_mean_ci95": [
+            0.034421305652361185,
+            0.1006542955246713
+          ]
+        }
+      ],
+      "gate": true
+    },
+    "later": {
+      "n": 176,
+      "long_count_min_median": [
+        436,
+        477.0
+      ],
+      "short_count_min_median": [
+        419,
+        472.0
+      ],
+      "annual_mean": 0.07260539793566072,
+      "SR": 0.7891373088956525,
+      "bootstrap": [
+        {
+          "block": 3,
+          "paths": 10000,
+          "seed": 1351103,
+          "annual_mean_ci95": [
+            0.019504458062864813,
+            0.13182449096552418
+          ]
+        },
+        {
+          "block": 12,
+          "paths": 10000,
+          "seed": 1351112,
+          "annual_mean_ci95": [
+            0.0159430248573482,
+            0.14228964114612452
+          ]
+        },
+        {
+          "block": 24,
+          "paths": 10000,
+          "seed": 1351124,
+          "annual_mean_ci95": [
+            0.016394904217994964,
+            0.14098365134817584
+          ]
+        }
+      ],
+      "gate": true
+    }
+  },
+  "advance": true,
+  "native_replication": false,
+  "strategy_validated": false,
+  "independent_confirmation": false
+}
