@@ -1,0 +1,46 @@
+{
+  "id": "P129_etf_001",
+  "utc": "2026-12-01T10:44:44.277807+00:00",
+  "stage": "Scientific protocol frozen; implementation must be separately hash-frozen after synthetic checks, before any outcome.",
+  "scope": "Contemporary fixed ETF universe, not original CRSP equity replication. Existing panel already viewed development evidence; no independent/project-wide confirmation.",
+  "universe": [
+    "SPY",
+    "IEF",
+    "GLD",
+    "TLT",
+    "EEM",
+    "EFA",
+    "IWM",
+    "QQQ",
+    "XLE",
+    "XLF",
+    "XLK",
+    "XLV"
+  ],
+  "evaluation": [
+    "2017-01",
+    "2023-12"
+  ],
+  "cohorts": "Start monthly from August2016 so January2017 has6active staggered cohorts. Formation12calendar months ending month before start; trade6calendar months. No endpoints chosen by results.",
+  "formation": "Require finite positive adjusted prices and positive volume on all shared formation sessions. Normalize each cumulative adjusted close to1 on first formation session, nearest neighbor per ETF by sum squared normalized differences. Canonical unordered pairs deduplicated, shared ETF across different pairs allowed. Sort unique nearest-neighbor pairs by distance then lexical pair label; top5. If fewer5 valid distinct pairs, retain empty committed slots, never broaden pair search.",
+  "signal": "Carry same formation-first normalization into trading. Sample std(ddof1) of formation normalized pair difference, no mean recentering or trade-start rebase. Strict abs spread>2sigma opens opposite spread; long lower normalized path, short higher. Exit when spread crosses or reaches0 relative to entry sign; no rolling beta, stoploss or zscore alternatives. Sigma0 excludes pair with empty slot.",
+  "execution": "Signals from completed closes, fill next actual-session adjusted open. Preserve entry direction through overnight gap; gap convergence not treated as guaranteed profit. Closing signal exits next open. Sixmonth maturity and final2023boundary liquidation at predetermined last-session close, not return-dependent. No new entry on terminal day. Original-paper sameclose not claimed executable.",
+  "capital": "Fixed10000USD base,6cohorts x5committedslots. Each pair long10000/60 and short10000/60 at entry, constant synthetic fractional units until exit. Idle capital stays in zero-interest cash. Mark held positions daily, include negative final closures, no active-only denominator or netting away shared-name exposures. No reinvestment; PnL/base is a gross diagnostic, not fully constrained account or net CAGR. Entry gross1 if all30slots active; drift and capitalrisk may exceed this, so separate account feasibility mandatory if passed.",
+  "gate": "Monthly marked PnL/base over2017-2023 must have positive mean and all95percent3/12/24month stationary-bootstrap lowerbounds of annual arithmetic mean>0,10000paths seeds129000+block. Zero fees/spread/borrow/financing and fractional perfectfills are optimistic rejection hurdle only. If passes, require matched risk/exposure benchmark, observed costs, contract/share sizing, margins, account drawdown uncertainty and project-wide confirmation before ranks. No variants on failure.",
+  "known_limits": "Figure1 supports carried normalization but final native code/duplicate convention unverified; these ETF conventions explicitly frozen adaptations. Assets mix equity/bond/gold exposures. Modern fixed universe and historical adjustment revisions not original point-in-time CRSP. No native numerical match claim; no allpairs/performance selection. No live/paperorders or sealed2024-2025.",
+  "hashes": {
+    "research\\data\\SPY.csv": "7019af1ceeac8b4305fc321f882de1ec3669253f250793cdc941f93744432640",
+    "research\\data\\IEF.csv": "3e4508996a0ff3149e272c881e20db43f3f8971aef0c7ba3a244a97ec3fc119e",
+    "research\\data\\GLD.csv": "8f9f02839a3a327530c176e31a787ead97bb132093540e5adcb342eba4b0ed7f",
+    "research\\data\\TLT.csv": "fcb325c1dbeb8febe69c8d6d714d024428d37b1772af3a5199736b4857370ed7",
+    "research\\data\\EEM.csv": "06bc3186993feb877216557ca53c8b71f44bdc763eaaf31b975860c67afc3b49",
+    "research\\data\\EFA.csv": "e7b617c3a0e59d014de293b91386d042e68e9624c0e1475a46bb267e8a6279a3",
+    "research\\data\\IWM.csv": "9ba73e5c19cb1b373bd34f8d3f87a0b44e0418265b15c645b0b98f0bf8413cc4",
+    "research\\data\\QQQ.csv": "3230a47fc7145c4212ef357225527b9a27114a92a0ad4268f15c062eb54dab7a",
+    "research\\data\\XLE.csv": "bb42230ebca68dfbd069a67ee2c1b12ad46137380d86b7f99f8bf26d0b13b069",
+    "research\\data\\XLF.csv": "3462c5a1405362ee3c9a69c77ef918831d4637c6a0a17e72d33584e488211d94",
+    "research\\data\\XLK.csv": "15a082aa43c562be9fc19e09c1fc3cf1fd43f5f034c69f57f16a08a04be70911",
+    "research\\data\\XLV.csv": "cb556357a426d444ea0f7f75b2190ed2d4a8fc98acce8eab66bea4ea047540d5",
+    "research\\replication_first\\p129_audit\\working.pdf": "ab3cdc1acf6b603e5e9e5a9f6ae2bcf467519a0807d9d54716338367a11c03a2"
+  }
+}

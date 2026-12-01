@@ -1030,3 +1030,9 @@ Meaningful progress: True
 P129Yale2006pairs methods recovered.12monthformation/6monthoverlappingtrading,2sigmaentry/crossingexit and committedversustradedcapital identified. Nativeinputs absent; ETFtransfer requires normalization/execution audit before outcomes.
 Evidence: p129_audit/METHOD_AUDIT.txt, p129_audit/INPUT_RECOVERY.txt
 Next step: Reconcile normalization and nearest-neighbor duplicates; freeze one causal ETF adaptation before performance.
+
+CYCLE 158 UPDATE
+Meaningful progress: True
+P129carriedformationnormalization checked against sourceFigure1; scientific ETF protocol frozen before outcomes:top5deduplicatednearestpairs,12monthformation/6monthcohorts,nextopenfills,committed10000base,idealized gross hurdle only.
+Evidence: p129_audit/CONTROL_TIMING.txt, p129_etf_001/registration.json
+Next step: Implement and synthetic-test frozen causal accounting, then codehashfreeze before actual returns; no variants.
