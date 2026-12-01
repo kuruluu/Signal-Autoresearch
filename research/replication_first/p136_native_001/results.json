@@ -1,0 +1,72 @@
+{
+  "forecast_months": 312,
+  "countries": [
+    "AUS",
+    "CAN",
+    "FRA",
+    "DEU",
+    "ITA",
+    "JPN",
+    "NLD",
+    "SWE",
+    "CHE",
+    "GBR"
+  ],
+  "r2os_percentage_points": [
+    0.5023489693630423,
+    1.8574511995420595,
+    1.9139558907870557,
+    1.9808546569651697,
+    1.544360370185005,
+    1.3007415187965332,
+    3.8777614289770113,
+    2.76020162220032,
+    2.9510750346766756,
+    0.43366352244059714
+  ],
+  "author_saved_targets": [
+    0.5023489693631755,
+    1.857451199542015,
+    1.9139558907871335,
+    1.9808546569649366,
+    1.5443603701850828,
+    1.3007415187964555,
+    3.8777614289769446,
+    2.7602016222002868,
+    2.951075034676476,
+    0.43366352244058604
+  ],
+  "max_abs_difference_pp": 2.3314683517128287e-13,
+  "numerical_match": true,
+  "aggregate_raw_mse_gain": 0.0197785004755876,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "paths": 10000,
+      "mean_squared_error_improvement_ci95": [
+        -3.134156274987218e-05,
+        0.0001669082973101538
+      ]
+    },
+    {
+      "block_months": 12,
+      "paths": 10000,
+      "mean_squared_error_improvement_ci95": [
+        -2.5905412553414103e-05,
+        0.0001616436182352802
+      ]
+    },
+    {
+      "block_months": 24,
+      "paths": 10000,
+      "mean_squared_error_improvement_ci95": [
+        -2.072726102256124e-05,
+        0.00015635141870298994
+      ]
+    }
+  ],
+  "advance": false,
+  "strategy_validated": false,
+  "independent_confirmation": false,
+  "scope": "Single native pooledHA_USA forecast branch only"
+}

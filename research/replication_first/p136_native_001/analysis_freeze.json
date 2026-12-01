@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "researchlab\\p136_native.py": "a6db820038ee884977a3f1f1f97f22b78770049e732af66a693bf2ce76250c59",
+    "tests\\test_p136_native.py": "a4ae9e3b389247cce2d99a284e5f79d84a57777cbeb5b9ebd2d039b6a2fac1e4",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p136_native_001\\registration.json": "b3cbc1742ac283c66877b4bf80d897cef70347aa2d3931b686ca555c50c485bf"
+  },
+  "stage": "Synthetic prior-only, stacked-OLS and baseline tests passed before forecast results"
+}
