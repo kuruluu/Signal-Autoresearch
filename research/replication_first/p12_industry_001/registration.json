@@ -1,0 +1,13 @@
+{
+  "paper": "P12",
+  "classification": "ExploratoryFrench30industrymechanismadaptation; coursemirrorsbyteidentical butprimaryvaluevintage uncertified. Notnative20industryreplication, notrescueofS03ETFfailure.",
+  "input": "research/replication_first/p12_industry_inputs/ind30_m_vw_rets.csv",
+  "sha256": "2eaad0f9e564a071fa3626d27e787dccbdae9892524dbe81444885b1a93b9ac6",
+  "units": "CoursecodeCSV /100 yieldsdecimalmonthlyVWindustryreturns. Require30columns,continuousmonthlyperiods1926Jul-2018Dec;rejectsentinel-99.99/-999or nonfinite orreturn<=-1 inrequiredwarmup/evaluation;noimputation.",
+  "selection": "Rankbycompoundreturnover6completedmonths t-6..t-1, no skippedmonth. Selecttop5/bottom5of30: ceiling(30*3/20)preservesapproximatelynative15percenttailfraction,explicitchangefrom3of20. Tieslexicalindustryname. Noposthoccountvariants.",
+  "hold": "Eachmonthnewcohortheld6months; sixequalcapitalcohorts,eachlongandshortlegEWacrossselectedindustriesmonthlyrebalanced; overlapreturnisaverageof6cohortmonthlylegmeans. Requireall6cohortsactivebeforeevaluation. Positionsareaggregateindustryindicesnottradedshares; nofixedsharebuyholdsubstitution.",
+  "periods": "Originaloverlap1964June-1995July (enoughformation/overlapwarmupfrom1963July); later1999September-2018December232months,afterpublishedAugust1999. Interveninggap1995Aug-1999Augusedonlyneededformationhistory,notreportedconfirmation.",
+  "gate": "Bothoriginaloverlapandlater arithmeticmonthlylongminusshortmean>0 andall3/12/24monthstationarybootstrap95%lowerbounds>0;10000paths seed120100+block. Reportannualarithmeticspread=12meanandSR, notaccountCAGR. Nootherlookback/skip/count/universevariantsafterfailure.",
+  "diagnostics": "Reportseparatewinning/losingleg andall30EWindustrymeans, pluslongleg-minusall30EW pairedbootstrap descriptively;notalternateprimarygate. DescriptivelongonlydifferenceisnotpreregisteredexecutableETFsignal.",
+  "limits": "Evenpassrequiresprimarydatasourcevalidation,observedholdings/instrumentmapping,costs/borrow/capitalandDDaccounting plusprojectwideconfirmation beforevalidstrategy/ranking. Grossdollar-longshortspreadnot10000capitalreturn. Noorders/sealed2024-2025observations."
+}
