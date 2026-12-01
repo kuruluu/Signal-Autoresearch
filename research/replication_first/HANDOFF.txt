@@ -1078,3 +1078,9 @@ Meaningful progress: True
 RecoveredP132primary2003workingpaper andboundedFREDWTI1986-2020. Registeredendmonthoilpredictor andprioronlyexpandingforecastvsmean, historical/laterpairedbootstrapgatesbeforeoutcomes. Distinctnative/proxy/currentvintagelimits. Initialmetadataonlycheckpointcfd7ae9messageoverstatedregistration; thischeckpointcompletesit.
 Evidence: p132_audit/METHOD_AUDIT.txt, p132_audit/quality_summary.json, p132_partial_001/registration.json
 Next step: Implement,syntheticvalidatecalendaralignment/prioronlyforecast,freezecodebeforeoutcomes.
+
+CYCLE 166 UPDATE
+Meaningful progress: True
+P1324syntheticchecks passedbeforefreeze.1986-2003partialnegativeoilpredictorslope supportedallCIs;later2008Sep-2020Dec148months slopeopposite/inconclusive andrawMSEgain-5.6134%vsprioronlymean. PairedlossimprovementCInegativeallblocks; gatefails,noexecutionexpansion.
+Evidence: p132_partial_001/analysis_freeze.json, p132_partial_001/results.json, p132_partial_001/DISPOSITION.txt, ../../tests/test_p132_oil.py
+Next step: Nextdistinctpaper; noposthoclags/oilseries/subperiodrescue; noorders/ranks.

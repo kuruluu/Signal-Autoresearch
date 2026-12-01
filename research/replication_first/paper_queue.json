@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P132",
-  "active_stage": "P132_partial_registered",
+  "active_paper": null,
+  "active_stage": "P132_later_forecast_gate_failed",
   "papers": [
     {
       "id": "P24",
@@ -885,13 +885,16 @@
     {
       "id": "P132",
       "title": "Striking oil: Another puzzle?",
-      "status": "partial_registered_before_outcomes",
+      "status": "historical_partial_pass_later_forecast_failed",
       "reproduction": "2003workingmethods recovered; WTI/CRSPpartial",
-      "signal": "Nooutcome",
+      "signal": "LaterMSE5.61%worsethanmean, negative-lossimprovementintervalsallblocks",
       "evidence": [
         "p132_audit/METHOD_AUDIT.txt",
         "p132_audit/quality_summary.json",
-        "p132_partial_001/registration.json"
+        "p132_partial_001/registration.json",
+        "p132_partial_001/analysis_freeze.json",
+        "p132_partial_001/results.json",
+        "p132_partial_001/DISPOSITION.txt"
       ]
     }
   ],
@@ -909,5 +912,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Implement registeredWTImonthend/CRSP mechanism andprioronlyforecast; syntheticchecks andcodefreezebeforeoutcomes."
+  "next_action_on_resume": "Nextdistinctpaper; preservehistoricaloilassociation andlaterpredictivefailure withoutvariants."
 }

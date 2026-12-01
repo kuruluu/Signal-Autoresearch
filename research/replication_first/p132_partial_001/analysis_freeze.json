@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "researchlab\\p132_oil.py": "521cdfe5ba641ce6fa4fd3df2d17c1e63e851e00a9e96cff89e0846705ae8751",
+    "tests\\test_p132_oil.py": "466e63e43772bfdf0dbd86c1ddc6662897a4851957908e26069dea997c1c4a30",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p132_partial_001\\registration.json": "26aa8840c56cebc5917bf110e6ff8803954c4a7fc0bd441ad7b4bef61beb4a78"
+  },
+  "stage": "Synthetic calendar and prior-only forecast checks passed before outcomes"
+}
