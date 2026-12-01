@@ -1,0 +1,15 @@
+{
+  "paper": "P132",
+  "classification": "WTI/CRSP USpartialmechanism, notnative replication",
+  "hashes": {
+    "research/replication_first/p132_inputs/DCOILWTICO.csv": "99433fee3fa1c7442788359317d70ccd0fb4ec280b1156c2bcf3d10ae1787508",
+    "research/replication_first/p24_inputs/author_daily_2021.csv": "0fd863ed7fbd60ca8a256c6a8e2551ec9f721d47f91cf70a3d6c7ec0bed3ae74"
+  },
+  "oil": "Lastfinite dailyWTIpricewithinmonth; must bepositive andwithin7calendardaysofmonthend elseabort. Noacrossmonthforwardfill. Interiornegativeprice notlogtransformed.",
+  "market": "Log1p ofcompoundeddailyCRSPvwretdpermonth, noRFsubtraction. Requireallcalendarperiods1986Jan-2020Dec.",
+  "predictor": "For targett, log(oillevelt-1/oillevelt-2), explicitcalendaralignment; first1986March.",
+  "historical": "1986March-2003April truncatedoverlap:OLSintercept/slope,95%pairedstationarybootstrap3/12/24months10000pathsseed132000+block. Gateallnegative-slopeCIupperbounds<0. Noexactnativecoefficientmatchclaim.",
+  "later": "2008September-2020December148months. ReportOLSslopeCI. ExpandingOLSintercept/slope andhistoricalmeanpredictor fitonlystrictlypriortargetmonths since1986March,min120priorobservations. No slopeconstraint/trimming.",
+  "gate": "BothhistoricalandlaterslopeCIupperbounds<0 allblocks; laterunadjustedMSEgain>0 andpairedmeanlossdifference(meanbaselineerror^2-modelerror^2)95%CI lower>0 allblocks; resamplepairedlaterxy/lossobservationswithsameindices. Noalternatelags/dates/oilseriesafterfail.",
+  "execution": "No strategyorders/payoffatthisstage. Ifpassesfreezeactualpublicationdelay,fills,costs,accountingandDDtierbenchmarks separately. Allreusedhistorydevelopment,notprojectwideconfirmation. No sealed2024-2025observations."
+}

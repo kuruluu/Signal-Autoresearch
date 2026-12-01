@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "P131_partial_later_gate_failed",
+  "active_paper": "P132",
+  "active_stage": "P132_partial_registered",
   "papers": [
     {
       "id": "P24",
@@ -881,6 +881,18 @@
         "p131_partial_001/results.json",
         "p131_partial_001/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P132",
+      "title": "Striking oil: Another puzzle?",
+      "status": "partial_registered_before_outcomes",
+      "reproduction": "2003workingmethods recovered; WTI/CRSPpartial",
+      "signal": "Nooutcome",
+      "evidence": [
+        "p132_audit/METHOD_AUDIT.txt",
+        "p132_audit/quality_summary.json",
+        "p132_partial_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -897,5 +909,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Next distinct paper; preserve positivehistoricalcontrast, numericalmiss and laterfailure without seasonal/monthtuning."
+  "next_action_on_resume": "Implement registeredWTImonthend/CRSP mechanism andprioronlyforecast; syntheticchecks andcodefreezebeforeoutcomes."
 }

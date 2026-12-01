@@ -1072,3 +1072,9 @@ Meaningful progress: True
 RecoveredP131 primarysection3/Table1exactexcessconditioningandholdingreturndefinitions, registeredbeforeoutcomes,3syntheticchecks passed. Historicalcounts41/23match andpositive15.3234ppcontrast, but0.6134ppspreadmissfailstolerance. Later2007-2020contrast-4.3311pp/allCIspan0; gatefails; no tradingexpansion.
 Evidence: p131_audit/METHOD_AUDIT.txt, p131_partial_001/registration.json, p131_partial_001/analysis_freeze.json, p131_partial_001/results.json, p131_partial_001/DISPOSITION.txt
 Next step: Next distinct paper; preserve failure andsmallannualsamplelimit withoutparameterrescue.
+
+CYCLE 165 UPDATE
+Meaningful progress: True
+RecoveredP132primary2003workingpaper andboundedFREDWTI1986-2020. Registeredendmonthoilpredictor andprioronlyexpandingforecastvsmean, historical/laterpairedbootstrapgatesbeforeoutcomes. Distinctnative/proxy/currentvintagelimits. Initialmetadataonlycheckpointcfd7ae9messageoverstatedregistration; thischeckpointcompletesit.
+Evidence: p132_audit/METHOD_AUDIT.txt, p132_audit/quality_summary.json, p132_partial_001/registration.json
+Next step: Implement,syntheticvalidatecalendaralignment/prioronlyforecast,freezecodebeforeoutcomes.
