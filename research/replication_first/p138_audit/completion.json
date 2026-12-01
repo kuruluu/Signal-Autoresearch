@@ -1,0 +1,354 @@
+{
+  "url": "https://drive.google.com/uc?export=download&id=1sabjbKdTqm8T-ZQ0lzHjnfb7l2ZWTs67",
+  "sha256": "c3b37d914066806a6fa2f0158aafbabbe890ab1ab80cc5820b1605b0163a8248",
+  "members": [
+    {
+      "name": "JFE_2015-0937_data_program_files/",
+      "size": 0,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        39,
+        54
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Compute_IVX_Wald.m",
+      "size": 3325,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "__MACOSX/",
+      "size": 0,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        40,
+        32
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/",
+      "size": 0,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        40,
+        32
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Compute_IVX_Wald.m",
+      "size": 120,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Compute_MZ_ADF_GLS.m",
+      "size": 2121,
+      "date": [
+        2015,
+        8,
+        18,
+        10,
+        31,
+        20
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Compute_MZ_ADF_GLS.m",
+      "size": 120,
+      "date": [
+        2015,
+        8,
+        18,
+        10,
+        31,
+        20
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Compute_qLL_hat.m",
+      "size": 1612,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        4,
+        38
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Compute_qLL_hat.m",
+      "size": 120,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        4,
+        38
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Compute_t_lambda.m",
+      "size": 2156,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        1,
+        4
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Compute_t_lambda.m",
+      "size": 120,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        1,
+        4
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Compute_z_lambda_md.m",
+      "size": 3043,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        14,
+        38
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Compute_z_lambda_md.m",
+      "size": 120,
+      "date": [
+        2015,
+        8,
+        18,
+        14,
+        14,
+        38
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Program_additional_in_sample_PR_results.m",
+      "size": 9748,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        28,
+        40
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Program_additional_in_sample_PR_results.m",
+      "size": 120,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        28,
+        40
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Program_asset_allocation.m",
+      "size": 8380,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        21,
+        10
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Program_asset_allocation.m",
+      "size": 120,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        21,
+        10
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Program_generate_GW_predictors.m",
+      "size": 2093,
+      "date": [
+        2015,
+        8,
+        18,
+        10,
+        9,
+        58
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Program_generate_GW_predictors.m",
+      "size": 120,
+      "date": [
+        2015,
+        8,
+        18,
+        10,
+        9,
+        58
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Program_main.m",
+      "size": 15413,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        27,
+        14
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Program_main.m",
+      "size": 120,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        27,
+        14
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Program_VAR_decomposition.m",
+      "size": 4055,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        25,
+        4
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Program_VAR_decomposition.m",
+      "size": 120,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        25,
+        4
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/README_02-08-2016.pdf",
+      "size": 81365,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        35,
+        8
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._README_02-08-2016.pdf",
+      "size": 177,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        35,
+        8
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Returns_short_interest_data.xlsx",
+      "size": 386186,
+      "date": [
+        2016,
+        2,
+        8,
+        14,
+        44,
+        22
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Returns_short_interest_data.xlsx",
+      "size": 504,
+      "date": [
+        2016,
+        2,
+        8,
+        14,
+        44,
+        22
+      ]
+    },
+    {
+      "name": "JFE_2015-0937_data_program_files/Returns_short_interest_results.xlsx",
+      "size": 77650,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        30,
+        24
+      ]
+    },
+    {
+      "name": "__MACOSX/JFE_2015-0937_data_program_files/._Returns_short_interest_results.xlsx",
+      "size": 120,
+      "date": [
+        2016,
+        2,
+        8,
+        18,
+        30,
+        24
+      ]
+    }
+  ]
+}

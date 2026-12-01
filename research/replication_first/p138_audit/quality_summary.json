@@ -1,0 +1,17 @@
+{
+  "url": "https://drive.google.com/uc?export=download&id=1IWr5jnTs4ONfIUbHwAPJun3hwslkTt1-",
+  "sha256": "499a4d60ab6bb05fb4957f93ff1c3bfb295c01f55c910262fe335bec3256dff0",
+  "shape": [
+    588,
+    4
+  ],
+  "columns": [
+    "Year",
+    "Date",
+    "SII - In Sample",
+    "SII - Out of Sample"
+  ],
+  "first": 197301,
+  "last": 202112,
+  "performance_evaluated": false
+}
