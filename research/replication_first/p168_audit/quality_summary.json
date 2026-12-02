@@ -1,0 +1,12 @@
+{
+  "native_prior_three_ratios": [
+    0.5000000000000001,
+    0.9999999999999999
+  ],
+  "cached_inclusive_current_prior_two_ratios": [
+    1.5,
+    0.9999999999999999
+  ],
+  "rank_reversal": true,
+  "scope": "Synthetic equal12month annual expansion; no market observations or return test."
+}

@@ -1,0 +1,1 @@
+Untested native effect, not empirical rejection. Recover faithful prior-three-annual benchmark, eligibility, portfolio grouping and return-adjustment inputs before tests. Inclusive monthly rolling ratio is not a native replication.
