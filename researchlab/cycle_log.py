@@ -3,6 +3,7 @@ import json
 from datetime import datetime,timezone
 from .catalog import RESEARCH,ROOT
 from .research_review import require_review_complete,pending_review,read_records
+from .research_context import write_handoff
 
 def record(cycle,meaningful_progress,findings,evidence,next_step):
     path=RESEARCH/'replication_first'/'cycles.jsonl'
@@ -24,8 +25,5 @@ def record(cycle,meaningful_progress,findings,evidence,next_step):
             item['continue']=False
             item['next_step']='STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: '+next_step
     with path.open('a',encoding='utf-8') as f:f.write(json.dumps(item,ensure_ascii=False)+'\n')
-    h=RESEARCH/'replication_first'/'HANDOFF.txt'
-    with h.open('a',encoding='utf-8') as f:
-        f.write(f'\nCYCLE {cycle} UPDATE\nMeaningful progress: {meaningful_progress}\n{findings}\nEvidence: '+', '.join(evidence)+f'\nNext step: {item["next_step"]}\n')
-    (ROOT/'SIGNAL_RESEARCH_HANDOFF.txt').write_bytes(h.read_bytes())
+    write_handoff(path.parent,ROOT,existing+[item])
 

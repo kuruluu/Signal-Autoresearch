@@ -88,5 +88,16 @@
     "initial_methodology_audit_on_resume": true,
     "user_pause_overrides_resume": true,
     "guard": "researchlab.research_review; researchlab.cycle_log"
+  },
+  "efficiency_policy": {
+    "entry_point": "Read compact HANDOFF.txt first, then only evidence needed for active branch. Full cycle ledger and handoff archive are on-demand, not recurring prompt context.",
+    "context_budget": "Live handoff includes3mostrecentcycles and hard12000character cap. Do not print whole paper_queue/catalog/largeJSON/fullpaper when bounded lookup or targeted sections suffice.",
+    "identity_lookup": "python -m researchlab.research_context --lookup TITLE_OR_DOI_OR_ID searches mastercatalog andqueue, returns compactmatches. Inspect canonical aliases and priortrials before downloading/retesting.",
+    "batching": "Batch independent source/metadata checks and toolreads. Run deterministic parsing, tests, simulations and summaries in Python; bring only decision-relevant aggregates into model context. Poll live handles at sensible intervals, not repeated short polling.",
+    "work_units": "Avoid a separate reasoning turn/cycle for trivial bookkeeping, filecopies or routine outputs. Carry coherent authorized investigation stages through completion when practical; preserve registrations before outcomes. No fabricated progress or bypassingthreecycle review cadence.",
+    "outputs": "Concise progress commentary and threecycle report; full results remainfiles. Defaulttooloutput bounded and avoidfullJSON+duplicatefinalnarration.",
+    "caches": "Reuse pinnedsourcehashes, parsers and verifiedcalculations; do not redownload or rerun unchanged empiricaltests. Existingfrozen branches stayimmutable; futurebranches may use sharedvalidatedutilities.",
+    "usage_measurement": "Reviewcompletedcycles,newpaperdispositions,successfulvalidations,toolcalls and availableactualtokenmetrics eachthreecyclecheckpoint. Do not equate handoffbyte reduction with actualbilledtokenreduction or claim per-requestcachebreakdown unavailable.",
+    "quality_floor": "No reducing data fidelity, uncertainty paths, numericalaccuracy, chronology tests or multiplicitycontrols merely to save modeltokens. Numericalwork costs compute; avoid streaming everyiteration into context."
   }
 }
