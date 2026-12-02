@@ -1,0 +1,10 @@
+{
+  "stage": "Inputs and timing tests passed before outcomes",
+  "hashes": {
+    "researchlab/p193_yieldgap.py": "120aadd329ac5551ded2df6c7af009bd33ad9b150de9da5a1594b349ee0d4784",
+    "researchlab/p193_run.py": "9df73ab59f22dc9ba7c7b3d2a4f587d4d9b823451bdb1008ad02cbfb67e40865",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p193_yieldgap.py": "9831a9c56aa4624e5cd2b3e2be2577c0a9b5a99f5758de3c56790c75334c7bf2",
+    "research/replication_first/p193_external_001/registration.json": "9fffd689da64962703cf01fed2730b889e45f55f173a7b290fe0098bd615869b"
+  }
+}

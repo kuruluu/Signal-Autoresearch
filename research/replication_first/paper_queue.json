@@ -1807,6 +1807,36 @@
         "p192_revised_001/results.json",
         "p192_revised_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P193",
+      "title": "The Fed Model and the Predictability of Stock Returns",
+      "status": "modified_GWZ_forecast_failed_native_maturity_scaled_construction_unverified_untested",
+      "evidence": [
+        "p193_audit/completion.json",
+        "p193_audit/METHOD_AUDIT.txt",
+        "p193_audit/ACCESS_AUDIT.txt",
+        "p193_audit/quality_summary.json",
+        "p193_external_001/registration.json",
+        "p193_external_001/analysis_freeze.json",
+        "p193_external_001/results.json",
+        "p193_external_001/INTERPRETATION.txt"
+      ]
+    },
+    {
+      "id": "P194",
+      "title": "Taking Over the Size Effect: Asset Pricing Implications of Merger Activity",
+      "status": "author_rolling_historical_premium_FF3alpha_reproduced_later24month_precision_failed",
+      "evidence": [
+        "p194_audit/completion.json",
+        "p194_audit/METHOD_AUDIT.txt",
+        "p194_audit/quality_summary.json",
+        "p194_audit/INPUT_RECOVERY.txt",
+        "p194_factor_001/registration.json",
+        "p194_factor_001/analysis_freeze.json",
+        "p194_factor_001/results.json",
+        "p194_factor_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1823,5 +1853,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Move nextuntestedpaper; preserveP192successfulnativehistoricalannualreproductionandfailedrevisedextension. No anchor/vintage/panel/lagsignrescue. PublishcompletedP191/P192wave; allriskleaderboardsremainempty."
+  "next_action_on_resume": "Move nextuntestedpaperwithrecoverableprimaryinputs;preserveP194positivehistoricalfactoranduncertainlater24months,nosubstitutecolumn/benchmark/windowrescue. PublishcompletedP193/P194wave."
 }

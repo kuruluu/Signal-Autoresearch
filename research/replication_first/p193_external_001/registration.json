@@ -1,0 +1,51 @@
+{
+  "paper": "P193",
+  "registered_at_utc": "2026-12-02T09:22:48.247493+00:00",
+  "stage": "Before localP193forecastoutcomes",
+  "classification": "GWZmodifiedunscaledyieldgap externalforecast, notnativeMaio maturity-scaledhypothesis",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae"
+  },
+  "predictor": "ygap_M.csv suppliedunchanged; useformationtcohortt fortrainandcurrentfeature. No multiply10orrawcomponents reconstruction. Nativeappendixmaturitymultiplierhypothesisremainsuntested.",
+  "target": "Frenchmonthlylog1p(MktRF+RF)-log1p(RF);sumfollowingKmonths",
+  "horizons": [
+    1,
+    3,
+    12
+  ],
+  "training": "FormationApril1953onward; eachformationt trainonlyj+K<=t withfeaturejfromcohortt. Min120completepairs. UnrestrictedOLSintercept,nopositiveforecastrestriction. Meanidenticaltrainingtargetlabels.",
+  "windows": {
+    "historical": [
+      "1964-04",
+      "2008-12"
+    ],
+    "later": [
+      "2014-01",
+      "2021-12"
+    ]
+  },
+  "endpoint": "Firstdatefirsttargetmonth; excludecompleteKmonthlabelsendingafterwindowlastmonth.",
+  "uncertainty": {
+    "paths": 20000,
+    "blocks": [
+      12,
+      24,
+      60
+    ],
+    "quantiles": [
+      0.008333333333333333,
+      0.9916666666666667
+    ],
+    "seed_base": 193000,
+    "method": "Stationarybootstrapfixedpairedlossdifferences; familywise95%across3horizonsperwindow,notfullforecastrefit/upstreamrevisionsimulation."
+  },
+  "gate": "PositiveR2OSandall3blocklossCIlowerpositive inbothwindowsatsamehorizon. No nativehypothesisrefutationorvalidatedstrategyfromresult.",
+  "limits": [
+    "Underlyingrevisedvaluationinputsandreal-timeavailabilitynotcertified.",
+    "GWZremovedmaturitymultiplierasitsmodification; no assumptionoriginalmistake.",
+    "Alreadyviewedperiodsandpublishedstatistics,notindependentconfirmation.",
+    "No2024-2025observations,orders/fundedCAGR/DDtieradmission."
+  ],
+  "no_rescue": "No maturitymultiplier,lag,window,horizon,block,signorpositivityconstraintadjustmentafteroutcomes."
+}

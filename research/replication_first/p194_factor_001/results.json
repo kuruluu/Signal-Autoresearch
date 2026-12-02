@@ -1,0 +1,88 @@
+{
+  "historical": {
+    "months": 414,
+    "annual_arithmetic_mean": 0.058228190749855066,
+    "annual_FF3_alpha": 0.06513410362477541,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_mean_familywise_ci95": [
+          0.024634267977007244,
+          0.09272478453410146
+        ],
+        "annual_FF3_alpha_familywise_ci95": [
+          0.031453592482024194,
+          0.10154223416406577
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_mean_familywise_ci95": [
+          0.0221670521524529,
+          0.09478367758976813
+        ],
+        "annual_FF3_alpha_familywise_ci95": [
+          0.027886044545496737,
+          0.10466229557807533
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_mean_familywise_ci95": [
+          0.02295289637457246,
+          0.09295132362553626
+        ],
+        "annual_FF3_alpha_familywise_ci95": [
+          0.02857939934634469,
+          0.1020866860778471
+        ]
+      }
+    ],
+    "gate": true
+  },
+  "later": {
+    "months": 24,
+    "annual_arithmetic_mean": 0.011372155273149998,
+    "annual_FF3_alpha": 0.06683225928769514,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_mean_familywise_ci95": [
+          -0.21640918911223753,
+          0.24220697929417753
+        ],
+        "annual_FF3_alpha_familywise_ci95": [
+          -0.16373694235836786,
+          0.2955334642776124
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_mean_familywise_ci95": [
+          -0.20373252454160629,
+          0.23287728297716698
+        ],
+        "annual_FF3_alpha_familywise_ci95": [
+          -0.1359976389072106,
+          0.278471544316051
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_mean_familywise_ci95": [
+          -0.18542834685426876,
+          0.2100431282580814
+        ],
+        "annual_FF3_alpha_familywise_ci95": [
+          -0.11649009545481535,
+          0.2609408503417458
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "AuthoraggregateTMArollingfactor effect test; notindependentstock-levelsignalrebuildorM&Aeventdecomposition"
+}

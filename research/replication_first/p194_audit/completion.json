@@ -1,0 +1,13 @@
+[
+  {
+    "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/80d64a85-30d5-43c0-b745-bdebfe77ed10/content",
+    "sha256": "471713b84401f82482bd60f22a131b2c10c419a6a1a81b7c435e55a32307c708",
+    "pages": 63,
+    "version": "Oct12,2022workingpaper"
+  },
+  {
+    "url": "https://docs.google.com/spreadsheets/d/1XnIv0uGdA7dPmHM6XbcseNtP9mMVmbNGHgdl1itF-l0/export?format=csv",
+    "sha256": "f9c71dddb6b0f957c71c5e2506dccafac0fdf3ad411fad001b909c2b89e3a7e5",
+    "authorlabel": "tma_factors_monthly_2023"
+  }
+]

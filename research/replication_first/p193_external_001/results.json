@@ -1,0 +1,186 @@
+{
+  "1": {
+    "historical": {
+      "forecasts": 537,
+      "R2OS": -0.0011176039439193541,
+      "mean_loss_improvement": -2.2984646181321573e-06,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -4.842711439778702e-05,
+            3.8588417531096e-05
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -4.8703299013995765e-05,
+            3.9951134821114434e-05
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -4.754081990529768e-05,
+            3.922333559474211e-05
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "later": {
+      "forecasts": 96,
+      "R2OS": -0.011084355210908114,
+      "mean_loss_improvement": -1.935455518350411e-05,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -5.318873414083323e-05,
+            5.847825819499859e-06
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -4.922113255745167e-05,
+            3.9464995547007666e-06
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -4.394547242765257e-05,
+            8.628161401301837e-07
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "3": {
+    "historical": {
+      "forecasts": 535,
+      "R2OS": -0.0029008386716060652,
+      "mean_loss_improvement": -1.998512571086735e-05,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -0.00047400516439144615,
+            0.00037101138896408986
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -0.0004640056164120715,
+            0.00037045231758011055
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -0.0004350722015959793,
+            0.00035614734804372445
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "later": {
+      "forecasts": 94,
+      "R2OS": -0.04163098934951659,
+      "mean_loss_improvement": -0.0001763515892312395,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -0.0004399805398746048,
+            1.640916323278897e-05
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -0.0004110479926049382,
+            4.326005335638125e-06
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -0.0003623741733086486,
+            -1.922712465816385e-05
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "12": {
+    "historical": {
+      "forecasts": 526,
+      "R2OS": -0.05175655554694569,
+      "mean_loss_improvement": -0.0014862133957297716,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -0.007308628145095288,
+            0.004169998273539734
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -0.007599513130702746,
+            0.004334819086584944
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -0.007613589904367635,
+            0.004255889693157949
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "later": {
+      "forecasts": 85,
+      "R2OS": -0.1837511845509796,
+      "mean_loss_improvement": -0.0032203961634202894,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -0.006938959437550651,
+            -0.00047232583546294194
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -0.006493088135995364,
+            -0.0007171140418769586
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -0.005654061532690603,
+            -0.0009977134083677633
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "GWZmodifiedunscaledyieldgap externalforecast, notnativeMaio maturity-scaledhypothesis"
+}

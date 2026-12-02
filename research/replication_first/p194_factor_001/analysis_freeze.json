@@ -1,0 +1,10 @@
+{
+  "stage": "Tests and input hashes checked before factor outcomes",
+  "hashes": {
+    "researchlab/p194_takeover.py": "e3c8061103dd25fdeeccdec6311db82f826fc9e6ba84db36af3d5c8f4340c2dc",
+    "researchlab/p194_run.py": "5a5cde3dba6698d532272c62d323663b1fe7328690eb59a71931969a422aabed",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p194_takeover.py": "d8cb6500d1ecc7dfc6fbefeb1d9b9a46d5c58c8545f1820adbddc5ba52e7ef13",
+    "research/replication_first/p194_factor_001/registration.json": "2e796c89f67156ba0cff17b45bcdf4ac2915e92dee0a9c95879bceff26083cbf"
+  }
+}

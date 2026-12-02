@@ -1,0 +1,47 @@
+{
+  "paper": "P194",
+  "registered_at_utc": "2026-12-02T09:27:27.589193+00:00",
+  "stage": "Before anylocalTMApremium/alphaoutcomes",
+  "classification": "AuthoraggregateTMArollingfactor effect test; notindependentstock-levelsignalrebuildorM&Aeventdecomposition",
+  "inputs": {
+    "research/replication_first/p194_audit/tma_monthly_2023.csv": "f9c71dddb6b0f957c71c5e2506dccafac0fdf3ad411fad001b909c2b89e3a7e5",
+    "research/replication_first/p194_audit/ff3_20230219.zip": "ef43b4ecc0b0a0b3bb90fb09cabf6c68ce53bd0cd6ff8f94e75553e57758f417",
+    "research/replication_first/p194_audit/working.pdf": "471713b84401f82482bd60f22a131b2c10c419a6a1a81b7c435e55a32307c708"
+  },
+  "series": "TMA_roll onlyfromDec2023authorfile; suppliedmonthlypercentagepoints/100. AuthorsModel4,10yearrollingcoefficientfit,extremequintilesperTable11. Noextd/sdcsubstitute orcolumnchoiceafteroutcomes.",
+  "benchmark": "FrenchmonthlyMkt-RF,SMB,HML decimals /100. OLS TMA_roll=a+bMKT*MktRF+bSMB*SMB+bHML*HML. TMAiszero-costlong-shortreturn,do notsubtractRFagain. FF3variantdocumentedTable11.",
+  "windows": {
+    "historical": [
+      "1986-07",
+      "2020-12"
+    ],
+    "later": [
+      "2021-01",
+      "2022-12"
+    ]
+  },
+  "statistics": "12*monthlyarithmeticmean and12*OLSintercept,notfundedCAGR. Exactmonthlycalendarrequired; nomissingmonthsdropped.",
+  "uncertainty": {
+    "paths": 20000,
+    "blocks": [
+      3,
+      12,
+      24
+    ],
+    "seed_base": 194000,
+    "quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "method": "Pairedstationarybootstrap TMAandFF3rowstogether,refitOLSineachdraw. Bonferronifamilywise95%acrossmean/alpha perwindow. All3blockrequirements; singularbootstrapdesignabort/disclose,noselectivedrawdrop."
+  },
+  "gate": "BothannualizedmeanandFF3alpha>0 andbothfamilywiseCIlower>0 forall3blocks ineachwindow. Historicaleffectalonedoesnotvalidateedge.",
+  "limits": [
+    "Lateronly24months,post-native2020samplebutbeforepaper2024printpublication,notcleanpostpublicationtest.",
+    "Rawstock/M&A/financialcharacteristics/coefficientvintages/holdingsnotindependentlyverified.",
+    "Publishedpaperstatisticsandmarketperiodspreviouslyviewed; no independentconfirmation.",
+    "No realborrow/margin/turnover/transactioncostaccounting,fundedCAGRorDDtieradmission.",
+    "No2024-2025observationsororders."
+  ],
+  "no_rescue": "Noalternativefactorcolumns,benchmarkfactorselection,windows,weights/signs/blocklengthsafteroutcomes."
+}
