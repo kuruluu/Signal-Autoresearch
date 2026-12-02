@@ -1,0 +1,15 @@
+{
+  "audited_input": "Updated2021SII fullsample vs publishedrecursiveendpoint",
+  "endpoint_count": 528,
+  "first_endpoint_date": 197801,
+  "last_endpoint_date": 202112,
+  "max_abs_endpoint_difference": 2.3913256302880934,
+  "mean_abs_endpoint_difference": 0.6486297471915834,
+  "tolerance_preselected_for_four_decimal_inputs": 0.002,
+  "endpoint_equivalence_pass": false,
+  "synthetic_projection_tests_passed": 3,
+  "forecast_outcomes_viewed": false,
+  "original2014_vs_updated2021_prefix_residual_max_abs_diff": 0.28542111596797964,
+  "original_vs_updated_underlying_revision_warning": true
+}
+No forecastloss/payoffoutcomes computed. Projectionequivalenceaddressesaffinelineartrendandscaleonly,notunderlyingcrosssectionrevisionsoractualreleaseavailability.

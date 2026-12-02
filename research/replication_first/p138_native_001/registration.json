@@ -1,0 +1,15 @@
+{
+  "paper": "P138",
+  "scope": "Single original one-month linear-recursive-detrendedSII forecast1990-2014 vsPM, notentirepaper/annualbranch",
+  "hashes": {
+    "research/replication_first/p138_audit/native_package.zip": "c3b37d914066806a6fa2f0158aafbabbe890ab1ab80cc5820b1605b0163a8248",
+    "researchlab/p138_short_interest.py": "5031ad310bef52012dbf38fcb9fd1c3ce3845108906c6aaf5e256a7a28901ce0",
+    "tests/test_p138_short_interest.py": "16d53b65388ac73237ca22676b4a7efc7fad8588608000182da7899bfe7719b6"
+  },
+  "input": "OriginalnativeReturns_short_interest_data.xlsx: ShortinterestB2:B505 positiveEWSI504rows; GWvariablesK1225:K1728priorbill, Q1226:Q1729S&P500return. Equitypremiumlog1pSP-log1plagbill. Native1973Jan-2014Dec504rows;verifyexactdatealignmentbeforeoutcomes.",
+  "forecast": "Initial204months1973Jan-1989Dec. For eachtargetkindex204..503, detrendlogEWSI[:k] onintercept/time,standardizeresidualsampleddof1,refitOLS targetreturnsr[1:k] onsii[:k-1] plusintercept;forecastwithsii[k-1]. PMmeanr[:k]. No futuretrend/normalization, no publishedrollingendpointseriesfit.",
+  "numeric_target": "AuthorResults_short_interest_results.xlsx sheetR2OSstatistics cellB17,one-monthSII rowafter14GWpredictors. Confirm14GWcountfromsourcebeforecellaccess. Onlyselectedscalarread. RequireR2OS100*(1-modelMSE/meanMSE) within1e-8percentagepoints ofsavedtarget. Nootherhorizon/modelselection.",
+  "gate": "NumericalmatchandpositiveunadjustedrawMSEgain, pairedmonthlymeanerror^2-modelerror^2 95%stationarybootstraplower>0 all3/12/24month10000pathsseed138000+block. Additionalprecisiongate distinctnativeClarkWest/HACpvalues; no inferenceofeconomicpayoff.",
+  "updated_data": "2021SIIversionendpointreconstructionFAILEDinputequivalence (max2.3913vs.002tolerance);underlyingoverlapprefixdiff.2854. Do notusetoreplacenativedataorclaimrealtimelaterconfirmation. Needsourceexplanation/rawaggregate/updateconstructionandreleaseauditbeforelaterbranch.",
+  "safety": "Original1973-2014only, nosealed2024-2025financialdata. Noorders/strategy/rankclaim; fullnativehistorydevelopment."
+}
