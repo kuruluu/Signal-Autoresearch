@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P146",
-  "active_stage": "P146_external_annual_seasonality_registered",
+  "active_paper": null,
+  "active_stage": "P146_external_original_positive_later_failed",
   "papers": [
     {
       "id": "P24",
@@ -1110,13 +1110,16 @@
     {
       "id": "P146",
       "title": "Seasonality in the Cross-Section of Stock Returns",
-      "status": "external_one_annual_lag_registered_before_outcomes",
-      "reproduction": "Workingmethods andOSAPsignalcode audited; nativeCRSPmissing",
-      "signal": "Pendingexternalgrossannualseasonalitypayoff andlaterperiodtest",
+      "status": "external_original_positive_later_persistence_failed",
+      "reproduction": "Externaloriginalgrossspreadpositive; nativeCRSPnotreplicated",
+      "signal": "Later2008Mar-2022Decgrossannualspread-0.12008%, allintervals span0",
       "evidence": [
         "p146_audit/completion.json",
         "p146_audit/METHOD_AUDIT.txt",
-        "p146_external_001/registration.json"
+        "p146_external_001/registration.json",
+        "p146_external_001/analysis_freeze.json",
+        "p146_external_001/results.json",
+        "p146_external_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1134,5 +1137,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Verify selectedOSAPmetadata/portfolioengine annual-lag mapping and dates before two-windowselectedcolumn test."
+  "next_action_on_resume": "Next distinct paper; preserve P146 original seasonal effect and laterfailure, do not activate conditional liquidityscreen."
 }

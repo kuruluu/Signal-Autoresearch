@@ -142,3 +142,5 @@ P141: C-ENet laggedanomaly-to-market forecast exactly replicated, R2OS2.81239%, 
 P144: Higher gross CAGR is insufficient: fixed prior-only volatility normalization/capped2 strategy CAGR13.16% vs10.55% market came with75.96%month-endDD, above all risk tiers, and uncertain loggrowth advantage. No successful signal claimed; preserve financing/cost omission and avoid fullsample normalization.
 
 P145: Exact all55assetmomentum/meanbenchmark tablematch, but registered aggregate momentum incremental1.79616pp/year grossarithmetic had all blockbootstrapCIs spanningzero. Positive standalone momentum returns do not establish incremental value over historicalmean exposure. No validatedsignal commonality or accountCAGR inference.
+
+P146: Strongoriginalannualseasonalityspread16.32%/year grossarithmetic didnotpersist inregistered2008Mar-2022Dec (-0.12%/year,allCIs span0). Historical significance alone insufficient; no validatedsignal orlonglagrescue.

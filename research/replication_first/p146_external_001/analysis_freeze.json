@@ -1,0 +1,11 @@
+{
+  "stage": "Selected metadata Sign+1 EW deciles monthly NYSE/AMEX and l11+one-month holding lag audited before outcomes",
+  "hashes": {
+    "researchlab\\p146_external.py": "2dbefc6602eae2381105eb6fabe6dc55446fbe5a191d820ced42e791bc1ce363",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p146_external_001\\registration.json": "6b6891ccc4498d1b32b34fd93ce0ea6809e680deeb2d5a80e22822aaa8a67331",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p146_audit\\MomSeasonShort.do": "f481154e55a6396fc723784104dca7b197d81c7bab882f93e876058c2a453d44",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995"
+  }
+}
