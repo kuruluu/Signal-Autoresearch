@@ -1,0 +1,38 @@
+{
+  "asset_count": 55,
+  "aggregate_months": 360,
+  "start": "1986-01",
+  "end": "2015-12",
+  "max_abs_saved_table_difference": 1.3322676295501878e-15,
+  "numerical_match": true,
+  "exact_zero_signal_inputs": 0,
+  "tsm_annual_arithmetic_gross_excess": 0.04818879194390506,
+  "tsh_annual_arithmetic_gross_excess": 0.030227209334062775,
+  "annual_arithmetic_incremental_spread": 0.01796158260984229,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "mean_monthly_excess_spread_ci95": [
+        -0.000963120858577448,
+        0.004070131005066873
+      ]
+    },
+    {
+      "block_months": 12,
+      "mean_monthly_excess_spread_ci95": [
+        -0.0009944462845689387,
+        0.0039353493995520775
+      ]
+    },
+    {
+      "block_months": 24,
+      "mean_monthly_excess_spread_ci95": [
+        -0.0008327710990550005,
+        0.0036311584410458784
+      ]
+    }
+  ],
+  "advance": false,
+  "strategy_validated": false,
+  "independent_confirmation": false
+}

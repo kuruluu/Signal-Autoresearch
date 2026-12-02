@@ -1,0 +1,9 @@
+{
+  "stage": "Synthetic timing/compounding/mean/zero/common-eligibility checks passed before outcomes",
+  "hashes": {
+    "researchlab\\p145_native.py": "92ec139302deb02be3f863fb06dad14aa96bb2dc3108e58e1511138f8522e361",
+    "tests\\test_p145_native.py": "cb29985294cb6f5aaa6376ff4a86db3bd01b87dd600a312e07f9418c0cbd7f11",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p145_native_001\\registration.json": "52339f8db55a38452e53d0e497e7da29c639256ef26941f2945f4cee50b26639"
+  }
+}

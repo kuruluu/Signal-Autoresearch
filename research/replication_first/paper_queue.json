@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P145",
-  "active_stage": "P145_native_Table8_registered",
+  "active_paper": null,
+  "active_stage": "P145_native_table_match_incremental_precision_failed",
   "papers": [
     {
       "id": "P24",
@@ -1095,13 +1095,16 @@
     {
       "id": "P145",
       "title": "Time-series Momentum: Is It There?",
-      "status": "native_Table8_registered_before_outcomes",
-      "reproduction": "Original2018archives recovered; all55asset tablecomparison selected",
-      "signal": "Pending incremental grossmomentum vs historicalmean test",
+      "status": "native_Table8_reproduced_incremental_gate_failed",
+      "reproduction": "All55asset firstfourTable8columns match within1.33e-15",
+      "signal": "EWaggregateincrement1.79616pp/year grossarithmetic; allpairedbootstrapintervals span zero",
       "evidence": [
         "p145_audit/completion.json",
         "p145_audit/METHOD_AUDIT.txt",
-        "p145_native_001/registration.json"
+        "p145_native_001/registration.json",
+        "p145_native_001/analysis_freeze.json",
+        "p145_native_001/results.json",
+        "p145_native_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1119,5 +1122,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Implement prioronly paired TSM/TSH assetreturns; synthetic compounding/timing/mean/zero/eligibility tests; freeze before savedTable8fourcolumncomparison."
+  "next_action_on_resume": "Next distinct paper; preserve P145 allassetnative match and aggregate incremental uncertainty without bestasset rescue."
 }
