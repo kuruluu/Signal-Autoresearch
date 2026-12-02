@@ -1,0 +1,10 @@
+{
+  "source_justified_correction": "Souza code datesFFrowone-month earlier; Juneanchor correspondsrawJuly. Original extra lagrestoresrawmonth labels. Julyrawanchorconstruction, not earlier June-rowcandidate.",
+  "overlap_cells": 98827,
+  "pooled_correlation": 0.973593058206434,
+  "mean_absolute_log_difference": 0.11366240895759609,
+  "maximum_absolute_log_difference": 3.1832555165275265,
+  "original_missing": 1665,
+  "reconstructed_missing_overlap": 1412,
+  "no_extension_return_relationships": true
+}

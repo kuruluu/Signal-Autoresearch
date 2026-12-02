@@ -1,0 +1,49 @@
+{
+  "paper": "P192 KellyPruitt2013",
+  "registered_at_utc": "2026-12-02T09:10:41.154790+00:00",
+  "stage": "Before localP192prediction/returnrelationshipoutcomes",
+  "classification": "Originalauthorcode/dataalgorithmreproduction; noverifiedPITbookequityorvalidatedtradingclaim",
+  "inputs": {
+    "research/replication_first/p192_audit/PublicCode_Original.zip": "585a94200f7b27638019b66a0c2834667a1635c7704201f70bf095b6c2572d5c",
+    "research/replication_first/p192_audit/PublicData_Original.zip": "1ffc7a3b0ca67b19d70a3bb3b16210b949174aad32adb85846e429f22ec97857"
+  },
+  "portfolio_panel": 100,
+  "sample_start": "1930-01",
+  "last_target_start": "2010-12",
+  "horizons": [
+    1,
+    12
+  ],
+  "target": "OriginalMAT log_mktret unchanged; targetatstartu=sumu..u+K-1 constructedbeforeBMintersection, annualmaxlastoutcome2011-11. NotERP, no substitutionlog_excret.",
+  "procedure": "TranslateoriginalmainthreepassesperMETHOD_AUDIT,80percentpriorcoverage/sampleSD/Phipopulationvariance/secondpassminimum6/fullmaturityembargo. OriginalcodefirstpasslagVdependentonR. No fullsamplefeaturescaling/factors.",
+  "evaluation_first_target_start": "1980-01",
+  "benchmark": "OriginalcoderecursivemeanallmaturedR, plus matchedthirdpass-labelmean diagnostic reportedseparately. Primarynativegaterelativetooriginalmean.",
+  "uncertainty": {
+    "paths": 20000,
+    "blocks_by_horizon": {
+      "1": [
+        3,
+        12,
+        24
+      ],
+      "12": [
+        12,
+        24,
+        60
+      ]
+    },
+    "quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "seed_base": 192000,
+    "method": "Pairedstationarybootstrap fixedOOSsquaredlossdifference,Bonferronifamilywise95%over2registeredhorizons. Overlappingannualoutcomesretained; notfullPLSrefit/bootstrapororiginalpaperpvalue."
+  },
+  "gate": "R2OS>0 andall3blockCIlower>0 perhorizon. Publishallresultsandmatched-meancomparison. Historicalpassjustifiesseparatelaterdatarecovery,notfundedpromotion.",
+  "no_rescue": "No6/25alternativeportfolioorERPtarget/startdate/sign/specificationsearchafteroutcomes. Do notselectbestOOSstartasoriginalscriptallowsplottingacrossstarts.",
+  "limits": [
+    "Arrays/PITfundamentalvintagesnotcertified; revisionandsurvivorshipauditneededfortrading.",
+    "OldpaperandGWZpublishedaggregatesalreadyseen,notindependentconfirmation.",
+    "No2024-2025observations,noorders,fundedCAGRorDDtieradmission."
+  ]
+}

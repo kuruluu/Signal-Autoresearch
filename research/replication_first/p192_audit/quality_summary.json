@@ -1,0 +1,42 @@
+{
+  "6": {
+    "shape": [
+      1008,
+      6
+    ],
+    "missing": 0,
+    "infinite": 0,
+    "dates_first": 192701,
+    "dates_last": 201012
+  },
+  "25": {
+    "shape": [
+      1008,
+      25
+    ],
+    "missing": 13,
+    "infinite": 0,
+    "dates_first": 192701,
+    "dates_last": 201012
+  },
+  "100": {
+    "shape": [
+      1008,
+      100
+    ],
+    "missing": 1665,
+    "infinite": 0,
+    "dates_first": 192701,
+    "dates_last": 201012
+  },
+  "returns": {
+    "first": 192607,
+    "last": 201112,
+    "monthly_log_return_missing": 0,
+    "targets_available": [
+      "log_mktret",
+      "log_excret"
+    ],
+    "target_relationship_not_measured": true
+  }
+}

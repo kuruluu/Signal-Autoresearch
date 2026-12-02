@@ -1,0 +1,12 @@
+{
+  "stage": "Inputs/tests checked before revised outcomes",
+  "hashes": {
+    "researchlab/p192_revised.py": "85746fe60f9425e21b10f8423d82e6008c515148d0909aecca84b8f8e60e3603",
+    "researchlab/p192_revised_run.py": "6d95dae4a4215f8a05f088080141d7859fe9d95c9b500b6883c29f214754951e",
+    "researchlab/p192_threepass.py": "29310f739b595ae91b23c14f5cd65fc813fceb01c6b69c7790c0bfeab6bec0b0",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p192_revised.py": "9b6e702536f5b436ad2b09a9a246c35df016d909c4ebb1bd62cccec346df6b3c",
+    "tests/test_p192_threepass.py": "d90b84fa23496826de156bb33eb15165163fdafdbc195959766d9aa862fb3a18",
+    "research/replication_first/p192_revised_001/registration.json": "bbc6780bb13247f2480e676f95bc8df5172d8eecbee97bb8a1ef336cb9f26496"
+  }
+}

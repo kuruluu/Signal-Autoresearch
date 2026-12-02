@@ -1,0 +1,68 @@
+{
+  "1": {
+    "forecasts": 372,
+    "R2OS_native_mean": 0.009252462160574959,
+    "R2OS_matched_mean_diagnostic": 0.009357686718154512,
+    "mean_loss_improvement": 2.0387366948586727e-05,
+    "last_actual_month": "2010-12",
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "loss_improvement_familywise_ci95": [
+          -9.19924175377416e-06,
+          5.034623335012049e-05
+        ]
+      },
+      {
+        "block_months": 12,
+        "loss_improvement_familywise_ci95": [
+          -4.663921755897498e-06,
+          4.600117578393629e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "loss_improvement_familywise_ci95": [
+          -1.9956918113018964e-06,
+          4.3587883518815795e-05
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "12": {
+    "forecasts": 372,
+    "R2OS_native_mean": 0.13067978949111814,
+    "R2OS_matched_mean_diagnostic": 0.1301455129069885,
+    "mean_loss_improvement": 0.004151336184668423,
+    "last_actual_month": "2011-11",
+    "bootstrap": [
+      {
+        "block_months": 12,
+        "loss_improvement_familywise_ci95": [
+          0.0005891951944722646,
+          0.008312951389285238
+        ]
+      },
+      {
+        "block_months": 24,
+        "loss_improvement_familywise_ci95": [
+          0.0006539339339241795,
+          0.007903468696372571
+        ]
+      },
+      {
+        "block_months": 60,
+        "loss_improvement_familywise_ci95": [
+          0.0010023569582522838,
+          0.007294383139334187
+        ]
+      }
+    ],
+    "gate": true
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "Originalauthorcode/dataalgorithmreproduction; noverifiedPITbookequityorvalidatedtradingclaim"
+}

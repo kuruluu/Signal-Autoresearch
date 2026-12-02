@@ -1775,6 +1775,38 @@
         "p190_forecast_001/results.json",
         "p190_forecast_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P191",
+      "title": "Improving the predictability of real economic activity and asset returns with forward variances inferred from option portfolios",
+      "status": "set_aside_primary_methods_and_required_controls_unrecovered_untested",
+      "evidence": [
+        "p191_audit/METHOD_AUDIT.txt",
+        "p191_audit/ACCESS_AUDIT.txt",
+        "p191_audit/quality_summary.json",
+        "p191_audit/DISPOSITION.txt"
+      ]
+    },
+    {
+      "id": "P192",
+      "title": "Market Expectations in the Cross-Section of Present Values",
+      "status": "native_annual13percent_reproduced_revised_later_forecast_failed",
+      "evidence": [
+        "p192_audit/completion.json",
+        "p192_audit/quality_summary.json",
+        "p192_audit/METHOD_AUDIT.txt",
+        "p192_native_001/registration.json",
+        "p192_native_001/analysis_freeze.json",
+        "p192_native_001/results.json",
+        "p192_native_001/INTERPRETATION.txt",
+        "p192_audit/INPUT_RECOVERY.txt",
+        "p192_audit/PREDICTOR_AUDIT.txt",
+        "p192_audit/registration_addendum.json",
+        "p192_revised_001/registration.json",
+        "p192_revised_001/analysis_freeze.json",
+        "p192_revised_001/results.json",
+        "p192_revised_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1791,5 +1823,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Move nextuntestedpaper; preserveP190version5failurewithouttryingotherPLSversions. PublishcompletedP189untested-methodblock/P190forecastfailurewave. No validatedfundedstrategy."
+  "next_action_on_resume": "Move nextuntestedpaper; preserveP192successfulnativehistoricalannualreproductionandfailedrevisedextension. No anchor/vintage/panel/lagsignrescue. PublishcompletedP191/P192wave; allriskleaderboardsremainempty."
 }

@@ -1,0 +1,12 @@
+{
+  "construction": "June booktotal=(Jun ratioBE_FY/MEjun)*(Jun count*avgcap), carryJuneanchor, dividecurrent(count*avgcap),log",
+  "overlap_cells": 98301,
+  "pooled_correlation": 0.7999102894146971,
+  "mean_absolute_log_difference": 0.43245781145237466,
+  "maximum_absolute_log_difference": 6.376790949946714,
+  "revised_source_vintage": "202202CRSP",
+  "last_month": "2022-02",
+  "source_mapping_and_membership_unverified": true,
+  "no_extension_return_relationship_measured": true
+}
+Input-only diagnostic; not proof same booktotal/nativeportfolio membership, PIT or faithful extension. Must resolve June/July portfolio reset before using.

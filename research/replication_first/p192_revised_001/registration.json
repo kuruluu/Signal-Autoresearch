@@ -1,0 +1,61 @@
+{
+  "paper": "P192",
+  "registered_at_utc": "2026-12-02T09:17:59.903979+00:00",
+  "stage": "Before reviseddataP192returnpredictionoutcomes",
+  "classification": "Separatelyregistered2022vintageFrench100BMreconstruction, notoriginalMATvintage/verifiedPITfundamentals",
+  "inputs": {
+    "research/replication_first/p185_audit/100portfolios_20220331.zip": "8bc0a34a3dfc852f3b072a7b1d40500753c57cfadfcea5849f8d73f817f07657",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae"
+  },
+  "predictor": "SectionNumberofFirms*AverageMarketCap=totalME. RawJulyannualanchorbook=ValueWeightAverageBE_FYt-1/ME_June_t_atrawJuly *totalME_atrawJuly. CarrythatwholeJulysnapshotrowuntilnextJuly,includingmissingvalues;do notcolumnwiseffillmissinganchorsfromprioryears. Logbook/currentME. Matchesdocumentedreplicationdate-shiftthenextra-lag convention. No otherannualanchor/candidate selection.",
+  "missing": "French-99.99/-999toNaN beforecalculation; count/cap/booknonpositive=>missing. Original80percentcoverageandminimum6secondpass apply; noimputation.",
+  "sample_start": "1930-01",
+  "last_monthly_input": "2021-12",
+  "horizons": [
+    1,
+    12
+  ],
+  "target": "Frenchlog1p(MktRF+RF)totalmarketreturn, notexcessreturn; sumKmonthlylogsbeginningtargetstart. Monthlytotalsourcereconstructed202202CRSP notoriginalMAT.",
+  "procedure": "Reusefrozenresearchlab.p192_threepass.formationexactnativealgorithm; noMATsplice;fullhistoryreconstructed2022vintage;prioronlyscaling/coverage/fullymaturedlabels.",
+  "windows": {
+    "historical": {
+      "target_first": "1980-01",
+      "target_last_start": "2010-12",
+      "last_actual_allowed": "2011-11"
+    },
+    "later": {
+      "target_first": "2015-01",
+      "last_actual_allowed": "2021-12"
+    }
+  },
+  "endpoint": "Historical198001-201012targetstartsameasnativeforbothhorizons. Laterallcompleteoutcomeswithin202112:monthly84forecasts,annual73targetstarts201501-202101.",
+  "benchmarks": "Nativeallmaturedlabelmean primary; matchedthirdpasslabelmean diagnostic.",
+  "uncertainty": {
+    "paths": 20000,
+    "blocks_by_horizon": {
+      "1": [
+        3,
+        12,
+        24
+      ],
+      "12": [
+        12,
+        24,
+        60
+      ]
+    },
+    "quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "seed_base": 192500,
+    "method": "PairedstationaryfixedOOSlossbootstrap; Bonferronifamilywise95%across2horizonsperwindow,notfullreestimation/upstreamdatarevisionuncertainty."
+  },
+  "gate": "R2OSpositive andall3blocklossimprovementCIlowerpositive inbothwindows atsamehorizon. Evenpassneedsfundamentalvintages/execution/fundedstrategyregistration.",
+  "limits": [
+    "Originalnativeannual13.067979%andmonthly0.925246%alreadyknown. OriginalMATnoeffectonnewinputconstruction.",
+    "Sourceinputoverlapdiffersoriginal;notexactnative numericalextension.",
+    "Noindependentholdout,PITcertificate,2024-2025observations,orders/fundedCAGR/DDtieradmission."
+  ],
+  "no_rescue": "No6/25panels,inputvintages,July/Juneanchors,lags,windows,scaling/sign/blockchangesafteroutcomes."
+}

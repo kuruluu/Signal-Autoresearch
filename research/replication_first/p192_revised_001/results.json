@@ -1,0 +1,130 @@
+{
+  "1": {
+    "historical": {
+      "forecasts": 372,
+      "R2OS_native_mean": 0.008121817817367871,
+      "R2OS_matched_mean_diagnostic": 0.008232167411105884,
+      "mean_loss_improvement": 1.7777590030283857e-05,
+      "bootstrap": [
+        {
+          "block_months": 3,
+          "loss_improvement_familywise_ci95": [
+            -1.588482325253693e-05,
+            5.2162637322824574e-05
+          ]
+        },
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -1.587177671533165e-05,
+            4.929963892848739e-05
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -1.501945195216353e-05,
+            4.9765166752432746e-05
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "later": {
+      "forecasts": 84,
+      "R2OS_native_mean": -0.08771125348651676,
+      "R2OS_matched_mean_diagnostic": -0.08751489386961153,
+      "mean_loss_improvement": -0.00016494303840563316,
+      "bootstrap": [
+        {
+          "block_months": 3,
+          "loss_improvement_familywise_ci95": [
+            -0.0003875949707758141,
+            2.053009115113263e-05
+          ]
+        },
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -0.00040397989905946176,
+            6.543959286700642e-06
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -0.00037380403499573275,
+            -3.4469799602619872e-06
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "12": {
+    "historical": {
+      "forecasts": 372,
+      "R2OS_native_mean": 0.1264748427863115,
+      "R2OS_matched_mean_diagnostic": 0.12591269332697475,
+      "mean_loss_improvement": 0.00398947788178611,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -0.001646548912534879,
+            0.010054655391077647
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -0.0020538196481522464,
+            0.010054903316553067
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -0.002337246584525458,
+            0.009711210605555734
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "later": {
+      "forecasts": 73,
+      "R2OS_native_mean": -2.104095538141967,
+      "R2OS_matched_mean_diagnostic": -2.1119181800436895,
+      "mean_loss_improvement": -0.03438560602785739,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "loss_improvement_familywise_ci95": [
+            -0.06758909389577644,
+            -0.012393863546070714
+          ]
+        },
+        {
+          "block_months": 24,
+          "loss_improvement_familywise_ci95": [
+            -0.06402093532522418,
+            -0.013040934241425325
+          ]
+        },
+        {
+          "block_months": 60,
+          "loss_improvement_familywise_ci95": [
+            -0.056611179088041384,
+            -0.013951611334956674
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "Separatelyregistered2022vintageFrench100BMreconstruction, notoriginalMATvintage/verifiedPITfundamentals"
+}

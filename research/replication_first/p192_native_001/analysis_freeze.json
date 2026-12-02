@@ -1,0 +1,10 @@
+{
+  "stage": "Synthetic reference/timing tests and sources verified before outcomes",
+  "hashes": {
+    "researchlab/p192_threepass.py": "29310f739b595ae91b23c14f5cd65fc813fceb01c6b69c7790c0bfeab6bec0b0",
+    "researchlab/p192_run.py": "3f5beee65fd08d628534c0ee449789e32db9901864ba41fe7f0bf10de687b416",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p192_threepass.py": "d90b84fa23496826de156bb33eb15165163fdafdbc195959766d9aa862fb3a18",
+    "research/replication_first/p192_native_001/registration.json": "5bd0af97edf0e06099deb88f4c0ae74d2dd6a3794d0721eb3c34e18e0e6a3b31"
+  }
+}

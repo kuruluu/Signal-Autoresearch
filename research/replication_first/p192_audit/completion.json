@@ -1,0 +1,462 @@
+[
+  {
+    "url": "https://sethpruitt.net/PublicCode_Original.zip",
+    "sha256": "585a94200f7b27638019b66a0c2834667a1635c7704201f70bf095b6c2572d5c",
+    "members": [
+      {
+        "name": "Public/",
+        "bytes": 0
+      },
+      {
+        "name": "Public/KellyPruitt_JF2013_MktRet_FFBM.m",
+        "bytes": 9649
+      },
+      {
+        "name": "__MACOSX/",
+        "bytes": 0
+      },
+      {
+        "name": "__MACOSX/Public/",
+        "bytes": 0
+      },
+      {
+        "name": "__MACOSX/Public/._KellyPruitt_JF2013_MktRet_FFBM.m",
+        "bytes": 239
+      },
+      {
+        "name": "Public/.DS_Store",
+        "bytes": 8196
+      },
+      {
+        "name": "__MACOSX/Public/._.DS_Store",
+        "bytes": 120
+      },
+      {
+        "name": "Public/nwest.m",
+        "bytes": 2903
+      },
+      {
+        "name": "__MACOSX/Public/._nwest.m",
+        "bytes": 239
+      },
+      {
+        "name": "Public/hodrick_pred.m",
+        "bytes": 1275
+      },
+      {
+        "name": "__MACOSX/Public/._hodrick_pred.m",
+        "bytes": 239
+      },
+      {
+        "name": "Public/lag.m",
+        "bytes": 1492
+      },
+      {
+        "name": "__MACOSX/Public/._lag.m",
+        "bytes": 239
+      },
+      {
+        "name": "Public/ENCNEW.m",
+        "bytes": 617
+      },
+      {
+        "name": "__MACOSX/Public/._ENCNEW.m",
+        "bytes": 239
+      },
+      {
+        "name": "Public/ENCNEW_NW.m",
+        "bytes": 990
+      },
+      {
+        "name": "__MACOSX/Public/._ENCNEW_NW.m",
+        "bytes": 239
+      },
+      {
+        "name": "Public/common/",
+        "bytes": 0
+      },
+      {
+        "name": "Public/common/lead.m",
+        "bytes": 1151
+      },
+      {
+        "name": "__MACOSX/Public/common/",
+        "bytes": 0
+      },
+      {
+        "name": "__MACOSX/Public/common/._lead.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/cpfactor.m",
+        "bytes": 2304
+      },
+      {
+        "name": "__MACOSX/Public/common/._cpfactor.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_sngl_tm_vctr.m",
+        "bytes": 456
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_sngl_tm_vctr.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/nwest.m",
+        "bytes": 2903
+      },
+      {
+        "name": "__MACOSX/Public/common/._nwest.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/hodrick_pred.m",
+        "bytes": 1275
+      },
+      {
+        "name": "__MACOSX/Public/common/._hodrick_pred.m",
+        "bytes": 355
+      },
+      {
+        "name": "Public/common/utl_fnd_strng_n_cllrry_strngs.m",
+        "bytes": 788
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_fnd_strng_n_cllrry_strngs.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_ts_ggrgt.m",
+        "bytes": 3297
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_ts_ggrgt.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_tm_rry.m",
+        "bytes": 5951
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_tm_rry.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/lag.m",
+        "bytes": 1492
+      },
+      {
+        "name": "__MACOSX/Public/common/._lag.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_ar_prcss.m",
+        "bytes": 3675
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_ar_prcss.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_fnd.m",
+        "bytes": 792
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_fnd.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/trimr.m",
+        "bytes": 784
+      },
+      {
+        "name": "__MACOSX/Public/common/._trimr.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/ENCNEW.m",
+        "bytes": 617
+      },
+      {
+        "name": "__MACOSX/Public/common/._ENCNEW.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_rplc_nn.m",
+        "bytes": 731
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_rplc_nn.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/hline.m",
+        "bytes": 3129
+      },
+      {
+        "name": "__MACOSX/Public/common/._hline.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_mvng_avrg.m",
+        "bytes": 2033
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_mvng_avrg.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/cols.m",
+        "bytes": 293
+      },
+      {
+        "name": "__MACOSX/Public/common/._cols.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/nanprod.m",
+        "bytes": 64
+      },
+      {
+        "name": "__MACOSX/Public/common/._nanprod.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/ENCNEW_NW.m",
+        "bytes": 990
+      },
+      {
+        "name": "__MACOSX/Public/common/._ENCNEW_NW.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/estimate3PRF_bk.m",
+        "bytes": 18024
+      },
+      {
+        "name": "__MACOSX/Public/common/._estimate3PRF_bk.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/hodrick_tstat.m",
+        "bytes": 1031
+      },
+      {
+        "name": "__MACOSX/Public/common/._hodrick_tstat.m",
+        "bytes": 355
+      },
+      {
+        "name": "Public/common/utl_HAC.m",
+        "bytes": 2939
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_HAC.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/stdize.m",
+        "bytes": 247
+      },
+      {
+        "name": "__MACOSX/Public/common/._stdize.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_tm_rry_lg.m",
+        "bytes": 1564
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_tm_rry_lg.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_dmn.m",
+        "bytes": 395
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_dmn.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/pdbuild.m",
+        "bytes": 2760
+      },
+      {
+        "name": "__MACOSX/Public/common/._pdbuild.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/yrmo2datenum.m",
+        "bytes": 273
+      },
+      {
+        "name": "__MACOSX/Public/common/._yrmo2datenum.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_rthgnlz.m",
+        "bytes": 808
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_rthgnlz.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/nancumsum.m",
+        "bytes": 87
+      },
+      {
+        "name": "__MACOSX/Public/common/._nancumsum.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_nrmlz_mtrx_bsrvd.m",
+        "bytes": 1080
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_nrmlz_mtrx_bsrvd.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/keep.m",
+        "bytes": 1867
+      },
+      {
+        "name": "__MACOSX/Public/common/._keep.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/ar1_calc.m",
+        "bytes": 468
+      },
+      {
+        "name": "__MACOSX/Public/common/._ar1_calc.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/nantrailmovav.m",
+        "bytes": 717
+      },
+      {
+        "name": "__MACOSX/Public/common/._nantrailmovav.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/zero_out_R2s.m",
+        "bytes": 2716
+      },
+      {
+        "name": "__MACOSX/Public/common/._zero_out_R2s.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/nancorr.m",
+        "bytes": 410
+      },
+      {
+        "name": "__MACOSX/Public/common/._nancorr.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_sngl_tm_vctr_mkr.m",
+        "bytes": 2647
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_sngl_tm_vctr_mkr.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_NBERdates_forfillin.m",
+        "bytes": 2563
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_NBERdates_forfillin.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/aggbuild.m",
+        "bytes": 703
+      },
+      {
+        "name": "__MACOSX/Public/common/._aggbuild.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_tm_vctrs_dffrnc.m",
+        "bytes": 1326
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_tm_vctrs_dffrnc.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_atcrrltns.m",
+        "bytes": 2108
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_atcrrltns.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/estimate3PRF.m",
+        "bytes": 18294
+      },
+      {
+        "name": "__MACOSX/Public/common/._estimate3PRF.m",
+        "bytes": 299
+      },
+      {
+        "name": "Public/common/utl_sw02_prncpl_cmpnnts_fctr_stmtr.m",
+        "bytes": 18248
+      },
+      {
+        "name": "__MACOSX/Public/common/._utl_sw02_prncpl_cmpnnts_fctr_stmtr.m",
+        "bytes": 299
+      },
+      {
+        "name": "__MACOSX/Public/._common",
+        "bytes": 299
+      },
+      {
+        "name": "Public/yrmo2datenum.m",
+        "bytes": 273
+      },
+      {
+        "name": "__MACOSX/Public/._yrmo2datenum.m",
+        "bytes": 239
+      },
+      {
+        "name": "__MACOSX/._Public",
+        "bytes": 239
+      }
+    ]
+  },
+  {
+    "url": "https://sethpruitt.net/PublicData_Original.zip",
+    "sha256": "1ffc7a3b0ca67b19d70a3bb3b16210b949174aad32adb85846e429f22ec97857",
+    "members": [
+      {
+        "name": "Public/",
+        "bytes": 0
+      },
+      {
+        "name": "Public/100-size-BM ptfs 1927-2010 Ken French Data.mat",
+        "bytes": 756937
+      },
+      {
+        "name": "Public/25-size-BM ptfs 1927-2010 Ken French Data.mat",
+        "bytes": 193796
+      },
+      {
+        "name": "Public/6-size-BM ptfs 1927-2010 Ken French Data.mat",
+        "bytes": 47846
+      },
+      {
+        "name": "Public/mkt_ret_monthly.mat",
+        "bytes": 16450
+      }
+    ]
+  }
+]
