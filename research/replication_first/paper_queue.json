@@ -1285,13 +1285,16 @@
     {
       "id": "P158",
       "title": "The Stock Market Valuation of Research and Development Expenditures",
-      "status": "external_RD_registered_before_outcomes",
+      "status": "external_RD_original_positive_later_precision_failed",
       "reproduction": "Native methods inaccessible; external formula/timing audited",
-      "signal": "Pending registered test",
+      "signal": "Later4.820657% annual gross spread; all confidence intervals span zero; no advancement",
       "evidence": [
         "p158_audit/completion.json",
         "p158_audit/METHOD_AUDIT.txt",
-        "p158_external_001/registration.json"
+        "p158_external_001/registration.json",
+        "p158_external_001/analysis_freeze.json",
+        "p158_external_001/results.json",
+        "p158_external_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1309,5 +1312,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Freeze selected RD code/data and run registered external original-metadata/later test; no variant rescue."
+  "next_action_on_resume": "Select next distinct paper; audit native formula/timing and accessible pre-2024 inputs before outcomes. Preserve P158 failure without variant rescue."
 }

@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign+1 EW quintiles annual June12month; xrd/formation market cap, sixmonth accounting availability and nextmonth return; external not native replication",
+  "hashes": {
+    "researchlab\\p158_external.py": "4f4c16fa975f9db9e16baa1a169fd00424c1f67e276197250c548279e2bf9ee3",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p158_external_001\\registration.json": "49392b5b2220e403ad1ca775e3d01159fcddb9404ad26e34ed086c6da6d383b4",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p158_audit\\RD.do": "8a96f81290847f54036d770a6d25b442cc40fe62d47c7d7a0da500ee3de88c14",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p122_audit\\B_CompustatAnnual.do": "69b1fec6a3251c278cb48004f8396b8b016b78d34b34237618dce73e28d3e665"
+  }
+}
