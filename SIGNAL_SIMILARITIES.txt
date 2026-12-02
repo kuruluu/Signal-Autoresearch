@@ -170,3 +170,5 @@ P170: Earnings-yield external spread positive original/later but later uncertain
 P171 original QMJ aggregate historical spread passes preliminary mean-uncertainty gate. Composite profitability/growth/safety shares economic inputs with prior quality/value/risk papers, so it is not independent confirmation of each component. Compatible later-series definition and executable holdings/costs still required; no strategy validation.
 
 P172: Original author industry-neutral low-beta factor and paired gross difference versus pureindustry factor pass preliminary historical uncertainty gates. Related P27 BAB evidence shares underlying low-beta mechanism, not independent confirmation. Industry-only ETF strategy cannot recreate within-industry stock selection; execution/later proof still required.
+
+P173: Current-price value outperformed stale-price value in later sample but both standalone gross means negative, and paired advantage uncertain under3month blocks. Relative improvement can coexist with unattractive standalone payoff. Raw return advantage and conditional alpha are different hypotheses; no native-alpha refutation or executable signal.

@@ -1503,13 +1503,16 @@
     {
       "id": "P173",
       "title": "The Devil in HML's Details",
-      "status": "archival_paired_gross_test_registered_before_statistics",
+      "status": "external_current_price_value_practical_gross_gate_failed",
       "reproduction": "Shared datedAQR archive; current-versus-stale price definition audited, nativealpha distinct",
-      "signal": "Pending registered original/later practicalgross comparison",
+      "signal": "Later standalone-1.531317%annualgross; paired+2.792192pp butnotallCIpositive; no advancement. Nativealpha untested",
       "evidence": [
         "p173_audit/completion.json",
         "p173_audit/METHOD_AUDIT.txt",
-        "p173_external_001/registration.json"
+        "p173_external_001/registration.json",
+        "p173_external_001/analysis_freeze.json",
+        "p173_external_001/results.json",
+        "p173_external_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1527,5 +1530,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Freeze P173 selectedUS archival series/code; validate both paired calendars then run registered gross comparison. Preserve conditional-alpha versus rawdifference distinction."
+  "next_action_on_resume": "Select next distinct paper; preserve P173 practical gross failure without treating it as native conditional-alpha refutation or selecting controls after outcomes."
 }

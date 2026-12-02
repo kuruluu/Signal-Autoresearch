@@ -1620,3 +1620,9 @@ Register external archival gross comparison1950Jan-2011Dec and later2013Jul-2022
 
 Evidence: p173_audit/completion.json, p173_audit/METHOD_AUDIT.txt, p173_external_001/registration.json
 Next step: Freeze P173 selectedUS archival series/code; validate both paired calendars then run registered gross comparison. Preserve conditional-alpha versus rawdifference distinction.
+
+CYCLE 244 UPDATE
+Meaningful progress: True
+P173 external updated2022archive US HMLDevil versus HMLFF paired gross comparison; both calendars/finite values checked before statistics. Original1950Jan-2011Dec N744 annual arithmetic current-price3.653301%,stale-price3.935161%,difference-0.281860percentagepoints. Original current-price mean allCIpositive, but paired gross advantage fails. Later2013Jul-2022Jan N103 current-price-1.531317%,stale-price-4.323509%,difference2.792192pp. Later current-price annual95%CIs3[-10.944825%,8.570989%],12[-10.446432%,8.511484%],24[-9.656622%,7.203961%]. Difference intervals3[-0.337566%,6.386102%],12[0.169837%,5.925821%],24[0.415423%,5.544240%]. Registered practical gross gate fails in both windows. Do not cherry-pick positive12/24month difference intervals or ignore negative standalone later mean. Rawmean comparison is not native conditional5factoralpha test; no native-alpha rejection or causal single-variable timing conclusion. Shared source conditional/fiscalyear conventions and reconstructed-history limitations preserved. No alternative controls/weighting/countries/endpoints rescue. All viewed development; no funded accountCAGR/DD-tier admission, orders or sealed2024-2025 observations.
+Evidence: p173_external_001/analysis_freeze.json, p173_external_001/results.json, p173_external_001/INTERPRETATION.txt
+Next step: Select next distinct paper; preserve P173 practical gross failure without treating it as native conditional-alpha refutation or selecting controls after outcomes.

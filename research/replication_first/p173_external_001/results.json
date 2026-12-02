@@ -1,0 +1,142 @@
+{
+  "windows": {
+    "original_metadata": {
+      "months": 744,
+      "annual_arithmetic_gross_mean": {
+        "current_price": 0.03653301345705095,
+        "stale_price": 0.03935160993696164,
+        "current_minus_stale": -0.0028185964799106898
+      },
+      "sharpe": {
+        "current_price": 0.3218838928943978,
+        "stale_price": 0.43931895331025966,
+        "current_minus_stale": -0.039497773684091284
+      },
+      "bootstrap": [
+        {
+          "block_months": 3,
+          "annual_arithmetic_mean_ci95": {
+            "current_price": [
+              0.00553134663285128,
+              0.06726439390182948
+            ],
+            "stale_price": [
+              0.014261300577590902,
+              0.0647552580410355
+            ],
+            "current_minus_stale": [
+              -0.020142159576754044,
+              0.016010891534146927
+            ]
+          }
+        },
+        {
+          "block_months": 12,
+          "annual_arithmetic_mean_ci95": {
+            "current_price": [
+              0.004412222287723803,
+              0.06926859478675507
+            ],
+            "stale_price": [
+              0.014081137131859182,
+              0.06531372979327059
+            ],
+            "current_minus_stale": [
+              -0.01840935306776279,
+              0.015211679290733613
+            ]
+          }
+        },
+        {
+          "block_months": 24,
+          "annual_arithmetic_mean_ci95": {
+            "current_price": [
+              0.006135215679635713,
+              0.06777835531783555
+            ],
+            "stale_price": [
+              0.01598780153508612,
+              0.06348462460034365
+            ],
+            "current_minus_stale": [
+              -0.017520371528711814,
+              0.014197221724735157
+            ]
+          }
+        }
+      ],
+      "practical_gross_gate": false
+    },
+    "later": {
+      "months": 103,
+      "annual_arithmetic_gross_mean": {
+        "current_price": -0.015313167964635608,
+        "stale_price": -0.04323508721731608,
+        "current_minus_stale": 0.02792191925268047
+      },
+      "sharpe": {
+        "current_price": -0.11039059769333838,
+        "stale_price": -0.3969268650697739,
+        "current_minus_stale": 0.48244272950632144
+      },
+      "bootstrap": [
+        {
+          "block_months": 3,
+          "annual_arithmetic_mean_ci95": {
+            "current_price": [
+              -0.10944825283052753,
+              0.08570989448790371
+            ],
+            "stale_price": [
+              -0.12827040632277747,
+              0.04469681542232085
+            ],
+            "current_minus_stale": [
+              -0.0033756620930399427,
+              0.06386102413790073
+            ]
+          }
+        },
+        {
+          "block_months": 12,
+          "annual_arithmetic_mean_ci95": {
+            "current_price": [
+              -0.10446431627305135,
+              0.08511483649760636
+            ],
+            "stale_price": [
+              -0.12840685241500724,
+              0.0472885695444339
+            ],
+            "current_minus_stale": [
+              0.0016983713838046753,
+              0.059258214758239953
+            ]
+          }
+        },
+        {
+          "block_months": 24,
+          "annual_arithmetic_mean_ci95": {
+            "current_price": [
+              -0.09656622037762365,
+              0.07203960731008895
+            ],
+            "stale_price": [
+              -0.12187182392280334,
+              0.03731609623730292
+            ],
+            "current_minus_stale": [
+              0.004154230870050565,
+              0.05544239743743819
+            ]
+          }
+        }
+      ],
+      "practical_gross_gate": false
+    }
+  },
+  "advance": false,
+  "native_conditional_alpha_tested": false,
+  "independent_confirmation": false,
+  "strategy_validated": false
+}

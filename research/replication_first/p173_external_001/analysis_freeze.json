@@ -1,0 +1,9 @@
+{
+  "stage": "Only US HML Devil/HML FF, paired windows, no alpha/control variants",
+  "hashes": {
+    "researchlab\\p173_external.py": "1da04b44626908ed29fc34aa23e5852c64d4cdaa2d113fed8cec6db5c28d3c50",
+    "research\\replication_first\\p171_audit\\aqr_20220307.xlsx": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22",
+    "research\\replication_first\\p173_external_001\\registration.json": "280394cc1e98fa34c7bf01d3a46fe50738b795169b5cb2103acda91b72ec20a3",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+  }
+}
