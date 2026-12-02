@@ -1,0 +1,8 @@
+{
+ "paper":"P171",
+ "scope":"Original2018 publisher supplement Plots Ret B date,D US QMJ monthly decimal-return increments only; July1957-December2016,714consecutive finite observations required. Author aggregate historical reconstruction, not independent raw-stock replication.",
+ "source_sha256":"a483e025f79f97c64a9da2c09b31a2ab1ba815e4eb9adbd119309d79c7325209",
+ "gate":"Positive annual arithmetic gross mean and all3/12/24month stationary-bootstrap95% lower bounds above0,10000draws seeds171000+block. Gate permits only subsequent comparable later-input/execution research, never strategy validation. No global/alpha/optimizer/alternate-component selection if fail.",
+ "unit_and_coverage_checks":"Verify full monthly calendar1957Jul-2016Dec; allselectedD finite; Excelpercentageformat indicates decimalunits. Preserve native tableJune start discrepancy; no zero-fill. H-chart arithmeticsum is not compoundwealth. If input/unit check fails abort before performance and record it.",
+ "limits":"Historical development. No causal pricing-model validation, native exact-table certification, independent confirmation, accountCAGR/DD-tier admission or orders. Later compatible-score data, raw holdings/cost/borrow/margin still needed. No current unbounded AQR workbook or sealed2024-2025 observations."
+}
