@@ -146,3 +146,5 @@ P145: Exact all55assetmomentum/meanbenchmark tablematch, but registered aggregat
 P146: Strongoriginalannualseasonalityspread16.32%/year grossarithmetic didnotpersist inregistered2008Mar-2022Dec (-0.12%/year,allCIs span0). Historical significance alone insufficient; no validatedsignal orlonglagrescue.
 
 P148: Externalearningssurprise unfilteredlatergrossspread4.96%/year passed, butfixedNYSE20capscreenlater1.32%/year failedalluncertaintybounds. Retainattenuation underpredefinedsizeconstraint, notcausal liquidity claim orvalidatedsuccessfulsignal. No cutoffrescue.
+
+P151: ExternalNOAhistorical13.13%annualgrossarithmeticspread attenuatedto1.39%in2005-2022, allblockCIs span0. Stronghistoricalaccountingreturneffectdoesnotestablishlaterpersistence. Conditionalcapscreen notactivated; no validatedsignal commonalityclaimed.

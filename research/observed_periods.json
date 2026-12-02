@@ -80,5 +80,6 @@
   "P145_native": "Original2018#Asset_Return.xlsx55assets1985Jan-2015Dec inputs evaluated; all55savedTable8 firstfourperformancecolumns viewed, no savedpvalues used. Aggregate360monthlypairedreturns1986Jan-2015Dec evaluated. Historicaldevelopment,no2024-2025observations.",
   "P146_external": "OnlyMomSeasonShortOSAPreturncolumn original1965Jan-2002Dec andlater2008Mar-2022Dec evaluated. Allvieweddevelopment,no2024-2025observations. Nootherseasonalreturncolumnsviewed.",
   "P148_external": "Only EarningsSurprise OSAP selectedcolumn evaluated1974Jan-1981Dec and1984Nov-2022Dec; allhistoricaldevelopment,notindependentconfirmation. Filteredliquiditypaneloutcomes notyetread. No2024-2025observations.",
-  "P148_fixed_capscreen": "OnlyEarningsSurpriseLSreturns/counts frompinnedliquidpanel evaluated1974Jan-1981Dec and1984Nov-2022Dec. Allvieweddevelopment,no2024-2025observations."
+  "P148_fixed_capscreen": "OnlyEarningsSurpriseLSreturns/counts frompinnedliquidpanel evaluated1974Jan-1981Dec and1984Nov-2022Dec. Allvieweddevelopment,no2024-2025observations.",
+  "P151_external": "OnlyNOAselectedOSAPcolumn evaluatedoriginal1964Jul-2002Dec andlater2005Jan-2022Dec. Allvieweddevelopment,no2024-2025observations."
 }

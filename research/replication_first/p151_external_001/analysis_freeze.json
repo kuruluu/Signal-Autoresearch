@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign-1 applied before rank, EW deciles monthly, annual sixmonth availability plus nextmonth holding, no double reversal; external translation",
+  "hashes": {
+    "researchlab\\p151_external.py": "34d3cb6a2074a38660eb16daafc5d47bf97055f3771cf323be2bef3872d52158",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p151_external_001\\registration.json": "43715b9661caff0d4ab79403501fc7816ec180461398564472d51ac4f3985624",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p151_audit\\NOA.do": "55e6a33536639f3749b1098aa202d74f205a4fc7b0781cfd88a7649770bd4892",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p122_audit\\B_CompustatAnnual.do": "69b1fec6a3251c278cb48004f8396b8b016b78d34b34237618dce73e28d3e665"
+  }
+}
