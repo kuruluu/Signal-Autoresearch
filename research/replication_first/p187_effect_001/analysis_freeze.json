@@ -1,0 +1,10 @@
+{
+  "stage": "Before localpredictiveeffect outcomes; hashes/tests verified",
+  "hashes": {
+    "researchlab/p187_disagreement.py": "9c14bacdbf65cb3cf876f3381fb5d99ab825a3915b831043446fc65a75e3d79d",
+    "researchlab/p187_run.py": "f9d9e250bbe602187a12e7a473baa6734fb7abc18c06b562293121790fa365a3",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p187_disagreement.py": "80ef0734323e7896746108675971781e5b42ec2711d757d870ff8b278c26c196",
+    "research/replication_first/p187_effect_001/registration.json": "9a2138c8b0dab0b88996bc073c7fccdb36ca74da374a6c5e1274300e3e965608"
+  }
+}

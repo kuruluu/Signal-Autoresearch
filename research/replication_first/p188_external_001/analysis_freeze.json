@@ -1,0 +1,10 @@
+{
+  "stage": "Before outcomes; tests/sourcehashes passed",
+  "hashes": {
+    "researchlab/p188_run.py": "9bcd5f6eeee05ce74427e85539ffded1830a318a4ecf260b5f3387629e4d3d2a",
+    "researchlab/p185_dispersion.py": "cbef37d2fa62dc8576f64fa0b4d192bc9da453278b061b34883bcb005708ba6f",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p188_timing.py": "480f1f8ec1741c9bbb9983a6cc56eb22f9f8c72639c960cfa9ba908ad8c7af84",
+    "research/replication_first/p188_external_001/registration.json": "e26cade827fe98e4b3a4e2fcbe2b79c2f16e875d9049d802db02fe49fe217701"
+  }
+}

@@ -1718,6 +1718,36 @@
         "p186_external_001/results.json",
         "p186_external_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P187",
+      "title": "Disagreement and Return Predictability of Stock Portfolios",
+      "status": "external_historical12_24_36_effect_reproduced_later_persistence_failed",
+      "evidence": [
+        "p187_audit/METHOD_AUDIT.txt",
+        "p187_audit/ACCESS_AUDIT.txt",
+        "p187_audit/PREDICTOR_AUDIT.txt",
+        "p187_audit/quality_summary.json",
+        "p187_effect_001/registration.json",
+        "p187_effect_001/analysis_freeze.json",
+        "p187_effect_001/results.json",
+        "p187_effect_001/INTERPRETATION.txt"
+      ]
+    },
+    {
+      "id": "P188",
+      "title": "The VIX, the Variance Premium and Stock Market Volatility",
+      "status": "positive_external_forecast_points_precision_failed_native_VP_vintage_unverified",
+      "evidence": [
+        "p188_audit/completion.json",
+        "p188_audit/METHOD_AUDIT.txt",
+        "p188_audit/quality_summary.json",
+        "p188_audit/PREDICTOR_AUDIT.txt",
+        "p188_external_001/registration.json",
+        "p188_external_001/analysis_freeze.json",
+        "p188_external_001/results.json",
+        "p188_external_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1734,5 +1764,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Move nextuntestedpaperwithprimarymethods/nativeinputs. PreserveP186positivehistoricaleffectanduncertainexternalforecast; noretuning. PublishcompletedP185/P186wave."
+  "next_action_on_resume": "Move nextuntestedpaper; preserveP188positiveconditionalforecastwithprecision/PITlimits,noretuning. PublishcompletedP187/P188wave; keepall3riskleaderboardsempty."
 }

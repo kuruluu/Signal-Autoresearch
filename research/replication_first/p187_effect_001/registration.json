@@ -1,0 +1,52 @@
+{
+  "paper": "P187 Yu2011",
+  "registered_at_utc": "2026-12-02T08:53:49.828535+00:00",
+  "stage": "Before any localP187returnrelationshipoutcomes",
+  "classification": "External GWZaggregate historical/later mechanism test using nativePanelDlogtarget, not originalauthorinputreplication",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae"
+  },
+  "predictor": "disag_M.csv final202112column suppliedunits unchanged; no log, scaling, smoothing, alternatecohort. Retrospectiveeffectonly; notreal-timepredictoravailability.",
+  "target": "Frenchmonthlylog(1+MktRF+RF)-log(1+RF); sum followingKmonths, matchingpreprintPanelDloggrossratio convention.",
+  "horizons": [
+    1,
+    6,
+    12,
+    24,
+    36
+  ],
+  "windows": {
+    "historical": {
+      "first_formation": "1981-12",
+      "last_target": "2005-12"
+    },
+    "later": {
+      "first_formation": "2011-12",
+      "last_target": "2021-12"
+    }
+  },
+  "endpoint": "Lastformation=lasttarget-Kmonths. Completeforwardlabelsonly. Originalexactendpointindexingnotcertified; chosenfixedcompletewindowdisclosed. Laternotindependentholdout.",
+  "fit": "OLSintercept withsinglepredictor; expectednegative slope. Reportall5horizonsandbothwindows. No Hodrickpvalueororiginalnumericreplicationclaim.",
+  "bootstrap": {
+    "paths": 20000,
+    "block_months": [
+      12,
+      24,
+      60
+    ],
+    "seed_base": 187000,
+    "quantiles": [
+      0.005,
+      0.995
+    ],
+    "method": "Pairedchronologicalformation-monthstationarybootstrap, refitOLS eachdraw; Bonferronifamilywise95% across5horizonsperwindow. Overlappinglabelsretained; only120latermonthlyreturnobservationsparticularlyweakfor36monthinference."
+  },
+  "gate": "Slope<0 andall3blockCIfamilywiseupper<0 perhorizon. Anyhistoricalpassrequireslaterdirectionandprecisionbeforepromotiontoforecaststage. No fundedstrategyfromdescriptiveeffect.",
+  "limits": [
+    "GWZaggregateprovenanceandnativeI/B/E/Srawpanelnotcertified; finalcolumnrevised/reconstructedhistory.",
+    "PublishednegativehistoricalstatisticsandGWZpaperassessmentalreadyseen.",
+    "Noindependentconfirmation,no2024-2025sealeddata,noorders,nofundedCAGR/DDtieradmission."
+  ],
+  "no_rescue": "No outlierremoval, alternateendpoints, transforms, cohortchoicesorblockselectionafterresults."
+}

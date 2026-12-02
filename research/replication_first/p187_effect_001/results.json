@@ -1,0 +1,310 @@
+{
+  "historical": {
+    "1": {
+      "pairs": 288,
+      "slope": -0.0073074995451802155,
+      "intercept": 0.029797047227598676,
+      "in_sample_R2": 0.006270246924582001,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.026718131035519566,
+            0.010097432746341752
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.026781922887367367,
+            0.009329608971457301
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.022264312307722096,
+            0.007280276411050697
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "6": {
+      "pairs": 283,
+      "slope": -0.069939750461559,
+      "intercept": 0.2663073258059282,
+      "in_sample_R2": 0.10049690057231953,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.1511655133615014,
+            0.011356639919821105
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.15482197359469824,
+            0.014086222532393522
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.15198829238715222,
+            0.0014768895558577128
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "12": {
+      "pairs": 277,
+      "slope": -0.1667648580327905,
+      "intercept": 0.6212314172068943,
+      "in_sample_R2": 0.290378369869298,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.26972335911980505,
+            -0.03231752189608622
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.2723593906474381,
+            -0.021773084055245057
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.2600171053825053,
+            -0.02895371254194938
+          ]
+        }
+      ],
+      "gate": true
+    },
+    "24": {
+      "pairs": 265,
+      "slope": -0.28864354312501916,
+      "intercept": 1.0849778546944429,
+      "in_sample_R2": 0.47728110769149623,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.44178547003493684,
+            -0.0876556664320539
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.4524310818850888,
+            -0.071069885565037
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.44691140798104856,
+            -0.0728725582473707
+          ]
+        }
+      ],
+      "gate": true
+    },
+    "36": {
+      "pairs": 253,
+      "slope": -0.3334375081167652,
+      "intercept": 1.2966283867036608,
+      "in_sample_R2": 0.42979314547083713,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.5754437266535993,
+            -0.05468249590443867
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.5940940731495106,
+            -0.02813647362413429
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.5952006737424361,
+            -0.015594515179894871
+          ]
+        }
+      ],
+      "gate": true
+    }
+  },
+  "later": {
+    "1": {
+      "pairs": 120,
+      "slope": 0.0046360295242371995,
+      "intercept": -0.0075315393664285215,
+      "in_sample_R2": 0.006990293563918337,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.010235825025476663,
+            0.014518597492970027
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.009418928044874353,
+            0.013056024341172423
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.008009950751025667,
+            0.011621816970986147
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "6": {
+      "pairs": 115,
+      "slope": 0.013190109030195027,
+      "intercept": 0.015270695534299258,
+      "in_sample_R2": 0.01673607163040447,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.052345451448611253,
+            0.04626801586994544
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.05210949175809363,
+            0.04265155751516552
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.04967959039301521,
+            0.03753978884123175
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "12": {
+      "pairs": 109,
+      "slope": 0.001008347993996071,
+      "intercept": 0.13817766877607338,
+      "in_sample_R2": 4.250304518771397e-05,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.08503423295683736,
+            0.05827919381624327
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.08355459809252264,
+            0.05113220707409474
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.0782959191006491,
+            0.04366540903329511
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "24": {
+      "pairs": 97,
+      "slope": -0.016846951592424747,
+      "intercept": 0.32548048275991437,
+      "in_sample_R2": 0.00584263040289168,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.11062008922506354,
+            0.08620991881196609
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.1082377019274058,
+            0.07636991490137603
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.10115885337745363,
+            0.06818084190310125
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "36": {
+      "pairs": 85,
+      "slope": 0.08125643609639913,
+      "intercept": 0.019506364460249115,
+      "in_sample_R2": 0.1842138766757231,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            0.014726428043544976,
+            0.12487423101058133
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            0.015992367254993006,
+            0.11551925748680882
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            0.022363621814828996,
+            0.10975727948609346
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "External GWZaggregate historical/later mechanism test using nativePanelDlogtarget, not originalauthorinputreplication"
+}

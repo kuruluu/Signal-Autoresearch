@@ -1,0 +1,7 @@
+{
+  "original_end_cohort_overlap": 481,
+  "original_end_vs_final_equal_common": false,
+  "original_cohort_first": "198112",
+  "original_cohort_last": "202112",
+  "source_summary": "GWZ supplied aggregated analyst long-term EPS-growth forecast dispersion; raw I/B/E/S/CRSP panel not present; column provenance does not certify release vintage"
+}

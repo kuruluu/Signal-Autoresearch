@@ -1,0 +1,56 @@
+{
+  "paper": "P188",
+  "registered_at_utc": "2026-12-02T08:58:28.778098+00:00",
+  "stage": "Before anyP188returneffect/forecastoutcomes",
+  "classification": "External GWZmonthlyVP retrospectiveeffect and conditionalexpandingforecast, notexactnativeSP500/3monthbill or realtimeVPgeneration",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae"
+  },
+  "predictor": "vp_M.csv last202112column suppliedvaluesunchanged; no squaring orpercentageconversion. Audited201009/201412cohortstruncatedhistoryequalsfinalcommon. EqualitydoesnotprovePIT; underlyingCVmodel/vintageunknown.",
+  "target": "Frenchbroadmarket monthlylog1p(MktRF+RF)-log1p(RF). SumfollowingKmonths, noannualization. NativeusesSP500excessover3monthbillaverageannualizedreturns,so slopesnotnumericallycomparable.",
+  "horizons": [
+    1,
+    3,
+    12
+  ],
+  "effect_windows": {
+    "historical": [
+      "1990-01",
+      "2010-09"
+    ],
+    "later": [
+      "2014-12",
+      "2021-12"
+    ]
+  },
+  "effect_endpoint": "Startformationfirstdate,lastformation=lasttarget-K. OLSintercept,expectedpositiveslope.",
+  "forecast": "Expanding unrestrictedOLS withintercept fromformationJan1990; onlytraininglabels ending<=formationt. Minimum200completepairs assharedhelper. Benchmarkidenticaltraininglabels. ForecastfeaturecurrentformationtVP. Finalcolumnrevisedfeaturesretrospectiveonly,notcertifiedcausalmarketstrategy.",
+  "forecast_window": [
+    "2015-01",
+    "2021-12"
+  ],
+  "forecast_endpoint": "Firstdatefirstreturnmonth; excludeKmonthlabelsendingafter202112.",
+  "bootstrap": {
+    "paths": 20000,
+    "blocks": [
+      12,
+      24,
+      60
+    ],
+    "seed_base": 188000,
+    "quantiles": [
+      0.008333333333333333,
+      0.9916666666666667
+    ],
+    "effects": "PairedformationmonthstationarybootstraprefitOLS; familywise95%across3horizonsperwindow",
+    "forecast": "Resamplefixedforecastlossdifferences; conditionalnotfullrefitbootstrap. Familywise95% across3horizons."
+  },
+  "gate": "Effectpositiveslopeandall3blockCI lower>0 perwindow. ForecastR2OS>0 andall3blocklossimprovementCIlower>0. Reportallhorizons. EvenpassingconditionalforecastcannotbevalidatedtradingedgeuntilrealtimeVPgenerationandexecutionareseparatelyvalidated.",
+  "limits": [
+    "Revised/reconstructedpredictorandproxyreturntarget.",
+    "Viewedhistoricalmarketperiodsnotindependentholdout.",
+    "No2024-2025sealedobservations,liveorders,fundedCAGRorDDtieradmission."
+  ],
+  "no_rescue": "No alternativevintage/lag/horizon/window/sign/transform/blockselectionafteroutcomes."
+}

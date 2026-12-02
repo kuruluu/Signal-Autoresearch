@@ -1,0 +1,20 @@
+{
+  "finite": 384,
+  "first": "199001",
+  "last": "202112",
+  "cohorts": {
+    "201009": {
+      "finite": 249,
+      "max_difference_final_on_common": 0.0
+    },
+    "201412": {
+      "finite": 300,
+      "max_difference_final_on_common": 0.0
+    },
+    "202112": {
+      "finite": 384,
+      "max_difference_final_on_common": 0.0
+    }
+  }
+}
+Supplied VP used unchanged; no squaring/percent conversion without source proof. Coherent unit scaling changes slope magnitude, not OLS forecast or sign; model/vintage still unverified. No local return relationships measured.
