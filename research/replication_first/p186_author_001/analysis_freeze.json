@@ -1,0 +1,10 @@
+{
+  "stage": "Input hashes and synthetic tests checked before predictive outcomes",
+  "hashes": {
+    "researchlab/p186_orders.py": "7817c36e5b1a87980c190e23d2dfae547c871d93dc6c213fd2c63b9e87bf519d",
+    "researchlab/p186_run.py": "2a1309b77184218d52e9f7c18ee37e40d7d278eea54ec762661e5860c613ef50",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p186_orders.py": "5c39797641af585f5649d9a7c50a9174a50602cc419a012a1ca5c20c5338b18c",
+    "research/replication_first/p186_author_001/registration.json": "5e0ef73d639dafe310729f21e85a7e6d0ca8b305247a73250844f93c1701c94b"
+  }
+}

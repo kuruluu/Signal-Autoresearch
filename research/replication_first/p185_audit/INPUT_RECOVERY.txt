@@ -1,0 +1,11 @@
+{
+  "url": "https://web.archive.org/web/20220331213932id_/https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/100_Portfolios_10x10_CSV.zip",
+  "sha1_base32": "Q4CEM5NS7F75DPYS574WR7F5NZQJVZQZ",
+  "sha256": "8bc0a34a3dfc852f3b072a7b1d40500753c57cfadfcea5849f8d73f817f07657",
+  "members": [
+    "100_Portfolios_10x10.CSV"
+  ],
+  "stage": "safe2022archive; no predictor/marketoutcomescomputed"
+}
+
+Matching French monthly market/RF ZIP recovered from archive capture20220327064207,createdusing202202CRSPdatabase. CDX SHA1 LSRN4B5U6ZOL6K4HXVETG3GOGJ7TOKBE verified. ZIP SHA256 8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae. Same database month as portfolio source; excludes sealed years.

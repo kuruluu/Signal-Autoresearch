@@ -1,0 +1,103 @@
+{
+  "1": {
+    "pairs": 621,
+    "formation_start": "1958-03",
+    "formation_end": "2009-11",
+    "slope": -0.11039368557939966,
+    "intercept": 0.0053131812317014524,
+    "in_sample_R2": 0.008149798208595183,
+    "published_slope": -0.108,
+    "bootstrap": [
+      {
+        "block_months": 12,
+        "slope_familywise_ci95": [
+          -0.23437203410346255,
+          0.03753350110126846
+        ]
+      },
+      {
+        "block_months": 24,
+        "slope_familywise_ci95": [
+          -0.23380550989721569,
+          0.04286679035529485
+        ]
+      },
+      {
+        "block_months": 60,
+        "slope_familywise_ci95": [
+          -0.22484050863815727,
+          0.05205760934741903
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "3": {
+    "pairs": 619,
+    "formation_start": "1958-03",
+    "formation_end": "2009-09",
+    "slope": -0.4627288751586559,
+    "intercept": 0.017576412562631993,
+    "in_sample_R2": 0.042652861718868174,
+    "published_slope": -0.461,
+    "bootstrap": [
+      {
+        "block_months": 12,
+        "slope_familywise_ci95": [
+          -0.7710687648209499,
+          -0.11578902867252429
+        ]
+      },
+      {
+        "block_months": 24,
+        "slope_familywise_ci95": [
+          -0.7634504144399138,
+          -0.09780763233270928
+        ]
+      },
+      {
+        "block_months": 60,
+        "slope_familywise_ci95": [
+          -0.7238152357636963,
+          -0.10242807462221093
+        ]
+      }
+    ],
+    "gate": true
+  },
+  "12": {
+    "pairs": 610,
+    "formation_start": "1958-03",
+    "formation_end": "2008-12",
+    "slope": -1.504746995424882,
+    "intercept": 0.06207934792226805,
+    "in_sample_R2": 0.10237243766186654,
+    "published_slope": -1.503,
+    "bootstrap": [
+      {
+        "block_months": 12,
+        "slope_familywise_ci95": [
+          -2.496760234311396,
+          -0.4591003490344804
+        ]
+      },
+      {
+        "block_months": 24,
+        "slope_familywise_ci95": [
+          -2.4919566752510707,
+          -0.395051699864933
+        ]
+      },
+      {
+        "block_months": 60,
+        "slope_familywise_ci95": [
+          -2.3523606450536816,
+          -0.407657239758753
+        ]
+      }
+    ],
+    "gate": true
+  },
+  "validated_strategy": false,
+  "limits": "Original author predictor effect reconstruction, revised2022Frenchmarketvintage; no exact historical-vintage or original Hodrick-inference claim; descriptive effect only, no funded test or later confirmation"
+}

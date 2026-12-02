@@ -1,0 +1,50 @@
+{
+  "registered_at_utc": "2026-12-02T08:49:39.549930+00:00",
+  "paper": "P186",
+  "stage": "Before externalP186forecastoutcomes; native3/12month historicaleffects known",
+  "classification": "External GWZndrbl forecast transfer, not continued native semiconductor-adjustedseries or verifiedPITvintage",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae"
+  },
+  "predictor": "ndrbl_M.csv suppliedvaluesunchanged; no extra log. At formationt choosecohortcolumn t-1; trainformationj featuresfromreferencej-1 withinthatsamecohort. Testfeature reference t-1. No futurecohort/finalcolumn. Underlyingmacrorevisionsnotcertified.",
+  "horizons": [
+    1,
+    3,
+    12
+  ],
+  "target": "Frenchmonthlylog(1+MktRF+RF)-log(1+RF), sumfollowingKmonths.",
+  "training": "formationstartMarch1958. At formationt includeonlytraininglabels ending<=t, unrestrictedOLSintercept. Historicalmean identicaltraininglabels. Atleast240pairs; no sign restriction or riskoverlay.",
+  "windows": {
+    "historical": [
+      "1980-01",
+      "2009-12"
+    ],
+    "later": [
+      "2014-01",
+      "2021-12"
+    ]
+  },
+  "window_rule": "Firstdateisfirsttargetmonth; dropforecastswhoseKmonthtargetendexceedswindowlastmonth. No partiallabels.",
+  "bootstrap": {
+    "paths": 20000,
+    "block_months": [
+      12,
+      24,
+      60
+    ],
+    "seed_base": 186500,
+    "quantiles": [
+      0.008333333333333333,
+      0.9916666666666667
+    ],
+    "description": "Bonferronifamilywise95% lossimprovementCI across3horizons ineachwindow, stationaryresampling fixedforecastloss; conditionalnotfullrefitbootstrap."
+  },
+  "gate": "R2OSpositive andall3blockCIlowerpositive atsamehorizon inbothfixedwindows. Reportallhorizons. NativeeffectnotOOSsuccess; forecastsuccessnotfundedstrategy.",
+  "limits": [
+    "RevisedGWZpredictor definition differsnativeauthor andupdatedauthor; cannotassertexact construction or real-timehistoricalvalues.",
+    "Allhistoriesalreadyusedacrossresearch,notindependentconfirmation.",
+    "No sealed2024-2025, noorders, nofundedCAGR/DDtieradmission."
+  ],
+  "no_rescue": "No lag/window/cohort/transform/timing adjustments afteroutcomes."
+}

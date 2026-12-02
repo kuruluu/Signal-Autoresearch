@@ -1,0 +1,10 @@
+{
+  "stage": "Tests and source hashes checked before predictive outcomes",
+  "hashes": {
+    "researchlab/p185_dispersion.py": "cbef37d2fa62dc8576f64fa0b4d192bc9da453278b061b34883bcb005708ba6f",
+    "researchlab/p185_run.py": "bbd7f61269df554d6ececdf3423b0b3357bce6bb87c7c50971d4f84655e43e58",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p185_dispersion.py": "f06cdca4b06f4252b37885d1b5ed84fb234e37c391f6c4960552fdbaaa3591ab",
+    "research/replication_first/p185_dispersion_001/registration.json": "1a68716fe15f7430127d365be12c678e90cb5ad3d905617c15f0007ffc5838f8"
+  }
+}

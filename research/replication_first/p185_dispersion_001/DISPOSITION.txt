@@ -1,0 +1,1 @@
+Set aside: registered multi-horizon forecast validation failed; revisit only genuinely new inputs or a separately justified paper-supported hypothesis, not tuning this result.

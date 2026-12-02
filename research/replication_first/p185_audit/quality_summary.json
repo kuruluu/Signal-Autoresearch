@@ -1,0 +1,34 @@
+{
+  "section": "Average Value Weighted Returns -- Monthly",
+  "columns": 100,
+  "retained": 95,
+  "excluded_one_based_size_bm": [
+    [
+      1,
+      3
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "validation_first": 196304,
+  "validation_last": 202112,
+  "months": 705,
+  "retained_missing_codes": 0,
+  "all_retained_finite": true,
+  "archive_last_month": 202202,
+  "no_predictive_outcomes_computed": true
+}

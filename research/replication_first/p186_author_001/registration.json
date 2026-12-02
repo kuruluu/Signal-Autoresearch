@@ -1,0 +1,38 @@
+{
+  "paper": "P186 New Orders and Asset Prices",
+  "registered_at_utc": "2026-12-02T08:47:11.838578+00:00",
+  "stage": "Before local P186 return outcomes",
+  "classification": "Original author predictor effect reconstruction, revised2022Frenchmarketvintage; no exact historical-vintage or original Hodrick-inference claim",
+  "inputs": {
+    "research/replication_first/p186_audit/NOS_20220418.xlsx": "0257451310e9f6f1c48aa1f82ddd8afc1466b1020b5989015551e0aeedd56db5",
+    "research/replication_first/p186_audit/published.pdf": "55fb14a3687f5f7a2204a3e5bb14396b69e1d9415fc0f9ef44258d41428815d1",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae"
+  },
+  "predictor": "Only neworders_paper sheet logNO/S from195802-200912. Alreadylog; no extra log, standardization, filtering, updated-sheet splice or GWZ replacement.",
+  "timing": "At formation montht use reference-montht-1 logNO/S to represent release near end following month. Firstformation1958-03 predicts1958-04. All returnlabels end<=2009-12. No predictor fromreference-montht at formationt.",
+  "target": "Frenchmonthlylog(1+MktRF+RF)-log(1+RF), summednextKmonths. MarketandbillbothFrench as original; databasevintage202202 differsnative vintage.",
+  "horizons": [
+    1,
+    3,
+    12
+  ],
+  "fit": "OLSintercept plus laggedlogNO/S, expectednegative slope. Completecontinuouscalendar; missingthrows. No control regressors in this firstunivariate branch.",
+  "reference_slopes": {
+    "1": -0.108,
+    "3": -0.461,
+    "12": -1.503
+  },
+  "uncertainty": {
+    "paths": 20000,
+    "stationary_block_months": [
+      12,
+      24,
+      60
+    ],
+    "seed_base": 186000,
+    "method": "Paired formation-month stationarybootstrap, refitOLS eachdraw; two-sided Bonferronifamilywise95% CIs quantiles.025/3,1-.025/3. Overlapping labels retained. This differspublishedHodrickSE; no claimsamepvalues."
+  },
+  "gate": "Negative slope and all3blocklengthfamilywiseCIupper<0 perhorizon. Reportall3; historicaleffect alone nevervalidatestrategy.",
+  "no_retuning": "No alternative lag, sample, transformedseries orblockchoice to rescue result. Preserve allfailures.",
+  "limits": "OriginalTable7 exactsampleendpoint indexingnotprovidedincode; explicitApr1958returnstart andendDec2009 withfullyobservedlabels. Revisedmacrohistoricalseriesnotreleasevintages. No sealed2024-2025data,noindependentconfirmation,nofundedCAGR/DDtieradmission,noorders."
+}

@@ -1,0 +1,22 @@
+{
+  "original_author": {
+    "first": 195802,
+    "last": 200912,
+    "months": 623
+  },
+  "updated_author": {
+    "first": 195802,
+    "last": 201412,
+    "months": 683
+  },
+  "GWZoriginal_overlap": 623,
+  "GWZupdated_overlap": 683,
+  "original_vs_GWZ_log_max_abs": null,
+  "original_vs_GWZ_level_max_abs": 0.07953755375398733,
+  "updated_vs_GWZ_log_max_abs": null,
+  "updated_vs_GWZ_level_max_abs": 0.0616199432205323
+}
+No predictive returns tested. Different source definitions cannot be silently spliced.
+
+{"overlap": 683, "updated_vs_GWZ_correlation": 0.9249349311107099, "maximum_abs_difference": 0.0616199432205323, "not_identical": true, "no_market_outcomes": true}
+GWZ series has negative values; not raw positive ratio, use supplied values unchanged, no extra log. Does not establish exact updatedauthorconstruction or releasevintages.

@@ -48,7 +48,11 @@
     "P105_liquid": "2009-2022filteredCustomerMomentum30000draws,authorlinksdateschecked,none2024-2025.",
     "P16_external": "MomVol1965-1995/2001-2022,60000draws.Noothers,sealeduntouched.",
     "P79_transfer": "SPY/IEF/GLD2007-2023,191months2008Feb-2023Dec,30000pairedbootstrapdraws.No2024-2025.",
-    "P120": "CRSP1926-2020allcalendarmeansand90000bootstrapdraws,threeperiods. No2024-2025."
+    "P120": "CRSP1926-2020allcalendarmeansand90000bootstrapdraws,threeperiods. No2024-2025.",
+    "P185": "Safe2022French100portfolio andfactorarchives acquired1926-2022; native95VWgridcheckedApril1963-Dec2021. Effect targetJuly1963-Dec2013all7horizons; forecaststartsJuly1983throughcomplete2013endandJan2017throughcomplete2021end at1/6/9/12. Allthesehistoriesnowviewed; nosealed2024-2025observations.",
+    "P186_input_audit": "Safe20220418archivedauthorNOSworkbook: originalmonthlyFeb1958-Dec2009,updatedfiniteFeb1958-Dec2014,quarterlysheetnotused. GWZndrblmetadataFeb1958-Dec2021 andpredictor-onlycomparisonoverlapviewed; noP186returneffects/forecastscomputed. No2024-2025marketobservationsaccessed.",
+    "P186_native_effect": "OriginalauthorlnNO/SFeb1958-Dec2009used;formationMarch1958predictorFebruary,firstreturnApril1958. Complete1/3/12monthFrenchlogexcesslabels throughDec2009evaluated. Allnativehistorynowviewed. NoexternalP186returnforecastyet. No2024-2025data.",
+    "P186_external_forecast": "GWZndrblformationcohortt-1withreferencej-1 used1958-2021; forecasttargetstarts1980-2009and2014-2021 at1/3/12months,completeendswithinwindow. Alloutcomesviewed. Reviseddefinition/PITlimitsremain; no2024-2025observations."
   },
   "incidental_public_page_context": "2026-11-25 official French data-library landing page displayed current 2026 summary returns including trailing aggregates. Not used for selection, fitting or evaluation. No 2024-2025 daily/monthly input file was downloaded; avoid current landing-page numeric summaries in further source discovery.",
   "P49_source_context": "Published historical effects and qualitative follow-up disappearance after2015 viewed. Search engine also unsolicitedly displayed a 2025 news snippet including a December market decline; not used in analysis. No sealed market-data file acquired. Restrict further search to primary source domains.",

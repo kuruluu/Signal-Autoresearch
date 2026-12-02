@@ -1,0 +1,60 @@
+{
+  "paper": "P185 Maio2016",
+  "registered_at_utc": "2026-12-02T08:41:29.216320+00:00",
+  "stage": "Before any local P185 predictive slope or forecast outcome",
+  "classification": "Faithful predictor reconstruction from revised 2022 vintage; explicitly chosen log-excess convention; not exact original numerical replication or PIT certification",
+  "inputs": {
+    "research/replication_first/p185_audit/100portfolios_20220331.zip": "8bc0a34a3dfc852f3b072a7b1d40500753c57cfadfcea5849f8d73f817f07657",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae",
+    "research/replication_first/p185_audit/published.pdf": "33aa68443cf0aa5f0ae6c1d559b2e53eaf9e823ab765a683127b152366e9164b"
+  },
+  "predictor": "French monthly value-weighted100sizeBM block, delete fixed pairs(1,3),(7,10),(10,8),(10,9),(10,10). Percent to decimals. Population cross-sectional SD ddof0 over95; arithmetic trailing3month average. No alternate predictor. Missing retained value fails; no imputation.",
+  "target": "Monthly log(1+MktRF+RF)-log(1+RF), sum nextKmonths. Paper says continuously compounded excess and subtracts TBill without fully spelling transform. This log-gross ratio convention is explicit; do not try alternatives after outcomes. French MktRF market is a reconstructed proxy for original CRSP series.",
+  "native_effect": {
+    "horizons": [
+      1,
+      6,
+      9,
+      12,
+      24,
+      36,
+      48
+    ],
+    "formation_start": "1963-06",
+    "last_target": "2013-12",
+    "interpretation": "Targetmonths lie July1963-Dec2013; use only completeKmonth target within endpoint. OLSintercept negative slope expected.",
+    "gate": "Negative slope and two-sided Bonferroni familywise95% slope CI entirely below0 for all3blocklengths at that horizon; report all7, no best-horizon only"
+  },
+  "forecast": {
+    "horizons": [
+      1,
+      6,
+      9,
+      12
+    ],
+    "training_target_start": "1963-07",
+    "first_target_start": "1983-07",
+    "historical_last_target": "2013-12",
+    "later_first_target_start": "2017-01",
+    "later_last_target": "2021-12",
+    "fit": "Expanding unrestrictedOLS intercept. At formationt only labels ending<=t allowed; trainingformation>=June1963. Each label sum of nextKmonthlylogexcess. Historical mean uses identical completeKmonth traininglabels. No sign restriction. Exclude forecasts with outcomes beyond endpoint.",
+    "gate": "R2OS>0 and mean benchmark-minus-model squared error Bonferroni familywise95% CI lower>0 for all3blocklengths, per horizon. Later test required; historical alone not advancement. Four horizons are one family in each fixed window."
+  },
+  "uncertainty": {
+    "paths": 20000,
+    "stationary_block_months": [
+      12,
+      24,
+      60
+    ],
+    "seed_base": 185000,
+    "slope": "Paired chronological formation-month stationarybootstrap; refitOLS each draw; percentile .025/7 and1-.025/7",
+    "forecast": "Stationarybootstrap fixed loss series; percentile .025/4 and1-.025/4. Does not repeat fitting/model search; overlapping horizons retained. Short later sample and revised history limit inference."
+  },
+  "promotion": "Passing effect/forecast is not a funded strategy. Execution, instrument, timestamp availability, costs, financing and10kledger must be separately registered before fundedtier admission. Noorders.",
+  "limits": [
+    "History and original published aggregate outcomes already viewed; no independent holdout claim.",
+    "2024-2025 sealed untouched.",
+    "No alternate window/horizon/predictor rescue; preserve failures."
+  ]
+}

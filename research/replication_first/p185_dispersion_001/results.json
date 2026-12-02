@@ -1,0 +1,446 @@
+{
+  "native_method_effect": {
+    "1": {
+      "observations": 606,
+      "slope": -0.2816857813112248,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -0.9032586010503216,
+            0.4355912001086567
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -0.8660856599471758,
+            0.42297580129380186
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -0.7000894483302836,
+            0.37896433611816727
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "6": {
+      "observations": 601,
+      "slope": -1.5205872281000479,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -4.243888383829598,
+            2.2717166701549316
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -4.02502323432478,
+            2.2929852476074744
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -3.3939463648584587,
+            1.7955887625100122
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "9": {
+      "observations": 598,
+      "slope": -2.6307533746102627,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -6.331095677324427,
+            2.9204507672337394
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -5.890266519954736,
+            2.944379201333309
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -5.7093676797211845,
+            2.638782227797903
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "12": {
+      "observations": 595,
+      "slope": -3.341089189467945,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -6.9488126696391515,
+            3.5917953896761254
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -7.320709674248592,
+            3.9768244901372984
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -6.884209783817206,
+            3.5807615352388678
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "24": {
+      "observations": 583,
+      "slope": -4.775682308320947,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -9.927383588908114,
+            8.359271912240525
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -9.834079125746731,
+            10.085424764862074
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -9.840656523037392,
+            10.076377253975053
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "36": {
+      "observations": 571,
+      "slope": -5.968250924704126,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -11.755866101560155,
+            8.31136835862871
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -12.394160531147419,
+            10.909184092231685
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -12.98632054115729,
+            11.522918937405619
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "48": {
+      "observations": 559,
+      "slope": -5.106251858547465,
+      "bootstrap": [
+        {
+          "block_months": 12,
+          "slope_familywise_ci95": [
+            -15.225566301381846,
+            9.218031613288982
+          ]
+        },
+        {
+          "block_months": 24,
+          "slope_familywise_ci95": [
+            -18.046632180778822,
+            11.38196757293988
+          ]
+        },
+        {
+          "block_months": 60,
+          "slope_familywise_ci95": [
+            -19.456358351223848,
+            12.087128662770422
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "forecast": {
+    "1": {
+      "historical": {
+        "forecasts": 366,
+        "R2OS": -0.0010674555946774689,
+        "mean_loss_improvement": -2.2276373768674923e-06,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -3.928559123363313e-05,
+              3.1925251299312146e-05
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -3.240345522022562e-05,
+              2.6541895742671634e-05
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -2.4710579946824805e-05,
+              2.0611429923712505e-05
+            ]
+          }
+        ],
+        "gate": false
+      },
+      "later": {
+        "forecasts": 60,
+        "R2OS": -0.037577841189465166,
+        "mean_loss_improvement": -8.297297042560893e-05,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -0.0002122746867188307,
+              1.0792905296758381e-05
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -0.00019705945480833135,
+              9.812234922926808e-06
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -0.0001780058585073813,
+              -9.838988728140446e-07
+            ]
+          }
+        ],
+        "gate": false
+      }
+    },
+    "6": {
+      "historical": {
+        "forecasts": 361,
+        "R2OS": 0.009547838488277338,
+        "mean_loss_improvement": 0.00013735027904512398,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -0.0010804746981253833,
+              0.0013266468696896542
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -0.0010592710877414223,
+              0.0013402481108766215
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -0.0008917627654527919,
+              0.0012383651657113422
+            ]
+          }
+        ],
+        "gate": false
+      },
+      "later": {
+        "forecasts": 55,
+        "R2OS": -0.27093642401706775,
+        "mean_loss_improvement": -0.002735202310224463,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -0.007003154856467018,
+              0.00022829230606496886
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -0.0065953623755816045,
+              0.00021810892183923286
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -0.005706694865453293,
+              0.0001912932398069983
+            ]
+          }
+        ],
+        "gate": false
+      }
+    },
+    "9": {
+      "historical": {
+        "forecasts": 358,
+        "R2OS": 0.03022331178402593,
+        "mean_loss_improvement": 0.0006575641796035117,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -0.002729952523404537,
+              0.004530260243195935
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -0.0027587242062221138,
+              0.004679206272202916
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -0.0025609008821264596,
+              0.004336068888602668
+            ]
+          }
+        ],
+        "gate": false
+      },
+      "later": {
+        "forecasts": 52,
+        "R2OS": -0.44036296780859496,
+        "mean_loss_improvement": -0.007895782915501089,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -0.018912322196711937,
+              -0.0001408840255548538
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -0.017707205029152445,
+              -0.00018512746630233476
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -0.015791058371511825,
+              -0.0002662861853019906
+            ]
+          }
+        ],
+        "gate": false
+      }
+    },
+    "12": {
+      "historical": {
+        "forecasts": 355,
+        "R2OS": 0.03986186723103691,
+        "mean_loss_improvement": 0.0011715525082592324,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -0.004599379187235702,
+              0.00792290861444442
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -0.0049178091503526665,
+              0.008524148773035775
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -0.004560233528511922,
+              0.007918409361752962
+            ]
+          }
+        ],
+        "gate": false
+      },
+      "later": {
+        "forecasts": 49,
+        "R2OS": -0.36978926707366555,
+        "mean_loss_improvement": -0.009911376602256937,
+        "bootstrap": [
+          {
+            "block_months": 12,
+            "loss_improvement_familywise_ci95": [
+              -0.025893209966345376,
+              -0.00019093255447562242
+            ]
+          },
+          {
+            "block_months": 24,
+            "loss_improvement_familywise_ci95": [
+              -0.02484428726621328,
+              -0.00025866174120175794
+            ]
+          },
+          {
+            "block_months": 60,
+            "loss_improvement_familywise_ci95": [
+              -0.020379758977103007,
+              -0.00035805855751185484
+            ]
+          }
+        ],
+        "gate": false
+      }
+    }
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "independent_confirmation": false,
+  "limitations": "Revised-vintage inputs, explicit log-gross ratio convention and reconstructed market proxy; not exact numerical/PIT replication. Conditional fixed-loss bootstrap, short later sample, viewed history. No funded returns, financing, costs or execution validation."
+}

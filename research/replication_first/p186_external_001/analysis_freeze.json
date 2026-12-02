@@ -1,0 +1,10 @@
+{
+  "stage": "Input hashes and synthetic causality tests passed before outcomes",
+  "hashes": {
+    "researchlab/p186_external.py": "a1866162da8df5166ed76cb3ab691effc1e80d5cad7deb3aef04853c5143f7d9",
+    "researchlab/p186_external_run.py": "5a30ae74304978f3127c1d478b6a384245219eb4c0dde20ccea6e76956a902e9",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p186_external.py": "ad9d4a8b37876ed3c88fca2f7d4518deecdcf30cbc63a1587aa5f02ab6b897bd",
+    "research/replication_first/p186_external_001/registration.json": "c6c9a0c512bf3f8088969e38463cee7bac8eafba46edfabb8491e63528e3b3d1"
+  }
+}

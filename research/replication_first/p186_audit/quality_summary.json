@@ -1,0 +1,10 @@
+{
+  "rows": 1152,
+  "cohorts": 1152,
+  "finite_final": 767,
+  "first": "195802",
+  "last": "202112",
+  "last_two_cohorts_common_n": 766,
+  "last_two_cohorts_equal_on_common": true,
+  "predictive_outcomes_computed": false
+}

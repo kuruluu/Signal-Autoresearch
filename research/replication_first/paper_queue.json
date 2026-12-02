@@ -1686,6 +1686,38 @@
         "p184_delayed_001/INTERPRETATION.txt"
       ],
       "signal": "P1846monthdelayedexternaloutputgapforecastfailsregisteredgates. Historical1966-2005N480R2OS-0.181671%,alllossCIincludezero. Later2010-2021N144R2OS2.044489%,meanlossimprovement3.635675e-5;95%CIs3[-9.611223e-6,9.288915e-5],12[-3.069695e-6,9.070679e-5],24[1.379675e-6,8.452753e-5]. Only24monthblocklowerpositive,soallblocksrequirementfails. Do notselectpassingblockorrescuewithshorterdelay/finalcohort. Threesyntheticlag/cohort/knownslope/benchmark/invaliddata tests pass;frozenhashesverified."
+    },
+    {
+      "id": "P185",
+      "title": "Cross-sectional return dispersion and the equity premium",
+      "status": "completed_revised_native_direction_reproduced_multihorizon_forecast_validation_failed",
+      "evidence": [
+        "p185_audit/completion.json",
+        "p185_audit/METHOD_AUDIT.txt",
+        "p185_audit/INPUT_RECOVERY.txt",
+        "p185_audit/quality_summary.json",
+        "p185_dispersion_001/registration.json",
+        "p185_dispersion_001/results.json",
+        "p185_dispersion_001/INTERPRETATION.txt"
+      ]
+    },
+    {
+      "id": "P186",
+      "title": "New Orders and Asset Prices",
+      "status": "native_3_12month_effect_reproduced_positive_external_forecast_precision_failed",
+      "evidence": [
+        "p186_audit/completion.json",
+        "p186_audit/INPUT_RECOVERY.txt",
+        "p186_audit/METHOD_AUDIT.txt",
+        "p186_audit/PREDICTOR_AUDIT.txt",
+        "p186_author_001/registration.json",
+        "p186_author_001/analysis_freeze.json",
+        "p186_author_001/results.json",
+        "p186_author_001/INTERPRETATION.txt",
+        "p186_external_001/registration.json",
+        "p186_external_001/results.json",
+        "p186_external_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1702,5 +1734,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "SelectnextpaperafterP184delayedforecastvalidationfailure. No passingblockselection/lagretuning;preservepositivepointestimateanduncertainty. PublishP183/P184wave."
+  "next_action_on_resume": "Move nextuntestedpaperwithprimarymethods/nativeinputs. PreserveP186positivehistoricaleffectanduncertainexternalforecast; noretuning. PublishcompletedP185/P186wave."
 }
