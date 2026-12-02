@@ -1,0 +1,28 @@
+{
+  "synthetic_firms": [
+    {
+      "dividends": 1,
+      "repurchases": 0,
+      "preferred_previous": 100,
+      "preferred_current": 100,
+      "market_cap": 100
+    },
+    {
+      "dividends": 2,
+      "repurchases": 0,
+      "preferred_previous": 0,
+      "preferred_current": 0,
+      "market_cap": 100
+    }
+  ],
+  "cached_level_yields": [
+    1.01,
+    0.02
+  ],
+  "native_zero_preferred_change_yields": [
+    0.01,
+    0.02
+  ],
+  "rank_reversal": true,
+  "scope": "No preferred stock change, hence zero flow adjustment regardless of change sign convention. Synthetic formula audit only, no actual returns."
+}

@@ -88,5 +88,6 @@
   "P157_external": "Only InvGrowth selected OSAP return column evaluated January1965-December2009 and February2012-December2022. All viewed development; no sealed2024-2025 observations.",
   "P158_external": "Only RD selected archived OSAP return column evaluated January1975-December1995 and January2003-December2022; all viewed development, no sealed2024-2025 observations.",
   "P160_source_context": "Search incidentally displayed third-party2026forecast-description text referencing a dataset ending2024Q4; no numerical performance or underlying sealed observations downloaded or used. Subsequent searches primary domains. No Cash outcomes read.",
-  "P162_external": "Only archived ChEQ column evaluated1964Jan-2007Dec and2011Jan-2022Dec. All viewed development; no sealed2024-2025 observations. Search incidentally displayed unrelated2025news qualitative growth/value commentary and forecasts; not used in selection/fit/evaluation, no underlying sealed series acquired."
+  "P162_external": "Only archived ChEQ column evaluated1964Jan-2007Dec and2011Jan-2022Dec. All viewed development; no sealed2024-2025 observations. Search incidentally displayed unrelated2025news qualitative growth/value commentary and forecasts; not used in selection/fit/evaluation, no underlying sealed series acquired.",
+  "P163_source_context": "Search displayed unrelated2025news qualitative dividend advice/historical pre2024 summaries. No underlying sealed observations acquired or used; no PayoutYield/NetPayoutYield outcomes read. Primary full paper historical methods/tables viewed."
 }

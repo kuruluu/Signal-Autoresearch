@@ -1,0 +1,1 @@
+Untested native effect. Cached preferred-stock level is not a flow adjustment. Preserve formula and portfolio-construction differences; recover faithful raw panel/original factor inputs before testing. Do not infer native paper failure from inaccessible replication inputs.
