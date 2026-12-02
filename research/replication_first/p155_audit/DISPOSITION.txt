@@ -1,0 +1,1 @@
+Untested native effect: cached CompEquIss subtracts simple cumulative return instead of log return. Raw panel required for faithful correction; no cached performance evaluated.

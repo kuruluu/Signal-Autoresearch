@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": null,
-  "active_stage": "P154_author_historical_positive_unit_audit_later_execution_unavailable",
+  "active_stage": "P155_cached_log_simple_return_mismatch_untested",
   "papers": [
     {
       "id": "P24",
@@ -1237,6 +1237,19 @@
         "p154_author_001/quality_summary.json",
         "p154_author_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P155",
+      "title": "Market Reactions to Tangible and Intangible Information",
+      "status": "set_aside_cached_log_simple_return_mismatch_untested",
+      "reproduction": "Publishedidentity andsyntheticnoissuancecase exposecachedformulamismatch",
+      "signal": "No empiricaltest/rejection; rawpanelneeded",
+      "evidence": [
+        "p155_audit/completion.json",
+        "p155_audit/METHOD_AUDIT.txt",
+        "p155_audit/quality_summary.json",
+        "p155_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1253,5 +1266,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextdistinctpaper; retainP154originalauthorpositiveaggregate andasrununitcheckfailure; reopenactualnativepost2009factor orholdingsaccess."
+  "next_action_on_resume": "Nextdistinctpaper; reopenP155onlyactualnativefiveyearpanel/originalsignalaccess allowinglogreturncorrection, no alternatefamilyrescue."
 }

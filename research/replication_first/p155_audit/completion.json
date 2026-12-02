@@ -1,0 +1,10 @@
+{
+  "published.pdf": {
+    "url": "https://www.kentdaniel.net/papers/published/jf_06.pdf",
+    "sha256": "9ccc38e2089504a5d5ca555406e341834683afa34fe422b39ef71d7da35067a7"
+  },
+  "CompEquIss.do": {
+    "url": "https://raw.githubusercontent.com/OpenSourceAP/CrossSection/v1.3.0/Signals/Code/Predictors/CompEquIss.do",
+    "sha256": "9a84cadeb06694fb749e4acbe53c459026a53f1595464214a6d660b91cfa4f2a"
+  }
+}

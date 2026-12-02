@@ -1,0 +1,6 @@
+{
+  "synthetic_case": "No issuance/distributions; marketcapandprice bothdouble",
+  "native_log_marketcap_minus_log_return": 0.0,
+  "cached_log_marketcap_minus_simple_return": -0.3068528194400547,
+  "actual_financial_observations_used": false
+}
