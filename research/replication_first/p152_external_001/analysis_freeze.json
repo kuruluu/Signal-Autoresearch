@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign+1 EWdeciles NYSE/AMEX annualJune12monthhold, sixmonthaccountingavailability plus nextmonthreturn; externalAprilcalendartranslation",
+  "hashes": {
+    "researchlab\\p152_external.py": "204fcb928da444859041eb870a19613abb93351b7b075abe76039995872582bb",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p152_external_001\\registration.json": "0494088867c774b0f10e7e12435191223fc4e9ba5be1f07be036a785d27d07e7",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p152_audit\\CF.do": "468f62159983b84b6a0aa14eca363062ac70e5a02b0e3b78116d691326d6b355",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p122_audit\\B_CompustatAnnual.do": "69b1fec6a3251c278cb48004f8396b8b016b78d34b34237618dce73e28d3e665"
+  }
+}

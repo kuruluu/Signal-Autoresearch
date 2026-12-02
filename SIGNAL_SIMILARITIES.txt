@@ -148,3 +148,5 @@ P146: Strongoriginalannualseasonalityspread16.32%/year grossarithmetic didnotper
 P148: Externalearningssurprise unfilteredlatergrossspread4.96%/year passed, butfixedNYSE20capscreenlater1.32%/year failedalluncertaintybounds. Retainattenuation underpredefinedsizeconstraint, notcausal liquidity claim orvalidatedsuccessfulsignal. No cutoffrescue.
 
 P151: ExternalNOAhistorical13.13%annualgrossarithmeticspread attenuatedto1.39%in2005-2022, allblockCIs span0. Stronghistoricalaccountingreturneffectdoesnotestablishlaterpersistence. Conditionalcapscreen notactivated; no validatedsignal commonalityclaimed.
+
+P152: Cashflowvalueexternaloriginal9.18%annualgrossarithmeticspread passed; later3.69%in1995-2022 uncertain(allblockCIs span0). Positivepointmean not sufficient persistence. Novalidatedsignalcommonality orriskvsbehavioralcausalclaim.
