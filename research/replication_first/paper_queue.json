@@ -1406,6 +1406,19 @@
         "p166_audit/quality_summary.json",
         "p166_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P167",
+      "title": "Industry Concentration and Average Stock Returns",
+      "status": "set_aside_industry_granularity_mismatch_untested",
+      "reproduction": "Archived four-digit code differs from three-digit metadata; full native methods unavailable",
+      "signal": "Native effect untested; faithful inputs needed",
+      "evidence": [
+        "p167_audit/completion.json",
+        "p167_audit/METHOD_AUDIT.txt",
+        "p167_audit/quality_summary.json",
+        "p167_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1422,5 +1435,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper; preserve P166 predictive-versus-contemporaneous distinction; revisit only on faithful input or original data access change."
+  "next_action_on_resume": "Select next distinct paper; preserve P167 code/metadata mismatch and avoid concentration-variant outcomes until faithful construction recovered."
 }

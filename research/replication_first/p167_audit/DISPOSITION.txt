@@ -1,0 +1,1 @@
+Untested native effect. Resolve industry granularity and annual versus monthly aggregation against full paper and reconstruct from faithful inputs. Cached differently defined concentration returns do not validate or reject native paper.

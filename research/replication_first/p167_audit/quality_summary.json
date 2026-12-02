@@ -1,0 +1,1 @@
+{"synthetic_firms":[{"sic":"1231","sales":50},{"sic":"1232","sales":50}],"three_digit_industry_HHI":0.5,"four_digit_subgroup_HHI":[1.0,1.0],"scope":"Deterministic sum-of-squared-sales-shares counterexample; no market outcomes or native-effect rejection"}
