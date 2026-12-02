@@ -1,0 +1,34 @@
+{
+  "reason": "Deterministicunitdiagnostic after registereddecimalassumptionfailed; authorfileannualrawmean5.252632 correspondspercentageunits. No model/period/portfoliochange. Preserveoriginalresults and do not label correctedscaleasnewconfirmatorypass.",
+  "unit_mapping": "EMrawpercentagepoints divided100 => decimalreturns",
+  "annual_arithmetic_gross_premium": 0.05252632266666666,
+  "published_target_percent": 5.28,
+  "abs_difference_percentage_points": 0.02736773333333442,
+  "bootstrap_decimal": [
+    {
+      "block_months": 3,
+      "annual_arithmetic_mean_ci95": [
+        0.025644093138709682,
+        0.08045438716236557
+      ]
+    },
+    {
+      "block_months": 12,
+      "annual_arithmetic_mean_ci95": [
+        0.024175155502688176,
+        0.08208418929032257
+      ]
+    },
+    {
+      "block_months": 24,
+      "annual_arithmetic_mean_ci95": [
+        0.02490257593387097,
+        0.08175252591236559
+      ]
+    }
+  ],
+  "original_as_run_gate": false,
+  "historical_aggregate_numerically_consistent_after_unit_audit": true,
+  "independent_confirmation": false,
+  "strategy_validated": false
+}

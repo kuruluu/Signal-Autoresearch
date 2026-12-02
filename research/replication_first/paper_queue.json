@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P154",
-  "active_stage": "P154_author_original_factor_recovered_registered",
+  "active_paper": null,
+  "active_stage": "P154_author_historical_positive_unit_audit_later_execution_unavailable",
   "papers": [
     {
       "id": "P24",
@@ -1222,15 +1222,20 @@
     {
       "id": "P154",
       "title": "New Evidence on the Relation between the Enterprise Multiple and Average Stock Returns",
-      "status": "reopened_verified2012authorfactor_registered_before_outcomes",
-      "reproduction": "Authororiginal558monthfactor recoveredCDXhashverified; no factoroutcomesyet",
-      "signal": "Pendingoriginalaggregateeffecttest; cachedproxymismatchpreserved",
+      "status": "author_historical_effect_consistent_after_unit_audit_later_execution_unavailable",
+      "reproduction": "Authoraggregate5.25263%vs5.28%published; percentageunitsauditpreservesoriginalfaileddecimalcheck",
+      "signal": "OriginalgrossCIspositive; nolaternativefactor/holdings, notvalidated",
       "evidence": [
         "p154_audit/completion.json",
         "p154_audit/METHOD_AUDIT.txt",
         "p154_audit/DISPOSITION.txt",
         "p154_audit/INPUT_RECOVERY.txt",
-        "p154_author_001/registration.json"
+        "p154_author_001/registration.json",
+        "p154_author_001/analysis_freeze.json",
+        "p154_author_001/registration_addendum.json",
+        "p154_author_001/results.json",
+        "p154_author_001/quality_summary.json",
+        "p154_author_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1248,5 +1253,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Implementfrozenauthorfactor summary/unit/datechecks andstationarybootstrap; notnativeholdingsorcontemporaryvalidation."
+  "next_action_on_resume": "Nextdistinctpaper; retainP154originalauthorpositiveaggregate andasrununitcheckfailure; reopenactualnativepost2009factor orholdingsaccess."
 }

@@ -1,0 +1,35 @@
+{
+  "months": 558,
+  "annual_arithmetic_gross_premium": 5.252632266666666,
+  "published_target_percentage_points": 5.28,
+  "abs_difference_percentage_points": 519.9832266666666,
+  "summary_match": false,
+  "sharpe": 0.6017190665086201,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "annual_arithmetic_mean_ci95": [
+        2.5644093138709683,
+        8.045438716236557
+      ]
+    },
+    {
+      "block_months": 12,
+      "annual_arithmetic_mean_ci95": [
+        2.4175155502688175,
+        8.208418929032257
+      ]
+    },
+    {
+      "block_months": 24,
+      "annual_arithmetic_mean_ci95": [
+        2.490257593387097,
+        8.175252591236559
+      ]
+    }
+  ],
+  "original_aggregate_gate": false,
+  "raw_holdings_replication": false,
+  "strategy_validated": false,
+  "independent_confirmation": false
+}

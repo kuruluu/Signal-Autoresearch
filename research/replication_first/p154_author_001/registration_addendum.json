@@ -1,0 +1,12 @@
+{
+  "stage": "Beforefactoroutcomes",
+  "reason": "Inputcheck incorrectly assumed CRSPmonthcode is Stata monthlydate since1960. Actual endpoints452..1009 align558months1963Jul-2009Dec. Retainnativeopaqueindex, verify integerconsecutiveincrement and fixedendpoints alongside calendar dates; do not changeactualdata/model/unit/target/gate.",
+  "aborted_freeze": {
+    "stage": "Original author558monthfactor/date/unit/target/gate code frozen before return outcomes",
+    "hashes": {
+      "researchlab\\p154_author.py": "b21c9352b0d68f51c797a01a53bb0d057b3cc1736c468435052af927e82c2076",
+      "research\\replication_first\\p154_author_001\\registration.json": "5949025c50437e1abab5a3316ee80ace76144d0e4ceef4eb08b08773bbb9be8f",
+      "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+    }
+  }
+}
