@@ -1,0 +1,13 @@
+{
+  "stage": "Synthetic checks passed before native forecast comparison",
+  "hashes": {
+    "researchlab\\p141_native.py": "34a763cec4fa74a15d16960eb480a64f6ed6a4ccffdf767a80bb13ff126bc324",
+    "research\\replication_first\\p141_native_001\\registration.json": "c9870b0e73f5ffe47b113e204bd850211355c62be5421ad2419497b292b34c15",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p141_native_001\\engine.R": "ce6eebe0ff2d83b602f6a48bf728c8c6dfc1910f294f7fd82f0400a2130737bd",
+    "research\\replication_first\\p141_native_001\\synthetic.R": "6914006c37eff75e05e70593bbd3e46b80a03c27135f7e9cc6d578f03e71edf0",
+    "research\\replication_first\\p141_native_001\\runtime_checks.txt": "7e99533a26a205155876322be7736d1466ced3ae0df854058dcb7796b7d335de",
+    "research\\replication_first\\p141_native_001\\market.csv": "107a730d96db182f94916d7bc1249cc7f9e997a4782721e78e9bb2125ac80d16",
+    "research\\replication_first\\p141_native_001\\anomalies.csv": "78ed978e2d188e0aa1171392b9eebb13268f9f617c68991d8043313b8ff847e7"
+  }
+}
