@@ -1,0 +1,10 @@
+{
+  "working.pdf": {
+    "url": "https://w4.stern.nyu.edu/finance/docs/pdfs/Seminars/063f-sadka.pdf",
+    "sha256": "a3802e4908fbf5829734f6326e73c99825e298aeaff0a0165507eeb6bda63cf6"
+  },
+  "MomSeasonShort.do": {
+    "url": "https://raw.githubusercontent.com/OpenSourceAP/CrossSection/v1.3.0/Signals/Code/Predictors/MomSeasonShort.do",
+    "sha256": "f481154e55a6396fc723784104dca7b197d81c7bab882f93e876058c2a453d44"
+  }
+}

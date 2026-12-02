@@ -1,0 +1,10 @@
+{
+  "paper": "P146",
+  "scope": "ExternalOSAPMomSeasonShortEWdecilehigh-minus-lowmonthly,oneannual lagonly. NotnativeCRSPreplication or finalpublishedtablematch.",
+  "source": "Existing pinned2023.08OSAP widecache e9da46bdf1cbc05c3c55362b463fd8c7656d1fae, selectedMomSeasonShortcolumnonly. v1.3.0 metadata/code andportfolioengine consistency audit beforeoutcomes.",
+  "mechanism": "Atheldmonth t rankstocksreturnt-12; positive direction,NYSE/AMEXfilter,EWtopminusbottomdecile,monthlyrebalance. Signalfilel11 thenportfolioengine1monthlag. Missinghistoricalreturns0 nativecodecaveat.",
+  "periods": "Originalwindow1965Jan-2002Dec and later2008Mar-2022Dec (firstfullmonthafterFeb2008publication), no overlap/no endpointsearch. Allviewedhistoricaldevelopment.",
+  "gate": "Predeclaredpositivegrossmeanlongshortspread inbothwindows and stationarybootstrap95%lower>0 all3/12/24month10000pathsseeds146000+block original,146100+block later. No matchtol to publishedworkingversions. Ifbothpass separatelyregister alreadyavailablefixedNYSE20capscreen; no choosingnewfilters afterfailure.",
+  "report": "Annualarithmeticgrossspread andSharpe only, not funded10kCAGR. Multiplemonthlyresamples preserve serialdependence notstockcomposition/costuncertainty. No execution/rankingadmission absentholdings/prices/delists/borrow/costs/margin.",
+  "safety": "Noorders/no2024-2025observations. Nootherseasonalityperformancecolumnread. Projectwideconfirmation needed after exploratoryresearch."
+}
