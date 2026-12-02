@@ -1,0 +1,38 @@
+{
+  "sntm_1_M.csv": {
+    "201012": {
+      "finite": 546,
+      "first": "196507",
+      "last": "201012"
+    },
+    "202012": {
+      "finite": 666,
+      "first": "196507",
+      "last": "202012"
+    },
+    "202112": {
+      "finite": 0,
+      "first": null,
+      "last": null
+    },
+    "2010vs2020_maxdifference_common": 0.18279074890686803
+  },
+  "sntm_5_M.csv": {
+    "201012": {
+      "finite": 546,
+      "first": "196507",
+      "last": "201012"
+    },
+    "202012": {
+      "finite": 666,
+      "first": "196507",
+      "last": "202012"
+    },
+    "202112": {
+      "finite": 0,
+      "first": null,
+      "last": null
+    },
+    "2010vs2020_maxdifference_common": 0.17051922239878703
+  }
+}

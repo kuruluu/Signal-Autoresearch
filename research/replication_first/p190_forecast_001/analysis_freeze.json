@@ -1,0 +1,10 @@
+{
+  "stage": "Inputs/tests verified before outcomes",
+  "hashes": {
+    "researchlab/p190_sentiment.py": "f9eafce8ecb00205c4feeea676c5fb66a65cd159e9c1b3e21254d327faeb6051",
+    "researchlab/p190_run.py": "b947395c067936996cf915f11ac885a57871983ed71295b7f23f2b4624c6a802",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p190_sentiment.py": "c394b201601d4f41e771887872c8d00b58337c97fbc851e1191d7b19ee086046",
+    "research/replication_first/p190_forecast_001/registration.json": "a266c0ab9c203b3d1c3228076da054c903dfb4de6bbd0b0795b5018565143741"
+  }
+}

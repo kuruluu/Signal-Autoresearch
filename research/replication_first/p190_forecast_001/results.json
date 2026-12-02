@@ -1,0 +1,64 @@
+{
+  "historical": {
+    "months": 312,
+    "R2OS": -0.015438599279646192,
+    "mean_loss_improvement": -3.42808841492346e-05,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -0.00012130784570067228,
+          4.1846716812381796e-05
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -0.00010826167750321782,
+          3.1790863670317574e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          -0.0001005852560579176,
+          2.7450197225301588e-05
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "later": {
+    "months": 60,
+    "R2OS": 0.003100099657407873,
+    "mean_loss_improvement": 6.8966791177800664e-06,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -2.2474347018509494e-05,
+          3.7317001702785084e-05
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -1.4501433640098543e-05,
+          2.7738990867054708e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          -1.1007692889092032e-05,
+          2.4621636043162634e-05
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "ExternalmonthlylogGWZPLScohort transfer toFrenchbroadmarket; notnativeSP500target/upstreamPLSrebuild/PITvintagecertification"
+}

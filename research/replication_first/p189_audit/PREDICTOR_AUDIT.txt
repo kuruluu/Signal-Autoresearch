@@ -1,0 +1,15 @@
+{
+  "pre": {
+    "n": 858,
+    "mean": -1.6226648207505607
+  },
+  "middle": {
+    "n": 43,
+    "mean": -1.6625316693937084
+  },
+  "post": {
+    "n": 251,
+    "mean": -1.9411855247753793
+  }
+}
+Cohort199612/200012/201512 histories equal finalcommon, notproofactual release vintages or prior-onlybreakcoefficientestimation. Fullregimemeans reported as input diagnostics only; no marketrelationships tested.

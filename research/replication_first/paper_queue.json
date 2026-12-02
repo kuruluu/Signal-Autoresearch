@@ -1748,6 +1748,33 @@
         "p188_external_001/results.json",
         "p188_external_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P189",
+      "title": "Micro(structure) before Macro? The Predictive Power of Aggregate Illiquidity for Stock Returns and Economic Activity",
+      "status": "set_aside_published_break_adjustment_and_available_series_mapping_unverified_untested",
+      "evidence": [
+        "p189_audit/completion.json",
+        "p189_audit/METHOD_AUDIT.txt",
+        "p189_audit/ACCESS_AUDIT.txt",
+        "p189_audit/quality_summary.json",
+        "p189_audit/PREDICTOR_AUDIT.txt",
+        "p189_audit/DISPOSITION.txt"
+      ]
+    },
+    {
+      "id": "P190",
+      "title": "Investor Sentiment Aligned: A Powerful Predictor of Stock Returns",
+      "status": "external_recursive_PLS_cohort_forecast_gates_failed_native_upstream_unverified",
+      "evidence": [
+        "p190_audit/METHOD_AUDIT.txt",
+        "p190_audit/ACCESS_AUDIT.txt",
+        "p190_audit/quality_summary.json",
+        "p190_forecast_001/registration.json",
+        "p190_forecast_001/analysis_freeze.json",
+        "p190_forecast_001/results.json",
+        "p190_forecast_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1764,5 +1791,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Move nextuntestedpaper; preserveP188positiveconditionalforecastwithprecision/PITlimits,noretuning. PublishcompletedP187/P188wave; keepall3riskleaderboardsempty."
+  "next_action_on_resume": "Move nextuntestedpaper; preserveP190version5failurewithouttryingotherPLSversions. PublishcompletedP189untested-methodblock/P190forecastfailurewave. No validatedfundedstrategy."
 }

@@ -1,0 +1,25 @@
+{
+  "finite_final": 1152,
+  "first": "192601",
+  "last": "202112",
+  "cohorts": {
+    "199612": {
+      "finite": 852,
+      "first": "192601",
+      "last": "199612",
+      "common_final_max_difference": 0.0
+    },
+    "200012": {
+      "finite": 900,
+      "first": "192601",
+      "last": "200012",
+      "common_final_max_difference": 0.0
+    },
+    "201512": {
+      "finite": 1080,
+      "first": "192601",
+      "last": "201512",
+      "common_final_max_difference": 0.0
+    }
+  }
+}

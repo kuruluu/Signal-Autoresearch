@@ -1,0 +1,42 @@
+{
+  "paper": "P190",
+  "registered_at_utc": "2026-12-02T09:06:11.549578+00:00",
+  "stage": "Before localP190returneffects/forecastoutcomes; coverageonlychecked",
+  "classification": "ExternalmonthlylogGWZPLScohort transfer toFrenchbroadmarket; notnativeSP500target/upstreamPLSrebuild/PITvintagecertification",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae"
+  },
+  "predictor": "sntm_5_M.csv only:README5=logmonthlytargetPLS. Atformationtusecolumnt forentiretrainingfeaturehistoryandcurrentfeaturet. Neverfinal202012indexforhistoricalforecasts. Do notuseother7versionsorchooseorientationfromoutcomes.",
+  "target": "Frenchmonthlylog1p(MktRF+RF)-log1p(RF). GWZPLS traineditsownmarketreturntarget; this isexternaltransfernotnativeidenticaltarget.",
+  "fit": "TrainingformationJuly1965..t-1 predictorfromcohortt, matchingreturnAug1965..t; unrestrictedOLSintercept. Forecastreturnt+1fromfeaturet. Minimum144pairs. Meanbenchmarkidenticaltrainingreturnlabels. Alltraininglabels knownthroughformationt; noconstraint/volatilityoverlay.",
+  "windows": {
+    "historical": [
+      "1985-01",
+      "2010-12"
+    ],
+    "later": [
+      "2016-01",
+      "2020-12"
+    ]
+  },
+  "uncertainty": {
+    "paths": 20000,
+    "blocks": [
+      3,
+      12,
+      24
+    ],
+    "seed_base": 190000,
+    "method": "Stationarybootstrap fixedpairedforecastlossdifferences,95%percentileCI. Onefixedmonthlyversion,nowithinpapervariantselection. ConditionalnotfullPLS/re-estimation/modelsearchbootstrap."
+  },
+  "gate": "R2OS>0 andmeanbenchmark-minus-modelsquaredlossCI lower>0 forall3blocks inbothwindows. No claimindependentconfirmationorPITfrompassing.",
+  "limits": [
+    "OriginalsixBWproxies/macropreprocessing vintages andPLSforecastformationcodeunrecovered;datecolumnclaimconditional onGWZprovenance,notproofno upstreamfuturetargetleakage.",
+    "No fullsamplein-samplePLSsignificancetest: supervisedfitcouldlookgoodbyconstruction.",
+    "Lastfinitecohort202012; forecastendpoint202012uses202011cohort; empty2021columnsneverfilled.",
+    "No sealed2024-2025,orders,fundedreturns/DDtieradmission.",
+    "Previouspublishedstatisticsandmarketperiodsviewed; noinpendentholdoutclaim."
+  ],
+  "no_rescue": "No otherPLSversion,signflip,startdate/warmup/window/block/returntargetadjustmentafteroutcomes."
+}
