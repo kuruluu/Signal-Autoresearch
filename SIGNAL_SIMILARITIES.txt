@@ -152,3 +152,5 @@ P151: ExternalNOAhistorical13.13%annualgrossarithmeticspread attenuatedto1.39%in
 P152: Cashflowvalueexternaloriginal9.18%annualgrossarithmeticspread passed; later3.69%in1995-2022 uncertain(allblockCIs span0). Positivepointmean not sufficient persistence. Novalidatedsignalcommonality orriskvsbehavioralcausalclaim.
 
 P154: AuthororiginalEMpremium5.253%/yeargrossarithmetic andallCIspositive afterexplicitpercentageunit audit; preservedfaileddecimalassumption. Positivehistoricalaggregate is notlaterpersistence or executableaccountsignal. No successfulstrategycommonalityclaimed.
+
+P156: Externalhiringlow-minus-highoriginal6.18%grossannualspread passed; later2.83%over106monthsfailedprecision(allCIs span0). Limitedlaterpower, notproofzeroeffect. No successfulstrategycommonality orriskmodelcausalproof.

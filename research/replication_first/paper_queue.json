@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P156",
-  "active_stage": "P156_external_hiring_registered_before_outcomes",
+  "active_paper": null,
+  "active_stage": "P156_external_original_positive_later_precision_failed",
   "papers": [
     {
       "id": "P24",
@@ -1254,13 +1254,16 @@
     {
       "id": "P156",
       "title": "Labor Hiring, Investment, and Stock Return Predictability in the Cross Section",
-      "status": "external_hiring_registered_before_outcomes",
+      "status": "external_hiring_original_positive_later_precision_failed",
       "reproduction": "Nativeformula audited; externalmissing/universe/quintiletranslationexplicit",
-      "signal": "Pendingexternalgrosshiringeffectpersistence",
+      "signal": "Later2.83317%grossannualspread/allCIs span0; noadvancement",
       "evidence": [
         "p156_audit/completion.json",
         "p156_audit/METHOD_AUDIT.txt",
-        "p156_external_001/registration.json"
+        "p156_external_001/registration.json",
+        "p156_external_001/analysis_freeze.json",
+        "p156_external_001/results.json",
+        "p156_external_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1278,5 +1281,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Freeze selectedhirecolumn grossoriginal/later test afterpriorEMP/Sign/annualJuneaudit; preserveexternalmissing/filter/quintiledifferences."
+  "next_action_on_resume": "Nextdistinctpaper; preserveP156limitedlaterpower andfailuretoadvance, nofilteractivationorvariantrescue."
 }

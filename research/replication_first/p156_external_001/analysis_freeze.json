@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign-1EWquintiles annualJune12months, priorEMPyearlag, sixmonthavailability and nextmonthreturn; missingEMPzero externaltranslation",
+  "hashes": {
+    "researchlab\\p156_external.py": "2b3487096d4239aa552f56b4568685a6a73a8fcbe36877916334aaf89db113ad",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p156_external_001\\registration.json": "537b5414a96ef5a46683a976bc1ffa91408d7e2a9108cb9f0fdf04edc5a2f469",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p156_audit\\hire.do": "0865b4c929435bc48c9f5e870a8df7d36ce4af2e25532722326d331b4dc7b9d4",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p122_audit\\B_CompustatAnnual.do": "69b1fec6a3251c278cb48004f8396b8b016b78d34b34237618dce73e28d3e665"
+  }
+}
