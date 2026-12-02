@@ -35,8 +35,9 @@ combine=function(current,slopes,baseline){
   if(length(indices)>0) mean(current[indices]) else baseline
 }
 construct=function(x,y,initial=120,hold=60){
-  x=fillMissing(x)
   n=length(y);p=n-initial
+  # Final-month predictors never enter any forecast in this evaluation.
+  x[1:(n-1),]=fillMissing(x[1:(n-1),,drop=FALSE])
   all=matrix(NA,p,ncol(x));pred=rep(NA,p);pm=pred;counts=pred
   for(s in 1:p){
     k=initial+s-1
@@ -65,6 +66,12 @@ stopifnot(abs(a$model[1]-b$model[1])<1e-10,abs(a$mean[1]-b$mean[1])<1e-10)
 stopifnot(combine(c(10,20,90),c(2,9,0),-1)==15)
 stopifnot(combine(c(10,20,90),c(0,0,0),-1)==-1)
 stopifnot(a$target[1]==46)
+set.seed(143);xx=matrix(rnorm(60*4),60,4);yy=rnorm(60)
+aa=construct(xx,yy,30,15);xx[60,]=NA
+bb=construct(xx,yy,30,15)
+stopifnot(max(abs(aa$model-bb$model))<1e-12)
+xx[59,]=NA
+stopifnot(inherits(try(construct(xx,yy,30,15),silent=TRUE),'try-error'))
 set.seed(142);x=matrix(rnorm(100*6),100,6);y=2*x[,2]+rnorm(100)
 fit=glmnet(x,y,alpha=.5,nlambda=200,lower.limits=0)
 beta=coef(fit)
