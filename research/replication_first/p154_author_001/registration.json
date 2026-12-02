@@ -1,0 +1,12 @@
+{
+  "paper": "P154",
+  "scope": "AuthororiginalEMfactorreturnseriesonly, notcachedEntMultproxy; aggregateauthorfactorreplicationnotindependentrawpanel/holdings reconstruction.",
+  "data": "2012archive verifiedCDXdigest,Sheet1rows3..560colsA:C,558months1963Jul-2009Dec. Verifyconsecutiveperiods andCRSPmonthcode. NativeEMunits preregistereddecimal monthlyexcessreturns; numberformatnotpercentage, no outcomesused.",
+  "numeric_target": "Publisheroriginalauthorreportedannualreturnpremium5.28%; compare100*12*mean(EM) to5.28 withabs<=0.10percentagepoint. Ifmismatchauditunits/definitionwithoutchoosingvarianttoforcepass; noautomaticswitch.",
+  "gate": "Positivepointmean, summarymatch, stationarybootstrapannualarithmeticmean95%lower>0all3/12/24month10000pathsseeds154000+block. Historicaloriginalonly; passmeansnativeaggregateeffectsupported, notpostpublicationpersistence/executableedge.",
+  "next": "Ifpassesrevisitboundedlaterauthornativefactoraccess/executioninputs separately, notsubstitutecachedproxy. No empiricalindependentconfirmation fromsamefile. No equitycurveCAGR/DDriskadmissionfromzero-investmentfactorreturn. Needweights/legfunding/costs/borrow/margin/prices.",
+  "hashes": {
+    "research/replication_first/p154_audit/author_factor_2012.xls": "92a4218ce1c1ab4f1ede812971323f645809979307b6896aec5308ea6d1a3af2"
+  },
+  "safety": "No2024-2025observations, noorders."
+}

@@ -8,5 +8,17 @@
     "redirect_url": "https://academicweb.nd.edu/~tloughra/EM_factor.xls",
     "status": "403",
     "observations_downloaded": false
+  },
+  "recovered_author_factor": {
+    "url": "https://web.archive.org/web/20120413024113id_/http://www.nd.edu:80/~tloughra/EM_factor.xls",
+    "timestamp": "20120413024113",
+    "cdx_sha1_base32": "MGQ2W4HBVAVNN26EDYBZYUXMDEVSK3VC",
+    "sha256": "92a4218ce1c1ab4f1ede812971323f645809979307b6896aec5308ea6d1a3af2",
+    "rows_including_headers": 560,
+    "data_dates": [
+      19630731.0,
+      20091231.0
+    ],
+    "stage": "date/schema only; empty sheets caused audit indexingerror without outcomes"
   }
 }
