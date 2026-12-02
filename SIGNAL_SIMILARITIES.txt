@@ -144,3 +144,5 @@ P144: Higher gross CAGR is insufficient: fixed prior-only volatility normalizati
 P145: Exact all55assetmomentum/meanbenchmark tablematch, but registered aggregate momentum incremental1.79616pp/year grossarithmetic had all blockbootstrapCIs spanningzero. Positive standalone momentum returns do not establish incremental value over historicalmean exposure. No validatedsignal commonality or accountCAGR inference.
 
 P146: Strongoriginalannualseasonalityspread16.32%/year grossarithmetic didnotpersist inregistered2008Mar-2022Dec (-0.12%/year,allCIs span0). Historical significance alone insufficient; no validatedsignal orlonglagrescue.
+
+P148: Externalearningssurprise unfilteredlatergrossspread4.96%/year passed, butfixedNYSE20capscreenlater1.32%/year failedalluncertaintybounds. Retainattenuation underpredefinedsizeconstraint, notcausal liquidity claim orvalidatedsuccessfulsignal. No cutoffrescue.
