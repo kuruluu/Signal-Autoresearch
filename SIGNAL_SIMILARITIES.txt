@@ -164,3 +164,5 @@ P162: Book-equity growth external spread positive original/later but later uncer
 P165: External daily price-delay spread positive original, essentially zero later; no executable signal. Native main weekly/two-stage construction remains separate, so this is not a general native-paper refutation. Audit full-window missingness before statistics.
 
 P166 timing audit: predictive regression coefficient and contemporaneous risk beta are different signals. Lagging portfolio holdings does not repair coefficient-estimation alignment. Synthetic mismatch verified; no actual return test or native rejection.
+
+P170: Earnings-yield external spread positive original/later but later uncertainty spans zero. Similar value-family attenuation/precision limitation to CF; correlated economic stories do not provide independent confirmation or native replication. No executable edge established.

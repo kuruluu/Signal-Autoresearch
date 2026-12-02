@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign+1 NYSE EW quintiles monthly; annual ib/marketcap lag6months nonnegativeEP; sixmonth accounting availability plus nextmonth return; external not fixedDecember native",
+  "hashes": {
+    "researchlab\\p170_external.py": "ceb8201a804b19161c440e929c554492c23ebb96024c535c138444efcbd5a2df",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p170_external_001\\registration.json": "5206d28ab3d20f1aa49571988f38552d2cfe152e1602ec47b2617f3b7f93aa4f",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p170_audit\\EP.do": "109ef39bb0d4cc70475450992730a1cb52745030f8f347c4349757ee67e5811f",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p122_audit\\B_CompustatAnnual.do": "69b1fec6a3251c278cb48004f8396b8b016b78d34b34237618dce73e28d3e665"
+  }
+}

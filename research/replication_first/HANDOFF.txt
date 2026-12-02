@@ -1549,3 +1549,9 @@ Upstream accounting available fiscalmonth+6; shared portfolio engine holds nextm
 
 Evidence: p170_audit/completion.json, p170_audit/METHOD_AUDIT.txt, p170_external_001/registration.json
 Next step: Freeze selected EP inputs/code then run registered original-metadata/later external test; preserve rolling-versus-fixedDecember distinction and upstream-selection caveat.
+
+CYCLE 236 UPDATE
+Meaningful progress: True
+P170 external EP high-minus-low NYSE EW quintiles monthly, annual ib divided by market capitalization lag6months. All registered windows completeness-checked before statistics. Original metadata1957Jan-1971Dec N180 annual arithmetic gross spread4.438578%,Sharpe0.538767,all3/12/24month bootstrap lower bounds positive. Later1978Jan-2022Dec N540 spread2.551737%,Sharpe0.256667; annual95% intervals3[-0.607094%,5.784391%],12[-0.708065%,6.009065%],24[-0.568037%,5.934622%]. Later precision gate failed, no conditional size-screen activated. Uncertainty failure not proof that economic effect equals zero. External rolling-lagged denominator differs from native fixedDecember/annual construction; upstream performance selection and native risk-control/vintage limitations persist. Not native-paper rejection, independent confirmation, funded CAGR or DD-tier strategy. No denominator/weight/filter/endpoint rescue; no orders or sealed2024-2025 observations.
+Evidence: p170_external_001/analysis_freeze.json, p170_external_001/results.json, p170_external_001/INTERPRETATION.txt
+Next step: Select next distinct paper; preserve P170 external failure and fixedDecember-versus-rolling denominator distinction. Do not rescue with outcome-selected variants.
