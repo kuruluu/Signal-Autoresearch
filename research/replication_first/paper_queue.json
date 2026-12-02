@@ -367,7 +367,8 @@
       ],
       "reopen_condition": "Matching20 native portfolio series or underlying point-in-time stock/membership/weight panel; no empirical rejection inferred",
       "reproduction": "Nativecustom20industriesremainunavailable; pinned2019French30coursecopyrecoveredforpossibleexplicitmechanismadaptation",
-      "signal": "Laterpositivegrossspread4.93pp annualarithmetic butallCIcrosszero; noexecutionexpansion"
+      "signal": "Laterpositivegrossspread4.93pp annualarithmetic butallCIcrosszero; noexecutionexpansion",
+      "subsequent_alias_branch": "P196"
     },
     {
       "id": "P25",
@@ -392,7 +393,8 @@
       ],
       "native_input": "Authorarchive daily/monthlyall-firmmomentumdeciles throughMarch2013recovered",
       "reason": "NativebaselineandTable3coefficientsmatch;24monthblockinteractionCIcrosszero,registeredjointgatefails. Dynamicstrategyuntested.",
-      "reopen_condition": "Materialnewevidence orimplementationerror; do notretune fixedbranch"
+      "reopen_condition": "Materialnewevidence orimplementationerror; do notretune fixedbranch",
+      "subsequent_alias_branch": "P197"
     },
     {
       "id": "P09",
@@ -1863,8 +1865,12 @@
         "p196_audit/METHOD_AUDIT.txt",
         "p196_transfer_001/registration.json",
         "p196_transfer_001/results.json",
-        "p196_transfer_001/INTERPRETATION.txt"
-      ]
+        "p196_transfer_001/INTERPRETATION.txt",
+        "p196_audit/ERRATA.txt"
+      ],
+      "canonical_paper_id": "P12",
+      "independent_paper": false,
+      "protocol_deviation": "Prior P12 failed30industry branch omitted at registration;10industry followup violates prior no-universe-rescue rule. Exploratory only, not independent validation."
     },
     {
       "id": "P197",
@@ -1879,8 +1885,12 @@
         "p197_audit/METHOD_AUDIT.txt",
         "p197_native_001/registration.json",
         "p197_native_001/results.json",
-        "p197_native_001/INTERPRETATION.txt"
-      ]
+        "p197_native_001/INTERPRETATION.txt",
+        "p197_audit/ERRATA.txt"
+      ],
+      "canonical_paper_id": "P07",
+      "independent_paper": false,
+      "prior_evidence": "P07 native baseline and Table3optionality viewed previously; dynamicSection4.3 untested beforeP197. Distinct branch, samepaper."
     },
     {
       "id": "P198",
@@ -1900,6 +1910,22 @@
         "p198_forecast_001/results.json",
         "p198_forecast_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P199",
+      "title": "Forecasting Stock Returns under Economic Constraints",
+      "authors": "Pettenuzzo, Timmermann and Valkanov",
+      "year": 2014,
+      "doi": "10.1016/j.jfineco.2014.07.015",
+      "status": "partial_native_EP_DP_positive_forecast_point_estimates_failed_uncertainty",
+      "evidence": [
+        "p199_audit/completion.json",
+        "p199_audit/METHOD_AUDIT.txt",
+        "p199_ep_001/registration.json",
+        "p199_ep_001/analysis_freeze.json",
+        "p199_ep_001/results.json",
+        "p199_ep_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1916,5 +1942,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Publish completed P197/P198 wave, then select next untested primary-source hypothesis. Preserve historical momentum scaling positive and native industry replication, with later/forecast failures and source limitations. No retuning failed branches."
+  "next_action_on_resume": "USERPAUSE aftercycle315: onexplicitresume selectnextdistinctcanonicalpaper; preserve P199positiveuncertain historicalEPforecast, P196/P12protocoldeviation andP197/P07aliasrecord. Noautomaticresearchuntilresumed."
 }

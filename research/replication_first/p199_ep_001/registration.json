@@ -1,0 +1,36 @@
+{
+  "paper": "P199",
+  "registered_at_utc": "2026-12-02T10:05:46.139296+00:00",
+  "stage": "Before any local EPposterior fit or forecast outcome",
+  "classification": "Partial-native historical univariate logDP nonnegativeEP mechanism reconstruction using different authorworkbook vintage; not full17predictor/SR replication or validated strategy",
+  "inputs": {
+    "research/replication_first/p199_audit/working.pdf": "6323483136b6ec5fa4c21d0cfccf4f3de4ff1447dc97654add40b569a395f9ae",
+    "research/replication_first/p140_audit/native_package.zip": "d787563cc79dd3a757972ff6a06e2f0b213407e4532ae1fdbab859bd7450003c"
+  },
+  "data": "Returns_econ_tech_data.xls Monthly, dateYYYYMM. x=log(D12/P), noextra/100; target=simple CRSP valueweightedSP500totalreturn minus workbookRiskfreerate (decimal). Not synthetic price-return dividend reconstruction or logtarget. Validate units from P140 sourceaudit, do not choose bynativeoutcomeagreement.",
+  "chronology": "TargetJan1927..Dec2010 with xlag1, earliestfeatureDec1926. For targett, trainingtargetsJan1927..t-1 and correspondingxprior1month; currentknownfeaturex_t-1. Initial240pairs1927..1946; forecastJan1947..Dec2010. No futuretarget, fullsamplehyperparameters or scaling.",
+  "prior": "For each training n: b0=[mean(y),0], V0diag=[2.5\u00b2*samplevar(y),2.5*samplevar(y)/samplevar(x)]. Independentnormal on(mu,beta). Precision priorGamma(shape=.1n/2,rate=.1n*samplevar(y)/2), exactly declaredEq11. Posteriorprecision conditionalshape=1.1n/2,rate=(.1n*samplevar(y)+SSE)/2. AppendixA printsv=v0+n inconsistentwithEq11; use mathematically impliedEq11 update and label as explicit sourceformula resolution, not claim exact cachedauthorcode.",
+  "posterior": "Integrateprecision analytically: coefficientdensity proportional exp(-.5*(b-b0)TinvV0(b-b0))*(.1n*samplevar(y)+SSE(b))^(-1.1n/2). EP density multiplies indicator mu+beta*x>=0 for alltrainingfeaturevalues ANDcurrentknownfeature; enforce min/maxendpoints. Unconstrained samebase density withoutindicator. Pointforecast=posterior expectation mu+beta*currentx; no additionalreturnnoise needed for mean.",
+  "numerics": "Selfnormalizedimportance sampling, four independent batches32768draws each (131072 total), fixedseed199001+targetYYYYMM*10+batch. Proposal multivariateStudentt df6,centerOLS,scale4*OLSresidualvariance*invXTX. Evaluate exactmarginaldensity/proposalweights logspace; EPweights zerooutsidecone. Compute independentbatch meanforecasts/ESS. Require pooledESS>=5000 for BOTH distributions, batchSD/sqrt4<=0.0001 for bothpointforecasts. If fails, stop and preserve numericalfailure; no increasing draws or alteredproposal afteroutcomes withoutnewdisclosedregistration. This approximates specifiedposterior, not samplerfromoriginalpaper.",
+  "comparisons": "EPforecast versus (1) unconstrainedsameBayesianposterior mean and (2) matchedtraininghistoricalmean. Clippedunconstrainedmax(0,pred) descriptiveonly; not surrogate EP. Fixedwindow1947Jan-2010Dec768months. R2OS andmeanpairedsquaredlossimprovement; no allocation/CAGR.",
+  "uncertainty": {
+    "paths": 20000,
+    "blocks_months": [
+      3,
+      12,
+      24
+    ],
+    "seed": 199101,
+    "CI": "Stationary paired monthlylossbootstrap; Bonferroni2 endpoints, two-sided97.5percent quantiles.0125/.9875. Conditionalgeneratedforecasts, notupstreamrefit."
+  },
+  "gate": "R2OSpositive andlossimprovementCI lower>0 againstBOTH benchmarksforallblocks. Historicalmechanismonly, noindependentlaterconfirmation orfundedstrategyevenifpass.",
+  "tests": "Knownindependentnormalposterior integral/reference on syntheticdata; EPendpointconstraint includesknowncurrentfeature, not futureunobservedfeature; analyticprecisionintegration versus numericalGamma integration; importanceESS/MCSE validation and independentbatchrepeat; exacttraining/lag/futureinvariance tests beforeempiricalfreeze.",
+  "limits": [
+    "DP constructed from revised/smoothed dividends and sourcevintage; notpoint-in-timeaccounting",
+    "Manuscript target description doesnotexplicitlyresolve logversussimple; explicit simpleSP500excessbranch, not exactnativeclaim",
+    "No full17predictors, stochasticvolatilitySRconstraint, conditionalSharpeupperbound, ornativecodeidentityclaim",
+    "No longerpostpublicationDPsource verifiedyet;2011sourceends tooearly; seek legitimate safe2021source onlyinnewregistration",
+    "No sourcecurrent2024\u20132025data, orders, fundedCAGR/DDtieradmission"
+  ],
+  "no_rescue": "No selectedpredictor, signflip, priorhyperparameter, clipping, forecastwindow or numericalproposal tuning basedon empiricalresults."
+}

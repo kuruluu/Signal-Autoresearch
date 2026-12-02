@@ -1,0 +1,13 @@
+{
+  "stage": "Independent posterior and chronology tests passed before empirical posterior fits",
+  "hashes": {
+    "researchlab/p199_posterior.py": "181646bfddf2f35531864fc6884d39ed3c5d4c31def6cb01cb33a62061f7276f",
+    "researchlab/p199_forecast.py": "857eecae7bb76e5b936ca931055e71f5e0b70245e8af8ebbf0c28c70a8351a77",
+    "researchlab/p199_run.py": "d4a34fbf47ed3b8bac2a113d2caddab2ed85de6e679884bd2dff50118b532609",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p199_posterior.py": "12d30a622b0962ff57b19ed38c54e92686427f36af55283477b8d0e2bf23083a",
+    "research/replication_first/p199_ep_001/registration.json": "e248b886e5d44a89b335c97f4731ed5dcd5044949a3cb4fc11c91b76799244cb",
+    "research/replication_first/p199_audit/working.pdf": "6323483136b6ec5fa4c21d0cfccf4f3de4ff1447dc97654add40b569a395f9ae",
+    "research/replication_first/p140_audit/native_package.zip": "d787563cc79dd3a757972ff6a06e2f0b213407e4532ae1fdbab859bd7450003c"
+  }
+}

@@ -94,6 +94,18 @@
       "viewed_outcomes": "1983Jan–2002Dec and2008Jan–2013Dec forecasts; fittedpriortraining1972Feb onward",
       "macroconvention": "lag2 revisedmacroinputs not realreleasevintages",
       "sealed_2024_2025_accessed": false
+    },
+    "identity_correction_P196_P197": {
+      "P196": "SamepaperP12;prior30industryfailure viewed, new10industrytest exploratory protocoldeviation",
+      "P197": "SamepaperP07;nativebaseline/Table3alreadyviewed;dynamicbranchdistinct butnotindependentpaper",
+      "evidence": "p196_audit/ERRATA.txt andp197_audit/ERRATA.txt"
+    },
+    "P199_EP_logDP": {
+      "source": "P140nativepackageMonthlyworkbook2011vintage",
+      "viewed_outcomes": "Target1927Jan–2010Dec usedforpriorfit; forecasts1947Jan–2010Dec; predictorlag1 from1926Dec",
+      "numerics": "All768fixedESS/MCSEgatespassed",
+      "sealed_2024_2025_accessed": false,
+      "classification": "PartialnativehistoricalEPonepredictor, not17predictorSRorindependentconfirmation"
     }
   },
   "incidental_public_page_context": "2026-11-25 official French data-library landing page displayed current 2026 summary returns including trailing aggregates. Not used for selection, fitting or evaluation. No 2024-2025 daily/monthly input file was downloaded; avoid current landing-page numeric summaries in further source discovery.",

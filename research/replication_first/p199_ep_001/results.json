@@ -1,0 +1,69 @@
+{
+  "months": 768,
+  "baselines": [
+    "unconstrained_Bayes",
+    "matched_historical_mean"
+  ],
+  "R2OS": [
+    0.006781735650916887,
+    0.008077273644726435
+  ],
+  "mean_loss_improvement": [
+    1.210391040127513e-05,
+    1.4434990283129003e-05
+  ],
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "loss_improvement_ci97_5": [
+        [
+          -1.7886738940530534e-05,
+          4.272504344404226e-05
+        ],
+        [
+          -3.5076921131962956e-06,
+          3.250784494092875e-05
+        ]
+      ]
+    },
+    {
+      "block_months": 12,
+      "loss_improvement_ci97_5": [
+        [
+          -2.035085939086384e-05,
+          4.7914470680850214e-05
+        ],
+        [
+          -3.831293042940988e-06,
+          3.2648043648120345e-05
+        ]
+      ]
+    },
+    {
+      "block_months": 24,
+      "loss_improvement_ci97_5": [
+        [
+          -2.106872430089161e-05,
+          4.943649620399265e-05
+        ],
+        [
+          -4.355160971614806e-06,
+          3.20941510684229e-05
+        ]
+      ]
+    }
+  ],
+  "minimum_ESS": [
+    53440.96438931211,
+    11684.676380798568
+  ],
+  "maximum_MCSE": [
+    6.107004436262734e-05,
+    8.280783769951638e-05
+  ],
+  "historical_gate": false,
+  "independent_confirmation": false,
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "orders_placed": false
+}
