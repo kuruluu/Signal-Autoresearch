@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "P156_external_original_positive_later_precision_failed",
+  "active_paper": "P157",
+  "active_stage": "P157_external_inventorygrowth_registered_before_outcomes",
   "papers": [
     {
       "id": "P24",
@@ -1265,6 +1265,19 @@
         "p156_external_001/results.json",
         "p156_external_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P157",
+      "title": "The Inventory Growth Spread",
+      "status": "external_inventorygrowth_registered_before_outcomes",
+      "reproduction": "Code/commondeflatorrankinvarianceaudited;externaltranslationnotnativeriskmodel",
+      "signal": "Pendingoriginalmetadata/latergrosspersistence",
+      "evidence": [
+        "p157_audit/completion.json",
+        "p157_audit/METHOD_AUDIT.txt",
+        "p157_audit/quality_summary.json",
+        "p157_external_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1281,5 +1294,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextdistinctpaper; preserveP156limitedlaterpower andfailuretoadvance, nofilteractivationorvariantrescue."
+  "next_action_on_resume": "FreezeInvGrowthselectedcolumnoriginalmetadata/latergrossscreen; preserveconditionalrankinvariance scopeandnativeuniverse/periodlimitations."
 }

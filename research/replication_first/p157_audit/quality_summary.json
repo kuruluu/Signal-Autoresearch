@@ -1,0 +1,6 @@
+{
+  "synthetic_common_positive_deflator_rank_invariance": true,
+  "identity": "g_real=a*(1+g_nominal)-1 for common a>0",
+  "limits": "Fixedeligibility/samelag/calendarcrosssection only; notlevel/regressioninvariance",
+  "financial_observations_used": false
+}

@@ -1,0 +1,17 @@
+{
+  "paper": "P157",
+  "scope": "ExternalOSAPInvGrowthlow-minus-highEWdecilesannualJune12monthholding; nativeCPIvsGNP rankinvariantifcommonpositivescalefactor/eligibility, butnotexactnativeuniverse/regression/riskmodelreplication.",
+  "windows": {
+    "original_metadata": [
+      "1965-01",
+      "2009-12"
+    ],
+    "later": [
+      "2012-02",
+      "2022-12"
+    ]
+  },
+  "source": "Pinned2023.08OSAPInvGrowthcolumnonly,percentdivide100;Sign-1alreadyoriented. OriginalperiodfromOSAPmetadata proxy, notclaimedexactnativefirstmonth.",
+  "gate": "Bothwindowspositiveannualarithmeticgrossmeanandall3/12/24month10000stationarybootstrap95%lower>0,seeds157000+blockoriginal157100+blocklater. IfpassseparatelyregisterfixedNYSE20capscreenbeforefilteredoutcomes; iffailandnoactualnewdata nextpaper,noalternateinventory/growth/filterhorizonrescue.",
+  "limits": "Allhistorydevelopmentnotindependentconfirmation. NoaccountCAGR/DDtieradmission ortrades fromgrossaggregate; actualholdings/prices/delists/borrow/costs/marginneeded. No2024-2025observations/orders."
+}
