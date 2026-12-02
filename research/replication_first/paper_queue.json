@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": "P148",
-  "active_stage": "P148_external_earnings_surprise_registered",
+  "active_stage": "P148_external_positive_fixed_capscreen_next",
   "papers": [
     {
       "id": "P24",
@@ -1137,13 +1137,17 @@
     {
       "id": "P148",
       "title": "Earnings Releases, Anomalies, and the Behavior of Security Returns",
-      "status": "external_monthly_earnings_surprise_registered_before_outcomes",
+      "status": "external_gross_original_and_later_positive_capscreen_next",
       "reproduction": "Primaryabstract/OSAPcodeaudited; notnativeeventstudy",
-      "signal": "Pendingexternalgrossspread/persistence; upstreamcausalityauditrequired",
+      "signal": "Later4.96313%annualgrossarithmetic; allbootstraplowerboundspositive; notvalidated",
       "evidence": [
         "p148_audit/completion.json",
         "p148_audit/METHOD_AUDIT.txt",
-        "p148_external_001/registration.json"
+        "p148_external_001/registration.json",
+        "p148_audit/CONTROL_TIMING.txt",
+        "p148_external_001/analysis_freeze.json",
+        "p148_external_001/results.json",
+        "p148_external_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1161,5 +1165,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Audit upstream quarterly asavailabledate construction and selectedmetadata; freeze selectedcolumn test before original/latergrossperformance."
+  "next_action_on_resume": "Run separatelyregistered fixedNYSE20capscreen; preserve asavailability/restatement and actual execution limitations."
 }

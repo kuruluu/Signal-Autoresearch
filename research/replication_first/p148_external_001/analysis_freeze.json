@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign+1 EW deciles monthly absprice>5 and quarterly max(quarterend+3,rdqmonth) availability plus1holdingmonth audited; not nativeeventstudy",
+  "hashes": {
+    "researchlab\\p148_external.py": "a033ebca2235686bebfcce41bd25fe1358ab629e5229081dc8415e2dc7ef225a",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p148_external_001\\registration.json": "0a7d5e0690b6f30b5bf45940db2a9bddb7b264234c322fffb724ac39b0678f36",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p148_audit\\EarningsSurprise.do": "335c370436b49a9a979a12a9e5c62f149b62db2397e48d73b69dc84da0070221",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p148_audit\\C_CompustatQuarterly.do": "b2796c5930f716eb2230eb379dbb7295720fe68d406ee835ea614bad65a779cc"
+  }
+}
