@@ -1,0 +1,94 @@
+{
+  "commonality": {
+    "quarters": 220,
+    "PC1_share": 0.7361576773771163,
+    "bootstrap": [
+      {
+        "quarter_block": 4,
+        "PC1_share_ci95": [
+          0.6670219426240195,
+          0.8043489385493537
+        ]
+      },
+      {
+        "quarter_block": 12,
+        "PC1_share_ci95": [
+          0.6726754061083013,
+          0.8122240197332264
+        ]
+      },
+      {
+        "quarter_block": 20,
+        "PC1_share_ci95": [
+          0.6805434605550518,
+          0.8073296160179907
+        ]
+      }
+    ],
+    "gate": true
+  },
+  "forecast": {
+    "historical": {
+      "months": 612,
+      "R2OS_vs_AR1_logvol": -0.0049845591476906925,
+      "mean_loss_improvement": -0.000538599456705951,
+      "bootstrap": [
+        {
+          "month_block": 3,
+          "mean_logvol_loss_improvement_ci95": [
+            -0.003971498875702891,
+            0.0028815348821897894
+          ]
+        },
+        {
+          "month_block": 12,
+          "mean_logvol_loss_improvement_ci95": [
+            -0.0041500583586281895,
+            0.002988696563181752
+          ]
+        },
+        {
+          "month_block": 24,
+          "mean_logvol_loss_improvement_ci95": [
+            -0.0041333543629637004,
+            0.0028914378563939334
+          ]
+        }
+      ],
+      "gate": false
+    },
+    "later": {
+      "months": 36,
+      "R2OS_vs_AR1_logvol": 0.007683158177939076,
+      "mean_loss_improvement": 0.002010663363399194,
+      "bootstrap": [
+        {
+          "month_block": 3,
+          "mean_logvol_loss_improvement_ci95": [
+            -0.024063279365449136,
+            0.027849117020668685
+          ]
+        },
+        {
+          "month_block": 12,
+          "mean_logvol_loss_improvement_ci95": [
+            -0.01798530694486464,
+            0.021993410840132593
+          ]
+        },
+        {
+          "month_block": 24,
+          "mean_logvol_loss_improvement_ci95": [
+            -0.015412672825959992,
+            0.019636093568437096
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "Native-style10EW industrycommonality reconstruction plusseparatelyregisteredprior-onlymarket-volatilityforecastmechanism; notoriginal1-12yearequitypremiumregression"
+}

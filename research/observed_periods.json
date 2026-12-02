@@ -68,7 +68,15 @@
     "P193_input_audit": "PrimaryMay2012Maio21pageappendixmethods/publishedstatisticsviewed;GWZygapmetadata825months195304-202112checked. NoP193marketrelationships/forecastscomputed. No2024-2025observations.",
     "P193_modified_forecast": "GWZmodifiedygapdatedcohorts/Frenchlogexcessused195304-202112;forecastcomplete1/3/12labels196404-200812and201401-202112evaluated. Allperiodsviewed; nativeMaiooriginalmaturity-scaledhypothesisuntested. No2024-2025marketobservations.",
     "P194_input_audit": "Oct2022primary63pageworkingpaperandDec2023authorTMAmonthlyfileacquired; metadataextd196307-202212,sdc199007-202212,roll198607-202212checked. Safe202302FF3archive192607-202212acquiredverifieddigest. No localTMAmean/alphatestoutcomes. No2024-2025marketobservations.",
-    "P194_author_factor_test": "AuthorDec2023updateTMA_rollmonthly198607-202212usedwithsafeFF3;historical198607-202012414months,later202101-20221224monthsmeanandFF3alphaevaluated. Allviewed;notpost2024publicationholdout,PITorindependentconfirmation. Extd/sdcoutcomesnottested. No2024-2025marketobservations."
+    "P194_author_factor_test": "AuthorDec2023updateTMA_rollmonthly198607-202212usedwithsafeFF3;historical198607-202012414months,later202101-20221224monthsmeanandFF3alphaevaluated. Allviewed;notpost2024publicationholdout,PITorindependentconfirmation. Extd/sdcoutcomesnottested. No2024-2025marketobservations.",
+    "P195_input_audit": "Jan202064pageconferencepaperdownloadedandmethods/publishedstatisticsviewed;Aug2022primaryappendixreadableweb. Safe20220331French10industrydailyEW/VW19260701-20220228acquiredverifieddigest;datebounds/headerschecked. No localCFV/commonality/forecastoutcomescomputed. No2024-2025observations.",
+    "P195_cfv_tests": "Safe2022daily10industryEW/FrenchmarketRF192607-202112used. Retrospectivenative-style1964-2018quarterlycommonalitytested;prior252monthlyfeatures192801-202112andmarketlogvolforecastoutcomes196801-201812/201901-202112evaluated. Allviewed;notPIT/independentconfirmation,notnative1-12yearreturntest. No2024-2025observations.",
+    "P196_industry_momentum_transfer": {
+      "source": "P195 safe 2022 French 10-industry VW daily archive",
+      "viewed_outcomes": "historical1964-01..1995-07; later2000-01..2021-12; formation and cohort warmup from prior history",
+      "sealed_2024_2025_accessed": false,
+      "classification": "revised gross industry-index mechanism transfer, not native20 or funded strategy"
+    }
   },
   "incidental_public_page_context": "2026-11-25 official French data-library landing page displayed current 2026 summary returns including trailing aggregates. Not used for selection, fitting or evaluation. No 2024-2025 daily/monthly input file was downloaded; avoid current landing-page numeric summaries in further source discovery.",
   "P49_source_context": "Published historical effects and qualitative follow-up disappearance after2015 viewed. Search engine also unsolicitedly displayed a 2025 news snippet including a December market decline; not used in analysis. No sealed market-data file acquired. Restrict further search to primary source domains.",

@@ -1,0 +1,50 @@
+{
+  "paper": "P195",
+  "registered_at_utc": "2026-12-02T09:34:59.785051+00:00",
+  "stage": "Before anylocalCFVcommonalityorforecastoutcomes",
+  "inputs": {
+    "research/replication_first/p195_audit/industry10_daily_20220331.zip": "bd30c34b2d2734c4d68c6e3ca667770956583bf197b90e07eaa09b3638c75887",
+    "research/replication_first/p195_audit/ff3_daily_20220331.zip": "4b8d1e044fb95d6e08c0ef637d9e033984bc7bdcc2c16f9beb9385d86a1b8dd7",
+    "research/replication_first/p195_audit/working.pdf": "75cc2876b4177c0adac27be7cc5f2d8c9f0ec6739a8795ff3b7848a39c28c5d1"
+  },
+  "classification": "Native-style10EW industrycommonality reconstruction plusseparatelyregisteredprior-onlymarket-volatilityforecastmechanism; notoriginal1-12yearequitypremiumregression",
+  "daily_inputs": "10industryAverageEqualWeightedReturns--Dailyonly,decimals/100minusFrenchdailyRF;dailyMkt-RF/100. Exactdailycalendaralignmentthrough202112;sentinel-99.99/-999mustfailratherthanbeextremereturn. No sealedyears.",
+  "native_style_commonality": "Forcalendar1964-2018fitOLSindustryexcessONMktRFwithinterceptwithinSAMEyear;adjustedreturn=industryexcess-beta*MktRF(noalphasubtractionperEq6). Quarterlyindustryvol=sqrt(sumdailysquaredadjustedreturns). Standardizeeachquarterlyvolseriesbysamplemean/SDforcorrelationPCA; firsteigenvalue/sumeigenvalues. Retrospectivepropertynotcausalstrategy.",
+  "commonality_gate": "FirstPCshare>0.5andpairedquarterstationarybootstrapfamily95%lower>0.5 forallblocks4/12/20quarters. Descriptiveonly,onedefinedindustrysetnotuniversalfactorclaim.",
+  "causal_feature": "Atstartofeachmonthuseonlyprevious252tradingobservationsfitindustryexcessONmarketwithintercept,freeze10betasforthewholemonth. Currentmonthresidual=industryexcess-beta*MktRF;CFV=meanof10sqrt(sumresidualsquarewithinmonth). Missingtraining/less252rowsorinvalidcurrentmonthfails. FirstmonthJan1928.",
+  "volatility_target": "Monthlylog(sqrt(sumdailyMktRFsquare)),notreturnormeansquaredreturnforecast. ExpandedOLS intercept+logmarketvol_t+logCFV_t forecastslogmarketvol_t+1; baselineOLSintercept+logmarketvol_t. EquivalentspanofnativeEq9spec3ownlogvol+equilibriumresidual, butexplicitprior-onlybetaandexpandingforecast design. NoHAR/otherfactorsor12yearreturntestclaim.",
+  "forecast_training": "FeaturemonthsJan1928throughformationt-1withnextmonthtargetsFeb1928..t;min240pairs. Currentfeatureatmonthendt,forecastnextmonth. Allfit/scalingusespriordataonly.",
+  "forecast_windows": {
+    "historical": [
+      "1968-01",
+      "2018-12"
+    ],
+    "later": [
+      "2019-01",
+      "2021-12"
+    ]
+  },
+  "uncertainty": {
+    "paths": 20000,
+    "commonality_quarter_blocks": [
+      4,
+      12,
+      20
+    ],
+    "forecast_month_blocks": [
+      3,
+      12,
+      24
+    ],
+    "seed_base": 195000,
+    "CI": "Two-sided95percentile foronefixedPCpropertyoronefixedmarketforecast;requireallblocks. Pairedchronologicalstationarybootstrap,recomputePCAcommonalityperdraw;forecastfixedlossbootstrapconditionalnotfullupstreamrefit."
+  },
+  "forecast_gate": "ExpandedpositiveR2OSrelativeAR1baselineandmeanbaseline-minus-expandedlogvolsquaredlossCI lower>0 forall3blocks inbothfixedwindows. Reportfailurewithoutrescue.",
+  "limits": [
+    "Later36months,afterworkingpapersampleendpointbutnotcleanpostpublicationholdout.",
+    "Revised2022dailyfactorvintagenotactualtradingPIT.",
+    "OriginalmarketreturnhypothesisrequiresDPand1-12yearhorizons;notaddressedbyvolatilityforecast.",
+    "Noindependentconfirmation,orders,fundedCAGR/DDtieradmissionor2024-2025observations."
+  ],
+  "no_rescue": "No alternatefactoruniverses/betaestimationwindow/frequency/lag/benchmark/HAR/gate/windowafteroutcomes."
+}

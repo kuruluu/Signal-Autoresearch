@@ -1,0 +1,6 @@
+P196 registered French 10-industry momentum transfer completed.
+Native 20-industry SIC replication remains untested; no substitution claim.
+Historical Jan1964-Jul1995,379 months: mean monthly gross profit per initial long notional 0.227959% drift / 0.200611% monthly reset. All 6/12/24-month bootstrap confidence intervals span zero; gate fails.
+Later Jan2000-Dec2021,264 months: 0.584601% drift / 0.546610% reset. Six-month blocks span zero for both; 12-month reset spans zero; 24-month bounds positive for both. The registered all-block/all-convention gate fails. No selection of the favorable block.
+These are gross cohort profit measures, not account returns, CAGR or independently confirmed executable alpha. Revised industry indices and already studied years are not pristine holdouts. No fees/borrow/financing adjustment, no drawdown-tier admission and no orders. Preserve positive point estimates without claiming absence of the underlying effect. Do not retune universe, ranking or horizon to rescue this test.
+Tests passed before freezing and outcomes: independent cohort ledger with changing ranks/exits; manually calculated signed long/short exposure drift; future-data invariance; monthly compounding and sentinel rejection. Frozen hashes reverified after run.

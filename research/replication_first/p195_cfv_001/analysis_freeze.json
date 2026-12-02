@@ -1,0 +1,11 @@
+{
+  "stage": "Input hashes/calendars/sentinels and synthetic timing tests checked before outcomes",
+  "daily_rows": 25148,
+  "hashes": {
+    "researchlab/p195_cfv.py": "21745d241174fa77bc59120b6038ec13da714e393078bb8f41a0e23270d143c0",
+    "researchlab/p195_run.py": "82500381a6a559e8c08946c0de84eb6503dc848f72e84d366e2356a9e1ee9747",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p195_cfv.py": "21fbba7506af9716906830fe57a56d726cfd1482112212e9562d73314456b18b",
+    "research/replication_first/p195_cfv_001/registration.json": "e681fd94bc8301c8aa1704d33c36e7a28322b5fdc41042a68bef9d45bde60408"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "paper": "P196",
+  "stage": "Registered before local momentum strategy outcomes",
+  "classification": "French 10-industry mechanism transfer; not native 20-industry replication",
+  "input": "research/replication_first/p195_audit/industry10_daily_20220331.zip",
+  "input_sha256": "bd30c34b2d2734c4d68c6e3ca667770956583bf197b90e07eaa09b3638c75887",
+  "returns": "Average Value Weighted Returns -- Daily only; percent divided by 100, reject missing sentinels; compound daily returns to calendar-month simple industry returns. Use dates through 2021-12 only.",
+  "formation": "At each month end t rank cumulative product of 1+returns over months t-5 through t, descending. Long top two, short bottom two, ties resolved by source column order. First return t+1; no skip month. Hold each cohort six calendar months.",
+  "primary_accounting": "Each cohort starts with +0.5 exposure to each winner and -0.5 to each loser. At holding month j, profit=sum signed initial exposure times cumulative gross industry growth in earlier holding months times current industry return. Carry all signed exposures through growth without renormalizing either leg. Average six active cohort profits per initial unit long notional; no partial-cohort warmup. This is gross overlapping-cohort profit per initial long notional, not a self-financing funded account return.",
+  "sensitivity": "For identical cohort selections only, reset each active cohort to equal +0.5/-0.5 industry exposure monthly. Report separately and require positive evidence under both conventions; never choose whichever passes.",
+  "windows": {"historical": ["1964-01", "1995-07"], "later": ["2000-01", "2021-12"]},
+  "uncertainty": {"paths": 20000, "stationary_bootstrap_mean_blocks_months": [6, 12, 24], "seed": 196001, "interval": "Paired monthly bootstrap across both accounting conventions; two-sided 97.5% percentile intervals per convention (Bonferroni two). Conditional on constructed profit series; not a full upstream selection refit."},
+  "gate": "Both conventions must have positive mean gross profit and strictly positive lower confidence bound for all three block lengths in both windows. No funded signal claim from this gate alone.",
+  "tests_before_outcomes": ["Known cohort selections and manually calculated signed long/short exposure drift", "First trade occurs after complete six-month formation; six-cohort warmup and exit timing", "Changing future returns cannot alter prior selections or profits", "Daily compounding and sentinel rejection"],
+  "limits": ["Revised 2022 data vintage; not historical release-time snapshots", "Native SIC universe, DGTW adjustments and stock-level attribution remain untested", "Later window includes already studied market history; not sealed or pristine holdout", "No financing, borrow, transaction costs, executable holdings, funded CAGR, drawdown ranking or orders at this stage"],
+  "no_rescue": "No alternate industry universe, formation or holding horizon, skip month, rank cutoff, sign reversal or window adjustment after outcomes. Freeze implementation and source hashes after tests and before the run."
+}

@@ -1837,6 +1837,34 @@
         "p194_factor_001/results.json",
         "p194_factor_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P195",
+      "title": "One Vol to Rule Them All: Common Volatility Dynamics in Factor Returns",
+      "status": "native_style_vol_commonality_reproduced_prior_only_market_vol_forecast_failed",
+      "evidence": [
+        "p195_audit/completion.json",
+        "p195_audit/METHOD_AUDIT.txt",
+        "p195_audit/INPUT_RECOVERY.txt",
+        "p195_cfv_001/registration.json",
+        "p195_cfv_001/analysis_freeze.json",
+        "p195_cfv_001/results.json",
+        "p195_cfv_001/INTERPRETATION.txt"
+      ]
+    },
+    {
+      "id": "P196",
+      "title": "Do Industries Explain Momentum?",
+      "authors": "Moskowitz and Grinblatt",
+      "year": 1999,
+      "doi": "10.1111/0022-1082.00146",
+      "status": "10industry_transfer_positive_gross_means_failed_registered_precision_native20_unavailable",
+      "evidence": [
+        "p196_audit/METHOD_AUDIT.txt",
+        "p196_transfer_001/registration.json",
+        "p196_transfer_001/results.json",
+        "p196_transfer_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1853,5 +1881,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Move nextuntestedpaperwithrecoverableprimaryinputs;preserveP194positivehistoricalfactoranduncertainlater24months,nosubstitutecolumn/benchmark/windowrescue. PublishcompletedP193/P194wave."
+  "next_action_on_resume": "Publish coherent P195/P196 wave, then audit next untested primary-source paper. No horizon/universe rescue of failed registered P196 transfer."
 }

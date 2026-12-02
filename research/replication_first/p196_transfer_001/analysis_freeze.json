@@ -1,0 +1,12 @@
+{
+  "stage": "Input verified and synthetic tests passed before outcomes",
+  "hashes": {
+    "researchlab/p196_momentum.py": "9c5a40ac9fb6ab514da1c584237f18fdab8430cac34c55b0d1f13082018c6be8",
+    "researchlab/p196_run.py": "f6bb654d6b7f3d08cb7295d0b8629ad06f1626ac5b4736692b42e3f0c7fa6c12",
+    "researchlab/p195_cfv.py": "21745d241174fa77bc59120b6038ec13da714e393078bb8f41a0e23270d143c0",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p196_momentum.py": "16a0b736a4065213a85d109257b7c2191c0e7b169311cae8a2232ca5f1b6b98a",
+    "research/replication_first/p196_transfer_001/registration.json": "2f38cc6c9af6f35be6b3a5b0e2456add51430f8ce3a230627f40f594aee91d2f",
+    "research/replication_first/p195_audit/industry10_daily_20220331.zip": "bd30c34b2d2734c4d68c6e3ca667770956583bf197b90e07eaa09b3638c75887"
+  }
+}
