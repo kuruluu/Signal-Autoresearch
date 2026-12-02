@@ -1,0 +1,186 @@
+{
+  "url": "https://guofuzhou.github.io/sPCA.zip",
+  "sha256": "b87f1e2f300cb4e1a9fb695ec257f81a41fe4d601a1c205e9d2592e33fe3bd59",
+  "members": [
+    {
+      "name": "Estimate_AR_res.m",
+      "size": 629,
+      "date": [
+        2019,
+        3,
+        4,
+        16,
+        53,
+        38
+      ]
+    },
+    {
+      "name": "Estimate_ARDL_multi.m",
+      "size": 1310,
+      "date": [
+        2019,
+        3,
+        6,
+        13,
+        32,
+        46
+      ]
+    },
+    {
+      "name": "Fred.mat",
+      "size": 1049340,
+      "date": [
+        2020,
+        3,
+        31,
+        19,
+        34,
+        54
+      ]
+    },
+    {
+      "name": "linear_reg.m",
+      "size": 11654,
+      "date": [
+        2017,
+        11,
+        19,
+        22,
+        23,
+        36
+      ]
+    },
+    {
+      "name": "MacroTarget.mat",
+      "size": 15320,
+      "date": [
+        2020,
+        8,
+        3,
+        16,
+        46,
+        14
+      ]
+    },
+    {
+      "name": "main.m",
+      "size": 2610,
+      "date": [
+        2022,
+        5,
+        5,
+        16,
+        39,
+        20
+      ]
+    },
+    {
+      "name": "OOS_Infla.m",
+      "size": 6164,
+      "date": [
+        2020,
+        8,
+        9,
+        0,
+        44,
+        54
+      ]
+    },
+    {
+      "name": "pc_T.m",
+      "size": 886,
+      "date": [
+        2017,
+        11,
+        19,
+        22,
+        24,
+        6
+      ]
+    },
+    {
+      "name": "pca_eig.m",
+      "size": 3132,
+      "date": [
+        2016,
+        3,
+        21,
+        21,
+        2,
+        32
+      ]
+    },
+    {
+      "name": "R2oostest.m",
+      "size": 1346,
+      "date": [
+        2019,
+        2,
+        10,
+        14,
+        27,
+        40
+      ]
+    },
+    {
+      "name": "Readme.txt",
+      "size": 377,
+      "date": [
+        2023,
+        4,
+        11,
+        15,
+        12,
+        56
+      ]
+    },
+    {
+      "name": "Select_AR_lag_SIC.m",
+      "size": 926,
+      "date": [
+        2016,
+        1,
+        24,
+        16,
+        46,
+        26
+      ]
+    },
+    {
+      "name": "sPCAest.m",
+      "size": 3549,
+      "date": [
+        2022,
+        4,
+        6,
+        11,
+        21,
+        44
+      ]
+    },
+    {
+      "name": "standard.m",
+      "size": 188,
+      "date": [
+        2017,
+        11,
+        19,
+        22,
+        22,
+        46
+      ]
+    },
+    {
+      "name": "winsor.m",
+      "size": 1391,
+      "date": [
+        2017,
+        11,
+        19,
+        22,
+        23,
+        56
+      ]
+    }
+  ]
+}

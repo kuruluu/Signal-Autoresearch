@@ -1,0 +1,1 @@
+Method resource; no direct asset-return signal tested. Move to next market-effect paper.
