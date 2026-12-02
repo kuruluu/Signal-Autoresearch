@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "P140_native_match_additional_precision_gate_failed",
+  "active_paper": "P141",
+  "active_stage": "P141_native_CENet_registered",
   "papers": [
     {
       "id": "P24",
@@ -1035,6 +1035,18 @@
         "p140_native_001/results.json",
         "p140_native_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P141",
+      "title": "Anomalies and the Expected Market Return",
+      "status": "native_CENet_registered_before_outcomes",
+      "reproduction": "Original2021package recovered, code/README audited; no saved outcomes read",
+      "signal": "Pending one-month aggregate-market forecast replication",
+      "evidence": [
+        "p141_audit/completion.json",
+        "p141_audit/METHOD_AUDIT.txt",
+        "p141_native_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1051,5 +1063,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper by methods/access, without scanning candidate outcomes."
+  "next_action_on_resume": "Implement native CENet with prior-only univariate forecasts and GR selection; synthetic timing/selection/fallback tests, freeze before selected savedforecast comparison."
 }

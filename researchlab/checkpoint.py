@@ -43,7 +43,10 @@ def main():
     args=parser.parse_args();files=selected()
     print(json.dumps({'selected_files':len(files),'excluded':'Credentials, raw market observations, third-party papers/text, account logs, binaries and downloaded archives'},indent=2))
     if not args.commit:return
-    subprocess.run(['git','add','--',*[str(p.relative_to(ROOT)) for p in files]],cwd=ROOT,check=True)
+    # Feed literal, NUL-delimited paths on stdin to avoid Windows' command-line limit.
+    paths=b''.join(str(p.relative_to(ROOT)).encode('utf-8')+b'\0' for p in files)
+    subprocess.run(['git','--literal-pathspecs','add','--pathspec-from-file=-','--pathspec-file-nul'],
+                   input=paths,cwd=ROOT,check=True)
     staged=subprocess.check_output(['git','diff','--cached','--name-only','-z'],cwd=ROOT).decode().split('\0')
     if any(not allowed(ROOT/p) for p in staged if p):raise ValueError('Unapproved staged file; inspect index before committing')
     changed=subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode

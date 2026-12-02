@@ -1,0 +1,11 @@
+{
+  "paper": "P141",
+  "package_sha256": "49ed9d885943c6a5a6a4c4ade06fe2e4b8125b9162f24a5c6cfa025c3a0427b9",
+  "scope": "Native one-month all100anomaly long-short Cenet branch only, not model/horizon/subgroup search",
+  "inputs": "576 aligned monthly rows1970Jan-2017Dec. Return units decimal multiplied100. Missing anomaly cells filled same-month cross-sectional mean; abort all-missing rows. Verify dates and names before forecast outcomes.",
+  "model": "Expanding120month initial estimation; generate100 univariate OLS next-month forecasts at each origin through available previous month. Hold first60 forecasts for GR fitting. At evaluation origin k>=180, fit realized market returns y[120:k] on historical univariate forecasts for targets120..k-1 via glmnet alpha0.5 nlambda200 lower.limits0 standardize/intercept defaults. Minimize n*log(SSE/n)+2*df*n/(n-df-1), glmnet df excludes intercept, first minimum. Select nonzero slopes; equal mean current univariate forecasts of selected columns, fallback expanding historical mean if none. Do not multiply forecasts by ENet coefficients.",
+  "runtime": "Use installed original R-compatible glmnet5.2; original version unspecified. Record version. Compare modern output against saved original before exact replication claim.",
+  "numeric_target": "Read only date and Cenet column of Forecast/forecastLongShortHorizon01All.csv after implementation freeze; all396forecasts1985Jan-2017Dec maxabs error <=1e-6 percentage-return units. Date alignment must match. Do not read other model forecasts/tables. PM baseline y[:k].",
+  "gate": "Numerical match and positive unadjusted MSE gain with paired-loss stationary bootstrap95%lower>0 for all3/12/24month blocks,10000paths,seeds141000+block. Additional precision gate distinct native CW. If compatibility fails audit without tuning to outcomes; if substantive gate fails next distinct paper.",
+  "limits": "Historical development only. No trading validation, netCAGR/DD rankings or paperorders from forecast gate. Later transfer/payoff/execution separately register if passes. No2024-2025observations."
+}

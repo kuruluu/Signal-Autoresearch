@@ -1,0 +1,858 @@
+{
+  "url": "https://guofuzhou.github.io/jofi13099-sup-0002-replicationcode.zip",
+  "sha256": "49ed9d885943c6a5a6a4c4ade06fe2e4b8125b9162f24a5c6cfa025c3a0427b9",
+  "members": [
+    {
+      "name": "Replication code-20200266/",
+      "size": 0,
+      "date": [
+        2021,
+        12,
+        3,
+        21,
+        59,
+        22
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Data/",
+      "size": 0,
+      "date": [
+        2021,
+        12,
+        3,
+        21,
+        59,
+        22
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Data/dataFf3.xlsx",
+      "size": 30618,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Data/dataLongMissing.xlsx",
+      "size": 664434,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Data/dataLongShortMissing.xlsx",
+      "size": 535889,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Data/dataMarketRx.xlsx",
+      "size": 20422,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Data/dataShortMissing.xlsx",
+      "size": 666673,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Data/dataSubgroupId.xlsx",
+      "size": 15239,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/",
+      "size": 0,
+      "date": [
+        2021,
+        12,
+        3,
+        21,
+        59,
+        22
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/actual.csv",
+      "size": 25088,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongHorizon01All.csv",
+      "size": 53869,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01All.csv",
+      "size": 53920,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01BaHighNeg.csv",
+      "size": 53925,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01BaNeg.csv",
+      "size": 53875,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01BaPos.csv",
+      "size": 53974,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01BaRest.csv",
+      "size": 53892,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01IdioHighNeg.csv",
+      "size": 53920,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01IdioNeg.csv",
+      "size": 53861,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01IdioPos.csv",
+      "size": 53847,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01IdioRest.csv",
+      "size": 53837,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01SizeLowPos.csv",
+      "size": 53903,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01SizeNeg.csv",
+      "size": 53779,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01SizePos.csv",
+      "size": 53909,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01SizeRest.csv",
+      "size": 53754,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01Su.csv",
+      "size": 53853,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon01Suc.csv",
+      "size": 53918,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon02All.csv",
+      "size": 53974,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon03All.csv",
+      "size": 53995,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon06All.csv",
+      "size": 53911,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastLongShortHorizon12All.csv",
+      "size": 53922,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastPm.csv",
+      "size": 39420,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Forecast/forecastShortHorizon01All.csv",
+      "size": 53876,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programComputeDeltaLongShortAll.R",
+      "size": 5582,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programComputeRecursiveAvgPcPls.R",
+      "size": 4073,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programComputeStat.R",
+      "size": 4611,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programConstructForecastLegAll.R",
+      "size": 8031,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programConstructForecastLongShortAll.R",
+      "size": 10015,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programConstructForecastLongShortSubgroup.R",
+      "size": 11033,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programEvaluateForecastLegAll.R",
+      "size": 2047,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programEvaluateForecastLongShortAll.R",
+      "size": 4359,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programEvaluateForecastLongShortSubgroup.R",
+      "size": 2485,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/programMain.R",
+      "size": 5158,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/ReadMe_04-19-2021.pdf",
+      "size": 49684,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/",
+      "size": 0,
+      "date": [
+        2021,
+        12,
+        3,
+        21,
+        59,
+        22
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongHorizon01All.csv",
+      "size": 142,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01All.csv",
+      "size": 136,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01AllSubsample.csv",
+      "size": 234,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01BaHighNeg.csv",
+      "size": 136,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01BaNeg.csv",
+      "size": 136,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01BaPos.csv",
+      "size": 138,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01BaRest.csv",
+      "size": 134,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01IdioHighNeg.csv",
+      "size": 137,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01IdioNeg.csv",
+      "size": 136,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01IdioPos.csv",
+      "size": 139,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01IdioRest.csv",
+      "size": 140,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01SizeLowPos.csv",
+      "size": 132,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01SizeNeg.csv",
+      "size": 139,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01SizePos.csv",
+      "size": 132,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01SizeRest.csv",
+      "size": 139,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01Su.csv",
+      "size": 136,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon01Suc.csv",
+      "size": 143,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon02All.csv",
+      "size": 138,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon03All.csv",
+      "size": 139,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        30
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon06All.csv",
+      "size": 141,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatLongShortHorizon12All.csv",
+      "size": 145,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableOosStatShortHorizon01All.csv",
+      "size": 136,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tablePortfolioDeltaLongShortAll.csv",
+      "size": 178,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tablePortfolioRxLongShortAll.csv",
+      "size": 57825,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tablePortfolioSharpeLongShortAll.csv",
+      "size": 106,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableRecursiveSe.csv",
+      "size": 25634,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    },
+    {
+      "name": "Replication code-20200266/Table/tableRecursiveSlope.csv",
+      "size": 26838,
+      "date": [
+        2021,
+        12,
+        3,
+        10,
+        36,
+        32
+      ]
+    }
+  ]
+}
