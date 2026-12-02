@@ -1445,3 +1445,14 @@ Synthetic two-row overlap verifies cached rule retains0 rows whereas intended ne
 
 Evidence: p160_audit/completion.json, p160_audit/METHOD_AUDIT.txt, p160_audit/quality_summary.json, p160_audit/DISPOSITION.txt
 Next step: Select next distinct paper. Revisit P160 only after faithful raw announcement/return inputs or original portfolio data; audit duplicate retention before tests.
+
+CYCLE 225 UPDATE
+Meaningful progress: True
+P161 Conditional Skewness in Asset Pricing Tests, Harvey/Siddique, JF55(3)1263-1295, June2000, DOI10.1111/0022-1082.00247.
+Primary author published PDF https://people.duke.edu/~charvey/Research/Published_Papers/P56_Conditional_skewness_in.pdf recovered. Equation11 uses stock residual from intercept-plus-market-excess-return regression. Portfolios use prior60months, value-weighted bottom30%/middle40%/top30%, nextmonth returns. Native spread window July1963-December1993. The author supplementary page lists momentum/skewness tables, not native factor-return inputs; no underlying factor file recovered there.
+Archived OSAPv1.3.0 Coskewness.do comments acknowledge simple demeaning instead of CAPM residualization; original regression block is commented out. Minimum12observations permitted within60month windows; market source changed to FF market in2022. Metadata still describes earlier NYSE/AMEX market source, so code and descriptive metadata differ. No cached Coskewness return outcomes read.
+These are materially different estimands: demeaned stock return equals beta times demeaned market plus regression residual. Its coskewness numerator therefore includes beta times the market third central moment, whereas the residual numerator removes that component. Normalization also differs. A synthetic fixed residual path with beta0 versus2 changes archived-style statistic0.3405154685 to0.9443332023; native residual statistic remains0.3405154685 within1e-12. This is a formula counterexample, not evidence against the empirical paper.
+Native raw stock/market panel with correct universe, vintage and rolling regressions remains unavailable. Do not substitute cached demeaned series or infer native risk premium from it. Set aside native effect untested; revisit only on actual faithful input recovery. No causal model validation, account CAGR, drawdown-tier admission, trades or sealed2024-2025 observations.
+
+Evidence: p161_audit/completion.json, p161_audit/METHOD_AUDIT.txt, p161_audit/quality_summary.json, p161_audit/DISPOSITION.txt
+Next step: Select next distinct paper; preserve residual-versus-demeaning distinction and avoid cached proxy outcomes for P161.

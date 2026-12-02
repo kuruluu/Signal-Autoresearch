@@ -1,0 +1,15 @@
+{
+  "synthetic": [
+    {
+      "beta": 0.0,
+      "demeaned_statistic": 0.3405154684617169,
+      "CAPM_residual_statistic": 0.34051546846171676
+    },
+    {
+      "beta": 2.0,
+      "demeaned_statistic": 0.9443332023263077,
+      "CAPM_residual_statistic": 0.3405154684617173
+    }
+  ],
+  "scope": "Construction audit only: changing market beta with identical residual path changes demeaned statistic, not native residual statistic. No market outcomes."
+}

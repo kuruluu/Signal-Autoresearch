@@ -1322,6 +1322,19 @@
         "p160_audit/quality_summary.json",
         "p160_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P161",
+      "title": "Conditional Skewness in Asset Pricing Tests",
+      "status": "set_aside_cached_demeaning_residual_mismatch_untested",
+      "reproduction": "Primary published formula recovered; beta-contamination counterexample verified",
+      "signal": "Native effect untested; faithful raw inputs needed",
+      "evidence": [
+        "p161_audit/completion.json",
+        "p161_audit/METHOD_AUDIT.txt",
+        "p161_audit/quality_summary.json",
+        "p161_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1338,5 +1351,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper. Revisit P160 only after faithful raw announcement/return inputs or original portfolio data; audit duplicate retention before tests."
+  "next_action_on_resume": "Select next distinct paper; preserve residual-versus-demeaning distinction and avoid cached proxy outcomes for P161."
 }
