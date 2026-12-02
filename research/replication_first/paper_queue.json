@@ -1942,5 +1942,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "USERPAUSE aftercycle315: onexplicitresume selectnextdistinctcanonicalpaper; preserve P199positiveuncertain historicalEPforecast, P196/P12protocoldeviation andP197/P07aliasrecord. Noautomaticresearchuntilresumed."
+  "next_action_on_resume": "User pause remains. On explicit resume first perform V3 methodology/near-miss audit (P07/P197, P198, P199 and affected apparent winners/failures), document specific defects before any linked retest; no automatic retesting for significance. Three-cycle stop/report/diagnose/adapt/resume checkpoint first due after318. Read RESEARCH_PLAN_V3.txt."
 }

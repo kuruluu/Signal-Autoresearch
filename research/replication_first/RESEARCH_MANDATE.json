@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "effective_local_date": "2026-11-25",
+  "version": 3,
+  "effective_local_date": "2026-12-02",
   "objective": "Discover and independently validate reproducible executable market edges across any instrument and holding period.",
   "initial_capital_usd": 10000,
   "instrument_scope": "All instruments allowed for research, including stocks, ETFs, options, futures, FX and crypto; verify provider coverage, account eligibility and implementation support for each. Shorting and leverage require explicit strategy-level financing, borrow and margin specifications.",
@@ -39,21 +39,54 @@
     "2024",
     "2025"
   ],
-  "autonomous_run_status": "active_until_user_pause_or_stop",
-  "resume_condition": "Activeusergoal2026-11-26",
+  "autonomous_run_status": "paused_by_user_after_cycle315",
+  "resume_condition": "Explicit user resume; after resuming, perform initial methodology/near-miss audit before new empirical tests. Mandatory three-cycle reviews auto-resume only while active.",
   "research_policy": [
-    "One paper or registered hypothesis branch at a time.",
-    "Prefer exact/partial native reproduction when inputs exist. If unavailable but methods are sufficient, allow a separately preregistered contemporary mechanism test, explicitly not an original-paper replication.",
-    "Native descriptive reproduction, target-market transfer and executable economic validation remain distinct.",
-    "Do not retune failed registered tests. Materially different paper-supported branches need a new registration and disclosure of prior outcomes.",
-    "Reaudit access-blocked papers against newly verified Alpaca endpoints; distinguish credentials from historical coverage, universe, methods and proprietary inputs.",
-    "Maintain a trial ledger and multiplicity control across searched strategies and all three risk tiers; do not cherry-pick the winning tier after outcomes.",
-    "Lock model selection/risk scaling on development data, then validate on a registered fresh period; no sealed data release without user instruction."
+    "One canonical paper or registered branch at a time; join DOI/title with catalog and preserve shared prior evidence and all trials.",
+    "Separate exact/partial replication, transfer, prediction and executable validation; label reproduced, promising-uncertain, contradicted, untestable or invalid-test-needing-repair with execution readiness separate.",
+    "Calibrate uncertainty, multiplicity and power with appropriate null/planted-effect pipeline simulations; use one preregistered primary method and disclose robustness disagreements rather than all-diagnostics-must-pass screening.",
+    "Forecast R2 is not a universal economic screen. Allow preregistered cost-aware implementation of plausible reproduced/uncertain effects, without validated-edge status.",
+    "Every three completed cycles: stop new testing/orders, report, diagnose, adapt or justify no change, record review, and automatically resume only while authorized active.",
+    "Retest near misses and other affected candidates only after documented material test defects and new linked preregistration; reused data is not independent validation; preserve prior failures and search counts.",
+    "Prioritize strongest faithful economically relevant effects; revisit blocked papers on material new access; no blind universe, window or threshold rescue.",
+    "Preserve $10000 capital, DD50/DD30/DD20 tiers, costs/financing/borrow/margin/calendar constraints, no live orders and sealed2024-2025 restriction."
   ],
   "repository": {
     "owner": "kuruluu",
     "name": "Signal-Autoresearch",
     "checkpoint_policy": "Commit and push in coherent research waves, not after every cycle or small edit. Normally batch a paper or registered branch through its methods audit, registration, implementation, validation and interpretation, or combine several related completed investigations into one checkpoint. Keep registrations frozen and record every cycle, failure and viewed-data history locally as work occurs. Commit earlier only for a material standalone milestone, an important correction, an explicit user request, or a pause/handoff with meaningful unpublished work. Include meaningful failures in the wave; do not manufacture commits for unchanged status. Use kuruluu as author and committer as explicitly requested. Exclude credentials, restricted raw data and third-party paper text. Preserve existing history.",
-    "remote_status": "Pendingcorrectaccountaccess;connectorstillkuruluu6413"
+    "remote_status": "CLI push verified 2026-12-02; latest completed research wave0d843e6 at policy update"
+  },
+  "plan_document": "RESEARCH_PLAN_V3.txt",
+  "testing_scheme": {
+    "primary_uncertainty": "One dependence-appropriate method fixed before outcomes; sensitivities disclosed, not chosen ex post",
+    "calibration_targets": {
+      "nominal_familywise_false_positive_rate": 0.05,
+      "power_at_preregistered_minimum_worthwhile_effect": 0.8,
+      "requires_measured_evidence": true
+    },
+    "low_power_disposition": "uncertain_or_untestable_not_automatic_hypothesis_rejection",
+    "near_miss_rule": "Document material test defect before linked retest; also audit affected apparent winners and failures; no p-value fishing",
+    "initial_review_candidates": [
+      "P07/P197",
+      "P198",
+      "P199"
+    ],
+    "authoritative_plan": "RESEARCH_PLAN_V3.txt"
+  },
+  "review_cadence": {
+    "baseline_cycle": 315,
+    "interval_cycles": 3,
+    "first_due_after_cycle": 318,
+    "loop": [
+      "stop",
+      "report",
+      "diagnose",
+      "adapt",
+      "resume_if_active"
+    ],
+    "initial_methodology_audit_on_resume": true,
+    "user_pause_overrides_resume": true,
+    "guard": "researchlab.research_review; researchlab.cycle_log"
   }
 }

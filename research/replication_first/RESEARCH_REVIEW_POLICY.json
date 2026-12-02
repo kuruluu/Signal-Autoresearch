@@ -1,0 +1,7 @@
+{
+  "baseline_cycle": 315,
+  "interval_cycles": 3,
+  "initial_methodology_audit_on_resume": true,
+  "plan": "RESEARCH_PLAN_V3.txt",
+  "user_pause_overrides_resume": true
+}
