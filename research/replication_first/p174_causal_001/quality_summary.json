@@ -1,0 +1,19 @@
+{
+  "synthetic_tests_passed": 6,
+  "test_command": "python -m unittest tests.test_p174_causal -v",
+  "coverage": [
+    "36monthwarmup",
+    "first_nextmonth_open_with_gap",
+    "future_price_perturbation_invariance",
+    "postfee_self_financing_and_terminal_costs",
+    "calendar_day_weekend_debt_accrual",
+    "maintenance_breach_retained"
+  ],
+  "code_hashes": {
+    "researchlab\\p174_causal.py": "1885a40b681fc22b17503e97ba306d69912b6e7c19ac81e1cd7959fc1a331bc7",
+    "tests\\test_p174_causal.py": "6447a71109dd08150aea2865aa024ebaf25ce6f800ce9483c3f673d7fed394d5"
+  },
+  "historical_performance_computed": false,
+  "analysis_frozen": false,
+  "limits": "Mechanism ledger uses adjustedfractional units and modeled costs, not validated actual execution. Statistical runner and fullfreeze remain next."
+}

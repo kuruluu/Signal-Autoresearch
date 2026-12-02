@@ -1650,3 +1650,9 @@ Modeled8%APR is a predefined financing stress scenario, not asserted actual brok
  Causal targets,10000capital,modeledcost/funding,pairedbootstrap and20/30/50DD checks pre-registered; no performance computed.
 Evidence: p174_causal_001/registration.json, p174_causal_001/METHOD_AUDIT.txt, p174_causal_001/completion.json
 Next step: Implement P174 causal SPY/IEF prior36month riskmatching/2xcap with modeledcost/funding ledger and synthetic causality/accounting tests; freeze before outcomes. Primary8%APR cannot be rescued by diagnostic rates.
+
+CYCLE 248 UPDATE
+Meaningful progress: True
+P174 causal allocator and synthetic adjusted-unit ledger implemented. Six pre-outcome tests pass:36monthwarmup,nextmonthopeninggap timing,futurepriceinvariance,postfee self-financing with terminal liquidation,weekend compounded daily debt accrual,maintenance breach preservation. Terminal ledger cash+holdings reconciles equity; preliquidation exposure retained separately for risk reporting. No historical market simulation/performance yet. Prior-only riskmatching and2xinitialcap implemented; no broker API/orders. Next full statistical runner/freeze before outcomes.
+Evidence: p174_causal_001/registration.json, p174_causal_001/quality_summary.json
+Next step: Add P174 statistical runner and paired monthly-block bootstrap retaining within-month daily drawdowns; freeze full code/tests/source hashes then run registered0/4/8APR scenarios with primary8% gate.

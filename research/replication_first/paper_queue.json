@@ -1518,7 +1518,7 @@
     {
       "id": "P174",
       "title": "Leverage Aversion and Risk Parity",
-      "status": "causal_SPY_IEF_transfer_registered_before_outcomes",
+      "status": "causal_SPY_IEF_ledger_synthetic_tests_passed_before_outcomes",
       "reproduction": "Original excess-return portfolios recovered; fullsamplevolatilityscale flagged noncausal",
       "signal": "OriginalRP7.987200%annualexcess/paired+4.145175pp allCIpositive; fullsample scale not tradable",
       "evidence": [
@@ -1532,7 +1532,8 @@
         "p174_author_001/INTERPRETATION.txt",
         "p174_causal_001/registration.json",
         "p174_causal_001/METHOD_AUDIT.txt",
-        "p174_causal_001/completion.json"
+        "p174_causal_001/completion.json",
+        "p174_causal_001/quality_summary.json"
       ]
     }
   ],
@@ -1550,5 +1551,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Implement P174 causal SPY/IEF prior36month riskmatching/2xcap with modeledcost/funding ledger and synthetic causality/accounting tests; freeze before outcomes. Primary8%APR cannot be rescued by diagnostic rates."
+  "next_action_on_resume": "Add P174 statistical runner and paired monthly-block bootstrap retaining within-month daily drawdowns; freeze full code/tests/source hashes then run registered0/4/8APR scenarios with primary8% gate."
 }
