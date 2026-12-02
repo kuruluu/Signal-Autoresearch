@@ -1,0 +1,10 @@
+{
+  "published.pdf": {
+    "url": "https://www.anderson.ucla.edu/documents/sites/about/clubs/asam/5-Do-investors-overvalue-firms-with-bloated-balance-sheets.pdf",
+    "sha256": "addd768fdc7e920725222e82759affeb9ccc2a72341fd2d93695a26307d6fdfd"
+  },
+  "NOA.do": {
+    "url": "https://raw.githubusercontent.com/OpenSourceAP/CrossSection/v1.3.0/Signals/Code/Predictors/NOA.do",
+    "sha256": "55e6a33536639f3749b1098aa202d74f205a4fc7b0781cfd88a7649770bd4892"
+  }
+}
