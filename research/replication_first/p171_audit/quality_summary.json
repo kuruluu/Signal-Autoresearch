@@ -1,0 +1,21 @@
+{
+  "capture": "20220307204449",
+  "original_url": "https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Quality-Minus-Junk-Factors-Monthly.xlsx",
+  "sha1_base32": "OZNJVZFGWWXHIEILKCH6LCZISXUWVHQ6",
+  "sha256": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22",
+  "date_bounds": [
+    "1957-07",
+    "2022-01"
+  ],
+  "date_rows": 775,
+  "definition_components": [
+    "Profitability",
+    "Growth",
+    "Safety",
+    "Payout"
+  ],
+  "definition_evidence": "Embedded Definition sheet EMF image1 rendered and visually inspected",
+  "same_as_final_main_three_component": false,
+  "later_return_statistics_computed": false,
+  "sealed_observations_accessed": false
+}
