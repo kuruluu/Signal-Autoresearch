@@ -1499,6 +1499,18 @@
         "p172_audit/quality_summary.json",
         "p172_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P173",
+      "title": "The Devil in HML's Details",
+      "status": "archival_paired_gross_test_registered_before_statistics",
+      "reproduction": "Shared datedAQR archive; current-versus-stale price definition audited, nativealpha distinct",
+      "signal": "Pending registered original/later practicalgross comparison",
+      "evidence": [
+        "p173_audit/completion.json",
+        "p173_audit/METHOD_AUDIT.txt",
+        "p173_external_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1515,5 +1527,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper; revisit P172 only upon comparable later industry-neutral returns or faithful dated holdings/funding data. Preserve1929warmup clarification and no current sealed lookback."
+  "next_action_on_resume": "Freeze P173 selectedUS archival series/code; validate both paired calendars then run registered gross comparison. Preserve conditional-alpha versus rawdifference distinction."
 }

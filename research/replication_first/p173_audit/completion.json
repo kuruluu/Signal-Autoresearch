@@ -1,0 +1,18 @@
+{
+  "paper": "P173",
+  "coverage": {
+    "HML Devil": {
+      "first": "1950-01-31 00:00:00",
+      "last": "2022-01-31 00:00:00",
+      "finite_months": 865
+    },
+    "HML FF": {
+      "first": "1950-01-31 00:00:00",
+      "last": "2022-01-31 00:00:00",
+      "finite_months": 865
+    }
+  },
+  "return_statistics_computed": false,
+  "native_alpha_replication": false,
+  "source_sha256": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22"
+}

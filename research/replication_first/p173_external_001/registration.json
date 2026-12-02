@@ -1,0 +1,10 @@
+{
+ "paper":"P173",
+ "source":"research/replication_first/p171_audit/aqr_20220307.xlsx",
+ "source_sha1_base32":"OZNJVZFGWWXHIEILKCH6LCZISXUWVHQ6",
+ "selected":"HML Devil and HML FF, US columnY, datecolumnA stringsMM/DD/YYYY, headersrow19. Numericdecimal returns indicated by percentage formats. No other country/factor performance.",
+ "windows":{"original_metadata":["1950-01","2011-12"],"later":["2013-07","2022-01"]},
+ "checks":"Complete paired monthly calendars and finite numeric values for BOTH windows before ANY statistics; stop/document failures. Freeze source/code/registration.",
+ "gate":"Eachwindow HMLDevil positive gross annual arithmetic mean and all3/12/24month stationary-bootstrap95% lower bounds above0 AND paired Devil-minus-FF positive mean/all lower bounds above0.10000draws seeds173000+block original173100+block later, identical indices for pair. Failure means no practical gross advancement, not rejection of native conditional alpha.",
+ "limits":"External updated-source gross comparison, not native5factoralpha, causal timing isolation, independent confirmation or raw holdings replication. No alternate controls,countries,annual/monthly variants,endpoints rescue. No net accountCAGR/DD-tier admission/orders without holdings/cost/borrow/margin. No current unbounded workbook or sealed2024-2025 observations."
+}
