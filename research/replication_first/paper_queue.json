@@ -1514,6 +1514,18 @@
         "p173_external_001/results.json",
         "p173_external_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P174",
+      "title": "Leverage Aversion and Risk Parity",
+      "status": "original_author_descriptive_riskparity_test_registered",
+      "reproduction": "Original excess-return portfolios recovered; fullsamplevolatilityscale flagged noncausal",
+      "signal": "Pending descriptivehistoricaltest; causal sizing/execution separate",
+      "evidence": [
+        "p174_audit/completion.json",
+        "p174_audit/METHOD_AUDIT.txt",
+        "p174_author_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1530,5 +1542,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper; preserve P173 practical gross failure without treating it as native conditional-alpha refutation or selecting controls after outcomes."
+  "next_action_on_resume": "Freeze P174 original workbook/code and run selectedDversusBdescriptive test; never treat ex-post normalization as available trading leverage."
 }

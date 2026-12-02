@@ -1,0 +1,7 @@
+{
+ "paper":"P174",
+ "scope":"Original author Long Sample A numericYYYYMM,D riskparity monthlyEXCESSreturns,B valueweighted benchmark monthlyEXCESSreturns, decimalunits. January1926-June2010 paired1014months. No60/40orbroadsample outcome selection.",
+ "checks":"Freeze original source/code/registration; validate exactpairedcalendar andfiniteB/Dnumeric values before statistics; percentageformats support decimalunits. No silent fills or annualized/total-return reinterpretation.",
+ "gate":"Dpositive annual arithmetic excessmean/all3/12/24month stationary-bootstrap95% lower bounds above0 AND pairedDminusBpositive mean/alllowerboundsabove0,10000draws seeds174000+block sharedindices. Reportbothannualmeans,excessSR andpairedintervals. Gateonlydescriptivehistoricalconditionedonsuppliedexpostvolatilityscale.",
+ "limits":"Fullsamplevolatilitymatchingconstantnotcausaltradecalibration; no fundedCAGR/DDtierstrategy or independent rawassetreplication. Evenpass requires separatelyregisteredcausalprior-onlysizing/laterperformance/costfundingchecks. No alternativeleverage/benchmark/horizonrescue onfail. Noordersor2024-2025observations."
+}
