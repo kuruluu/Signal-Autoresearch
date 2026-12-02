@@ -1,0 +1,11 @@
+{
+  "paper": "P172",
+  "factor_start_warmup_explained": true,
+  "native_source_context": "Published data section distinguishes1926equityinputs fromApril1929BABreturns",
+  "historical_gates_passed": true,
+  "compatible_later_monthly_inputs_recovered": false,
+  "executable_holdings_recovered": false,
+  "paper_simulator_alone_sufficient": false,
+  "orders_placed": false,
+  "sealed_observations_accessed": false
+}
