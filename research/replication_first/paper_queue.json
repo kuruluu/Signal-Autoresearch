@@ -1518,13 +1518,18 @@
     {
       "id": "P174",
       "title": "Leverage Aversion and Risk Parity",
-      "status": "original_author_descriptive_riskparity_test_registered",
+      "status": "original_riskparity_descriptive_positive_causal_test_needed",
       "reproduction": "Original excess-return portfolios recovered; fullsamplevolatilityscale flagged noncausal",
-      "signal": "Pending descriptivehistoricaltest; causal sizing/execution separate",
+      "signal": "OriginalRP7.987200%annualexcess/paired+4.145175pp allCIpositive; fullsample scale not tradable",
       "evidence": [
         "p174_audit/completion.json",
         "p174_audit/METHOD_AUDIT.txt",
-        "p174_author_001/registration.json"
+        "p174_author_001/registration.json",
+        "p174_author_001/ABORTED_INPUT_CHECK.txt",
+        "p174_author_001/registration_addendum.json",
+        "p174_author_001/analysis_freeze.json",
+        "p174_author_001/results.json",
+        "p174_author_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1542,5 +1547,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Freeze P174 original workbook/code and run selectedDversusBdescriptive test; never treat ex-post normalization as available trading leverage."
+  "next_action_on_resume": "For P174 audit permitted stock/Treasury ETF inputs for a separately registered later causal prior-only inverse-volatility allocation with explicit leverage/funding limits; no fullsample scale or claimed native equivalence."
 }

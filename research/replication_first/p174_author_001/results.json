@@ -1,0 +1,78 @@
+{
+  "months": 978,
+  "window": [
+    "1929-01",
+    "2010-06"
+  ],
+  "annual_arithmetic_excess_mean": {
+    "risk_parity": 0.07987200068711653,
+    "benchmark": 0.038420253165644194,
+    "risk_parity_minus_benchmark": 0.04145174752147239
+  },
+  "sharpe": {
+    "risk_parity": 0.5296475330352127,
+    "benchmark": 0.2547719584116049,
+    "risk_parity_minus_benchmark": 0.32676680296599137
+  },
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "annual_arithmetic_mean_ci95": {
+        "risk_parity": [
+          0.043389212491411006,
+          0.11457222531963182
+        ],
+        "benchmark": [
+          0.003985809063496936,
+          0.0720872538812883
+        ],
+        "risk_parity_minus_benchmark": [
+          0.010933223842638033,
+          0.07067612562239263
+        ]
+      }
+    },
+    {
+      "block_months": 12,
+      "annual_arithmetic_mean_ci95": {
+        "risk_parity": [
+          0.04180911517607359,
+          0.11602924121349684
+        ],
+        "benchmark": [
+          0.002470595172085901,
+          0.07139255481196315
+        ],
+        "risk_parity_minus_benchmark": [
+          0.010161869194478507,
+          0.07242543402576686
+        ]
+      }
+    },
+    {
+      "block_months": 24,
+      "annual_arithmetic_mean_ci95": {
+        "risk_parity": [
+          0.03977352363190186,
+          0.12075986816503069
+        ],
+        "benchmark": [
+          0.004127923096625776,
+          0.06948340856319019
+        ],
+        "risk_parity_minus_benchmark": [
+          0.009477684463190186,
+          0.0735373064331288
+        ]
+      }
+    }
+  ],
+  "primary_gate": true,
+  "paired_gate": true,
+  "advance": true,
+  "fullsample_expost_scale": true,
+  "causal_trading_rule_validated": false,
+  "independent_raw_asset_replication": false,
+  "independent_confirmation": false,
+  "strategy_validated": false
+}

@@ -1636,3 +1636,9 @@ Register original author aggregate descriptive comparisonDversusB only, conditio
 
 Evidence: p174_audit/completion.json, p174_audit/METHOD_AUDIT.txt, p174_author_001/registration.json
 Next step: Freeze P174 original workbook/code and run selectedDversusBdescriptive test; never treat ex-post normalization as available trading leverage.
+
+CYCLE 246 UPDATE
+Meaningful progress: True
+P174 original author Long Sample riskparityD versus valueweighted benchmarkB monthlyEXCESSreturns. Initial finite-input check aborted before statistics: January1926-December1928 blank36months each, not actual returns. Originalfreeze preserved in addendum; coverage-only correctedJanuary1929-June2010N978, completefinitecalendar verified, no zero-fill/rescaling. Annual arithmetic excessmeans RP7.987200%,benchmark3.842025%,pairedadvantage4.145175pp; excessSR0.529648 versus0.254772,paired0.326767. RPannual95%CIs3[4.338921%,11.457223%],12[4.180912%,11.602924%],24[3.977352%,12.075987%]. PairedadvantageCIs3[1.093322%,7.067613%],12[1.016187%,7.242543%],24[0.947768%,7.353731%]. Both descriptive gates pass conditional on supplied fullsampleexpostvolatilitymatchingconstant. This is not causal leverage calibration, independent rawassetreplication or validated fundedstrategy. Excessmean not totalreturnCAGR. Prior-only causal sizing/laterperformance and actual funding/costs required. No DD-tier admission, orders or sealed2024-2025 observations.
+Evidence: p174_author_001/ABORTED_INPUT_CHECK.txt, p174_author_001/registration_addendum.json, p174_author_001/analysis_freeze.json, p174_author_001/results.json, p174_author_001/INTERPRETATION.txt
+Next step: For P174 audit permitted stock/Treasury ETF inputs for a separately registered later causal prior-only inverse-volatility allocation with explicit leverage/funding limits; no fullsample scale or claimed native equivalence.

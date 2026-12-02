@@ -1,0 +1,1 @@
+Initial finite-value assertion failed before any performance statistics: B/D blankJanuary1926-December1928,36months each. Source supplies dates for warmup, not portfolio returns. Correct paired evaluationJanuary1929-June2010,978months, solely missingness-based; no zero-fill, leverage or outcome-dependent endpoint change.

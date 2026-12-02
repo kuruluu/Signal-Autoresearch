@@ -1,0 +1,13 @@
+{
+  "reason": "Initial finite-value assertion failed before any performance statistics: B/D blankJanuary1926-December1928,36months each. Source supplies dates for warmup, not portfolio returns. Correct paired evaluationJanuary1929-June2010,978months, solely missingness-based; no zero-fill, leverage or outcome-dependent endpoint change.",
+  "original_analysis_freeze": {
+    "stage": "Original selected D/I paired decimal returns only",
+    "hashes": {
+      "researchlab\\p174_author.py": "a80bf0d86e5e9055f8c0fa4c88ccc12a7f36f2af901d6b072f3805462fbce42d",
+      "research\\replication_first\\p174_audit\\original.xlsx": "d568091e86e72ef6bf3326ec188a28acd0c9841eb99596614a9bfa5fb6d0abb7",
+      "research\\replication_first\\p174_author_001\\registration.json": "0096b9ef377254705d182e7bc422860bf0799e14041be04437936f139ab0c27e",
+      "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+    }
+  },
+  "unchanged": "SelectedD/B,sourceunits,bootstrap,seeds,gate,expostnormalizationlimitation"
+}
