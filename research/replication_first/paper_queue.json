@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": null,
-  "active_stage": "P152_external_original_positive_later_failed",
+  "active_stage": "P153_cached_fullsample_preprocessing_unfit_for_causal_test",
   "papers": [
     {
       "id": "P24",
@@ -1206,6 +1206,18 @@
         "p152_external_001/results.json",
         "p152_external_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P153",
+      "title": "In Search of Distress Risk",
+      "status": "set_aside_cached_preprocessing_causality_unverified_untested",
+      "reproduction": "OSAPplacebocode globalwinsorization identified; notcausalnativeconstruction",
+      "signal": "No empiricaltest/rejection; rawpanelneeded",
+      "evidence": [
+        "p153_audit/completion.json",
+        "p153_audit/METHOD_AUDIT.txt",
+        "p153_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1222,5 +1234,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextdistinctpaper; preserveP152externaloriginalpositive andlateruncertainty, noconditionalfilteractivation."
+  "next_action_on_resume": "Nextdistinctpaper; reopenP153onoriginalmethods+pointintimeinputpanel enablingcausalpreprocessing reconstruction."
 }
