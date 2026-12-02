@@ -1,0 +1,133 @@
+{
+  "pairs": [
+    [
+      "DIA",
+      "DDM"
+    ],
+    [
+      "MDY",
+      "MVV"
+    ],
+    [
+      "QQQ",
+      "QLD"
+    ],
+    [
+      "IWM",
+      "UWM"
+    ],
+    [
+      "IWV",
+      "UWC"
+    ],
+    [
+      "SPY",
+      "SSO"
+    ],
+    [
+      "IJR",
+      "SAA"
+    ]
+  ],
+  "QQQQ_mapping": "Current QQQ symbol requested for original QQQQ; validate corporate continuity before exact claim",
+  "end_exclusive": "2024-01-01",
+  "assets": {
+    "DIA": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DIA?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-01-03",
+      "last": "2023-12-29",
+      "rows": 4529,
+      "sha256": "2caca884f0e676bf35f2b63fba51501316bd4632f53ab679486b12f83c7bcbfa"
+    },
+    "DDM": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DDM?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-06-21",
+      "last": "2023-12-29",
+      "rows": 4412,
+      "sha256": "7cb8f0a6e70accbb3c87573b77ce1c3cca5ff74a0757f826791680f97e769f97"
+    },
+    "MDY": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MDY?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-01-03",
+      "last": "2023-12-29",
+      "rows": 4529,
+      "sha256": "446d9fe191b417f1f7feaf7e42308c475f90f904022ce989badc5570d41bf3df"
+    },
+    "MVV": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MVV?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-06-21",
+      "last": "2023-12-29",
+      "rows": 4412,
+      "sha256": "926b880d239d6186c0e6079c33ff435b11a9af9c63f34467ab8a5ae51cabc74f"
+    },
+    "QQQ": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-01-03",
+      "last": "2023-12-29",
+      "rows": 4529,
+      "sha256": "a81cf0addbfafc820b0b474192c11ae467ad3fd693d206e00141f9ce5c82bb1f"
+    },
+    "QLD": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QLD?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-06-21",
+      "last": "2023-12-29",
+      "rows": 4412,
+      "sha256": "a893cfb4d762c47bc7ab0a592838e4fff958b12725f3b28ac7b0aeb261e9d25f"
+    },
+    "IWM": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-01-03",
+      "last": "2023-12-29",
+      "rows": 4529,
+      "sha256": "016285174d9e988f3f5586fe92784e8d7139ce164e0753b4f6aa261f1a8c5e96"
+    },
+    "UWM": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/UWM?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2007-01-25",
+      "last": "2023-12-29",
+      "rows": 4263,
+      "sha256": "b2821f57204b6d0d8f13767212708b09af72f5287b5135019c7507d9e05ad712"
+    },
+    "IWV": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWV?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-01-03",
+      "last": "2023-12-29",
+      "rows": 4529,
+      "sha256": "8e82114667f0d50ec2618b4b05602ecb404fdc3a874d60f9e50e233be335601d"
+    },
+    "UWC": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/UWC?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "SPY": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-01-03",
+      "last": "2023-12-29",
+      "rows": 4529,
+      "sha256": "bbc440109058ed65f82ca51abd6eb4646e6f2698225c54de4563c1d915695629"
+    },
+    "SSO": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SSO?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-06-21",
+      "last": "2023-12-29",
+      "rows": 4412,
+      "sha256": "30155e343879428262d94a9bb8228184f8a98793ba03e41f12c421ca912317ea"
+    },
+    "IJR": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IJR?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2006-01-03",
+      "last": "2023-12-29",
+      "rows": 4529,
+      "sha256": "c6791603f1b819cad86cf040cfaffe87ad0d5b49870715a459a0cd177e3b480c"
+    },
+    "SAA": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SAA?period1=1136073600&period2=1704067200&interval=1d&events=div%2Csplits",
+      "first": "2007-01-25",
+      "last": "2023-12-29",
+      "rows": 4263,
+      "sha256": "fe2904d900c74a58b8d63fcf1943c5493b89ca474fa2b4156dd43daaa8aef7b7"
+    }
+  },
+  "performance_computed": false,
+  "policy": "Preserve unavailable original pairs; no survivor-only substitution"
+}

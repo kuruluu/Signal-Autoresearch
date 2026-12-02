@@ -1,0 +1,64 @@
+{
+  "id": "P178_partial_001",
+  "stage": "registered_before_local_spread_outcomes",
+  "classification": "Explicit six-of-seven originalETFpair partial mechanism transfer, not fullnative2012orfinal2022replication",
+  "missing_pair": "IWV/UWC missingUWC prices;discontinuedJan2015. Results conditional on recoverable survivors cannot establish sevenpair universe effect. Preserve original missing pair and reopen if recovered.",
+  "pairs": [
+    [
+      "DIA",
+      "DDM"
+    ],
+    [
+      "MDY",
+      "MVV"
+    ],
+    [
+      "QQQ",
+      "QLD"
+    ],
+    [
+      "IWM",
+      "UWM"
+    ],
+    [
+      "SPY",
+      "SSO"
+    ],
+    [
+      "IJR",
+      "SAA"
+    ]
+  ],
+  "inputs": {
+    "research/replication_first/p178_audit/DIA.csv": "2caca884f0e676bf35f2b63fba51501316bd4632f53ab679486b12f83c7bcbfa",
+    "research/replication_first/p178_audit/DDM.csv": "7cb8f0a6e70accbb3c87573b77ce1c3cca5ff74a0757f826791680f97e769f97",
+    "research/replication_first/p178_audit/MDY.csv": "446d9fe191b417f1f7feaf7e42308c475f90f904022ce989badc5570d41bf3df",
+    "research/replication_first/p178_audit/MVV.csv": "926b880d239d6186c0e6079c33ff435b11a9af9c63f34467ab8a5ae51cabc74f",
+    "research/replication_first/p178_audit/QQQ.csv": "a81cf0addbfafc820b0b474192c11ae467ad3fd693d206e00141f9ce5c82bb1f",
+    "research/replication_first/p178_audit/QLD.csv": "a893cfb4d762c47bc7ab0a592838e4fff958b12725f3b28ac7b0aeb261e9d25f",
+    "research/replication_first/p178_audit/IWM.csv": "016285174d9e988f3f5586fe92784e8d7139ce164e0753b4f6aa261f1a8c5e96",
+    "research/replication_first/p178_audit/UWM.csv": "b2821f57204b6d0d8f13767212708b09af72f5287b5135019c7507d9e05ad712",
+    "research/replication_first/p178_audit/SPY.csv": "bbc440109058ed65f82ca51abd6eb4646e6f2698225c54de4563c1d915695629",
+    "research/replication_first/p178_audit/SSO.csv": "30155e343879428262d94a9bb8228184f8a98793ba03e41f12c421ca912317ea",
+    "research/replication_first/p178_audit/IJR.csv": "c6791603f1b819cad86cf040cfaffe87ad0d5b49870715a459a0cd177e3b480c",
+    "research/replication_first/p178_audit/SAA.csv": "fe2904d900c74a58b8d63fcf1943c5493b89ca474fa2b4156dd43daaa8aef7b7",
+    "research/replication_first/p178_audit/rf_daily.csv": "cc0c82a1375d49f85b3a2ef2059fdd7625a21caf184784690fd3e78183e68a62"
+  },
+  "rule": "Daily adjustedclose arithmetic returns for eachoriginalpair. Form per-pair excess spread (r_1x-rf)-0.5*(r_2x-rf); equalweight sixpairs, constant daily exposure. Native-style close-to-close gross descriptive payoff; does not assert executable sameclose rebalancing. No fees addback.",
+  "calendar": "Each asset returns use immediately prior observed common session; validate identical sessions from2007Jan25pricebase through2022Dec30. Reject missing sessions/invalid prices; no forwardfilling. RF matches return session.",
+  "windows": {
+    "historical": "2007-01-26..2010-12-31",
+    "later": "2013-01-02..2022-12-30",
+    "unscored": "2011-2012"
+  },
+  "inference": "Aggregate daily stationarybootstrap10000paths blocks21,63,126tradingdays,seeds178100+block. Annual arithmeticmean252*mean and95%CIs byfixedwindow. Primarylatergate meanpositive and all95%lowerbounds>0. Pairmeans diagnostic only, no winnerselection.",
+  "execution_followup": "Grosspass only permits registered funded10000USDledger with rawprices/dividends,rebalance timing,commissions/spreads,shortborrowavailabilityandfees,collateral/funding/margin and dailyDD bootstrap. No risk-tier admission, CAGR or orders from gross spread.",
+  "tests_before_outcomes": [
+    "Perfect2xdailyexcess replica produceszero spread includingRF",
+    "Daily resets differ from buyandholdcompounding",
+    "Equal sixpair weights and no selected pair",
+    "Futurepricescannotchangepriorreturns",
+    "Missing orinvalid sessions rejected"
+  ],
+  "failure_policy": "No rescuebydroppingpairs/changingweights/endpoints/leverage/RF after outcomes. Failuremovesnext; fullnative remainsunreplicated."
+}

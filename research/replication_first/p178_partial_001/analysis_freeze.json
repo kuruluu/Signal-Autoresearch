@@ -1,0 +1,10 @@
+{
+  "stage": "Tests, input hashes and sessions checked before outcomes",
+  "hashes": {
+    "researchlab/p178_partial.py": "f15e496b3f2f7e0c9734c48d17706dd5665972e1f6477fff3414fa66ee53089d",
+    "researchlab/p178_run.py": "71ac7edb4dae9151e89a2e1ad2dd396c7e347d8688a4ae374a7e69cd07ce899c",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p178_partial.py": "4145895a1b01b7b77a2a75015f6c3c8a220eae21c0e7c1590a0d64e8551fdad3",
+    "research/replication_first/p178_partial_001/registration.json": "061f714fa9ecf26b6a4468a39d24aad2b10adbaf8683d4306cf50c2f323067bb"
+  }
+}

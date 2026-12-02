@@ -1,0 +1,32 @@
+{
+  "id": "P177_mechanism_001",
+  "stage": "registered_before_local_P177_outcomes",
+  "classification": "Historical revised-data replication/transfer plus separately defined causal factor hedge; no exact native-vintage or funded-strategy claim",
+  "input": {
+    "path": "research/replication_first/p171_audit/aqr_20220307.xlsx",
+    "sha256": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22"
+  },
+  "columns": "US USA25 SMB,MKT,HML FF,UMD,QMJ Factors; decimal returns. No other factor outcomes. Use contiguous1957July-2022Jan, one-month market lag pre1957July available.",
+  "descriptive": "Original1957July-2012Dec: OLS with intercept SMB on MKT,lag1MKT,HMLFF,UMD; augmented addsQMJ. Report annualized alpha difference and QMJ beta; no native numerical exactness claim. Do not interpret fullsample residual as strategy.",
+  "causal_rule": "Each endmontht fit augmented regression on trailing60complete months through t. Hedge SMB exposure with negative prior estimated QMJ coefficient: payoff nextmonth SMB - q_t*QMJ. Trade only QMJ hedge, never contemporaneous/lagged market fitted values or intercept. Gross control unhedgedSMB. No coefficient cap, selected shrinkage, or intercept trade.",
+  "windows": {
+    "historical": "1962-07..2012-12",
+    "later": "2019-01..2022-01",
+    "unscored": "2013-2018 updates trailing estimation only"
+  },
+  "inference": "Stationary monthly bootstrap10000paths,blocks3,12,24,seeds177100+block. Annual arithmetic gross hedged mean and pairedincrement versusSMB95%CIs. Gate each window requires both means>0 and all95%lowerbounds>0; primarylater37months imprecise and not independent confirmation.",
+  "tests_before_performance": [
+    "Known synthetic negative quality loading hedge sign",
+    "Trailing60 warmup and no future weight influence",
+    "Lagged market properly shifted without trading it",
+    "Missing calendar/nonfinite inputs rejected"
+  ],
+  "failure_policy": "No retuning windows, hedge multiplier, lookback or benchmark after outcomes. Failure moves next; gross pass only permits holdings/execution investigation.",
+  "limits": [
+    "Regressionfactoralpha is not funded netCAGR",
+    "Unbounded factor coefficient does not measure holdings gross leverage",
+    "No costs,borrow,funding,stock-level holdings,margin validation; no tiers/orders",
+    "2022reconstructed history and multiplepapersearch; no independentconfirmation",
+    "Only37latermonths"
+  ]
+}

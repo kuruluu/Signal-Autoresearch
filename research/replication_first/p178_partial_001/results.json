@@ -1,0 +1,78 @@
+{
+  "historical": {
+    "sessions": 992,
+    "annual_arithmetic_gross_excess_spread": 0.011313740090946673,
+    "bootstrap": [
+      {
+        "block_days": 21,
+        "annual_mean_ci95": [
+          0.005510226638062054,
+          0.018522969514222692
+        ]
+      },
+      {
+        "block_days": 63,
+        "annual_mean_ci95": [
+          0.006115946610637447,
+          0.01835274623067637
+        ]
+      },
+      {
+        "block_days": 126,
+        "annual_mean_ci95": [
+          0.00619451869195584,
+          0.01815759602771896
+        ]
+      }
+    ],
+    "pair_annual_gross_means": {
+      "DIA/DDM": 0.015014461386739118,
+      "MDY/MVV": 0.00896333001639585,
+      "QQQ/QLD": 0.011803834143462913,
+      "IWM/UWM": 0.00913142071500241,
+      "SPY/SSO": 0.014643718589464222,
+      "IJR/SAA": 0.008325675694615538
+    },
+    "gate": true
+  },
+  "later": {
+    "sessions": 2518,
+    "annual_arithmetic_gross_excess_spread": 0.007205350265118574,
+    "bootstrap": [
+      {
+        "block_days": 21,
+        "annual_mean_ci95": [
+          0.00495360947834807,
+          0.009480352435393337
+        ]
+      },
+      {
+        "block_days": 63,
+        "annual_mean_ci95": [
+          0.005698089176918186,
+          0.008720118783188464
+        ]
+      },
+      {
+        "block_days": 126,
+        "annual_mean_ci95": [
+          0.006015566698610436,
+          0.00847326524164179
+        ]
+      }
+    ],
+    "pair_annual_gross_means": {
+      "DIA/DDM": 0.007969900674044786,
+      "MDY/MVV": 0.005814692201509808,
+      "QQQ/QLD": 0.007162949994023771,
+      "IWM/UWM": 0.007027868335789472,
+      "SPY/SSO": 0.007404240574779868,
+      "IJR/SAA": 0.007852449810563742
+    },
+    "gate": true
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "independent_confirmation": false,
+  "limits": "Six recovered original pairs only; UWC missing. Close-to-close daily-reset gross spread, expenses embedded, no commissions/borrow/collateral/margin certification; not funded CAGR."
+}

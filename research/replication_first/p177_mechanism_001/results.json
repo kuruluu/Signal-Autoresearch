@@ -1,0 +1,98 @@
+{
+  "descriptive": {
+    "months": 666,
+    "annual_base_alpha": 0.00799020034111074,
+    "annual_augmented_alpha": 0.04816410246990706,
+    "annual_alpha_increase": 0.04017390212879631,
+    "quality_loading": -0.6711682971542607,
+    "scope": "Revised-data descriptive OLS, not traded intercept or exact native replication"
+  },
+  "historical": {
+    "months": 606,
+    "annual_arithmetic_gross": 0.058481301520835506,
+    "annual_arithmetic_incremental": 0.037501485567689626,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_gross_mean_ci95": [
+          0.0335893998451471,
+          0.08382104970222289
+        ],
+        "annual_incremental_ci95": [
+          0.018570297271958032,
+          0.05729674042082412
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_gross_mean_ci95": [
+          0.029969600187197742,
+          0.08902708725124475
+        ],
+        "annual_incremental_ci95": [
+          0.016901843672057982,
+          0.060516467013756875
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_gross_mean_ci95": [
+          0.02988353420073636,
+          0.08909698819182521
+        ],
+        "annual_incremental_ci95": [
+          0.015980912217629612,
+          0.06020765184810495
+        ]
+      }
+    ],
+    "gate": true,
+    "max_absolute_QMJ_factor_coefficient": 1.569073064631905
+  },
+  "later": {
+    "months": 37,
+    "annual_arithmetic_gross": 0.011804791282279282,
+    "annual_arithmetic_incremental": 0.017532897616792678,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_gross_mean_ci95": [
+          -0.07690376173996279,
+          0.11337760785583256
+        ],
+        "annual_incremental_ci95": [
+          -0.034116693730526865,
+          0.07009415602442846
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_gross_mean_ci95": [
+          -0.07940218005048133,
+          0.11337135766577831
+        ],
+        "annual_incremental_ci95": [
+          -0.028143826807550416,
+          0.06526737117731568
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_gross_mean_ci95": [
+          -0.07298392072104894,
+          0.10035145832858791
+        ],
+        "annual_incremental_ci95": [
+          -0.024058576340466566,
+          0.06042493982556451
+        ]
+      }
+    ],
+    "gate": false,
+    "max_absolute_QMJ_factor_coefficient": 0.5446103323434278
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "independent_confirmation": false,
+  "limits": "Gross zero-investment factors, not funded net CAGR; unknown holdings gross leverage, funding, fees, borrow and margin. Historical revised2022data; later37months; no orders."
+}

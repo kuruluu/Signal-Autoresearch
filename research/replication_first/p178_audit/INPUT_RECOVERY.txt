@@ -1,0 +1,13 @@
+QQQQ toQQQ verified SEC2011supplement: https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/a11-3083_6497.htm
+UWC liquidation verified SEC2014supplement: https://www.sec.gov/Archives/edgar/data/1174610/000119312514452796/d839701d497.htm . Trading stoppedJan9,2015; lasttradeJan8. Yahoo404 and boundedStooq404, dailyUWCnotrecovered. No silent survivor-only exact claim.
+Safe2023FrenchdailyRF archive verifiedCDXdigest; extracted RF only. DailyRF avoids using realized wholemonthRF to form earlier positions.
+{
+  "source": "https://web.archive.org/web/20230219185620id_/https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+  "archive_sha1_base32": "BNYTBNHWG2TB5ZPQZUFGYCDKOZAFGXID",
+  "archive_sha256": "108889e7f12037ce06d810cefe29f226966af6c96ce25549e2710eddef7af989",
+  "RF_csv_sha256": "cc0c82a1375d49f85b3a2ef2059fdd7625a21caf184784690fd3e78183e68a62",
+  "first": "2006-01-03",
+  "last": "2022-12-30",
+  "rows": 4279,
+  "other_factor_performance_not_examined": true
+}
