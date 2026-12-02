@@ -1,0 +1,17 @@
+{
+  "paper": "P148",
+  "scope": "ExternalOSAPmonthlyEarningsSurpriseEWdecilehigh-minus-low,priceabs>5. NotnativeFoster1984eventstudyreplication, notBernardThomaspaper.",
+  "inputs": "Pinned2023.08OSAP selectedEarningsSurprisecolumnonly, end2022. Verify sourceunitspercentdivide100/Sign+1/monthly1lag. Auditupstreamquarterlydataavailabilitybeforeexecutablecausalclaim; do not infer announcementtimestamp frommonthlabel.",
+  "windows": {
+    "original": [
+      "1974-01",
+      "1981-12"
+    ],
+    "later": [
+      "1984-11",
+      "2022-12"
+    ]
+  },
+  "gate": "Bothwindowspositiveannualarithmeticgrossspreadandallstationarybootstrap95%lower>0for3/12/24month10000pathsseed148000+block original,148100+block later. Nativeeventstudyaccuracy nottested bythisgate. IfpassregisterfixedNYSE20capscreen separately; iffailand noactualdatachange nextpaper, no alternativeearningssignal/surprise/window rescue.",
+  "limitations": "Publishedexternalaggregatepreliminarydevelopment, notindependentconfirmation. RawEPS/eventtiming/identifier/prices/holdings/delists/borrow/costs stillneeded. No10kaccountCAGR/rankings/paperordersfromgrossspread. No2024-2025observations/liveorders."
+}
