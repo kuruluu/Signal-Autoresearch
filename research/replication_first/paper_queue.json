@@ -1518,9 +1518,9 @@
     {
       "id": "P174",
       "title": "Leverage Aversion and Risk Parity",
-      "status": "causal_SPY_IEF_ledger_synthetic_tests_passed_before_outcomes",
+      "status": "causal_SPY_IEF_registered_economic_and_drawdown_gates_failed",
       "reproduction": "Original excess-return portfolios recovered; fullsamplevolatilityscale flagged noncausal",
-      "signal": "OriginalRP7.987200%annualexcess/paired+4.145175pp allCIpositive; fullsample scale not tradable",
+      "signal": "P174 prior-only SPY/IEF risk parity failed registered contemporary mechanism/economic test, March2012-December2023. Primary8%APR synthetic net CAGR1.742288% versus60/40 benchmark8.415433%; daily maximum drawdown38.480749% versus21.266479%. Annual paired loggrowth -6.351088pp; all stationary-bootstrap95% intervals belowzero (3/12/24monthblocks). Conditional daily-drawdown95thpercentiles52.874974%,56.415072%,55.134805%, exceeding even50%tier. ZeroAPR strategyCAGR7.096540% also below benchmark;4%APR4.395066%. No maintenance/equity failure. No leaderboard admission or orders.",
       "evidence": [
         "p174_audit/completion.json",
         "p174_audit/METHOD_AUDIT.txt",
@@ -1533,7 +1533,10 @@
         "p174_causal_001/registration.json",
         "p174_causal_001/METHOD_AUDIT.txt",
         "p174_causal_001/completion.json",
-        "p174_causal_001/quality_summary.json"
+        "p174_causal_001/quality_summary.json",
+        "p174_causal_001/analysis_freeze.json",
+        "p174_causal_001/results.json",
+        "p174_causal_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1551,5 +1554,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Add P174 statistical runner and paired monthly-block bootstrap retaining within-month daily drawdowns; freeze full code/tests/source hashes then run registered0/4/8APR scenarios with primary8% gate."
+  "next_action_on_resume": "Select next untested paper with recoverable native methods/data; preserve failed P174 causal branch without outcome-selected retuning. Batch next research milestones into coherent commit waves."
 }

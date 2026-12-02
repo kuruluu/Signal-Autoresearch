@@ -1,0 +1,182 @@
+{
+  "primary_financing_apr": 0.08,
+  "scenarios": {
+    "apr_00": {
+      "risk_parity": {
+        "sessions": 2978,
+        "ending_equity": 22503.548645294504,
+        "synthetic_net_cagr": 0.07096540221484382,
+        "daily_max_drawdown": 0.3297187557810588,
+        "fees_usd": 374.58793763767494,
+        "financing_usd": 0.0,
+        "traded_notional_usd": 177175.87527534988,
+        "trade_tickets": 286,
+        "max_marked_gross_leverage": 2.084200642618866,
+        "maintenance_or_equity_failure": false,
+        "breaches": []
+      },
+      "benchmark": {
+        "sessions": 2978,
+        "ending_equity": 26009.780055737487,
+        "synthetic_net_cagr": 0.08415432519523702,
+        "daily_max_drawdown": 0.2126647923511389,
+        "fees_usd": 326.24232155328906,
+        "financing_usd": 0.0,
+        "traded_notional_usd": 80484.64310657803,
+        "trade_tickets": 286,
+        "max_marked_gross_leverage": 1.0,
+        "maintenance_or_equity_failure": false,
+        "breaches": []
+      }
+    },
+    "apr_04": {
+      "risk_parity": {
+        "sessions": 2978,
+        "ending_equity": 16633.698395527488,
+        "synthetic_net_cagr": 0.043950661819910586,
+        "daily_max_drawdown": 0.35227789839417967,
+        "fees_usd": 360.6648803255215,
+        "financing_usd": 4589.153089431153,
+        "traded_notional_usd": 149329.76065104292,
+        "trade_tickets": 286,
+        "max_marked_gross_leverage": 2.0899188204745838,
+        "maintenance_or_equity_failure": false,
+        "breaches": []
+      },
+      "benchmark": {
+        "sessions": 2978,
+        "ending_equity": 26009.780055737487,
+        "synthetic_net_cagr": 0.08415432519523702,
+        "daily_max_drawdown": 0.2126647923511389,
+        "fees_usd": 326.24232155328906,
+        "financing_usd": 0.0,
+        "traded_notional_usd": 80484.64310657803,
+        "trade_tickets": 286,
+        "max_marked_gross_leverage": 1.0,
+        "maintenance_or_equity_failure": false,
+        "breaches": []
+      }
+    },
+    "apr_08": {
+      "risk_parity": {
+        "sessions": 2978,
+        "ending_equity": 12267.177137416644,
+        "synthetic_net_cagr": 0.01742287859411107,
+        "daily_max_drawdown": 0.38480748734129866,
+        "fees_usd": 349.68252426327274,
+        "financing_usd": 7802.682095619636,
+        "traded_notional_usd": 127365.04852654545,
+        "trade_tickets": 286,
+        "max_marked_gross_leverage": 2.095682376864241,
+        "maintenance_or_equity_failure": false,
+        "breaches": []
+      },
+      "benchmark": {
+        "sessions": 2978,
+        "ending_equity": 26009.780055737487,
+        "synthetic_net_cagr": 0.08415432519523702,
+        "daily_max_drawdown": 0.2126647923511389,
+        "fees_usd": 326.24232155328906,
+        "financing_usd": 0.0,
+        "traded_notional_usd": 80484.64310657803,
+        "trade_tickets": 286,
+        "max_marked_gross_leverage": 1.0,
+        "maintenance_or_equity_failure": false,
+        "breaches": []
+      }
+    }
+  },
+  "primary_inference": {
+    "months": 142,
+    "annual_paired_loggrowth": -0.06351088336717392,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_paired_loggrowth_ci95": [
+          -0.09853561513306863,
+          -0.03013054959859501
+        ],
+        "conditional_cagr_ci95": {
+          "risk_parity": [
+            -0.047284209533908814,
+            0.07627508510416388
+          ],
+          "benchmark": [
+            0.03588360803384472,
+            0.13187974119954396
+          ]
+        },
+        "conditional_daily_drawdown_p95": {
+          "risk_parity": 0.5287497448937681,
+          "benchmark": 0.2760288300737165
+        }
+      },
+      {
+        "block_months": 12,
+        "annual_paired_loggrowth_ci95": [
+          -0.10497951210607047,
+          -0.026214672927436563
+        ],
+        "conditional_cagr_ci95": {
+          "risk_parity": [
+            -0.05050548180435016,
+            0.07530803856329144
+          ],
+          "benchmark": [
+            0.0413678925613462,
+            0.12379873151838242
+          ]
+        },
+        "conditional_daily_drawdown_p95": {
+          "risk_parity": 0.5641507234078375,
+          "benchmark": 0.26915106154053314
+        }
+      },
+      {
+        "block_months": 24,
+        "annual_paired_loggrowth_ci95": [
+          -0.10395695754331662,
+          -0.0282859709123531
+        ],
+        "conditional_cagr_ci95": {
+          "risk_parity": [
+            -0.04594202147451188,
+            0.07014482372762114
+          ],
+          "benchmark": [
+            0.047775500069468256,
+            0.11769083712879444
+          ]
+        },
+        "conditional_daily_drawdown_p95": {
+          "risk_parity": 0.5513480491318995,
+          "benchmark": 0.25804426147472137
+        }
+      }
+    ],
+    "uncertainty_scope": "Fixed realized rule-return month blocks retaining daily paths; targets, financing and fees are not re-estimated on synthetic market paths."
+  },
+  "primary_economic_gate": false,
+  "drawdown_tiers": {
+    "20": {
+      "actual_drawdown_fits": false,
+      "bootstrap_p95_fits": false,
+      "eligible_for_further_execution_validation": false
+    },
+    "30": {
+      "actual_drawdown_fits": false,
+      "bootstrap_p95_fits": false,
+      "eligible_for_further_execution_validation": false
+    },
+    "50": {
+      "actual_drawdown_fits": true,
+      "bootstrap_p95_fits": false,
+      "eligible_for_further_execution_validation": false
+    }
+  },
+  "advance": false,
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "independent_confirmation": false,
+  "limits": "Adjusted units, modeled financing/fees, shared previously viewed history. No broker orders or actual-share/dividend/margin certification."
+}

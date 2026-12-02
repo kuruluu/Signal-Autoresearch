@@ -1,0 +1,14 @@
+{
+  "stage": "Registered timing/accounting/inference tests passed before historical performance",
+  "hashes": {
+    "research/data/SPY.csv": "7019af1ceeac8b4305fc321f882de1ec3669253f250793cdc941f93744432640",
+    "research/data/IEF.csv": "3e4508996a0ff3149e272c881e20db43f3f8971aef0c7ba3a244a97ec3fc119e",
+    "researchlab/p174_causal_run.py": "d040f7d6764edea7621daab1bea65aee5f96d39fe8fc6f722214aa7b385c8442",
+    "researchlab/p174_causal.py": "1885a40b681fc22b17503e97ba306d69912b6e7c19ac81e1cd7959fc1a331bc7",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p174_causal.py": "6447a71109dd08150aea2865aa024ebaf25ce6f800ce9483c3f673d7fed394d5",
+    "tests/test_p174_causal_inference.py": "1976bde99a5c9829ed33a51f57c96d601c37036cb084a3dca668e7c1ad50d348",
+    "research/replication_first/p174_causal_001/registration.json": "1747930eaac9c3657c8452b7907daefaa041892fc5e06c335749c331344d3450",
+    "research/replication_first/p174_causal_001/completion.json": "b7286f469bdc3c643eea7bb03609e3bc0decb9cfece5189ed1745a529f5a4a29"
+  }
+}
