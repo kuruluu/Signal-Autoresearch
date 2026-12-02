@@ -1,0 +1,11 @@
+{
+  "cached_package": "research/replication_first/p140_audit/native_package.zip",
+  "sha256": "d787563cc79dd3a757972ff6a06e2f0b213407e4532ae1fdbab859bd7450003c",
+  "member": "Returns_econ_tech_data.xls",
+  "sheet": "Monthly",
+  "rows": 1692,
+  "first": 187101,
+  "last": 201112,
+  "required_columns_complete": true,
+  "local_forecast_performance_computed": false
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "Synthetic method comparison only; not market outcome",
+  "seed": 179,
+  "current36monthfit_allformation_residual_score": 0.18531559630704839,
+  "stored_rolling_endpoint_residual_score": 0.29462083082371343,
+  "cached_code_sha256": "54f8dc94f4bfe877ba0ad017971b1195c5d561e1a21c71e4dafeb2aaa4ac478c",
+  "conclusion": "Different coefficient vintages change residual momentum score even with identical observations and final skip month."
+}

@@ -1,0 +1,10 @@
+{
+  "stage": "Tests and input hashes/calendar passed before outcomes",
+  "hashes": {
+    "researchlab/p180_sop.py": "f0117b8ab6970b22b21a67d13dd0484103b3e9876063dfec3f78fd86ed33a470",
+    "researchlab/p180_run.py": "bae496860704da83ec89245b0782c89b9d81602624e8d2dd184dfde350d9ae1f",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p180_sop.py": "48ce07d80c1d34e437941211a03fb81ad6b618867ff0d9fb02541ffc13e22b91",
+    "research/replication_first/p180_historical_001/registration.json": "4eb06532433fdb747d4b2b5f1ceb78548aaae1721db62e13d62f854081ac4d1a"
+  }
+}

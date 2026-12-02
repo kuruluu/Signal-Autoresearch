@@ -103,5 +103,6 @@
   "P176_mechanism": "1980Apr-2022Jan BRK and US factors used;393developmentmonthly strategyreturns1985Apr-2017Dec and37later2019Jan-2022Jan evaluated;2018only updates estimation. All viewed development, no independentconfirmation or2024-2025bars.",
   "P177_mechanism": "US2022archive1957Jun-2022Jan inputs inspected;1957Jul-2012Dec666month descriptive regression,1962Jul-2012Dec606monthly causalhedge and2019Jan-2022Jan37later evaluated.2013-2018only updates estimation. Viewedhistoricaldevelopment; no sealedobservations orindependentconfirmation.",
   "P178_inputs": "Bounded2006-2023dailyadjustedclose13ETFseries acquired;UWC404. Coverage/positivity only, no spread performance. Author2012draft historical published stats incidentally displayed by methods search prior knowledge only. No2024-2025bars acquired.",
-  "P178_partial": "SixoriginalrecoverableETFpairdailyreturns2007Jan26-2022Dec30computed;992historical2007-2010 and2518later2013-2022dailyspreads evaluated withFrenchRF.2011-2012unscored. No sealedobservations or independentconfirmation."
+  "P178_partial": "SixoriginalrecoverableETFpairdailyreturns2007Jan26-2022Dec30computed;992historical2007-2010 and2518later2013-2022dailyspreads evaluated withFrenchRF.2011-2012unscored. No sealedobservations or independentconfirmation.",
+  "P180_historical": "Revised2013packageIndex/D12/E12 1927Dec-2007Dec used;720forecasts1948Jan-2007Decandpairedbootstrap evaluated. Historicaldevelopment,not independentconfirmation. No sealed2024-2025data."
 }

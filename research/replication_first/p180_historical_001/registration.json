@@ -1,0 +1,30 @@
+{
+  "id": "P180_historical_001",
+  "stage": "registered_before_local_SOP_outcomes",
+  "classification": "Explicit revised-data constructed-return historical mechanism, not exactnative numerical reproduction, real-time earnings validation or trading strategy",
+  "input": {
+    "path": "research/replication_first/p140_audit/native_package.zip",
+    "sha256": "d787563cc79dd3a757972ff6a06e2f0b213407e4532ae1fdbab859bd7450003c",
+    "member": "Returns_econ_tech_data.xls",
+    "sheet": "Monthly",
+    "fields": "Date,S&P500index,D12,E12"
+  },
+  "method": "Single baseline no multiple growth: at endmontht forecast nextmonthlylogreturn as (log(E12_t)-log(E12_t-240))/240 + log1p(D12_t/(12*P_t)). D12 annualtrailingsum monthlyconversion explicit. Target nextmonthlyconstructedlogtotalreturn log((P_t+1+D12_t+1/12)/P_t), not CRSPalternate marketreturn. Rollingmeanmonthlyearningsloggrowth telescopes exactly to240monthlogchange. Revised/smoothedE12 not proven known at t.",
+  "evaluation": "1948Jan-2007Dec720forecasts; training mean constructedmonthlylogreturns1928Jan through formationmonth, at least240returns by1947Dec. No extending targetwindow tofit results.",
+  "benchmark": "Expanding historical mean of same constructedlogreturn through t. No alternate chosen target/model afteroutcomes.",
+  "inference": "R2OS=1-sum(SOPerrorSquared)/sum(meanerrorSquared); pairedlossimprovement=meanerrorSquared-SOPerrorSquared. Stationarybootstrap10000paths blocks3,12,24months,seeds180100+block. Gate R2OSpositive and all95%lowerboundsmeanlossimprovement>0. Bootstrap fixedforecastlosses,not reestimate forecaston syntheticprices.",
+  "published_reference": "PublishedmonthlyR2OS1.32% prior known. Report discrepancy without parameter/target/unitsearch tofit it; mixedvintage/constructedreturndefinition may differ.",
+  "tests_before_outcomes": [
+    "Futureprice/earnings perturbation cannotchangeearlierforecasts",
+    "240monthloggrowth telescopingidentity",
+    "Annualdividendto monthlyconversion",
+    "Same target for meanandSOP and full720monthcalendar"
+  ],
+  "limits": [
+    "No postpublicationvalidation yet;2021extensionarchive lacksrequiredlevelseries",
+    "Revisedearnings/dividends may be interpolated/releasedlater; do notcallreal-timecausal or tradeable",
+    "Forecastlogreturnimprovement not fundedCAGR or validatededge",
+    "No tiers/orders/netexecutionclaims"
+  ],
+  "failure_policy": "No rescuebywindows,targets,D12conversion,lookback,multiplemodel orthresholdchanges; preservenonmatches/failures."
+}

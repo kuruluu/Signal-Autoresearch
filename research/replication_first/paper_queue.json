@@ -1595,6 +1595,33 @@
         "p178_audit/ACCESS_AUDIT.txt"
       ],
       "signal": "P178 explicit6pair gross dailyreset mechanism passes both registered windows. Historical2007Jan26-2010Dec31N992 annualarithmeticgross excess spread1.131374%,95%CIs21day[0.551023,1.852297]%,63[0.611595,1.835275]%,126[0.619452,1.815760]%. Later2013Jan2-2022Dec30N2518 mean0.720535%,95%CIs21[0.495361,0.948035]%,63[0.569809,0.872012]%,126[0.601557,0.847327]%. Allsixpair diagnosticmeanspositive, no pair selection. Three synthetic tests pass and frozenhashesverified. Initial synthetic test error from dataframe method-name collision/chained assignment corrected before freeze and any outcomes; no parameter changes."
+    },
+    {
+      "id": "P179",
+      "title": "Residual Momentum",
+      "status": "set_aside_cached_coefficient_vintage_mismatch_native_panel_absent_untested",
+      "evidence": [
+        "p179_audit/completion.json",
+        "p179_audit/METHOD_AUDIT.txt",
+        "p179_audit/quality_summary.json"
+      ]
+    },
+    {
+      "id": "P180",
+      "title": "Forecasting stock market returns: The sum of the parts is more than the whole",
+      "status": "positive_historical_SOP_real_time_availability_and_later_level_inputs_blocked",
+      "evidence": [
+        "p180_audit/completion.json",
+        "p180_audit/METHOD_AUDIT.txt",
+        "p180_audit/quality_summary.json",
+        "p180_audit/INPUT_RECOVERY.txt",
+        "p180_historical_001/registration.json",
+        "p180_historical_001/analysis_freeze.json",
+        "p180_historical_001/results.json",
+        "p180_historical_001/INTERPRETATION.txt",
+        "p180_audit/ACCESS_AUDIT.txt"
+      ],
+      "signal": "P180 registered revised-data constructed-return SOP historical test passes.1948Jan-2007Dec720monthlyforecasts; R2OS1.206715654%,versuspublishedreference1.32%,difference-0.113284346percentagepoints. Meanpairedsquared-errorimprovement2.0303594e-5;95%CIs3months[6.043115e-6,3.495352e-5],12[5.582012e-6,3.633641e-5],24[5.779146e-6,3.731942e-5],alllower>0. Three syntheticunit/telescoping/futureinvariance/calendar tests passed; frozenhashesverified. No postoutcomeparameter/targetchanges tofitreference."
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1611,5 +1638,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select nextpaper. P178positivepartialeffect preserved,currentregisteredbasket blocked by verifiedSAAnonshortable; do notdropassetto rescue. Native7pairUWCmissing. Revisit when actualeligibility/inputchange."
+  "next_action_on_resume": "Move nextpaper. P180positivehistoricalforecast preserved,notvalidatedtradingedge; revisitonly datedearnings/dividendvintages orfaithfulsafeextension. BatchpublishP179/P180completedwave."
 }

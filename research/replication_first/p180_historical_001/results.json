@@ -1,0 +1,35 @@
+{
+  "months": 720,
+  "R2OS": 0.012067156541445745,
+  "published_reference_R2OS": 0.0132,
+  "difference_from_reference": -0.001132843458554255,
+  "mean_loss_improvement": 2.030359434388233e-05,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "mean_loss_improvement_ci95": [
+        6.043114907777839e-06,
+        3.4953523624569515e-05
+      ]
+    },
+    {
+      "block_months": 12,
+      "mean_loss_improvement_ci95": [
+        5.582012214117255e-06,
+        3.633641305861504e-05
+      ]
+    },
+    {
+      "block_months": 24,
+      "mean_loss_improvement_ci95": [
+        5.7791459545988895e-06,
+        3.731941818001743e-05
+      ]
+    }
+  ],
+  "gate": true,
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "Constructed monthly dividend return and revised2013levels; no exact native-vintage/target or real-time earnings claim. No later validation, funded CAGR or orders."
+}
