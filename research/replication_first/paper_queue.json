@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": "P144",
-  "active_stage": "P144_fixed_calibration_capped_market_registered",
+  "active_paper": null,
+  "active_stage": "P144_gross_allocation_gate_and_all_DD_tiers_failed",
   "papers": [
     {
       "id": "P24",
@@ -1079,13 +1079,17 @@
     {
       "id": "P144",
       "title": "Volatility-Managed Portfolio: Does It Really Work?",
-      "status": "native_fixed_C_capped_market_registered_before_outcomes",
-      "reproduction": "Originaldata/StataOSactivebranchaudited; no numericpublishedtarget available",
-      "signal": "Pending grossallocationtest; no validatedstrategy",
+      "status": "native_code_reproduction_gross_precision_and_risk_failed",
+      "reproduction": "Vector and independentcalendarloop match exactly; no nativepublishedtabletarget",
+      "signal": "GrossCAGR13.15765%, DD75.95925%; allrisktiers and lossbootstrapgate fail",
       "evidence": [
         "p144_audit/completion.json",
         "p144_audit/METHOD_AUDIT.txt",
-        "p144_native_001/registration.json"
+        "p144_native_001/registration.json",
+        "p144_native_001/analysis_freeze.json",
+        "p144_native_001/registration_addendum.json",
+        "p144_native_001/results.json",
+        "p144_native_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1103,5 +1107,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Implement native fixed calibration capped2 market allocation; synthetic causality/calibration/cap/RF/DD checks, freeze before gross performance."
+  "next_action_on_resume": "Next distinct paper; retain P144 allocation failure and do not tune leverage/cap/window to this path."
 }

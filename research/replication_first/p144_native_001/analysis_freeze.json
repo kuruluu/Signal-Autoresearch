@@ -1,0 +1,9 @@
+{
+  "stage": "Synthetic causality/calibration/cap/RF/DD checks passed before outcomes",
+  "hashes": {
+    "researchlab\\p144_native.py": "f6f386e99fcefbfd6ecbeff609ce91c9f3b5f922a2e979133041bdd673e9a288",
+    "tests\\test_p144_native.py": "bd083d7f26208002b7497d1c0cb98c3d8dcb660e2b426705a618cf405aa5e096",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p144_native_001\\registration.json": "1a7666ed2689ac33f1501df4b7dc1bf94132c350403351609d17cc7c064091ce"
+  }
+}

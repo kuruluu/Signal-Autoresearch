@@ -138,3 +138,5 @@ P138one-monthnativeSIIforecast:authorsavedR2OSreproducedto1.11e-14pp;1.94percent
 P140: Exact native forecast replication alone does not establish robust incremental accuracy. One-PC technical aggregate reduced MSE0.65084%, but all registered loss-bootstrap intervals includedzero. Preserve numerical success separately from advancement failure; no execution claim.
 
 P141: C-ENet laggedanomaly-to-market forecast exactly replicated, R2OS2.81239%, but all predeclared loss-bootstrap CIs span zero. Like P138/P140, exact native forecast match and positive point MSE gain do not alone prove robust incremental accuracy or executable payoff. No successful-signal commonality claimed.
+
+P144: Higher gross CAGR is insufficient: fixed prior-only volatility normalization/capped2 strategy CAGR13.16% vs10.55% market came with75.96%month-endDD, above all risk tiers, and uncertain loggrowth advantage. No successful signal claimed; preserve financing/cost omission and avoid fullsample normalization.

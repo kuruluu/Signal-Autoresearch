@@ -1,0 +1,49 @@
+{
+  "months": 977,
+  "calibration_C": 0.002320700621053962,
+  "independent_max_abs_difference": 0.0,
+  "strategy": {
+    "gross_cagr": 0.13157650743096272,
+    "month_end_max_drawdown": 0.7595924907259042,
+    "native_dd_without_initial_wealth": 0.7595924907259042,
+    "excess_sharpe": 0.5102867238493896,
+    "terminal_gross_wealth_10000": 234836730.67418534
+  },
+  "market": {
+    "gross_cagr": 0.10551402030669567,
+    "month_end_max_drawdown": 0.5039438244018957,
+    "native_dd_without_initial_wealth": 0.5039438244018957,
+    "excess_sharpe": 0.4995756371997203,
+    "terminal_gross_wealth_10000": 35225438.40608286
+  },
+  "monthly_gross_alpha": 0.0013325892822175982,
+  "market_beta": 1.2766778016353315,
+  "monthly_mean_loggrowth_advantage": 0.0019417830153630616,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "monthly_loggrowth_advantage_ci95": [
+        -0.0003073165300200243,
+        0.004148780986013594
+      ]
+    },
+    {
+      "block_months": 12,
+      "monthly_loggrowth_advantage_ci95": [
+        -0.0004501033350175549,
+        0.004298237773947252
+      ]
+    },
+    {
+      "block_months": 24,
+      "monthly_loggrowth_advantage_ci95": [
+        -0.0004877446596686224,
+        0.004315337657434567
+      ]
+    }
+  ],
+  "advance": false,
+  "strategy_validated": false,
+  "independent_confirmation": false,
+  "costs_and_borrowing_spread_included": false
+}
