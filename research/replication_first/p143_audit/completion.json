@@ -1,0 +1,20 @@
+{
+  "url": "https://guofuzhou.github.io/ESI.xlsx",
+  "sha256": "1a617aaae8e354e081215ecac5090e02716cd5d4dfb95958039bfbac9959ceba",
+  "sheets": [
+    "ESI"
+  ],
+  "appendix": {
+    "url": "https://guofuzhou.github.io/ESI_appendix.pdf",
+    "sha256": "b92f6e727195f9a97d78a0629d086e47d36d062ddcb7975fa7d54915f2e35351"
+  },
+  "input_schema": {
+    "rows": 151,
+    "date_start": 200806,
+    "date_end": 202012,
+    "columns": [
+      "Date",
+      "Employee Sentiment Index"
+    ]
+  }
+}
