@@ -1,0 +1,66 @@
+{
+  "windows": {
+    "original_metadata": {
+      "months": 449,
+      "annual_arithmetic_gross_spread": 0.05909255245109869,
+      "sharpe": 0.44005695145232926,
+      "bootstrap": [
+        {
+          "block_months": 3,
+          "annual_arithmetic_mean_ci95": [
+            0.01814616175696575,
+            0.10098435397188378
+          ]
+        },
+        {
+          "block_months": 12,
+          "annual_arithmetic_mean_ci95": [
+            0.0196772306097338,
+            0.09826687059572563
+          ]
+        },
+        {
+          "block_months": 24,
+          "annual_arithmetic_mean_ci95": [
+            0.020595362064808023,
+            0.09737007794388716
+          ]
+        }
+      ],
+      "gate": true
+    },
+    "later": {
+      "months": 207,
+      "annual_arithmetic_gross_spread": -0.00035114404638922087,
+      "sharpe": -0.002848174985216164,
+      "bootstrap": [
+        {
+          "block_months": 3,
+          "annual_arithmetic_mean_ci95": [
+            -0.053083197664892334,
+            0.05583697082198921
+          ]
+        },
+        {
+          "block_months": 12,
+          "annual_arithmetic_mean_ci95": [
+            -0.048315577322233266,
+            0.04909068185633262
+          ]
+        },
+        {
+          "block_months": 24,
+          "annual_arithmetic_mean_ci95": [
+            -0.04253023450994466,
+            0.04072587996056748
+          ]
+        }
+      ],
+      "gate": false
+    }
+  },
+  "advance": false,
+  "native_replication": false,
+  "strategy_validated": false,
+  "independent_confirmation": false
+}

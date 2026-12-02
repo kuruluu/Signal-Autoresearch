@@ -1,0 +1,1 @@
+Initial run aborted at later-window completeness assertion. Later missing2022Sep-Dec; no completed result file. Original-window statistics computed in process before abort but not saved/printed. Coverage-only endpoint correction documented before later statistics. Original registration and freeze embedded in addendum.

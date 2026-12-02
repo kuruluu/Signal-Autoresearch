@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign+1 EW deciles July annual12month; June daily regression shiftedJuly; firstAugust holding; external individual D1 not native main portfolio measure",
+  "hashes": {
+    "researchlab\\p165_external.py": "17060623399086b80877f75de3ea69a69cbc4741a3e4fa2913313548a9809237",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p165_external_001\\registration.json": "433dc031e0eef15920c93acbc02d16b887b11cccf64a231f639adfb48592c575",
+    "research\\replication_first\\p165_external_001\\registration_addendum.json": "5f4766d9b83876bf6cb23c3fa7551af2c39188f56cbaac273229a0b65f76c257",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p165_audit\\PriceDelay.do": "b1cd7dfab040b040ea90beb17a366063dccad500529d5d83690852cbe1fed6fe",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995"
+  }
+}
