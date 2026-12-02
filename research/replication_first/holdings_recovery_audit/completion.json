@@ -1,0 +1,14 @@
+{
+  "primary_author_page": "https://mysimon.rochester.edu/novy-marx/",
+  "repository": "https://github.com/velikov-mihail/AssayingAnomalies",
+  "pinned_tree": "e32ebbfefef27bb9fd2a5bf175f7cdb26e9e06ed",
+  "read_only": [
+    "repository tree",
+    "README.md",
+    "inputs/gibbs/README.md"
+  ],
+  "financial_observations_downloaded": false,
+  "new_entitlement": false,
+  "gibbs_documented_bounds": "1926-2024; do not fetch fullcsv",
+  "requirements": "WRDS CRSP/Compustat/CIZ entitlement; safely bounded pre2024spreadsource if needed"
+}
