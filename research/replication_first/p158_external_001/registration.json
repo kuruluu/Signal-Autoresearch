@@ -1,0 +1,8 @@
+{
+  "paper": "P158",
+  "scope": "External OSAP RD high-minus-low EW quintiles, annual June formation and12month holding. xrd/formation-market-cap, sixmonth annual-accounting availability plus nextmonth returns. Not native replication.",
+  "windows": {"original_metadata":["1975-01","1995-12"],"later":["2003-01","2022-12"]},
+  "source": "Pinned2023.08 OSAP RD column only, percent divided100, Sign+1 already oriented. Metadata years are not asserted exact native endpoints.",
+  "gate": "Both windows positive annual arithmetic gross mean and all3/12/24month stationary-bootstrap95% lower bounds above0;10000draws, seeds158000+block original158100+block later. If pass separately register fixed NYSE20 size screen before filtered outcomes. If fail no alternative denominator, advertising, endpoint, horizon or filter rescue.",
+  "limits": "Viewed historical development, not independent confirmation, native table or causal replication. Gross spread not account CAGR. Actual holdings/cost/borrow/margin evidence required for risk-tier admission or trades. No sealed2024-2025 observations."
+}
