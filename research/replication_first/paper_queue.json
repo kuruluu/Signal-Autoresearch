@@ -1,8 +1,8 @@
 {
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
-  "active_paper": null,
-  "active_stage": "P151_external_original_positive_later_failed",
+  "active_paper": "P152",
+  "active_stage": "P152_external_CF_registered_before_outcomes",
   "papers": [
     {
       "id": "P24",
@@ -1191,6 +1191,18 @@
         "p151_external_001/results.json",
         "p151_external_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P152",
+      "title": "Contrarian Investment, Extrapolation, and Risk",
+      "status": "external_CF_registered_before_outcomes",
+      "reproduction": "PrimarymethodsandOSAPformulaverified;April/Juneformationtranslationdisclosed",
+      "signal": "Pendingexternalcashflowvalueeffectpersistence",
+      "evidence": [
+        "p152_audit/completion.json",
+        "p152_audit/METHOD_AUDIT.txt",
+        "p152_external_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1207,5 +1219,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextdistinctpaper; preserveP151externalhistoricaleffect andlaterprecisionfailure withoutconditionalfilteractivation."
+  "next_action_on_resume": "VerifyNYSE/AMEXfilter/annualJune12monthportfolioengine; freeze CFselectedcolumn beforeoriginal/latergrosspersistence tests."
 }

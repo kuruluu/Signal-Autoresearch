@@ -1,0 +1,17 @@
+{
+  "paper": "P152",
+  "scope": "ExternalCFpositive high-minus-low EW deciles annualJuneassignment12monthholding,NYSE/AMEX. Cashflowib+dp dividedmve. Not exactnativeAprilformation/5yearbuyhold/2Dsort/riskexplanation replication.",
+  "windows": {
+    "original": [
+      "1968-05",
+      "1990-04"
+    ],
+    "later": [
+      "1995-01",
+      "2022-12"
+    ]
+  },
+  "source": "Pinned2023.08OSAPCFcolumnonly percentdivide100. Sixmonthaccountingavailability andoneholdingmonthlag auditedsharedengine. Noendpoint/calendar/weight selection.",
+  "gate": "Positiveannualarithmeticgrossspread andall95%lower>0at3/12/24month10000stationarypathsseeds152000+blockoriginal152100+blocklater,bothwindows. IfpassseparatelyregisterfixedNYSE20capscreenbeforefilteredoutcomes. Iffailnextpaper noalternativevalue/2D/holdingvariantrescue.",
+  "limitations": "Originalrisk-vs-mispricingcausalinterpretation nottestedbygrossspread. Allhistoricaldevelopment, not independentconfirmation. Grosszero-investmentspreadnot10000accountCAGR, needholdings/prices/delists/borrow/cost/margin/DDuncertainty before rankings/trades. No2024-2025observations ororders."
+}
