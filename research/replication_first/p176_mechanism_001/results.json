@@ -1,0 +1,90 @@
+{
+  "development": {
+    "months": 393,
+    "annual_arithmetic_gross_excess": 0.36335702591471647,
+    "annual_arithmetic_incremental": 0.30270752074619034,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_gross_excess_ci95": [
+          0.23987243930799054,
+          0.4755712032891641
+        ],
+        "annual_incremental_ci95": [
+          0.18607180592379208,
+          0.4100112458621405
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_gross_excess_ci95": [
+          0.2154334792755566,
+          0.5063646449406017
+        ],
+        "annual_incremental_ci95": [
+          0.16628028730329136,
+          0.43268056174969793
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_gross_excess_ci95": [
+          0.21636514691786196,
+          0.5087838775279875
+        ],
+        "annual_incremental_ci95": [
+          0.1707516661151737,
+          0.4298935169014356
+        ]
+      }
+    ],
+    "gate": true,
+    "maximum_absolute_factor_coefficient": 4.085190164053906
+  },
+  "later": {
+    "months": 37,
+    "annual_arithmetic_gross_excess": 0.3563531425199936,
+    "annual_arithmetic_incremental": 0.22293249985215702,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "annual_gross_excess_ci95": [
+          -0.0852128293384233,
+          0.7251127682912738
+        ],
+        "annual_incremental_ci95": [
+          -0.14099613175755069,
+          0.5526566086542241
+        ]
+      },
+      {
+        "block_months": 12,
+        "annual_gross_excess_ci95": [
+          -0.039383917871425006,
+          0.7245083853072786
+        ],
+        "annual_incremental_ci95": [
+          -0.13445042006737154,
+          0.5670494498366762
+        ]
+      },
+      {
+        "block_months": 24,
+        "annual_gross_excess_ci95": [
+          0.008754661765335165,
+          0.6956397831780445
+        ],
+        "annual_incremental_ci95": [
+          -0.09750532296308757,
+          0.5335736131431481
+        ]
+      }
+    ],
+    "gate": false,
+    "maximum_absolute_factor_coefficient": 1.6274533240975493
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "independent_confirmation": false,
+  "limits": "Mixed historical factor vintages; fourcomponentQMJ; factor coefficients are not gross holdings leverage; no fees/borrow/funding. Later37months only. No net capital CAGR or risk-tier certification."
+}

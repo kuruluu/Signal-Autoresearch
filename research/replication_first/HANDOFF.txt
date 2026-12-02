@@ -1664,3 +1664,39 @@ Meaningful progress: True
 P174 prior-only SPY/IEF risk parity failed registered contemporary mechanism/economic test, March2012-December2023. Primary8%APR synthetic net CAGR1.742288% versus60/40 benchmark8.415433%; daily maximum drawdown38.480749% versus21.266479%. Annual paired loggrowth -6.351088pp; all stationary-bootstrap95% intervals belowzero (3/12/24monthblocks). Conditional daily-drawdown95thpercentiles52.874974%,56.415072%,55.134805%, exceeding even50%tier. ZeroAPR strategyCAGR7.096540% also below benchmark;4%APR4.395066%. No maintenance/equity failure. No leaderboard admission or orders.
 Evidence: p174_causal_001/analysis_freeze.json, p174_causal_001/results.json, p174_causal_001/INTERPRETATION.txt
 Next step: Select next untested paper; preserve P174 failure without tuning. Commit completed P174 outcome and policy amendments as one research wave.
+
+CYCLE 250 UPDATE
+Meaningful progress: True
+P175 accepted manuscript methods recovered despite directdownload403. Native conditional-volatility rank weighting and beta-normalized legs distinguished from pooled correlation. Cached AQR workbook has no BAC sheet; no matching cached factor metadata found. Native return inputs still unrecovered; performance untested. Published paper statistics seen as prior knowledge, not replicated evidence.
+Evidence: p175_audit/METHOD_AUDIT.txt, p175_audit/completion.json
+Next step: Continue P175 author/publisher supplement/input recovery, then register only a faithful feasible branch. Keep local until coherent research wave completed.
+
+CYCLE 251 UPDATE
+Meaningful progress: True
+P175 published-version24pagePDF recovered from corresponding author; hash preserved and core method confirmed. Author page/PDF links and targeted dataset searches did not supply BAC returns. Native stock panel absent. Set aside input-blocked and untested, not failed. No proxy test, orders or sealed observations.
+Evidence: p175_audit/INPUT_RECOVERY.txt, p175_audit/completion.json
+Next step: Select next paper with accessible native inputs; preserve P175 for access-triggered revisit. Batch completed investigations before committing.
+
+CYCLE 252 UPDATE
+Meaningful progress: True
+P1762013author draft recovered45pages with hash. AppendixC explicitly provides prior-information strategy, so hindsight in main explanatory fit is not grounds to reject entire paper. Detected t-1/t timing ambiguity requiring explicit resolution, version difference from2018publication and2019Table1correction. Existing nativeBAB and2013-styleQMJ sources identified; Berkshire return input still absent. No local performance computed.
+Evidence: p176_audit/completion.json, p176_audit/METHOD_AUDIT.txt
+Next step: Recover bounded Berkshire data and validate units/vintages/calendar; resolve AppendixC timing then preregister faithful or explicitly labeled contemporary branch. Keep local wave until substantive result/disposition.
+
+CYCLE 253 UPDATE
+Meaningful progress: True
+P176 published2018AppendixC resolves2013draft timing ambiguity: train through montht for t+1,minimum60observations. BoundedBRK-A adjusted prices recovered1980Mar17-2022Dec30,10791rows; requested1975start unavailable, so native1976warmup cannot be reproduced. No strategy outcomes yet; factor vintage/unit audit required before later-start registration.
+Evidence: p176_audit/INPUT_RECOVERY.txt, p176_audit/quality_summary.json
+Next step: Audit nativeBAB and2022archivefourcomponentQMJ factor units/calendar, register explicit later-start mechanism then implement synthetic causality tests before outcomes. Keep wave local.
+
+CYCLE 254 UPDATE
+Meaningful progress: True
+Recovered20220419BAB archive with verifiedCDXdigest andSHA256, finite datecoverage1930Dec-2022Feb; existingQMJ common end2022Jan. Registered P176 mixed-vintage prior-only aggregate-factor mechanism before strategy outcomes. Published timingresolved, fourcomponentQMJ mismatch disclosed; later2019Jan-2022Jan37months, no independentconfirmation/netexecution/rankingclaim.
+Evidence: p176_audit/registration_addendum.json, p176_mechanism_001/registration.json
+Next step: Implement estimator, run synthetic future-invariance/known-exposure/calendar tests, freeze code then evaluate registered fixed windows without tuning. Keep current wave local.
+
+CYCLE 255 UPDATE
+Meaningful progress: True
+P176 mixed-vintage prior-only factor mechanism: development1985Apr-2017Dec393months annual arithmetic gross excess36.335703%,increment30.270752pp versus prior-beta market control; all registered95%CIs positive. Later2019Jan-2022Jan37months gross excess35.635314%,increment22.293250pp, but incremental95%CIs3[-14.099613,55.265661]pp,12[-13.445042,56.704945]pp,24[-9.750532,53.357361]pp. Later gate fails for imprecision; positive point estimate is not reliable executable edge and does not prove absence. No retuning/rescue. Three synthetic tests pass, frozen code/source/registration hashes verified.
+Evidence: p176_mechanism_001/analysis_freeze.json, p176_mechanism_001/results.json, p176_mechanism_001/INTERPRETATION.txt
+Next step: Select next paper with faithful accessible inputs; do not retune P176. Publish completed P175/P176 wave, preserving blocked and inconclusive findings.

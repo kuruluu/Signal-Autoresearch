@@ -1,0 +1,11 @@
+{
+  "id": "P175",
+  "source": "https://research-api.cbs.dk/ws/portalfiles/portal/65819802/lasse_heje_pedersen_et_al_betting_against_correlation_acceptedmanuscript.pdf",
+  "access": "web_reader_available_direct_download_403",
+  "stage": "set_aside_native_factor_or_stock_panel_unrecovered",
+  "performance_computed": false,
+  "sealed_data_accessed": false,
+  "next": "Move to next paper; revisit on new BAC inputs",
+  "published_source": "https://nielsgormsen.com/Papers/Asness_Frazzini_Gormsen_Pedersen_BettingAgainstCorrelation.pdf",
+  "published_sha256": "e2cfd7aaffc8d440bb61466099d5683e8807b40de85167312b6ef61045e99d3c"
+}

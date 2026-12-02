@@ -1,0 +1,13 @@
+{
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BRK-A?period1=186624000&period2=1672531200&interval=1d&events=div%2Csplits",
+  "raw_response_sha256": "b4dcfaedc22c9106cf2a70dd7c80ff73f37d173461f4cff2c214b8e71277ef0b",
+  "csv_sha256": "a8bdaaeb0807f01bf1294643fe39caa58370d40f73691d4f8f7d5b76406abbda",
+  "first": "1980-03-17",
+  "last": "2022-12-30",
+  "rows": 10791,
+  "requested_start": "1975-12-01",
+  "end_exclusive": "2023-01-01",
+  "raw_response_retained": false,
+  "stage": "coverage only; no performance",
+  "limitation": "Current-vintage adjusted prices; current quote metadata not used; requested1975coverage may truncated by provider"
+}

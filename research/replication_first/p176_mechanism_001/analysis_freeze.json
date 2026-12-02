@@ -1,0 +1,10 @@
+{
+  "stage": "Synthetic tests and source/calendar checks passed before performance",
+  "hashes": {
+    "researchlab/p176_mechanism.py": "d619cd590fb6ac6646bf75c02d243fd02261ab56e75b8ef3769d86ff20e039cb",
+    "researchlab/p176_run.py": "11c113322d1236ace5820e4915814b0f55fa3340cfd178687003df31f866cf7e",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p176_mechanism.py": "45c4d66d19d20bb1135d72ee8a3979c54cc827d765c26d4a8908be72d08cc8f9",
+    "research/replication_first/p176_mechanism_001/registration.json": "4d787f0a1a3addb9f4d7965e2ab6918a4bb3c911e1df86ec8181851a3684502a"
+  }
+}
