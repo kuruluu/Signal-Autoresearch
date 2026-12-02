@@ -1,0 +1,10 @@
+{
+  "stage": "Original publisher Plots Ret B dates/D US QMJ only; decimal increments; no alternate outcomes",
+  "hashes": {
+    "researchlab\\p171_author.py": "330604d824034a9aa9c54bb7de4f19e977ffa788c41729924fc8b4a277407347",
+    "research\\replication_first\\p171_audit\\publisher2018_supplement.xlsx": "a483e025f79f97c64a9da2c09b31a2ab1ba815e4eb9adbd119309d79c7325209",
+    "research\\replication_first\\p171_author_001\\registration.json": "90f60636d2894251c4c3d7c75a0007b9c57e01ca6e3dbc7bba75132599386aca",
+    "research\\replication_first\\p171_author_001\\registration_addendum.json": "27668f44bcd9753204f8443661cb740115566bcf4e7087f5eab024ebd8bc9be9",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+  }
+}

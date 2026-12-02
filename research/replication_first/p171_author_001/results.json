@@ -1,0 +1,36 @@
+{
+  "months": 714,
+  "window": [
+    "1957-07",
+    "2016-12"
+  ],
+  "annual_arithmetic_gross_spread": 0.03457611764705883,
+  "sharpe": 0.4697689243467186,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "annual_arithmetic_mean_ci95": [
+        0.012968836974789913,
+        0.05595355378151257
+      ]
+    },
+    {
+      "block_months": 12,
+      "annual_arithmetic_mean_ci95": [
+        0.011642644537815128,
+        0.05740532983193277
+      ]
+    },
+    {
+      "block_months": 24,
+      "annual_arithmetic_mean_ci95": [
+        0.012764876890756303,
+        0.055871898739495794
+      ]
+    }
+  ],
+  "historical_effect_gate": true,
+  "exact_native_table_replication": false,
+  "independent_confirmation": false,
+  "strategy_validated": false
+}

@@ -1464,13 +1464,18 @@
     {
       "id": "P171",
       "title": "Quality minus junk",
-      "status": "original_publisher_aggregate_recovered_registered",
+      "status": "original_author_QMJ_positive_later_execution_pending",
       "reproduction": "Final methods and2018 publisher chart-input workbook recovered; June/July coverage discrepancy explicit",
-      "signal": "Pending original US aggregate test; no later comparable factor/holdings",
+      "signal": "Original3.457612%annualgross/allCIpositive; compatible later data and executable inputs missing",
       "evidence": [
         "p171_audit/completion.json",
         "p171_audit/METHOD_AUDIT.txt",
-        "p171_author_001/registration.json"
+        "p171_author_001/registration.json",
+        "p171_author_001/analysis_freeze.json",
+        "p171_author_001/registration_addendum.json",
+        "p171_author_001/ABORTED_INPUT_CHECK.txt",
+        "p171_author_001/results.json",
+        "p171_author_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1488,5 +1493,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Freeze P171 original publisher workbook/code and test only selected US QMJ increments; preserve coverage/unit and version distinctions."
+  "next_action_on_resume": "For P171 seek compatible bounded pre2024 later factor inputs; verify3versus4component definition before outcomes. If unavailable preserve access blocker and move on; no current unbounded workbook."
 }

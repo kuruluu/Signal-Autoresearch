@@ -1,0 +1,1 @@
+Initial date check aborted before performance statistics: B date cells are integerYYYYMMDD, A contains DATE conversion formula. Selected B dates/D returns unchanged; parse B with explicit%Y%m%d. No numerical return values printed or effect statistics computed before correction.

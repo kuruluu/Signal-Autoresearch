@@ -166,3 +166,5 @@ P165: External daily price-delay spread positive original, essentially zero late
 P166 timing audit: predictive regression coefficient and contemporaneous risk beta are different signals. Lagging portfolio holdings does not repair coefficient-estimation alignment. Synthetic mismatch verified; no actual return test or native rejection.
 
 P170: Earnings-yield external spread positive original/later but later uncertainty spans zero. Similar value-family attenuation/precision limitation to CF; correlated economic stories do not provide independent confirmation or native replication. No executable edge established.
+
+P171 original QMJ aggregate historical spread passes preliminary mean-uncertainty gate. Composite profitability/growth/safety shares economic inputs with prior quality/value/risk papers, so it is not independent confirmation of each component. Compatible later-series definition and executable holdings/costs still required; no strategy validation.

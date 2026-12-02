@@ -1564,3 +1564,9 @@ Paper tables label long sample June1957-December2016, while selected chart-input
 
 Evidence: p171_audit/completion.json, p171_audit/METHOD_AUDIT.txt, p171_author_001/registration.json
 Next step: Freeze P171 original publisher workbook/code and test only selected US QMJ increments; preserve coverage/unit and version distinctions.
+
+CYCLE 238 UPDATE
+Meaningful progress: True
+P171 original publisher US QMJ increments July1957-December2016 N714 verified contiguous, finite. Two input-only aborts preserved in addendum: B numericYYYYMMDD parsing, then General versus percentage display formatting from2006July onward. No effect statistics before corrections; no row deletion/rescaling. Continuous chart-sum formulas verified across format boundary. Decimal-source interpretation retained, mixed formats disclosed. Annual arithmetic gross spread3.457612%,Sharpe0.469769. Annual95% stationary-bootstrap intervals3[1.296884%,5.595355%],12[1.164264%,5.740533%],24[1.276488%,5.587190%],allpositive; preliminary historical gate passes. Native tableJune1957 versus selected chartJuly1957 discrepancy remains; exact table replication false. Author aggregate reconstruction, not independent raw-stock replication or confirmation. Final main3component quality versus current AQR4component description must be resolved before later extension. No compatible later factor, holdings/borrow/financing/cost panel yet; no funded CAGR/DD-tier admission/orders/sealed2024-2025 observations.
+Evidence: p171_author_001/analysis_freeze.json, p171_author_001/registration_addendum.json, p171_author_001/ABORTED_INPUT_CHECK.txt, p171_author_001/results.json, p171_author_001/INTERPRETATION.txt
+Next step: For P171 seek compatible bounded pre2024 later factor inputs; verify3versus4component definition before outcomes. If unavailable preserve access blocker and move on; no current unbounded workbook.

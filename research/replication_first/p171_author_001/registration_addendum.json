@@ -1,0 +1,24 @@
+{
+  "reason": "Initial date check aborted before performance statistics: B date cells are integerYYYYMMDD, A contains DATE conversion formula. Selected B dates/D returns unchanged; parse B with explicit%Y%m%d. No numerical return values printed or effect statistics computed before correction.",
+  "original_analysis_freeze": {
+    "stage": "Original publisher Plots Ret B dates/D US QMJ only; decimal increments; no alternate outcomes",
+    "hashes": {
+      "researchlab\\p171_author.py": "2b9ee1d209ed706e0e07851af3c8af7e7e7d5c0a4e99701e3bbf64e54baa642d",
+      "research\\replication_first\\p171_audit\\publisher2018_supplement.xlsx": "a483e025f79f97c64a9da2c09b31a2ab1ba815e4eb9adbd119309d79c7325209",
+      "research\\replication_first\\p171_author_001\\registration.json": "90f60636d2894251c4c3d7c75a0007b9c57e01ca6e3dbc7bba75132599386aca",
+      "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+    }
+  },
+  "unchanged": "Source hash,selected return series,units,window,bootstrap,seeds,gate",
+  "second_aborted_freeze": {
+    "stage": "Original publisher Plots Ret B dates/D US QMJ only; decimal increments; no alternate outcomes",
+    "hashes": {
+      "researchlab\\p171_author.py": "5f911559503ec3e76002e60ce3dfa8ac7155da1ca79470298af178a538c54767",
+      "research\\replication_first\\p171_audit\\publisher2018_supplement.xlsx": "a483e025f79f97c64a9da2c09b31a2ab1ba815e4eb9adbd119309d79c7325209",
+      "research\\replication_first\\p171_author_001\\registration.json": "90f60636d2894251c4c3d7c75a0007b9c57e01ca6e3dbc7bba75132599386aca",
+      "research\\replication_first\\p171_author_001\\registration_addendum.json": "fff1623ec41de5a7c314688c450389511946c5c660cc2851b8c6bd432d2406ee",
+      "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+    }
+  },
+  "second_input_check": "After date correction, row-format assertion failed: D593:D718 numeric General, earlier D cells0.00%. No effect statistics computed. General is a display format, not evidence of different units; preserve decimal-source interpretation without rescaling or dropping rows. Chart sum formulas continue across boundary; mixed formats disclosed."
+}
