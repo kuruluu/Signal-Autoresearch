@@ -1,0 +1,11 @@
+{
+  "paper": "P140",
+  "scope": "OriginalauthorTECHPCRonecomponentforecastonly,notentiretechnical/macrocombinationpaper",
+  "package_sha256": "d787563cc79dd3a757972ff6a06e2f0b213407e4532ae1fdbab859bd7450003c",
+  "input": "NativeReturns_econ_tech_results.xls generatedinputs only: EquitypremiumB289:B1021 decimal->percent,TechnicalindicatorsB289:O1021 binary. Verify733dates1950Dec-2011Dec and14columns beforeforecastperformance; rawdatareconstructionnotclaimedatthisstage.",
+  "model": "For targetkindex181..732, X[:k]standardizedsampleddof1anddemeanedPCAusingall14columnsavailablethroughpreviousmonth. OnehighestvariancePCscore,includinglastavailablepredictorrow. Regressy[1:k]onPCscore[:-1]withintercept. ForecastwithlatestPCscore. Nativekmax1/IC3selectsoneofonecandidate,not0. PMmean y[:k]. SignflipofPCmustcancelfromforecast. NofullsamplePCA/standardization.",
+  "numeric_target": "SingleauthorstoredC42Out-of-sampleresults,TECH16throwR2OSsecondcolumn. R2OS100*(1-MSEmodel/MSEmean),all552months1966Jan-2011Dec,absdifference<=1e-8percentagepoints. Readnootherperformancecells.",
+  "gate": "Numericalmatch,positiveunadjustedMSEgainandpairedmonthlymeanlossimprovement95%stationarybootstraplower>0all3/12/24month10000pathsseed140000+block. Additionalresearchgate distinctpaperCW/realitycheck; no tradingpayoffinference.",
+  "next": "Onlyifpassesregisterlatercontemporarytransfer/payoffandcost/account/DDtests separately. Nativehistorydevelopmentnotindependentconfirmation. Nochooseindividualtechnicalindicator,regime,PCcountorothermodelafterfailure.",
+  "safety": "Noorders/no sealed2024-2025observations. No $10000CAGR/rankingadmissionfromforecastaccuracyalone."
+}

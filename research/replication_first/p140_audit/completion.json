@@ -1,0 +1,271 @@
+{
+  "url": "https://drive.google.com/uc?export=download&id=1j_NEwo2m576_fosjWmVGAmxtAAqnu4BN",
+  "sha256": "d787563cc79dd3a757972ff6a06e2f0b213407e4532ae1fdbab859bd7450003c",
+  "members": [
+    {
+      "name": "Perform_selection_IC.m",
+      "size": 1070,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        33,
+        18
+      ]
+    },
+    {
+      "name": "Returns_econ_tech_data.xls",
+      "size": 773632,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        21,
+        56
+      ]
+    },
+    {
+      "name": "Returns_econ_tech_results.xls",
+      "size": 1079296,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        34,
+        46
+      ]
+    },
+    {
+      "name": "Estimate_predictive_regressions_in_sample.m",
+      "size": 7925,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        33,
+        38
+      ]
+    },
+    {
+      "name": "Generate_variables.m",
+      "size": 5843,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        22,
+        4
+      ]
+    },
+    {
+      "name": "Generate_wild_bootstrapped_pseudo_samples.m",
+      "size": 4406,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        29,
+        50
+      ]
+    },
+    {
+      "name": "Perform_EM_test.m",
+      "size": 1304,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        39,
+        34
+      ]
+    },
+    {
+      "name": "Estimate_predictive_regressions_in_sample_breaks_cycle.m",
+      "size": 5256,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        39,
+        42
+      ]
+    },
+    {
+      "name": "Estimate_peak_trough_regressions_in_sample.m",
+      "size": 2777,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        43,
+        44
+      ]
+    },
+    {
+      "name": "Generate_wild_bootstrapped_pseudo_samples_dSENT.m",
+      "size": 4423,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        46,
+        30
+      ]
+    },
+    {
+      "name": "Estimate_predictive_regressions_in_sample_dSENT.m",
+      "size": 6445,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        47,
+        50
+      ]
+    },
+    {
+      "name": "Estimate_predictive_regressions_in_sample_dSENT_cycle.m",
+      "size": 4353,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        55,
+        34
+      ]
+    },
+    {
+      "name": "olsWhite.m",
+      "size": 2494,
+      "date": [
+        2013,
+        4,
+        5,
+        9,
+        59,
+        56
+      ]
+    },
+    {
+      "name": "Estimate_conditional_asset_pricing_model_in_sample.m",
+      "size": 8456,
+      "date": [
+        2013,
+        9,
+        3,
+        15,
+        59,
+        30
+      ]
+    },
+    {
+      "name": "Perform_HLN_test.m",
+      "size": 1022,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        10,
+        2
+      ]
+    },
+    {
+      "name": "Estimate_predictive_regressions_out_of_sample.m",
+      "size": 11447,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        9,
+        4
+      ]
+    },
+    {
+      "name": "Perform_CW_test.m",
+      "size": 1007,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        9,
+        32
+      ]
+    },
+    {
+      "name": "Perform_reality_check.m",
+      "size": 5943,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        24,
+        14
+      ]
+    },
+    {
+      "name": "Perform_asset_allocation.m",
+      "size": 2596,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        29,
+        38
+      ]
+    },
+    {
+      "name": "Estimate_utility_gains_out_of_sample.m",
+      "size": 8358,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        29,
+        48
+      ]
+    },
+    {
+      "name": "Estimate_utility_gains_TC_out_of_sample.m",
+      "size": 5454,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        33,
+        0
+      ]
+    },
+    {
+      "name": "README.pdf",
+      "size": 92709,
+      "date": [
+        2013,
+        9,
+        3,
+        16,
+        28,
+        24
+      ]
+    }
+  ],
+  "stage": "Archiveinventoryonly"
+}
