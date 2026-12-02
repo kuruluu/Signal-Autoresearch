@@ -1,0 +1,76 @@
+{
+  "months": 1005,
+  "window": [
+    "1929-04",
+    "2012-12"
+  ],
+  "annual_arithmetic_gross_mean": {
+    "industry_neutral": 0.07790196499564159,
+    "industry_only": 0.026726563624138243,
+    "neutral_minus_industry": 0.05117540137150321
+  },
+  "sharpe": {
+    "industry_neutral": 0.847916685600824,
+    "industry_only": 0.27038805047124687,
+    "neutral_minus_industry": 0.4870018195715363
+  },
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "annual_arithmetic_mean_ci95": {
+        "industry_neutral": [
+          0.05617454346329936,
+          0.09975378983115468
+        ],
+        "industry_only": [
+          0.0030497466633178684,
+          0.05001758462250561
+        ],
+        "neutral_minus_industry": [
+          0.026600741293351257,
+          0.07623534798819981
+        ]
+      }
+    },
+    {
+      "block_months": 12,
+      "annual_arithmetic_mean_ci95": {
+        "industry_neutral": [
+          0.05264125309433388,
+          0.10295158056015624
+        ],
+        "industry_only": [
+          0.0020484881154774794,
+          0.050786256956073195
+        ],
+        "neutral_minus_industry": [
+          0.02547943917585443,
+          0.07716121048595392
+        ]
+      }
+    },
+    {
+      "block_months": 24,
+      "annual_arithmetic_mean_ci95": {
+        "industry_neutral": [
+          0.05198031859495002,
+          0.10500423174002162
+        ],
+        "industry_only": [
+          0.003796663411636541,
+          0.04906467846726161
+        ],
+        "neutral_minus_industry": [
+          0.024893593282954717,
+          0.07791176987183578
+        ]
+      }
+    }
+  ],
+  "primary_gate": true,
+  "paired_gate": true,
+  "advance": true,
+  "exact_fullsample_replication": false,
+  "independent_confirmation": false,
+  "strategy_validated": false
+}

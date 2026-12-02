@@ -1,0 +1,9 @@
+{
+  "stage": "Original selected D/I paired decimal returns only",
+  "hashes": {
+    "researchlab\\p172_author.py": "bd70276e3dbd26ac494dcee6809a46e29a0657eb3c6f5841945a2f3da4065c23",
+    "research\\replication_first\\p172_audit\\original.xlsx": "47c58ea892146ecda51f574085b9eef7fb7cc1b0a622de6f24ac3b8c4517690b",
+    "research\\replication_first\\p172_author_001\\registration.json": "f21c03474e36fad24edd56bf758aeb6b33df6f67c9b9cec04712c0d6544aa1f3",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+  }
+}
