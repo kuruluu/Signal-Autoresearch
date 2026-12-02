@@ -1,0 +1,25 @@
+{
+  "rows": 1152,
+  "cohorts": 1152,
+  "first_finite": 192601,
+  "last_finite": 202112,
+  "finite": 1152,
+  "vintage_checks": [
+    {
+      "cohort": "196412",
+      "overlap": 468,
+      "changed_from_final": 468
+    },
+    {
+      "cohort": "200512",
+      "overlap": 960,
+      "changed_from_final": 960
+    },
+    {
+      "cohort": "202112",
+      "overlap": 1152,
+      "changed_from_final": 0
+    }
+  ],
+  "performance_computed": false
+}

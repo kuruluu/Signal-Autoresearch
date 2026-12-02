@@ -1,0 +1,34 @@
+{
+  "id": "P183_monthly_001",
+  "stage": "registered_before_local_SVIXforecastoutcomes",
+  "classification": "Externalmonthlybound-as-pointforecast transfer withreviseddataandrateproxy, not exactnativeboundcalibration or originaldailyforecast",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p171_audit/aqr_20220307.xlsx": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22"
+  },
+  "unit_audit": "GWZdefinesrsvix1asSVIXsquared; publishedEq12-15annualizedvariance. Usevaluesasdecimalannualvariance,do notsquareagain ordivide100. Sanitymedian0.030384/min0.008223/max0.283216 fitsvarianceunits butrangealoneisnotproof;primarydefinitionprovidesbasis.",
+  "forecast": "At completedformationmontht,one-month simpleexcessforecast=(1+RF_t)*rsvix1_t/12. RF_t is observedpriormonthdecimalbillreturn fromAQRRF2,aproxyforknownforwardone-monthgrossrate,notexactnativeyieldcurve. Noestimatedintercept/slope/riskaversion orforecasttruncation. rsvix1_t fromformationcohortYYYYMM=t only.",
+  "target": "AQRUSMKT USA25 nextmonthlydecimalexcessreturn,not identicalnativeSP500return. Do notclaimtheoreticalNCCboundappliesexactlytothisproxybasket/rate.",
+  "benchmark": "ExpandingmeanAQRUSMKTmonthlyreturnsJuly1926throughformationt,neverfuturetarget.",
+  "windows": {
+    "historical": "1996-02..2012-01",
+    "primary_later": "2017-01..2021-12",
+    "unscored": "2012-02..2016-12"
+  },
+  "inference": "R2OSagainstmean;pairedsquaredlossimprovementstationarybootstrap10000paths,3/12/24months,seeds183100+block. GateeachwindowR2>0andall95%lowerboundsmeanlossimprovement>0;primarylater. NoOLSrefit/equalitytestasasubstituteforforecastimprovement.",
+  "tests_before_outcomes": [
+    "Annualdecimalvariance conversion .12 ->monthly .01 withgrossrate1",
+    "Predictoralreadyvariance notsquaredagain",
+    "KnownpastRF/mean,one-monthtargetalignment",
+    "Futurecohorts/returnsleaveearlierforecastsunchanged",
+    "Missingcalendar/predictornegativevariance rejected"
+  ],
+  "failure_policy": "No rescuebyOLSfitting,VIXreplacement,rate/unitconversion,horizon,dateorbenchmarkchanges afteroutcomes. Preservefailures/uncertainty;move nextonfailure.",
+  "limits": [
+    "NativeoptionsdataJan1996-Jan2012,whereasthisexternalmonthlyaggregationnotcertifiednativeendofday",
+    "Cohortmonthassumedavailableaftermonthend;actualpublicationtimestampsnotverified",
+    "Rateandmarketproxy preventexacttheoreticalboundclaim",
+    "Only60latermonths andsharedviewedmarketdata;noindependentconfirmation",
+    "No fundedCAGR/DDtieradmission/orders"
+  ]
+}

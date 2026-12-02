@@ -1,0 +1,31 @@
+{
+  "id": "P184_delayed_001",
+  "stage": "registered_before_local_outputgapforecastoutcomes",
+  "classification": "Explicit6monthdelayedexternalmonthlymechanism,notnativeone-monthavailabilityreplication or verifiedreal-timevintage",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p171_audit/aqr_20220307.xlsx": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22"
+  },
+  "rule": "At formationmontht chooseogap_Mcohortcolumn(t-6). Buildx_j=cohort(t-6)valueat(j-6) fortrainingformationjfromJanuary1945through t-1; pairedtargetMKT_j+1. Onlyusecohortvaluesknownthroughcohortmontht-6. FitOLSintercept+unrestrictedslope onatleast240pairs; forecastMKT_t+1 fromcohort(t-6)valueat(t-6). No fullsampletrend/finalcolumn.",
+  "target_and_control": "AQRUSMKT USA25 decimalmonthlyexcessreturns;matchedbenchmarkmeanidenticaltrainingtargetsFebruary1945through t. No reviseddataactualreleasecertification.",
+  "windows": {
+    "historical": "1966-01..2005-12",
+    "primary_later": "2010-01..2021-12",
+    "unscored": "2006-2009trainingupdates"
+  },
+  "inference": "R2OSvsmean andmeanpairedsquaredlossimprovementstationarybootstrap10000paths,blocks3/12/24months,seeds184100+block. GateR2>0andall95%lowerbounds>0. Primarylater. Fixedforecastlossresampling,no synthetictrendrefitting.",
+  "tests_before_outcomes": [
+    "Cohortt-6andfeaturej-6selectionexact",
+    "No futurecohort/targetinfluence",
+    "Knownsyntheticcoefficient/nextmonthalignment",
+    "Matchedbenchmark240pairwarmup",
+    "Rejectmissingcalendar/nonfinitepastfeatures"
+  ],
+  "failure_policy": "No changinglag to1/0ortrendwindow/finalcohort/targetsafteroutcomes torescue. Failuremovesnext;passonlypermitsreal-time/executionresearch.",
+  "limits": [
+    "6monthlagresearchassumptionnotnativeandnotguaranteevintageavailability",
+    "Macroinputrevisionsnotverifiedpointintime",
+    "No nativeeffectnumericalreplicationhere",
+    "No fundedCAGR/DDtiers/independentconfirmation/orders"
+  ]
+}

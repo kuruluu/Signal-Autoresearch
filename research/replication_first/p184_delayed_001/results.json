@@ -1,0 +1,64 @@
+{
+  "historical": {
+    "months": 480,
+    "R2OS": -0.0018167102525541434,
+    "mean_loss_improvement": -3.775496368898928e-06,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -1.4909388512395989e-05,
+          7.08346709639015e-06
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -1.3312618515533376e-05,
+          6.391187462231819e-06
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          -1.1857853353074448e-05,
+          5.263621204620929e-06
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "primary_later": {
+    "months": 144,
+    "R2OS": 0.02044488771324826,
+    "mean_loss_improvement": 3.635674767954644e-05,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -9.6112230676442e-06,
+          9.288914556594231e-05
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -3.0696946030001906e-06,
+          9.070678574950991e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          1.379674801764092e-06,
+          8.452752599100012e-05
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "independent_confirmation": false,
+  "limits": "6monthdelayedexternalreconstructedcohorts,notnative1monthlagorcertifiedreleasevintages;revisedAQRmarketproxy.No fundedCAGR/DDtiers/orders."
+}

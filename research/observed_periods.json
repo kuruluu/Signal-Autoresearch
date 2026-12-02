@@ -107,5 +107,7 @@
   "P180_historical": "Revised2013packageIndex/D12/E12 1927Dec-2007Dec used;720forecasts1948Jan-2007Decandpairedbootstrap evaluated. Historicaldevelopment,not independentconfirmation. No sealed2024-2025data.",
   "P181_monthly": "avgcorformationcohorts1926July-2021NovandAQRUSMKT1926July-2021Decused;540monthlyforecasts1963-2007and132later2011-2021evaluated.2008-2010unscoredtrainingupdates. Historicaldevelopment,notindependentconfirmation;no2024-2025observations.",
   "P182_author": "OriginalauthorSkvw1960Jan-2016DeccomparedwithGWZpredictoronly;641priorSkvw/nextmarketexcessreturnpairs1963Aug-2016DecandbootstrapOLS evaluated. In-samplehistoricaldevelopment;no2024-2025data orindependentconfirmation.",
-  "P182_forecast": "ExternalGWZSkvwcohortsandAQRtarget1960Jan-2021Decused;443forecasts1980Feb-2016Dec,60later2017-2021,24overlappingpostpublication2020-2021evaluated. Historicaldevelopment,noindependentconfirmation orsealed2024-2025observations."
+  "P182_forecast": "ExternalGWZSkvwcohortsandAQRtarget1960Jan-2021Decused;443forecasts1980Feb-2016Dec,60later2017-2021,24overlappingpostpublication2020-2021evaluated. Historicaldevelopment,noindependentconfirmation orsealed2024-2025observations.",
+  "P183_monthly": "GWZrsvix1formationcohort1996Jan-2021Nov,AQRmarket/RF1926Jul-2021Decused;192monthlyhistorical1996Feb-2012Janand60later2017-2021forecasts/lossbootstrap evaluated. No sealed2024-2025observationsorindependentconfirmation.",
+  "P184_delayed": "GWZogapcohorts1945Jan-2021Junandlaggedfeatures1944Julonward,AQRtarget1945Jan-2021Decused;480historical1966-2005and144later2010-2021forecasts/lossbootstrap evaluated. Noindependentconfirmationorsealed2024-2025observations."
 }

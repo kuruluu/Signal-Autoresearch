@@ -1,0 +1,11 @@
+{
+  "stage": "Lag/cohort/warmup tests and input checks before forecasts",
+  "hashes": {
+    "researchlab/p184_ogap.py": "bbd79f6b3777e86274dd4da4c7d62cd992103de784c8a67908bf870473655792",
+    "researchlab/p184_run.py": "cf4f2c5e85e0566be9e2602cba040fb757f7fe86286311907488c95757b32fcb",
+    "researchlab/p176_run.py": "11c113322d1236ace5820e4915814b0f55fa3340cfd178687003df31f866cf7e",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p184_ogap.py": "6ce95de4bfe6c1d6463edf8db406e0f97f6fbaaab319f0ce5bc8e2b105d997d5",
+    "research/replication_first/p184_delayed_001/registration.json": "8424068920d3326be668fd8676b7bef96516f7fde63742cf65dd15ec8ec48029"
+  }
+}

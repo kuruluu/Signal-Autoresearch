@@ -1,0 +1,11 @@
+{
+  "stage": "Unit/timing tests and inputs checked before outcomes",
+  "hashes": {
+    "researchlab/p183_svix.py": "0a31e42c4ba9a1686b790049ca64f6ddcdd249f4d45204ea7c8e533c3552f931",
+    "researchlab/p183_run.py": "d17777720fd20b09f783d352dcab32cd4783e54191f7ac6fca11f603563f9b14",
+    "researchlab/p176_run.py": "11c113322d1236ace5820e4915814b0f55fa3340cfd178687003df31f866cf7e",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p183_svix.py": "d412b2916933bf0281ec851f55bd8adb8cacbcc7d14da41e74bbab7eb6f06b92",
+    "research/replication_first/p183_monthly_001/registration.json": "39cb17b82d360d0ff48183e2f9264af3689237019d25ff35b779f269b92d5f29"
+  }
+}

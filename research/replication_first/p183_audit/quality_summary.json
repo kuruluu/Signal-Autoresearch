@@ -1,0 +1,9 @@
+{
+  "member": "rsvix_1_M.csv",
+  "first": 199601,
+  "last": 202112,
+  "finite": 312,
+  "rows": 1152,
+  "cohorts": 1152,
+  "stage": "metadataonly,noforecastperformance"
+}

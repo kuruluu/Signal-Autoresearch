@@ -1796,3 +1796,33 @@ Meaningful progress: True
 P182externaldatedcohortforecast failsregisteredgates. Historical1980Feb-2016Dec443months R2OS0.462274%,butalllossCIincludezero. Lateroriginalsampleextension2017-2021N60R2OS-4.362163%; primarypostpublication2020-2021N24R2OS-4.492857%. NegativeR2meanshighermeansquareforecasterrorthanmatchedhistoricalmean,notnegativeinvestmentreturn. AlllaterlossCIsincludezero,soevidencedoesnotproveworsepopulationforecastingbutdoesnotpassvalidatedimprovementgate. Timing/cohorttests pass andsource/codefreezeverified. No outcome-selectedsign/CTrestriction/window/targetrescue.
 Evidence: p182_forecast_001/registration.json, p182_forecast_001/analysis_freeze.json, p182_forecast_001/results.json, p182_forecast_001/INTERPRETATION.txt
 Next step: Move nextpaperwithoutretuningP182; publishcoherentP181/P182waveincludingauthorreproductionandfailedexternalvalidation.
+
+CYCLE 272 UPDATE
+Meaningful progress: True
+P183published67pageQJEpaperrecovered,safeGWZrsvix1cohortcoverage1996Jan-2021Dec312monthsidentified. Annualizedvariance/boundformula verified; boundtightnessfailuretorejectdistinguishedfromvalidatedpredictiveedge. Currentauthornewdata1996-2025explicitlyexcludedfromdownload. Units/samplingandmatchingtargetauditpending,nolocalSVIXoutcomes.
+Evidence: p183_audit/completion.json, p183_audit/METHOD_AUDIT.txt, p183_audit/quality_summary.json
+Next step: ResolveSVIXunits/monthlysampling,targetandparameterfreehypothesis before preregistration; no VIXreplacement or tighterboundassumedtrue. Keep localwavewithP181/P182nextwave? P181/P182alreadycommitted;batch P183withnextcompletedinvestigation.
+
+CYCLE 273 UPDATE
+Meaningful progress: True
+P183annualSVIXsquaredunits/nativeJan1996-Jan2012optiondatesverified. Registeredfixedmonthlyforecast(1+priorRF)*annualvariance/12beforeoutcomes,separatefromnativeboundtightnesstest. ExternalAQRMKT/rateproxyandunverifiedmonthlyaggregationlimits explicit;nosquaringvarianceagain/OLSfitting. Historical1996Feb-2012Jan,later2017-2021.
+Evidence: p183_audit/METHOD_AUDIT.txt, p183_monthly_001/registration.json
+Next step: Implementsyntheticunits/datedcohort/mean/futureinvariancechecks,freeze thenregisteredoutcomes. Keep localuntilcoherentwave.
+
+CYCLE 274 UPDATE
+Meaningful progress: True
+P183 fixedexternalmonthlySVIXbound-as-forecast failedregisteredimprovementgates. Historical1996Feb-2012JanN192R2OS0.093159%,meanlossimprovement2.286418e-6,all95%CIincludezero. Primarylater2017-2021N60R2OS-0.031290%,meanlossimprovement-6.890348e-7;95%CIs3[-9.807006e-5,1.120454e-4],12[-7.507223e-5,8.466039e-5],24[-6.565144e-5,6.875578e-5]. Nearzero pointestimate andimprecisionsupport no validatedimprovement;not proofpopulationunpredictability. Threesyntheticunit/timing/invalidinputchecks pass;frozenhashesverified. No intercept/slope/rate/unitretuningafteroutcomes.
+Evidence: p183_monthly_001/analysis_freeze.json, p183_monthly_001/results.json, p183_monthly_001/INTERPRETATION.txt
+Next step: Move nextpaperwithoutSVIXintercept/horizon/unitrescue;retaintheoretical-vsforecast distinction. KeepcompletedP183locallyfornextmulti-paperwave.
+
+CYCLE 275 UPDATE
+Meaningful progress: True
+P184outputgapmethodsandcohortdataaudited. Historicalvalueschangeacrosscohorts(all468/960checked),sofinalcolwouldusefuturetrendestimates. Registeredexplicit6monthdelayedcohort/featuretestbeforeoutcomes,distinguishedfromnativeone-monthpublicationlag andreal-timevintagecertification. Fixedhistorical1966-2005/later2010-2021.
+Evidence: p184_audit/METHOD_AUDIT.txt, p184_audit/quality_summary.json, p184_delayed_001/registration.json
+Next step: Implementsyntheticdelayedcohort/target/meanchecks,freezethenevaluate;keepwavewithcompletedP183local.
+
+CYCLE 276 UPDATE
+Meaningful progress: True
+P1846monthdelayedexternaloutputgapforecastfailsregisteredgates. Historical1966-2005N480R2OS-0.181671%,alllossCIincludezero. Later2010-2021N144R2OS2.044489%,meanlossimprovement3.635675e-5;95%CIs3[-9.611223e-6,9.288915e-5],12[-3.069695e-6,9.070679e-5],24[1.379675e-6,8.452753e-5]. Only24monthblocklowerpositive,soallblocksrequirementfails. Do notselectpassingblockorrescuewithshorterdelay/finalcohort. Threesyntheticlag/cohort/knownslope/benchmark/invaliddata tests pass;frozenhashesverified.
+Evidence: p184_delayed_001/analysis_freeze.json, p184_delayed_001/results.json, p184_delayed_001/INTERPRETATION.txt
+Next step: Move nextpaperwithoutoutputgaplag/blockselectionrescue;publishcompletedP183/P184wave,keepgoalactive.

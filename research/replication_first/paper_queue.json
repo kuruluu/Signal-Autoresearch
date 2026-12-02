@@ -1657,6 +1657,35 @@
         "p182_forecast_001/INTERPRETATION.txt"
       ],
       "signal": "P182externaldatedcohortforecast failsregisteredgates. Historical1980Feb-2016Dec443months R2OS0.462274%,butalllossCIincludezero. Lateroriginalsampleextension2017-2021N60R2OS-4.362163%; primarypostpublication2020-2021N24R2OS-4.492857%. NegativeR2meanshighermeansquareforecasterrorthanmatchedhistoricalmean,notnegativeinvestmentreturn. AlllaterlossCIsincludezero,soevidencedoesnotproveworsepopulationforecastingbutdoesnotpassvalidatedimprovementgate. Timing/cohorttests pass andsource/codefreezeverified. No outcome-selectedsign/CTrestriction/window/targetrescue."
+    },
+    {
+      "id": "P183",
+      "title": "What Is the Expected Return on the Market?",
+      "status": "external_fixed_SVIX_monthly_forecast_precision_gate_failed",
+      "evidence": [
+        "p183_audit/completion.json",
+        "p183_audit/METHOD_AUDIT.txt",
+        "p183_audit/quality_summary.json",
+        "p183_monthly_001/registration.json",
+        "p183_monthly_001/analysis_freeze.json",
+        "p183_monthly_001/results.json",
+        "p183_monthly_001/INTERPRETATION.txt"
+      ],
+      "signal": "P183 fixedexternalmonthlySVIXbound-as-forecast failedregisteredimprovementgates. Historical1996Feb-2012JanN192R2OS0.093159%,meanlossimprovement2.286418e-6,all95%CIincludezero. Primarylater2017-2021N60R2OS-0.031290%,meanlossimprovement-6.890348e-7;95%CIs3[-9.807006e-5,1.120454e-4],12[-7.507223e-5,8.466039e-5],24[-6.565144e-5,6.875578e-5]. Nearzero pointestimate andimprecisionsupport no validatedimprovement;not proofpopulationunpredictability. Threesyntheticunit/timing/invalidinputchecks pass;frozenhashesverified. No intercept/slope/rate/unitretuningafteroutcomes."
+    },
+    {
+      "id": "P184",
+      "title": "Time-Varying Risk Premiums and the Output Gap",
+      "status": "delayed_external_outputgap_forecast_all_blocks_precision_gate_failed",
+      "evidence": [
+        "p184_audit/METHOD_AUDIT.txt",
+        "p184_audit/quality_summary.json",
+        "p184_delayed_001/registration.json",
+        "p184_delayed_001/analysis_freeze.json",
+        "p184_delayed_001/results.json",
+        "p184_delayed_001/INTERPRETATION.txt"
+      ],
+      "signal": "P1846monthdelayedexternaloutputgapforecastfailsregisteredgates. Historical1966-2005N480R2OS-0.181671%,alllossCIincludezero. Later2010-2021N144R2OS2.044489%,meanlossimprovement3.635675e-5;95%CIs3[-9.611223e-6,9.288915e-5],12[-3.069695e-6,9.070679e-5],24[1.379675e-6,8.452753e-5]. Only24monthblocklowerpositive,soallblocksrequirementfails. Do notselectpassingblockorrescuewithshorterdelay/finalcohort. Threesyntheticlag/cohort/knownslope/benchmark/invaliddata tests pass;frozenhashesverified."
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1673,5 +1702,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "SelectnextpaperafterP182externalforecastfailure; retain nativehistoricaleffectandnegativeforecastoutcomeswithoutretuning. PublishcompletedP181/P182wave."
+  "next_action_on_resume": "SelectnextpaperafterP184delayedforecastvalidationfailure. No passingblockselection/lagretuning;preservepositivepointestimateanduncertainty. PublishP183/P184wave."
 }
