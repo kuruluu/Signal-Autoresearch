@@ -1375,6 +1375,19 @@
         "p164_audit/METHOD_AUDIT.txt",
         "p164_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P165",
+      "title": "Market Frictions, Price Delay, and the Cross-Section of Expected Returns",
+      "status": "external_daily_D1_registered_before_outcomes",
+      "reproduction": "Native main weekly/two-stage distinction preserved; July formation timing verified",
+      "signal": "Pending registered external test",
+      "evidence": [
+        "p165_audit/completion.json",
+        "p165_audit/METHOD_AUDIT.txt",
+        "p165_audit/quality_summary.json",
+        "p165_external_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1391,5 +1404,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper with faithful bounded inputs; do not substitute nearby investment definitions for P164. Revisit original IGR only on access change."
+  "next_action_on_resume": "Freeze selected PriceDelayRsq code/data and run registered external daily individual-stock test; no slope/tstat or frequency rescue."
 }

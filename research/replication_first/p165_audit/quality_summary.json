@@ -1,0 +1,9 @@
+{
+  "estimate_end": "2020-06",
+  "signal_available": "2020-07",
+  "metadata_startmonth": 7,
+  "annual_formation": "2020-07",
+  "first_return_month": "2020-08",
+  "months_from_estimate_end": 2,
+  "scope": "Synthetic calendar trace corrected after checking actual metadata before outcomes; hypothetical June-only schedule does not apply."
+}

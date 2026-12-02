@@ -1,0 +1,8 @@
+{
+ "paper":"P165",
+ "scope":"External PriceDelayRsq high-minus-low EW deciles, July annual formation12month holding. Prior July-June daily stock/FF-market excess-return regressions with four daily lags, minimum26observations; D1=1-R2restricted/R2full. June estimate shiftedJuly, nextmonth returnsAugust. Not native main two-stage weekly portfolio replication.",
+ "windows":{"original_metadata":["1964-08","2001-12"],"later":["2005-06","2022-12"]},
+ "source":"Pinned2023.08 PriceDelayRsq selected column only, percent divide100; Sign+1 already oriented. Original years metadata with explicit firstAugust after1964June estimation. Later starts nextmonth afterMay25,2005 publication.",
+ "gate":"Bothwindows positive annual arithmetic gross mean and all3/12/24month stationary-bootstrap95% lower bounds above0;10000draws seeds165000+block original165100+block later. Ifpass separately register fixedNYSE20capscreen before filtered outcomes. Iffail no slope/tstat,frequency,minimumhistory,endpoint or filter rescue.",
+ "limits":"Historical development only; no independent confirmation. Native second-stage shrinkage, risk controls and investor-recognition explanation not replicated. Restricted/fullregression sample comparability and microcap execution remain limitations. Gross spread not accountCAGR; holdings/costs/borrow/margin required before DD-tier admission/orders. No sealed2024-2025 observations."
+}
