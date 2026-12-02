@@ -1,0 +1,11 @@
+{
+  "predictor_definition_comparison_before_outcomes": {
+    "paired_predictor_months": 684,
+    "native_first": "1960-01",
+    "native_last": "2016-12",
+    "same_scale_max_absolute_difference": 0.0440179082618685,
+    "predictor_overlap_correlation": 0.9716916500728386,
+    "equal_at_1e_10": false,
+    "not_forecast_performance": true
+  }
+}

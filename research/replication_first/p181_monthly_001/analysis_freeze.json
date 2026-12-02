@@ -1,0 +1,11 @@
+{
+  "stage": "Synthetic tests and input checks before forecasts",
+  "hashes": {
+    "researchlab/p181_avgcor.py": "3a456e077d3dfbb55fa4e4bddfe530a36c57663f5ba7d71dfe16b41abc3f31e9",
+    "researchlab/p181_run.py": "bd8b849729eab1be0ff3d3e996313bb99db4bb62c2bfe680d29df6413817b578",
+    "researchlab/p176_run.py": "11c113322d1236ace5820e4915814b0f55fa3340cfd178687003df31f866cf7e",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p181_avgcor.py": "d35859c9cf11e22481a8a89b4ad3f9c7f1a8251c8f2a4755866f6cc7d3b906a7",
+    "research/replication_first/p181_monthly_001/registration.json": "29c7c2ea9e6c1d47f265fb2e5239f40c34243432ce2e8f93cdf6b3492de48cb7"
+  }
+}

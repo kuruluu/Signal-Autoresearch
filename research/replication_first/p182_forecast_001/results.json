@@ -1,0 +1,93 @@
+{
+  "historical": {
+    "months": 443,
+    "R2OS": 0.0046227391667171824,
+    "mean_loss_improvement": 9.336605061700421e-06,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -1.5009531294530465e-05,
+          3.165510593919673e-05
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -1.8456075266848033e-05,
+          3.343566687589695e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          -1.7565215409762668e-05,
+          3.363591994137715e-05
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "later_original_sample_extension": {
+    "months": 60,
+    "R2OS": -0.04362162520778767,
+    "mean_loss_improvement": -9.688002934681355e-05,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -0.00030501414077031044,
+          4.420307778631238e-05
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -0.00026441992665270087,
+          4.4572886911673545e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          -0.00024359669150197984,
+          3.670684167015093e-05
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "primary_post_publication": {
+    "months": 24,
+    "R2OS": -0.04492856694263114,
+    "mean_loss_improvement": -0.0001632052327495403,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -0.0006169432432685406,
+          0.0001109467063460139
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -0.00043807774632024604,
+          9.714071616582931e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          -0.0004213281104605568,
+          9.230841948146089e-05
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "independent_confirmation": false,
+  "limits": "External predictor/targetvintages; not native originaleffect replication. Only24postpublicationmonths andoverlapping60monthdiagnostic, no fundedCAGR/DDtiers/orders."
+}

@@ -104,5 +104,8 @@
   "P177_mechanism": "US2022archive1957Jun-2022Jan inputs inspected;1957Jul-2012Dec666month descriptive regression,1962Jul-2012Dec606monthly causalhedge and2019Jan-2022Jan37later evaluated.2013-2018only updates estimation. Viewedhistoricaldevelopment; no sealedobservations orindependentconfirmation.",
   "P178_inputs": "Bounded2006-2023dailyadjustedclose13ETFseries acquired;UWC404. Coverage/positivity only, no spread performance. Author2012draft historical published stats incidentally displayed by methods search prior knowledge only. No2024-2025bars acquired.",
   "P178_partial": "SixoriginalrecoverableETFpairdailyreturns2007Jan26-2022Dec30computed;992historical2007-2010 and2518later2013-2022dailyspreads evaluated withFrenchRF.2011-2012unscored. No sealedobservations or independentconfirmation.",
-  "P180_historical": "Revised2013packageIndex/D12/E12 1927Dec-2007Dec used;720forecasts1948Jan-2007Decandpairedbootstrap evaluated. Historicaldevelopment,not independentconfirmation. No sealed2024-2025data."
+  "P180_historical": "Revised2013packageIndex/D12/E12 1927Dec-2007Dec used;720forecasts1948Jan-2007Decandpairedbootstrap evaluated. Historicaldevelopment,not independentconfirmation. No sealed2024-2025data.",
+  "P181_monthly": "avgcorformationcohorts1926July-2021NovandAQRUSMKT1926July-2021Decused;540monthlyforecasts1963-2007and132later2011-2021evaluated.2008-2010unscoredtrainingupdates. Historicaldevelopment,notindependentconfirmation;no2024-2025observations.",
+  "P182_author": "OriginalauthorSkvw1960Jan-2016DeccomparedwithGWZpredictoronly;641priorSkvw/nextmarketexcessreturnpairs1963Aug-2016DecandbootstrapOLS evaluated. In-samplehistoricaldevelopment;no2024-2025data orindependentconfirmation.",
+  "P182_forecast": "ExternalGWZSkvwcohortsandAQRtarget1960Jan-2021Decused;443forecasts1980Feb-2016Dec,60later2017-2021,24overlappingpostpublication2020-2021evaluated. Historicaldevelopment,noindependentconfirmation orsealed2024-2025observations."
 }

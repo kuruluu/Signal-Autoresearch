@@ -1,0 +1,27 @@
+{
+  "member": "avgcor_M.csv",
+  "rows": 1152,
+  "cohorts": 1152,
+  "final_finite": 1150,
+  "first": 192603,
+  "last": 202112,
+  "formation_diagonal_finite": 1150,
+  "vintage_checks": [
+    {
+      "cohort": "200712",
+      "overlap": 982,
+      "different_from_last": 0
+    },
+    {
+      "cohort": "201012",
+      "overlap": 1018,
+      "different_from_last": 0
+    },
+    {
+      "cohort": "202112",
+      "overlap": 1150,
+      "different_from_last": 0
+    }
+  ],
+  "performance_computed": false
+}

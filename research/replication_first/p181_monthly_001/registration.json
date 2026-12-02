@@ -1,0 +1,31 @@
+{
+  "id": "P181_monthly_001",
+  "stage": "registered_before_local_forecast_outcomes",
+  "classification": "Externalmonthly500stockavgcor mechanism; not original100stockquarterly replication or independentconfirmation",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p171_audit/aqr_20220307.xlsx": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22"
+  },
+  "predictor": "avgcor_M.csv. At formationmontht use cohorthistorycolumnYYYYMM=t only through t. No futurecohort/finalcolumn substitution. Cohorts are researchreconstructions, not proven actualreleasevintages.",
+  "target": "US AQRarchiveMKT USA25 monthly decimal excessreturn, same targetforSOP? No: this separate paper usesmarketexcess directly. UnhedgedUSbroadmarketproxy, not identicalnativeCRSPvintage. CommonJuly1926-Dec2021.",
+  "rule": "At formationt OLSintercept+beta avgcor_j to MKT_j+1, trainingj fromJuly1926 through t-1 only, minimum240pairedobservations. ForecastMKT_t+1 fromavgcor_t. Benchmark mean of identicaltrainingtargetmonthsAug1926 through t. No coefficientsign/forecasttruncation, riskoverlay orCTrestriction.",
+  "windows": {
+    "historical": "1963-01..2007-12",
+    "later": "2011-01..2021-12",
+    "unscored": "2008-2010; continuestraining"
+  },
+  "inference": "Eachfixedwindow R2OSvsmean and pairedsquaredlossimprovementstationarybootstrap10000pathsblocks3,12,24monthsseeds181100+block. Gate R2positiveandall95%lowerboundsmeanlossimprovement>0; primarylater. Fixedforecastlossresampling,notreestimation.",
+  "tests_before_outcomes": [
+    "Futuretarget/predictor changes leaveearlierforecasts fixed",
+    "Useformationcohort notfinalcolumn",
+    "Firsttargetafter240pairedmonths",
+    "Same trainingtargetbenchmarkandOLS",
+    "Missingcalendar/nonfinitevaluesreject"
+  ],
+  "failure_policy": "Norescuefrequency,stockcount,windows,controls,CTrestriction,targetsortraininglength afteroutcomes. Laterfailuremovesnext; passpermits fundedexecutionresearchonly.",
+  "limits": [
+    "Quarterlyoriginalvsmonthlyextension and500vs100mismatch explicit",
+    "AQRmarketfactorrevisedhistory; noactualreleasevintagecertification",
+    "No fundednetCAGR/DDtier/orders; no independentconfirmation"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "historical": {
+    "months": 540,
+    "R2OS": 0.008963259760820463,
+    "mean_loss_improvement": 1.703984874094439e-05,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          3.1259729355372353e-06,
+          3.086748360735185e-05
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          3.884925180775406e-06,
+          3.1302743314593734e-05
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          3.258232267107204e-06,
+          3.20687155532326e-05
+        ]
+      }
+    ],
+    "gate": true
+  },
+  "later": {
+    "months": 132,
+    "R2OS": 0.026896753857818312,
+    "mean_loss_improvement": 4.4607421442690115e-05,
+    "bootstrap": [
+      {
+        "block_months": 3,
+        "mean_loss_improvement_ci95": [
+          -8.885930925259743e-06,
+          0.00010718605036620791
+        ]
+      },
+      {
+        "block_months": 12,
+        "mean_loss_improvement_ci95": [
+          -6.8173856572727074e-06,
+          0.00010915507307078305
+        ]
+      },
+      {
+        "block_months": 24,
+        "mean_loss_improvement_ci95": [
+          -4.657637695456097e-06,
+          0.0001052498766344333
+        ]
+      }
+    ],
+    "gate": false
+  },
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "External monthly500stock predictor and revisedAQRmarket, not nativequarterly100stock; cohort labels not certified actualrelease vintages. No fundedCAGR/risk-tier/orders."
+}

@@ -1,0 +1,9 @@
+{
+  "stage": "Synthetic tests and dates/input hash checked before outcomes",
+  "hashes": {
+    "researchlab/p182_author.py": "c98a4bb04de9489672141d12ecc7b021058e119e2a2f146aadc9b73936bdc444",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p182_author.py": "6d0b63078c967a8f7485fdc4b93429a121e321146d6c303df543f3e44f364e49",
+    "research/replication_first/p182_author_001/registration.json": "425b44cd47b70eeac497435a54f160a04ae33164f784d2094b2d0474b0e5ea4d"
+  }
+}

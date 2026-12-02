@@ -1,0 +1,19 @@
+{
+  "Data.xlsx": {
+    "url": "https://people.unil.ch/ericjondeau/files/2021/09/Data.xlsx",
+    "bytes": 232054,
+    "sha256": "a0e48fb005e7cc2a53542ad5c85416d8ac3018f95657de2c00497f0dd7d2c248",
+    "ok": true
+  },
+  "PredictiveRegressions.zip": {
+    "url": "https://people.unil.ch/ericjondeau/files/2022/03/PredictiveRegressions.zip",
+    "bytes": 3098,
+    "sha256": "ab3c385000cd04ff73538ba8995b5cbefa6b6a92bcc60ff84f451fe57ca2b9a3",
+    "ok": true
+  },
+  "paper.pdf": {
+    "url": "https://www.hec.unil.ch/ejondeau/Workingpapers/AverageSkewnessMatters_Text.pdf",
+    "ok": false,
+    "error": "URLError: <urlopen error timed out>"
+  }
+}

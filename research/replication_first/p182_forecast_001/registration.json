@@ -1,0 +1,25 @@
+{
+  "id": "P182_forecast_001",
+  "stage": "registered_before_external_forecast_outcomes",
+  "classification": "External revised-data datedcohortskvw forecast, separatefromnativeauthorin-sampleeffect; no nativevintageorindependentconfirmationclaim",
+  "inputs": {
+    "research/replication_first/p180_audit/gwz_up_to2021.zip": "7b7093a34a2299b92f15ad8be6779385e1c510ca1fe352d260eb0beec152dd10",
+    "research/replication_first/p171_audit/aqr_20220307.xlsx": "233d752fbb111794848b291f80a748d0f9e6ec045a98e093b233c54de42bae22"
+  },
+  "predictor": "GWZskvw_M.csv,formationcohort YYYYMM=t,historythrough t. Nonidenticalnativepredictor documented, no splice.",
+  "target": "AQRMKT USA25 monthlydecimal excessreturns; identicaltargetforbenchmark/model,notnativeauthormarketvintage.",
+  "rule": "ExpandingOLSintercept+beta,Skvw_j toMKT_j+1 usingcohortt values_j, jfromJanuary1960through t-1; minimum240pairedobservations. Nextreturnforecastatt+1,benchmarkmeanidenticaltrainingtargetsFebruary1960through t. Unrestrictedsign/noCTtruncation/riskoverlay. FirstforecastFebruary1980.",
+  "windows": {
+    "historical": "1980-02..2016-12",
+    "later_original_sample_extension": "2017-01..2021-12",
+    "primary_post_publication": "2020-01..2021-12"
+  },
+  "inference": "R2OSvsmean, pairedsquaredlossimprovement stationarybootstrap10000pathsblocks3,12,24monthseeds182200+block foreachwindow. GateR2>0andall95%lowerboundlossimprovement>0. Primarypostpublicationonly24months; do notcall60monthwindowfullypostpublication; windows overlapandnotindependent. Fixedrealizedforecastlossresampling,notreestimation.",
+  "implementation": "Reuse researchlab.p181_avgcor.forecast withsubsetJanuary1960-Dec2021; inputsymmetry andformationcohorttests alreadyverified. Addstartdate/firstforecast/countcheckbeforeoutcomes.",
+  "failure_policy": "No rescuebyswitchingtarget,frequency,lookback,sign,CTconstraints,subsetdatesorparameterupdates afteroutcomes. Failureprimarymovesnext; positivepointestimates alone insufficient.",
+  "limits": [
+    "Predictorcohortresearchreconstructionsnotcertifiedhistoricalreleasevintages",
+    "Only24postpublicationmonths andpreviouslyviewedmarketdata",
+    "No fundedCAGR/DDtier/paperorders/validatedstrategy"
+  ]
+}

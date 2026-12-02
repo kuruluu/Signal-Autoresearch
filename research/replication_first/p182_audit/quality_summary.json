@@ -1,0 +1,10 @@
+{
+  "member": "skvw_M.csv",
+  "rows": 1152,
+  "cohort_columns": 1152,
+  "finite_final": 1146,
+  "first": 192607,
+  "last": 202112,
+  "finite_formation_diagonal": 1146,
+  "performance_computed": false
+}

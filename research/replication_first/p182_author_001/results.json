@@ -1,0 +1,33 @@
+{
+  "months": 641,
+  "slope": -0.12431616652544068,
+  "intercept": 0.009099812369955943,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "slope_ci95": [
+        -0.20772987219825154,
+        -0.04404863786724954
+      ]
+    },
+    {
+      "block_months": 12,
+      "slope_ci95": [
+        -0.20900902204792757,
+        -0.041951371987971296
+      ]
+    },
+    {
+      "block_months": 24,
+      "slope_ci95": [
+        -0.21104856875433953,
+        -0.04775221106764054
+      ]
+    }
+  ],
+  "negative_effect_gate": true,
+  "validated_strategy": false,
+  "independent_confirmation": false,
+  "leaderboard_admission": false,
+  "limits": "Author-data descriptive native-effect test; explicitAug1963targetstart,missinghelpers prevent exactscript match. No outofsampleforecast/fundedCAGR/orders."
+}

@@ -1622,6 +1622,41 @@
         "p180_audit/ACCESS_AUDIT.txt"
       ],
       "signal": "P180 registered revised-data constructed-return SOP historical test passes.1948Jan-2007Dec720monthlyforecasts; R2OS1.206715654%,versuspublishedreference1.32%,difference-0.113284346percentagepoints. Meanpairedsquared-errorimprovement2.0303594e-5;95%CIs3months[6.043115e-6,3.495352e-5],12[5.582012e-6,3.633641e-5],24[5.779146e-6,3.731942e-5],alllower>0. Three syntheticunit/telescoping/futureinvariance/calendar tests passed; frozenhashesverified. No postoutcomeparameter/targetchanges tofitreference."
+    },
+    {
+      "id": "P181",
+      "title": "Average Correlation and Stock Market Returns",
+      "status": "external_monthly_historical_positive_later_precision_gate_failed",
+      "evidence": [
+        "p181_audit/completion.json",
+        "p181_audit/METHOD_AUDIT.txt",
+        "p181_audit/quality_summary.json",
+        "p181_monthly_001/registration.json",
+        "p181_monthly_001/analysis_freeze.json",
+        "p181_monthly_001/results.json",
+        "p181_monthly_001/INTERPRETATION.txt"
+      ],
+      "signal": "P181registeredexternalmonthly500stockavgcor forecast:historical1963-2007N540R2OS0.896326%,meanlossimprovement1.703985e-5,all3/12/24monthCIpositive. Later2011-2021N132R2OS2.689675%,meanlossimprovement4.460742e-5,but95%CIs3[-8.885931e-6,1.071861e-4],12[-6.817386e-6,1.091551e-4],24[-4.657638e-6,1.052499e-4],allincludezero. Primarylaterprecisiongatefailsdespitepositivepointestimate; not proofeffectabsent. Threesyntheticcohort/timing/benchmarktests pass,freezehashesverified."
+    },
+    {
+      "id": "P182",
+      "title": "Average Skewness Matters",
+      "status": "author_negative_skewness_effect_reproduced_external_forecast_gate_failed",
+      "evidence": [
+        "p182_audit/completion.json",
+        "p182_audit/METHOD_AUDIT.txt",
+        "p182_audit/quality_summary.json",
+        "p182_audit/registration_addendum.json",
+        "p182_author_001/registration.json",
+        "p182_author_001/analysis_freeze.json",
+        "p182_author_001/results.json",
+        "p182_author_001/INTERPRETATION.txt",
+        "p182_forecast_001/registration.json",
+        "p182_forecast_001/analysis_freeze.json",
+        "p182_forecast_001/results.json",
+        "p182_forecast_001/INTERPRETATION.txt"
+      ],
+      "signal": "P182externaldatedcohortforecast failsregisteredgates. Historical1980Feb-2016Dec443months R2OS0.462274%,butalllossCIincludezero. Lateroriginalsampleextension2017-2021N60R2OS-4.362163%; primarypostpublication2020-2021N24R2OS-4.492857%. NegativeR2meanshighermeansquareforecasterrorthanmatchedhistoricalmean,notnegativeinvestmentreturn. AlllaterlossCIsincludezero,soevidencedoesnotproveworsepopulationforecastingbutdoesnotpassvalidatedimprovementgate. Timing/cohorttests pass andsource/codefreezeverified. No outcome-selectedsign/CTrestriction/window/targetrescue."
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1638,5 +1673,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Move nextpaper. P180positivehistoricalforecast preserved,notvalidatedtradingedge; revisitonly datedearnings/dividendvintages orfaithfulsafeextension. BatchpublishP179/P180completedwave."
+  "next_action_on_resume": "SelectnextpaperafterP182externalforecastfailure; retain nativehistoricaleffectandnegativeforecastoutcomeswithoutretuning. PublishcompletedP181/P182wave."
 }

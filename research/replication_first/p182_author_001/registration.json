@@ -1,0 +1,24 @@
+{
+  "id": "P182_author_001",
+  "stage": "registered_before_native_market_outcomes",
+  "classification": "Author-data native-effect descriptive test; not exact helper-code reproduction or causal forecasting strategy",
+  "input": {
+    "path": "research/replication_first/p182_audit/Data.xlsx",
+    "sha256": "a0e48fb005e7cc2a53542ad5c85416d8ac3018f95657de2c00497f0dd7d2c248"
+  },
+  "rule": "SingleOLSwithintercept nextmonthlymarketexcessreturn y_t+1 frompriorSkvw_t. UseMonthlyheadernames Mkt-RF(divide100) andSkvw. FixedtargetdatesAugust1963-December2016, predictorJuly1963-November2016, basedexplicitcommentedsample. Do not pickSeptemberstarttosilentlyresolvehelperbegambiguity.",
+  "inference": "Slope beta and pairedstationarybootstrap refittingOLSfor10000paths,blocks3,12,24monthsseeds182100+block. Negativeeffectgatebeta<0andalltwo-sided95%CIupper<0. Resampledatedpredictor-nextreturnpairs;notforecasts orfundedpayoffs. No nativeNeweyWesttstatmatch claim becausehelpermissing.",
+  "extension_audit": "GWZmonthlyskvw overlap684months correlated0.97169 but maxabsolute difference0.04402,notidentical. Do notsplice GWZdataintoauthorseries orclaimsamevintage. Laterbranchseparateregistrationonly afterthiseffecttest.",
+  "tests_before_outcomes": [
+    "Knownsyntheticnegativeslope recovered",
+    "Exactone-monthlagandfixeddatecounts",
+    "Missingcalendar/nonfiniteinputsrejected",
+    "BootstrapOLSanalyticvectorizationmatcheslstsq"
+  ],
+  "failure_policy": "No outcome-selecteddate/weighting/target/unitvariant torescuematch. Nativeeffectpassonlysupportsseparatelatertest,notexecution.",
+  "limits": [
+    "Descriptivein-sampleeffectwithauthordata,notindependentconfirmation",
+    "Unknownrawstockuniverse/pointintimeconstruction;nofundedCAGR/tier/orders",
+    "Missingauthorhelpersprevent exactscript outputcertification"
+  ]
+}
