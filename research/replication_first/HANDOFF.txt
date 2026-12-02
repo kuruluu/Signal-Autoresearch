@@ -1580,3 +1580,13 @@ Preserve original historical positive result and recovered four-component varian
 
 Evidence: p171_audit/ACCESS_AUDIT.txt, p171_audit/quality_summary.json, p171_audit/DISPOSITION.txt
 Next step: Move to next distinct paper; revisit P171 only with comparable3component later factor or faithful stock/holding inputs. Do not test4component variant as same-definition persistence.
+
+CYCLE 240 UPDATE
+Meaningful progress: True
+P172 Low-Risk Investing without Industry Bets, Asness/Frazzini/Pedersen,FAJ70(4)24-41,2014,DOI10.2469/faj.v70.n4.1. Primary published paper recovered https://www.aqr.com/-/media/AQR/Documents/Insights/Journal-Article/FAJ-LowRisk-Investing-Without-Industry-Bets.pdf. Author data-library page explicitly labels original published portfolios, linking original.xlsx recovered locally. Old author PDF link404; AQR journal copy recovered instead.
+Paper constructs beta-ranked low/high stock portfolios within industries, financing and beta-scaling sides as in BAB, then aggregates industry-neutral factors. Four industry aggregation schemes are separate: equal,value,name-count,equal-risk. Pure industry BAB instead trades value-weighted industry portfolios. Select equal-weight industry-neutral US series as transparent first listed aggregation before any effect statistics; compare paired pure-industry US series. This is not a matched-control causal decomposition: different leverage/volatility profiles mean arithmetic-return difference need not isolate mechanism or risk-adjusted dominance.
+Original workbook Data sheet rows12-13 identify D as US industry-neutral BAB equal weighted and I as US Industry BAB. Both1005nonmissing numeric monthly observations April1929-December2012. ColumnA numericYYYYMM, D/I percentageformats support decimalunits. Paper describes January1926-December2012, so selected supplied warmup coverage is partial, no zero-fill/exact fullsample claim. All dates/headers/missingness checked before performance statistics. Other weighting/global/BAB columns excluded from outcomes.
+Original author aggregates allow historical effect and paired gross-return comparison, not independent stock reconstruction. Later compatible industry-neutral factor, dated constituents/weights, financing/borrow/margin/execution not supplied. P27 ordinary BAB already positive but executionblocked; distinct paper does not make correlated beta evidence independent. No sealed2024-2025 observations or orders.
+
+Evidence: p172_audit/completion.json, p172_audit/METHOD_AUDIT.txt, p172_author_001/registration.json
+Next step: Freeze P172 original workbook/code and test selected D industry-neutral/I pureindustry paired returns; preserve partial coverage and risk-comparison limits.

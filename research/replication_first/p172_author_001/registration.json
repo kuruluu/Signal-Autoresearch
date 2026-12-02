@@ -1,0 +1,8 @@
+{
+ "paper":"P172",
+ "scope":"Original author Data sheet A YYYYMM,D US equal-industry-weight industry-neutral BAB,I US pure-industry BAB. April1929-December2012 paired1005months only, numericdecimal returns. Historical author aggregate partial reconstruction, not exact fullsample or independent holdings replication.",
+ "primary":"D positive annual arithmetic gross mean and all3/12/24month stationary-bootstrap95% lower bounds above0;10000draws seeds172000+block.",
+ "paired_comparison":"Also report I mean and D-minus-I paired mean/bootstrap using identical resample indices. Advancement requires primary gate plus D-minus-I positive mean and all lower bounds above0. Comparison is gross arithmetic difference, not matched-beta/risk/cost causal decomposition or alpha claim.",
+ "checks":"Freeze source hash with code before outcomes; complete monthly paired calendar1929Apr-2012Dec; allD/I finite; percentage formats support decimalunits; no rescaling, zero-fill or arbitrary date selection. Original table1926start discrepancy preserved.",
+ "limits":"No alternate aggregation/global/frequency variant rescue if fail. Historical development not independent confirmation. Even pass only permits subsequent comparable later/execution research; no accountCAGR/DD-tier admission/orders without actual holdings/cost/borrow/margin evidence. No current unbounded factor file or sealed2024-2025 observations."
+}
