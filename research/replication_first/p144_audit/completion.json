@@ -1,0 +1,54 @@
+{
+  "url": "https://guofuzhou.github.io/Vol_Data_Prog.zip",
+  "sha256": "87f8fc30de81ec45fe934e41cfbfd63a91c251a141c734753feda5c0fc367d41",
+  "members": [
+    {
+      "name": "FactorVar.dta",
+      "size": 25715,
+      "date": [
+        2018,
+        12,
+        13,
+        10,
+        47,
+        26
+      ]
+    },
+    {
+      "name": "FFMonth_1926Jul_2017.dta",
+      "size": 43283,
+      "date": [
+        2018,
+        12,
+        13,
+        10,
+        47,
+        26
+      ]
+    },
+    {
+      "name": "VolTiming_IS.do",
+      "size": 4161,
+      "date": [
+        2018,
+        12,
+        13,
+        10,
+        47,
+        26
+      ]
+    },
+    {
+      "name": "VolTiming_OS.do",
+      "size": 4794,
+      "date": [
+        2018,
+        12,
+        13,
+        10,
+        47,
+        26
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "paper": "P144",
+  "package_sha256": "87f8fc30de81ec45fe934e41cfbfd63a91c251a141c734753feda5c0fc367d41",
+  "scope": "Native active fixed120month calibration capped2 market branch stg1L only. Otherfactors/windows/regimes not searched. Uncapped/fullsample C not tradable candidates.",
+  "inputs": "Merge market return month t with variance month t-1 by calendar months. Expected1097pairs1926Aug-2017Dec. Verify finite returns/RF and strictlypositivevariance; units native decimals. No substitution updateddata.",
+  "model": "Compute raw u=mktrf/priorvariance. C=sampleSD(mktrf[:120])/sampleSD(u[:120]) fixed forever. At each evaluationmonth after120pairs weight=min(C/priorvariance,2). Native excess=weight*mktrf; total=excess+rf. Baseline total=mktrf+rf.",
+  "replication": "Independently reconcile vector and explicit calendar/loop implementations on everyweight/return within1e-10; causality future perturbation and calibrationfreeze/cap/riskfree/initialwealth tests beforeperformance. No savednative numeric target; no claim exactpublishedtable replication.",
+  "metrics": "Report native gross SR/alpha and month-end compounded CAGR/DD with initial10000included. Primary advancement economic metric mean paired monthly loggrowth advantage over unscaledmarket, stationarybootstrap95%lower>0 all3/12/24month10000pathsseed144000+block. Must positivepoint and robustintervalgate. Native gross zero-cost optimistic screen only; iffails nextpaper, ifpasses separatelyregister transfer costs/financing/execution.",
+  "risk": "Rejectvalidatedrankingadmission until tradableinstrument/account financing/turnovercosts and pathuncertainty tested. Month-endnativeDD not maximumintramonthDD. Fixedrisklimits50/30/20 unchanged. No nativeETF/universeidentityclaim.",
+  "safety": "No2024-2025observations/orders. Allnativehistorydevelopment, noindependentconfirmation. No alternate C/window/cap rescue."
+}
