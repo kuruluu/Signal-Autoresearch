@@ -1,0 +1,6 @@
+{
+  "reason": "Frozen runner completed historical window then aborted at later slope: all36 later panic predictors zero. Effect unidentified; do not substitute window or drop bootstrap draws. Finish unchanged separately registered strategy endpoint.",
+  "hashes": {
+    "researchlab/p197_finish.py": "fef20d44031f36406cad553f2f83c533aeaa770948b7e6a52666dfaf6cc51710"
+  }
+}

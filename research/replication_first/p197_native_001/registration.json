@@ -1,0 +1,47 @@
+{
+  "paper": "P197",
+  "registered_at_utc": "2026-12-02T09:48:28.833922+00:00",
+  "stage": "Before local WML effects, forecasts or scaled-strategy outcomes",
+  "classification": "Partial-native original-author momentum reconstruction with revised French market controls; updated-author later extension distinct vintage",
+  "inputs": {
+    "research/replication_first/p197_audit/DM_data_2014_02.tar.gz": "32139ee0ad2daba2a7e5c7c071285a6cce9dfacf6dc7b99444f8f41bfeeefd36",
+    "research/replication_first/p197_audit/DM_data_2017_03.tar.gz": "cafb9ce46a39bc6765d96540bdc46a40b0192f26d1d8b7ddaa2bf9d7821a1f32",
+    "research/replication_first/p195_audit/ff3_daily_20220331.zip": "4b8d1e044fb95d6e08c0ef637d9e033984bc7bdcc2c16f9beb9385d86a1b8dd7",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae",
+    "research/replication_first/p197_audit/published.pdf": "0eeecfb0d7db8a88683573cb5bd38325d3aba24bb18fb7f392529abfbe3e8bf8"
+  },
+  "decile_parser": "Whitespace, no header. Columns date,decile,simple decimal return,average market equity,firm count. Require exactly deciles1..10 each date, no duplicates, all finite and return>-1; use only total/all-firm d_m_pt_tot and m_m_pt_tot. WML=decile10 minus decile1. Validate dates and monthly/daily leg compounding consistency as input diagnostics, never select variant by outcome.",
+  "predictor": "For target montht: bear=product(1+monthly market RAW return over t-24..t-1)<1; raw market=Mkt-RF+RF in decimal. market_var=sample variance ddof1 of126 daily RAW market returns strictly before first day of t times252. x=bear*market_var. WML_var=sample variance ddof1 of126 daily WML observations before t times252. Full calendar alignment required; missing month/session causes abort, not fill.",
+  "effect": "OLS monthly WML on intercept+x, fixed original-author sample1927-07..2013-03; updated-author later2014-01..2016-12. Expected slope<0; report published coefficient scaling caveat. No variance-swap or nonlinear-beta tests claimed.",
+  "dynamic": "Expanding OLS on historical WML and x starting1927-07, endingt-1; predict mean_t with current prior-only x. Until x varies use intercept-only mean, but evaluation begins1934-01. Fixed weights static=1; cvol=1/sqrt(WML_var); inversevar=1/WML_var; dynamic=predicted_mean/WML_var. Monthly gross profits are weight*WML. No RF subtraction, clipping, sign restriction, GARCH or fullsample risk normalization. Positive constant exposure normalizations are irrelevant for reported Sharpe, but not funded sizing.",
+  "windows": {
+    "historical": [
+      "1934-01",
+      "2013-03"
+    ],
+    "later": [
+      "2014-01",
+      "2016-12"
+    ]
+  },
+  "comparisons": "Annualized arithmetic monthly profit mean divided by monthly sample SD times sqrt12. Primary improvement dynamic Sharpe minus cvol Sharpe; static and inversevar descriptive only. Report monthly mean and weight extrema but no compound return or funded DD.",
+  "bootstrap": {
+    "paths": 20000,
+    "blocks_months": [
+      6,
+      12,
+      24
+    ],
+    "seed": 197001,
+    "method": "Paired stationary bootstrap monthly target,x and all strategy profits together. Refit effect slope each draw; Sharpe difference recomputed on paired fixed constructed profit series, not full upstream refit. Two endpoints use Bonferroni two-sided97.5percent intervals with quantiles.0125/.9875."
+  },
+  "gates": "Historical effect negative with upper CI<0 for all blocks; dynamic-cvol Sharpe positive with lower CI>0 for all blocks in BOTH historical and later windows. Later effect separately reported; no validated strategy if later uncertainty fails.",
+  "tests": "Independent known-value lagged feature and OLS/weight reference; future-return mutation invariance of earlier predictors, weights and outcomes; no-header parser date/decile validation; known Sharpe calculation and constant scaling invariance. Freeze code/tests/source/registration hashes only after tests and before outcomes.",
+  "limits": [
+    "Later36months largely prepublication and already studied market history",
+    "French market controls2022 vintage not exact native CRSP vintage",
+    "Author2017 revises historical momentum series; do not splice with original2014",
+    "No rawstock holdings, financing, borrow, commissions, margin, executable sizing, orders, risk-tier admission or sealed2024\u20132025 observations"
+  ],
+  "no_rescue": "No alternate breakpoints, momentum variants, horizons, clipping, volatility models, later windows or thresholds after outcomes."
+}

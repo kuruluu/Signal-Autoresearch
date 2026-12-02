@@ -1,0 +1,13 @@
+{
+  "original_months": 1035,
+  "original_daily_sessions": 22791,
+  "updated_months": 1080,
+  "updated_daily_sessions": 23739,
+  "market_monthly_first": "1926-07",
+  "earliest_full24month_target": "1928-07",
+  "daily_monthly_leg_difference": {
+    "original_max": 0.07156356102547853,
+    "updated_max": 0.08633022628600914
+  },
+  "no_strategy_outcomes_computed": true
+}

@@ -1,0 +1,1 @@
+Positive partial-native historical dynamic Sharpe improvement; later precision gate fails, panic slope not identified in later window, author daily/monthly reconciliation unresolved. No validated funded signal.

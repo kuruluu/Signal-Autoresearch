@@ -1,0 +1,8 @@
+{
+  "registered_at_utc": "2026-12-02T09:50:23.200559+00:00",
+  "stage": "Input diagnostics and synthetic tests only; no fitted empirical effect, forecast or strategy outcome computed",
+  "original_registration_sha256": "128e49bb428ddb842c75c1ec5cfa07ad2c3614595be7c88ae8a5bdc2dd89e879",
+  "reason": "French monthly market begins1926July, so first complete24month prior window is target1928July. Original1927July estimation cannot be implemented without inventing history.",
+  "amendment": "Partial-native effect and expanding regression start1928July rather than1927July; evaluation windows1934Jan-2013March and2014Jan-2016Dec unchanged. No truncated24month warmup, backfill or bull-state assumption. This is not exact native replication. All other registered endpoints and gates unchanged.",
+  "daily_monthly_quality": "Author daily-leg compounds differ from author monthly legs: original max absolute0.07156356102547853, updated0.08633022628600914. Median near0.00010,99thpercentile near0.0053-0.0057. Differences cannot be dismissed as rounding. Primary author note says virtually identical cumulative series, not exact monthly identity. Use original monthly return target and original daily variance inputs as separately published; preserve mismatch, do not replace either or claim reconciled daily execution/accounting. Any statistical result is conditional on these supplied series. Execution validation remains blocked until explained/reconciled."
+}

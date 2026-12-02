@@ -1,0 +1,345 @@
+{
+  "faithful_author_code": [
+    {
+      "industry": "Rlest",
+      "months": 371,
+      "coefficient": 0.19264880955580463,
+      "t_NW12": 2.9348910885153283,
+      "adjusted_r2": 0.02902434544218435,
+      "p_normal": 0.0033366478016104593,
+      "holm_p_34": 0.11010937745314515
+    },
+    {
+      "industry": "Agric",
+      "months": 683,
+      "coefficient": 0.031337876303235146,
+      "t_NW12": 1.5028198822496588,
+      "adjusted_r2": 0.02696423706586837,
+      "p_normal": 0.1328854974233802,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Mines",
+      "months": 683,
+      "coefficient": -0.05192029231787987,
+      "t_NW12": -1.6074408261953785,
+      "adjusted_r2": 0.02866527806895769,
+      "p_normal": 0.10795770028295068,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Oil",
+      "months": 683,
+      "coefficient": -0.022071454786012357,
+      "t_NW12": -0.6810599621490878,
+      "adjusted_r2": 0.02551559179528895,
+      "p_normal": 0.49583354985186356,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Stone",
+      "months": 683,
+      "coefficient": -0.03854901177443543,
+      "t_NW12": -1.7960375428877364,
+      "adjusted_r2": 0.028509587966501493,
+      "p_normal": 0.07248854640963573,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Cnstr",
+      "months": 683,
+      "coefficient": -0.012580550486869402,
+      "t_NW12": -0.35362073324411025,
+      "adjusted_r2": 0.025047517221644333,
+      "p_normal": 0.7236231342081036,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Food",
+      "months": 683,
+      "coefficient": 0.015075673733863038,
+      "t_NW12": 0.3188110160173036,
+      "adjusted_r2": 0.024946198428673294,
+      "p_normal": 0.7498698242770534,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Smoke",
+      "months": 683,
+      "coefficient": -0.0209135237345367,
+      "t_NW12": -0.699577863516503,
+      "adjusted_r2": 0.02543288880633643,
+      "p_normal": 0.48419097094731367,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Txtls",
+      "months": 683,
+      "coefficient": 0.076341248363685,
+      "t_NW12": 2.2681762220554322,
+      "adjusted_r2": 0.030524403350654206,
+      "p_normal": 0.023318468109075733,
+      "holm_p_34": 0.7461909794904235
+    },
+    {
+      "industry": "Apprl",
+      "months": 683,
+      "coefficient": 0.0544263264283798,
+      "t_NW12": 1.796178514991636,
+      "adjusted_r2": 0.028040847062772767,
+      "p_normal": 0.07246613055175469,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Wood",
+      "months": 683,
+      "coefficient": 0.009365195153285932,
+      "t_NW12": 0.37360862334524936,
+      "adjusted_r2": 0.02498731023147671,
+      "p_normal": 0.7086955173175202,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Chair",
+      "months": 683,
+      "coefficient": 0.012123978173389893,
+      "t_NW12": 0.35298763612924544,
+      "adjusted_r2": 0.02498026730224001,
+      "p_normal": 0.7240977096224023,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Paper",
+      "months": 683,
+      "coefficient": 0.04203892853873187,
+      "t_NW12": 0.777194463905001,
+      "adjusted_r2": 0.025742702399206396,
+      "p_normal": 0.4370440479462586,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Print",
+      "months": 683,
+      "coefficient": 0.14469643770567142,
+      "t_NW12": 3.1457923100131677,
+      "adjusted_r2": 0.03574391703544799,
+      "p_normal": 0.0016563758275114082,
+      "holm_p_34": 0.05631677813538788
+    },
+    {
+      "industry": "Chems",
+      "months": 683,
+      "coefficient": -0.014493434502585889,
+      "t_NW12": -0.21747100770740366,
+      "adjusted_r2": 0.024921764905531885,
+      "p_normal": 0.8278412988352545,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Ptrlm",
+      "months": 683,
+      "coefficient": -0.09582361882278762,
+      "t_NW12": -2.1778761461524656,
+      "adjusted_r2": 0.031361457682656524,
+      "p_normal": 0.029415258861536918,
+      "holm_p_34": 0.8530425069845706
+    },
+    {
+      "industry": "Rubbr",
+      "months": 683,
+      "coefficient": 0.0031111150103015905,
+      "t_NW12": 0.08861332263244567,
+      "adjusted_r2": 0.024872816298150968,
+      "p_normal": 0.9293892198105171,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Lethr",
+      "months": 683,
+      "coefficient": 0.059557110374427624,
+      "t_NW12": 1.9422760560796644,
+      "adjusted_r2": 0.029145385506255006,
+      "p_normal": 0.052103690048801415,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Glass",
+      "months": 683,
+      "coefficient": 0.025430151045267524,
+      "t_NW12": 0.6264027044708964,
+      "adjusted_r2": 0.025300274292392344,
+      "p_normal": 0.5310508361174953,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Metal",
+      "months": 683,
+      "coefficient": -0.07757762345951319,
+      "t_NW12": -2.223613679763003,
+      "adjusted_r2": 0.029645245161882938,
+      "p_normal": 0.026174447373132733,
+      "holm_p_34": 0.8114078685671148
+    },
+    {
+      "industry": "MtlPr",
+      "months": 683,
+      "coefficient": 0.06339364301965916,
+      "t_NW12": 1.0037437810694223,
+      "adjusted_r2": 0.026100314003632663,
+      "p_normal": 0.31550212845605774,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Machn",
+      "months": 683,
+      "coefficient": 0.07581205099730026,
+      "t_NW12": 1.9642952817923642,
+      "adjusted_r2": 0.02863944812845176,
+      "p_normal": 0.0494958585422098,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Elctr",
+      "months": 683,
+      "coefficient": 0.023232825420185732,
+      "t_NW12": 0.5534506299054975,
+      "adjusted_r2": 0.02522262269057507,
+      "p_normal": 0.5799548780615422,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Cars",
+      "months": 683,
+      "coefficient": -0.016390204181707668,
+      "t_NW12": -0.3451415276255757,
+      "adjusted_r2": 0.025022230438243365,
+      "p_normal": 0.7299879748720284,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Instr",
+      "months": 683,
+      "coefficient": 0.0655152508025072,
+      "t_NW12": 1.649343598757624,
+      "adjusted_r2": 0.02729046040244465,
+      "p_normal": 0.09907726243348745,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Manuf",
+      "months": 683,
+      "coefficient": 0.044099751244769725,
+      "t_NW12": 1.2227354006967426,
+      "adjusted_r2": 0.02691826699133304,
+      "p_normal": 0.22142965154300165,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Trans",
+      "months": 683,
+      "coefficient": 0.05460002090870775,
+      "t_NW12": 1.3393454879768045,
+      "adjusted_r2": 0.026658543490482578,
+      "p_normal": 0.18045822672979372,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Phone",
+      "months": 683,
+      "coefficient": -0.018469516757180005,
+      "t_NW12": -0.5129826196721078,
+      "adjusted_r2": 0.025146854729391488,
+      "p_normal": 0.6079634784518411,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "TV",
+      "months": 683,
+      "coefficient": 0.060184380450496566,
+      "t_NW12": 2.1264243639977733,
+      "adjusted_r2": 0.029499611842162765,
+      "p_normal": 0.033467940885602586,
+      "holm_p_34": 0.9371023447968724
+    },
+    {
+      "industry": "Utils",
+      "months": 683,
+      "coefficient": 0.03291033448507252,
+      "t_NW12": 0.5598003276514044,
+      "adjusted_r2": 0.025372036473055304,
+      "p_normal": 0.5756156401390372,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Whlsl",
+      "months": 683,
+      "coefficient": 0.03703608129309488,
+      "t_NW12": 0.7932299923258044,
+      "adjusted_r2": 0.02563070263004863,
+      "p_normal": 0.42764383630236613,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Rtail",
+      "months": 683,
+      "coefficient": 0.09194543665712512,
+      "t_NW12": 1.8062772097510142,
+      "adjusted_r2": 0.028733736605575433,
+      "p_normal": 0.07087504986557351,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Money",
+      "months": 683,
+      "coefficient": 0.15660489445190462,
+      "t_NW12": 2.0506350037052528,
+      "adjusted_r2": 0.030989253148061113,
+      "p_normal": 0.040302504905406863,
+      "holm_p_34": 1.0
+    },
+    {
+      "industry": "Srvc",
+      "months": 683,
+      "coefficient": 0.07721344264103885,
+      "t_NW12": 2.1999637097879963,
+      "adjusted_r2": 0.02991974790176044,
+      "p_normal": 0.027809469890772143,
+      "holm_p_34": 0.8342840967231643
+    }
+  ],
+  "corrected_reit": {
+    "industry": "Rlest",
+    "coefficient": 0.19162452929038948,
+    "t_NW12": 2.9283859411257067,
+    "adjusted_r2": 0.0318659993072169,
+    "p_normal": 0.0034072681903931216
+  },
+  "nominal_significant_counts": {
+    "10percent": 14,
+    "5percent": 9
+  },
+  "holm_5percent_industries": [],
+  "corrected_definition_counts": {
+    "10percent": 14,
+    "5percent": 9,
+    "holm5percent": 0
+  },
+  "author_output_comparison": {
+    "columns": "G-I, rows8-41; source reconstruction, not published B-D",
+    "max_abs_error_all34_by_stat": [
+      4.246603069191224e-15,
+      6.350475700855895e-14,
+      1.5543122344752192e-15
+    ],
+    "max_abs_error_ordinary33_by_stat": [
+      4.246603069191224e-15,
+      6.350475700855895e-14,
+      1.1102230246251565e-15
+    ],
+    "ordinary33_gate": true,
+    "faithful_reit_gate": true
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "orders_placed": false
+}

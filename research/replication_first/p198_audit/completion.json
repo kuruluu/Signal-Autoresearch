@@ -1,0 +1,11 @@
+{
+  "author_paper": {
+    "url": "https://www.columbia.edu/~hh2679/industry-12-05-05.pdf",
+    "error": "HTTPError:HTTP Error 403: Forbidden"
+  },
+  "author_note": {
+    "url": "https://rady.ucsd.edu/_files/faculty-research/valkanov/Note_10282014.pdf",
+    "sha256": "30e1dd5b7311f7820a8bfdbf983851b706891dd92d8897f934604dde4500b1fa",
+    "pages": 11
+  }
+}

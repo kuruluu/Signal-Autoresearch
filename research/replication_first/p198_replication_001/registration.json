@@ -1,0 +1,23 @@
+{
+  "paper": "P198",
+  "registered_at_utc": "2026-12-02T09:55:50.157936+00:00",
+  "stage": "Before local regressions or author output workbook inspection",
+  "classification": "Author2014 reconstruction of native Table3 column1 using2005-vintage data, not unavailable original2002-vintage replication or a causal trading strategy",
+  "inputs": {
+    "research/replication_first/p198_audit/author_package.zip": "926ec2c798134bd015d2b8771bbf1da3a76d6f3f9ccb8a77cd1df3a252cf94da"
+  },
+  "workbook": "Data/us_data_variables_used.xls Sheet1, first684 rows after header; require uninterrupted1946Jan-2002Dec. Fields numeric already decimal returns; no /100. 33industry columns Agric..Srvc plus Rlest. Industry headers fixed before outcomes. Ignore footers; do not impute. REIT use1972Jan-2002Dec with target1972Feb onward to match author code.",
+  "definition": "For33industries y_t=vwretd_2005_t-3mtbill_t; design intercept, (industry-3mtbill)_t-1, marketexcess_t-1, INF_t-1,DSPR_t-1,dpvw_t-1,mktvol_t-1. First target1946Feb. Fullindustrylag exactly1month.",
+  "reit_two_branches": "Faithful author-code diagnostic: y=marketexcess_t-3mtbill_t (double subtract) and lagged raw Rlest with identical other controls. Economic-definition primary REIT: y=marketexcess_t and predictor=(Rlest-3mtbill)_t-1. Keep both; never choose favorable variant. Note describes NAREIT totalreturns and all returns excess; no evidence underlying raw workbook REIT alreadyexcess. Do not call faithfulcode variant economiceffect.",
+  "hac": "OLS via full-rank least squares; residuals u; S=sum x_tu_t x_tu_t transpose plus sumlag1..12 (1-lag/13)*crossproducts and transpose. Cov=inv(XTX)*S*inv(XTX); no T/(T-K) finite sample multiplier, no demeaned score adjustment. t=b/sqrt(diagCov). adjustedR2=1-SSE/SST*(T-1)/(T-K). Reproduce source olsgmm algebra.",
+  "targets": "After code/tests freeze, read Output/Output_2002_Posted.xls only to compare named authors reconstructed specification1 columnsG-I; keep original publication B-D distinct. Report all34 coefficient/t/adjustedR2 discrepancies, expected reconstructed counts14at10percent/9at5percent from authornote, not use outputs tochoose units or models. Exact mapping must verify labels; refuse ambiguous output columns.",
+  "effect_reporting": "Two-sided normal pvalues. Report original unadjusted significance counts, correctedREIT counts, Holm familywise5percent adjusted pvalues across34industries. Shared33industries unchanged. Published unadjustedcount does not establish robust familywise or predictive trading edge. Do not claim nominal excessofchancecount without joint industry-dependence null simulation.",
+  "replication_gate": "All33 ordinary industry source-reconstruction coefficient/t/adjustedR2 match posted specification1 to absolute1e-5 or displayed rounding precision, with explicit maxerrors. FaithfulREIT assessed separately from correctedREIT. Source reconstructed values differ from original published table due vintages; no equalityclaim with original.",
+  "tests": "Independent scalar-loop Bartlett HAC including lag weights and no small-sample correction; knownOLS coefficient/timing reference; exact one-month alignment and REIT single/doubleRF distinction; footer/calendar/parser rejection. Freeze implementation/tests/registration/source hashes before regressions and author-outputview.",
+  "limits": [
+    "Only native historical effect reconstruction; source-vintage revised2005/2014 data",
+    "Contemporaneousmacrorelease availability not established by monthlabels; no causal tradability claim",
+    "No later forecast, portfolio, MonteCarlo economic return, costs/financing, fundedCAGR/DDtiers, orders or sealed2024\u20132025 observations in this stage"
+  ],
+  "next_if_supported": "Separately register prior-only incremental forecasts and macroavailability conventions before later outcomes. Native significantcoefficients alone do not justify orders."
+}

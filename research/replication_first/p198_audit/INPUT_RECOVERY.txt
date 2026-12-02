@@ -1,0 +1,23 @@
+Primary author package
+{
+  "url": "https://rady.ucsd.edu/_files/faculty-research/valkanov/Do%20Industries%20Lead%20Stock%20Data%20and%20Code.zip",
+  "sha256": "926ec2c798134bd015d2b8771bbf1da3a76d6f3f9ccb8a77cd1df3a252cf94da",
+  "members": [
+    "Data/",
+    "Data/us_data_1946_2013_goyal_french_wrds.xls",
+    "Data/us_data_variables_used.xls",
+    "MatlabCode/",
+    "MatlabCode/ols.m",
+    "MatlabCode/olsgmm.m",
+    "MatlabCode/rolling_estimates_2013_gosp.asv",
+    "MatlabCode/rolling_estimates_2013_gosp.m",
+    "MatlabCode/table_3_2013_gosp.m",
+    "MatlabCode/table_3_various_gosp.m",
+    "MatlabCode/us_data_1946_2013_goyal_french_wrds.xls",
+    "MatlabCode/us_data_variables_used.xls",
+    "MatlabCode/xticklabel_rotate.m",
+    "Output/",
+    "Output/Output_2002_Posted.xls",
+    "Output/Output_2013_Posted.xls"
+  ]
+}

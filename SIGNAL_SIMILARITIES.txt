@@ -223,3 +223,9 @@ P194: Authorrollingtakeoverfactorhistoricalannualgrossmean5.82%/FF3alpha6.51%pas
 P195: Native-stylecommonvolatilityPCshare73.62%robustlyreproduced,butprior-onlyCFVmarketlogvolforecastR2OS-0.50%historical,+0.77%lateruncertain. Descriptivecommonalityisnotincrementalpredictiveinformationafterownvolatilitycontrol. Retrospectivesame-yearbetaeffectandprior-onlysignaltestsremainseparate. No forecast/return/funded-edgeconflation.
 
 P196: industry momentum gross point estimates positive in both windows but registered block-bootstrap precision gates fail; favorable long-block intervals alone are insufficient. Industry-index profit is not funded executable return. Native 20-SIC construction remains untested.
+
+P197: prior-only dynamic momentum scaling improves historical Sharpe versus inverse-vol (all-block uncertainty passes), but36month later uncertainty fails. Positive historical risk scaling can coexist with no confirmed edge; zero later panic states cannot identify the panic mechanism. Reconcile daily/monthly source discrepancies before executable claims.
+
+P198: native author reconstruction all34industryregressions matches numericalprecision;14nominal10percent/9nominal5percent but no Holm34familywise survivor. Exact reproduction of nominal significance is not an executable forecast validation; do not infer global absence from individual Holm failures.
+
+P198: exactnativeauthor historical regressions coexist with failed preregistered equal34industry forecast ensemble. Forecasts barely improve controls historically, lagmatchedmean inbothperiods; all uncertaintygatesfail. Do not infer economic utility from replicated in-sample significance or choosebestindustry retrospectively.

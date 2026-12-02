@@ -1,0 +1,10 @@
+{
+  "stage": "Synthetic HAC and timing tests passed before native regressions or output inspection",
+  "hashes": {
+    "researchlab/p198_industry.py": "5e54d9742b89799a1d5b6c1deb83a97e129e72993277a56ed18de155e630443d",
+    "researchlab/p198_run.py": "cfe7a7246912257b2a396f387c851609f2c509098c313a8b7ea030f544f3acd0",
+    "tests/test_p198_industry.py": "8e8daba569be6f127827d9a038298a65e48ed44d1c68185b2fa50f89a3286b5b",
+    "research/replication_first/p198_replication_001/registration.json": "51969862f7bc03858124bf23b37278c52ab8d268132bfd9a360d374e68b6b45b",
+    "research/replication_first/p198_audit/author_package.zip": "926ec2c798134bd015d2b8771bbf1da3a76d6f3f9ccb8a77cd1df3a252cf94da"
+  }
+}

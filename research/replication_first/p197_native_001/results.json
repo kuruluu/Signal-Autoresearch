@@ -1,0 +1,139 @@
+{
+  "historical": {
+    "effect_months": 1017,
+    "effect_slope": -0.39162865034562944,
+    "strategy_months": 951,
+    "strategy_order": [
+      "static",
+      "cvol",
+      "inversevar",
+      "dynamic"
+    ],
+    "annualized_sharpes": [
+      0.6818283737073537,
+      1.0415233584310917,
+      1.1269811729346444,
+      1.1599692452727837
+    ],
+    "dynamic_minus_cvol_sharpe": 0.118445886841692,
+    "monthly_mean_unnormalized_profit": [
+      0.015233827549947423,
+      0.12171572472399589,
+      1.061791457024423,
+      0.017003621102454822
+    ],
+    "weight_min": {
+      "w_static": 1.0,
+      "w_cvol": 1.1057092821261805,
+      "w_inversevar": 1.2225930165799934,
+      "w_dynamic": -0.11513464017493101
+    },
+    "weight_max": {
+      "w_static": 1.0,
+      "w_cvol": 19.02387897853988,
+      "w_inversevar": 361.9079713901315,
+      "w_dynamic": 4.90385065907915
+    },
+    "bootstrap": [
+      {
+        "block_months": 6,
+        "effect_slope_ci97_5": [
+          -0.7415408230774385,
+          0.008696325876967255
+        ],
+        "dynamic_minus_cvol_sharpe_ci97_5": [
+          0.010050351998970634,
+          0.23203527421148928
+        ]
+      },
+      {
+        "block_months": 12,
+        "effect_slope_ci97_5": [
+          -0.70835766754429,
+          -0.009928508616806482
+        ],
+        "dynamic_minus_cvol_sharpe_ci97_5": [
+          0.019410740407551596,
+          0.22500950570811828
+        ]
+      },
+      {
+        "block_months": 24,
+        "effect_slope_ci97_5": [
+          -0.6897787791213548,
+          -0.06970317951206369
+        ],
+        "dynamic_minus_cvol_sharpe_ci97_5": [
+          0.024966393055153607,
+          0.2192457866325131
+        ]
+      }
+    ],
+    "effect_gate": false,
+    "sharpe_gate": true
+  },
+  "later": {
+    "months": 36,
+    "effect_slope": null,
+    "effect_status": "Unidentified: all36 lagged bear-times-variance predictors zero",
+    "effect_gate": false,
+    "strategy_order": [
+      "static",
+      "cvol",
+      "inversevar",
+      "dynamic"
+    ],
+    "annualized_sharpes": [
+      0.16592907064932175,
+      0.45193764156437816,
+      0.6314901891850235,
+      0.6282883935433005
+    ],
+    "dynamic_minus_cvol_sharpe": 0.1763507519789223,
+    "monthly_mean_unnormalized_profit": [
+      0.003993888888888891,
+      0.04092974752024904,
+      0.26258676823535076,
+      0.005002936343283602
+    ],
+    "weight_min": {
+      "w_static": 1.0,
+      "w_cvol": 2.063841420875856,
+      "w_inversevar": 4.2594414105228715,
+      "w_dynamic": 0.08189014389610279
+    },
+    "weight_max": {
+      "w_static": 1.0,
+      "w_cvol": 8.344289872267954,
+      "w_inversevar": 69.62717347243353,
+      "w_dynamic": 1.3336051314269852
+    },
+    "bootstrap": [
+      {
+        "block_months": 6,
+        "dynamic_minus_cvol_sharpe_ci97_5": [
+          -0.15602552798383934,
+          0.6640926248749254
+        ]
+      },
+      {
+        "block_months": 12,
+        "dynamic_minus_cvol_sharpe_ci97_5": [
+          -0.10328525836556049,
+          0.5918663961608479
+        ]
+      },
+      {
+        "block_months": 24,
+        "dynamic_minus_cvol_sharpe_ci97_5": [
+          -0.06312968408368971,
+          0.5233241884552619
+        ]
+      }
+    ],
+    "sharpe_gate": false
+  },
+  "validated_strategy": false,
+  "leaderboard_admission": false,
+  "orders_placed": false
+}

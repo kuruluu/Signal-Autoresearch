@@ -76,6 +76,24 @@
       "viewed_outcomes": "historical1964-01..1995-07; later2000-01..2021-12; formation and cohort warmup from prior history",
       "sealed_2024_2025_accessed": false,
       "classification": "revised gross industry-index mechanism transfer, not native20 or funded strategy"
+    },
+    "P197_momentum_crashes": {
+      "inputs": "Original2014 author1927-2013March and updated2017 author1927-2016December; revised2022 French daily/monthly controls",
+      "viewed_outcomes": "Historicaleffect1928July-2013March; strategy1934Jan-2013March; later2014Jan-2016Dec",
+      "sealed_2024_2025_accessed": false,
+      "source_warning": "Daily/monthly leg mismatch unresolved; native original startunavailable before complete24month markethistory"
+    },
+    "P198_native_reconstruction": {
+      "source": "Author2014 package original2005-vintage workbook and posted output",
+      "viewed_outcomes": "1946Feb-2002Dec33industries; REIT1972Feb-2002Dec, source and correcteddefinitions; postedG-I native output all34",
+      "later2013_workbook_outcomes_tested": false,
+      "sealed_2024_2025_accessed": false
+    },
+    "P198_updated_author_forecasts": {
+      "source": "2014authorupdated workbook1946–2013, common34industrytraining1972Feb onward",
+      "viewed_outcomes": "1983Jan–2002Dec and2008Jan–2013Dec forecasts; fittedpriortraining1972Feb onward",
+      "macroconvention": "lag2 revisedmacroinputs not realreleasevintages",
+      "sealed_2024_2025_accessed": false
     }
   },
   "incidental_public_page_context": "2026-11-25 official French data-library landing page displayed current 2026 summary returns including trailing aggregates. Not used for selection, fitting or evaluation. No 2024-2025 daily/monthly input file was downloaded; avoid current landing-page numeric summaries in further source discovery.",

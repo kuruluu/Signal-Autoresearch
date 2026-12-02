@@ -1988,3 +1988,51 @@ Meaningful progress: True
 P196 transfer implemented, independently tested, frozen and run. Historical gross monthly drift/reset means 0.227959%/0.200611%; later 0.584601%/0.546610%. Both windows fail registered all-block precision gate. Preserve positive estimates without native replication or executable-edge claim. No orders or sealed observations.
 Evidence: p196_transfer_001/analysis_freeze.json, p196_transfer_001/results.json, p196_transfer_001/INTERPRETATION.txt
 Next step: Publish coherent P195/P196 wave, then audit next untested primary-source paper. No horizon/universe rescue of failed registered P196 transfer.
+
+CYCLE 304 UPDATE
+Meaningful progress: True
+P197 Momentum Crashes selected after duplicate check. Recovered primary published paper and original/updated author daily/monthly decile archives ending March2013/December2016. Verified original archive endpoint differs landing description and files have no header; historical vintage revisions prevent silent splice. Distinguish in-sample GARCH from prior-only Section4.3. No local strategy outcomes yet.
+Evidence: p197_audit/completion.json, p197_audit/INPUT_RECOVERY.txt
+Next step: Finish P197 native Table5/Section4.3 conventions and register before outcomes. Preserve archive vintage distinction and actual original March2013 endpoint. Save locally; publish next coherent research wave.
+
+CYCLE 305 UPDATE
+Meaningful progress: True
+P197 Table5 and Section4.3 audit completed; registered partial-native interaction effect and expanding-prior dynamic-versus-cvol Sharpe test before outcomes. Fixed raw-market bear definition,126day sample variance, source-vintage separation, Jan2014-Dec2016 later window and all-block paired-bootstrap gates. Fullsample GARCH/risk normalization excluded from causal interpretation.
+Evidence: p197_audit/METHOD_AUDIT.txt, p197_native_001/registration.json
+Next step: Implement/test/freeze P197 preregistered Table5 effect and Section4.3 prior-only Sharpe comparison. Preserve source vintage and scaling caveats; no small commit.
+
+CYCLE 306 UPDATE
+Meaningful progress: True
+P197 parser and prior-only feature/dynamic weight code implemented; two independent synthetic tests pass. Input audit found missing pre1926 market history and material author daily/monthly leg discrepancies; preserved pre-outcome addendum setting first complete24month estimation target1928July without altering evaluation/gates. No empirical effect or strategy outcomes computed.
+Evidence: p197_native_001/registration_addendum.json, p197_native_001/quality_summary.json
+Next step: P197 synthetic parser/prior-feature/OLS/Sharpe tests pass. Implement runner respecting frozen pre-outcome registration addendum:1928July estimation start, supplied monthly/daily mismatch disclosure. Freeze hashes then run registered endpoints; no funded execution claim.
+
+CYCLE 307 UPDATE
+Meaningful progress: True
+P197 partial-native historical static/cvol/inversevariance Sharpe reproduced closely; prior-only dynamic Sharpe1.159969 beats cvol1.041523 with all-block positive uncertainty. Historical panic slope-.391629 near published-.397 but6month precision gate fails. Later36month dynamic .628288 vs cvol.451938 improvement uncertain; later panic slope unidentified (no bear states). Preserved frozen-run abort and unchanged-endpoint completion; no trading promotion.
+Evidence: p197_native_001/analysis_freeze.json, p197_native_001/completion.json, p197_native_001/results.json, p197_native_001/INTERPRETATION.txt
+Next step: Select next untested primary-source paper; preserve P197 positive historical dynamic effect and later failed uncertainty gate without rescue. Keep local until next coherent research wave.
+
+CYCLE 308 UPDATE
+Meaningful progress: True
+Selected P198 after duplicate check; recovered primary2014note and original-author native industry/control workbooks+Matlab package through2013. Identified potential REIT doubleRF/missingRF code-versus-note inconsistency before outcomes. No10industryproxy; next sourceHAC/unitsaudit and registration.
+Evidence: p198_audit/completion.json, p198_audit/INPUT_RECOVERY.txt, p198_audit/METHOD_AUDIT.txt
+Next step: Continue P198 sourceHAC/units/REITaudit and preregistration before outcomes. Native34industrycontrols package recovered; inspect code definition inconsistency rather than silently double-subtractRF. Keep P197/P198 as next coherent commitwave.
+
+CYCLE 309 UPDATE
+Meaningful progress: True
+P198 nativeHAC and source REIT audit completed before outputs. Registered all34industry source reconstruction plus separately labeled singleRF correctedREIT, lag12 Bartlett exact source conventions, fixed outputcolumn mapping and Holm34familywise reporting. Source code REIT inconsistency preserved rather than silent repair; no empirical result computed.
+Evidence: p198_audit/METHOD_AUDIT.txt, p198_replication_001/registration.json
+Next step: Implement/test/freeze P198 native34industry reconstruction, compare source specification1 only after freeze. Preserve faithfulREITcode diagnostic versus economic singleRF definition; no forecasting/trading claim.
+
+CYCLE 310 UPDATE
+Meaningful progress: True
+P198 native author reconstruction all34 regressions matched numericalprecision; nominal14/9significancecounts reproduced. No Holm34familywise survivor under faithful or correctedREIT definitions; not a joint-null rejection/acceptance claim. IndependentHAC/timing tests pass; preserved label-row offset abort and completion. Register prior-only later forecasts next.
+Evidence: p198_replication_001/analysis_freeze.json, p198_replication_001/completion.json, p198_replication_001/results.json, p198_replication_001/INTERPRETATION.txt
+Next step: Register P198 prior-only incremental forecast test before viewing later outcomes; native effect replicated, no standalone Holm survivors. Use corrected singleRF, preserve allindustry family and macrorelease caveat. Publish P197/P198 wave after coherent disposition.
+
+CYCLE 311 UPDATE
+Meaningful progress: True
+P198 registered34industry expanding forecast transfer tested/frozen: historicalR2OS vscontrols+.219067%/mean-.519105%; later-.005382%/-5.556726%. All uncertaintyintervals spanzero, bothgatesfail. Nativeall34reconstruction success preserved; no globalindustry-effect refutation or fundedstrategyclaim. P197/P198wave complete.
+Evidence: p198_forecast_001/registration.json, p198_forecast_001/analysis_freeze.json, p198_forecast_001/results.json, p198_forecast_001/INTERPRETATION.txt
+Next step: Publish completed P197/P198 wave, then select next untested primary-source hypothesis. Preserve historical momentum scaling positive and native industry replication, with later/forecast failures and source limitations. No retuning failed branches.

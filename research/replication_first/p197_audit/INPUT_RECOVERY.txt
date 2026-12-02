@@ -1,0 +1,47 @@
+P197 Momentum Crashes — Daniel and Moskowitz, JFE122(2)221–247 (2016), DOI10.1016/j.jfineco.2015.12.002.
+Primary published faculty PDF recovered and hashed in completion.json. Author data page https://www.kentdaniel.net/data.php supplies native momentum decile daily and monthly files, 12 variants. Notes define (12,2) eleven-month ranking with one-month skip, value weights, monthly rebalance, all-firm versus NYSE breakpoints; main DM baseline is all-firm total returns, not French NYSE-breakpoint momentum.
+Both dated author archives recovered locally; URL/member inventories/SHA256 in INPUT_RECOVERY.json. No extraction into arbitrary archive paths, no sealed observations.
+Actual baseline m_m_pt_tot/d_m_pt_tot date endpoints: original2014 archive 19270131/19270103 through20130328, despite landing-page description through2013:12. Updated2017 archive ends20161230. Files have NO HEADER: date,decile,return,average market equity,firm count. First printed line previously labeled header by inspection script is a real observation and must not be dropped. Returns appear decimal; confirm source notes and monthly/daily consistency before using.
+Original and updated first observations differ; do not splice vintages or portray updated 2014–2016 as unchanged native panel. It is a later author-vintage extension with historical revisions and only 45 additional months.
+Native Table5/Equation9 mean predictor: intercept plus lagged bear indicator times lagged market variance. Bear state derives from negative preceding24month CRSP VW market cumulative return. Market variance uses preceding126 daily returns. Section4.3 refits mean regression from1927July through t-1; variance scaling uses previous126 WML daily observations. Fullsample GJR-GARCH/mixed volatility estimate and in-sample scaling in Section4.1 are distinct from causal Section4.3 and cannot be silently reused as executable forecasts.
+Next inspect exact Table5 units, sample variance convention, raw versus excess market bear definition, normalization and AppendixA long-short compounding. Register native mean-effect reconstruction and prior-only extension only after resolving these. Recovered original native decile data is a material improvement over proxy factor inputs. No strategy outcomes computed, no economic gate or funded strategy claim yet.
+
+Archive manifests:
+{
+  "DM_data_2014_02.tar.gz": {
+    "url": "https://www.kentdaniel.net/data/momentum/DM_data_2014_02.tar.gz",
+    "sha256": "32139ee0ad2daba2a7e5c7c071285a6cce9dfacf6dc7b99444f8f41bfeeefd36",
+    "members": [
+      "txt/d_m_pt_ind.txt",
+      "txt/d_m_pt_nyse_ind.txt",
+      "txt/d_m_pt_nyse_res.txt",
+      "txt/d_m_pt_nyse_tot.txt",
+      "txt/d_m_pt_res.txt",
+      "txt/d_m_pt_tot.txt",
+      "txt/m_m_pt_ind.txt",
+      "txt/m_m_pt_nyse_ind.txt",
+      "txt/m_m_pt_nyse_res.txt",
+      "txt/m_m_pt_nyse_tot.txt",
+      "txt/m_m_pt_res.txt",
+      "txt/m_m_pt_tot.txt"
+    ]
+  },
+  "DM_data_2017_03.tar.gz": {
+    "url": "https://www.kentdaniel.net/data/momentum/DM_data_2017_03.tar.gz",
+    "sha256": "cafb9ce46a39bc6765d96540bdc46a40b0192f26d1d8b7ddaa2bf9d7821a1f32",
+    "members": [
+      "d_m_pt_ind.txt",
+      "d_m_pt_nyse_ind.txt",
+      "d_m_pt_nyse_res.txt",
+      "d_m_pt_nyse_tot.txt",
+      "d_m_pt_res.txt",
+      "d_m_pt_tot.txt",
+      "m_m_pt_ind.txt",
+      "m_m_pt_nyse_ind.txt",
+      "m_m_pt_nyse_res.txt",
+      "m_m_pt_nyse_tot.txt",
+      "m_m_pt_res.txt",
+      "m_m_pt_tot.txt"
+    ]
+  }
+}

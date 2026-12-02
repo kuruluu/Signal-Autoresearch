@@ -1,0 +1,17 @@
+{
+  "stage": "Input alignment, hashes and tests checked before empirical effects/strategies",
+  "hashes": {
+    "researchlab/p197_momentum.py": "5ac7408c403415665e9e3a4d40871e31d5158656ce58eb471717cfa8202b441c",
+    "researchlab/p197_run.py": "9f8fb391a5f273f2912e9a57ee605948490e39051d4e7fd8b02ce09895a0cc4f",
+    "researchlab/p195_cfv.py": "21745d241174fa77bc59120b6038ec13da714e393078bb8f41a0e23270d143c0",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "tests/test_p197_momentum.py": "bdd0bab4cac2df662631c776deb03adc96ce252e67565b4562d9b67ef64898b2",
+    "research/replication_first/p197_native_001/registration.json": "128e49bb428ddb842c75c1ec5cfa07ad2c3614595be7c88ae8a5bdc2dd89e879",
+    "research/replication_first/p197_native_001/registration_addendum.json": "10743958be40db15a9bbae23253510dcfcce32c6bc60d447263f6153148af9e8",
+    "research/replication_first/p197_audit/DM_data_2014_02.tar.gz": "32139ee0ad2daba2a7e5c7c071285a6cce9dfacf6dc7b99444f8f41bfeeefd36",
+    "research/replication_first/p197_audit/DM_data_2017_03.tar.gz": "cafb9ce46a39bc6765d96540bdc46a40b0192f26d1d8b7ddaa2bf9d7821a1f32",
+    "research/replication_first/p195_audit/ff3_daily_20220331.zip": "4b8d1e044fb95d6e08c0ef637d9e033984bc7bdcc2c16f9beb9385d86a1b8dd7",
+    "research/replication_first/p185_audit/market_20220327.zip": "8990801c3665d45ccb745dff7cc3ebbeb379e468d86d5d3911fd215e30b5aeae",
+    "research/replication_first/p197_audit/published.pdf": "0eeecfb0d7db8a88683573cb5bd38325d3aba24bb18fb7f392529abfbe3e8bf8"
+  }
+}
