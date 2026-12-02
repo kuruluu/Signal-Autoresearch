@@ -1,0 +1,10 @@
+{
+  "synthetic_tests_passed": 6,
+  "input_dates": "OriginalSI1973Jan-2014Dec504rows;GW1972Dec-2014Dec505rows",
+  "forecast_dates": "1990Jan-2014Dec300months",
+  "target_row": "B17confirmed14GWpredictors+SIIfromnativegenerateGWcode",
+  "all_inputs_original_vintage": true,
+  "future_observations_used_in_fit": false,
+  "selected_target_only_read": true,
+  "orders_placed": false
+}

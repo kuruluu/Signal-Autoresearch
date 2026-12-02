@@ -1,0 +1,35 @@
+{
+  "forecast_months": 300,
+  "r2os_percentage_points": 1.9384968768632271,
+  "author_saved_target": 1.938496876863216,
+  "abs_difference_pp": 1.1102230246251565e-14,
+  "numerical_match": true,
+  "model_mse": 0.0017723155953158424,
+  "mean_mse": 0.0018073510387560843,
+  "bootstrap": [
+    {
+      "block_months": 3,
+      "mean_loss_improvement_ci95": [
+        -5.591730562603027e-06,
+        7.811193762651634e-05
+      ]
+    },
+    {
+      "block_months": 12,
+      "mean_loss_improvement_ci95": [
+        -3.830657295696214e-06,
+        7.989449696404067e-05
+      ]
+    },
+    {
+      "block_months": 24,
+      "mean_loss_improvement_ci95": [
+        -3.994161337942344e-06,
+        8.000103738231356e-05
+      ]
+    }
+  ],
+  "advance": false,
+  "strategy_validated": false,
+  "independent_confirmation": false
+}

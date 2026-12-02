@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "researchlab\\p138_native.py": "cba7be04f8ae7b7acb70c72e06d9494924301769245a6358a241ced423113f01",
+    "tests\\test_p138_native.py": "52566b261d77403d7ae30ad15b682419c0aee225531351a3974a2619ad193b47",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p138_native_001\\registration.json": "f0ee9802c5796e49d3bed201fc3748cea234be48a5e6fca766ab3981b1f80ef3"
+  },
+  "stage": "Synthetic prior-only forecasting/refit/baseline checks passed before native outcomes"
+}
