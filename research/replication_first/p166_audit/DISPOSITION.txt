@@ -1,0 +1,1 @@
+Untested native effect, not empirical rejection. Need predictive stock-return/tail-risk pairing and faithful original inputs before testing. Delaying a portfolio formed on contemporaneous beta does not reconstruct a predictive beta.

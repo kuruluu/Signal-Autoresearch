@@ -1,0 +1,5 @@
+{
+  "synthetic_contemporaneous_beta": 1.97077617226841e-17,
+  "synthetic_predictive_beta": 0.9999999999999998,
+  "scope": "Deterministic120month cyclical series, return equals prior tail value. Formula/timing counterexample only, no market observations."
+}
