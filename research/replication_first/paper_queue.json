@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": null,
-  "active_stage": "P138_native_matches_additional_precision_failed",
+  "active_stage": "P139_native_vintage_components_unresolved",
   "papers": [
     {
       "id": "P24",
@@ -1008,6 +1008,18 @@
         "p138_native_001/quality_summary.json",
         "p138_native_001/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P139",
+      "title": "Manager Sentiment and Stock Returns",
+      "status": "set_aside_native_vintage_component_definition_blocked",
+      "reproduction": "Publishedmethodsrecovered;updated2017singlecompositenotcertifiednativeEWvintage",
+      "signal": "Nooutcomes;lateravailabledataendbeforepublication",
+      "evidence": [
+        "p139_audit/completion.json",
+        "p139_audit/METHOD_AUDIT.txt",
+        "p139_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1024,5 +1036,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Nextdistinctpaper; retainP138exactone-monthnativeforecastmatch andupdateddataequivalencefailure withoutvariantrescue."
+  "next_action_on_resume": "Nextdistinctpaper; preserveP139sourceversion/provenancegap, noforecastonunverifiedcomposite."
 }

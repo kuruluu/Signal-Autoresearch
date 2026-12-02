@@ -1,0 +1,8 @@
+{
+  "url": "https://guofuzhou.github.io/JLMZ_MS_Index2017.xlsx",
+  "sha256": "0479b2671448b4bf7670226cfb8708d391375ed58ef3ffb72829b121236cd34d",
+  "sheets": [
+    "Manager Sentiment Index2017"
+  ],
+  "stage": "Metadata/dateinspectiononly; noforecastoutcome"
+}
