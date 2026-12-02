@@ -1363,6 +1363,18 @@
         "p163_audit/quality_summary.json",
         "p163_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P164",
+      "title": "Interpreting the Value Effect Through the Q-Theory: An Empirical Investigation",
+      "status": "set_aside_native_IGR_inputs_missing_untested",
+      "reproduction": "Author-linked2006 draft audited; final2008 differences unverified",
+      "signal": "No faithful native one-year-growth/size-adjusted factor inputs",
+      "evidence": [
+        "p164_audit/completion.json",
+        "p164_audit/METHOD_AUDIT.txt",
+        "p164_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1379,5 +1391,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Move to next distinct paper; preserve P163 stock-level versus annual-flow distinction; revisit only with faithful inputs or original factor data."
+  "next_action_on_resume": "Select next distinct paper with faithful bounded inputs; do not substitute nearby investment definitions for P164. Revisit original IGR only on access change."
 }
