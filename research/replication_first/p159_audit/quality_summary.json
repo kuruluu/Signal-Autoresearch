@@ -1,0 +1,28 @@
+{
+  "native_top_quintile_indices": [
+    4,
+    9
+  ],
+  "global_standardized_top_quintile_indices": [
+    8,
+    9
+  ],
+  "same_membership": false,
+  "inputs": {
+    "industry_A": [
+      0.0,
+      97.0,
+      98.0,
+      99.0,
+      100.0
+    ],
+    "industry_B": [
+      0.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0
+    ]
+  },
+  "scope": "Synthetic construction audit only; does not evaluate actual returns. Within-industry monotonic transforms do not make pooled sorting equivalent to within-industry quantiles."
+}

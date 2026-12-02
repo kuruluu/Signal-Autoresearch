@@ -1296,6 +1296,19 @@
         "p158_external_001/results.json",
         "p158_external_001/INTERPRETATION.txt"
       ]
+    },
+    {
+      "id": "P159",
+      "title": "Organization Capital and the Cross-Section of Expected Returns",
+      "status": "set_aside_native_industry_quintile_mismatch_untested",
+      "reproduction": "Native methods recovered; synthetic portfolio-membership counterexample verified",
+      "signal": "Untested native effect; faithful inputs missing",
+      "evidence": [
+        "p159_audit/completion.json",
+        "p159_audit/METHOD_AUDIT.txt",
+        "p159_audit/quality_summary.json",
+        "p159_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1312,5 +1325,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper; audit native formula/timing and accessible pre-2024 inputs before outcomes. Preserve P158 failure without variant rescue."
+  "next_action_on_resume": "Move to next distinct paper; preserve native industry-quantile versus pooled-standardized-sort distinction. Revisit P159 only on actual faithful-input recovery."
 }
