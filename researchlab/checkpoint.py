@@ -1,5 +1,5 @@
 """Publish only explicitly selected code, registrations and aggregate findings."""
-import argparse,json,subprocess
+import argparse,json,os,subprocess
 from pathlib import Path
 from paperlab.credentials import read_credentials
 
@@ -37,6 +37,15 @@ def selected():
     return files
 
 
+def autonomous_commit_env():
+    """Attribute automated research to Codex without changing the user's Git config."""
+    env=os.environ.copy()
+    for role in ('AUTHOR','COMMITTER'):
+        env[f'GIT_{role}_NAME']='Codex'
+        env[f'GIT_{role}_EMAIL']='codex@openai.com'
+    return env
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--commit',action='store_true')
     parser.add_argument('--push',action='store_true');parser.add_argument('--message',default='Record notable research progress')
@@ -50,7 +59,8 @@ def main():
     staged=subprocess.check_output(['git','diff','--cached','--name-only','-z'],cwd=ROOT).decode().split('\0')
     if any(not allowed(ROOT/p) for p in staged if p):raise ValueError('Unapproved staged file; inspect index before committing')
     changed=subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode
-    if changed:subprocess.run(['git','commit','-m',args.message],cwd=ROOT,check=True)
+    if changed:subprocess.run(['git','commit','-m',args.message],cwd=ROOT,check=True,
+                              env=autonomous_commit_env())
     else:print('No checkpoint changes.')
     if args.push:
         remote=subprocess.check_output(['git','remote','get-url','origin'],cwd=ROOT).decode().strip()
