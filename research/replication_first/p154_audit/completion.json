@@ -1,0 +1,12 @@
+{
+  "code_url": "https://raw.githubusercontent.com/OpenSourceAP/CrossSection/v1.3.0/Signals/Code/Predictors/EntMult.do",
+  "code_sha256": "0cdabb88dbdf54166c6996ae999959a03c0879d6b4e9bebc6f6859e26bd99e54",
+  "author_publications": "https://sites.nd.edu/tim-loughran/publications/",
+  "author_factor": {
+    "documented_bounds": "1963Jul-2009Dec",
+    "original_url": "https://www3.nd.edu/~tloughra/EM_factor.xls",
+    "redirect_url": "https://academicweb.nd.edu/~tloughra/EM_factor.xls",
+    "status": "403",
+    "observations_downloaded": false
+  }
+}
