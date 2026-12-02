@@ -1,0 +1,1 @@
+Untested native effect. Archive code fails its stated newest-announcement retention rule. Preserve evidence and rebuild from raw point-in-time quarterly announcements/returns before testing; cached aggregate returns cannot repair portfolio-selection defects. No orders or risk-tier admission.

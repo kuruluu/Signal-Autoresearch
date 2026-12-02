@@ -1,0 +1,6 @@
+{
+  "case": "Two announcements with overlapping three-month carry windows",
+  "cached_keep_dup_zero_rows": 0,
+  "intended_newest_announcement_rows": 1,
+  "scope": "Synthetic Stata duplicate-semantics audit, not market outcomes; repeated groups assigned1..N, so dup==0 removes every row of those groups."
+}
