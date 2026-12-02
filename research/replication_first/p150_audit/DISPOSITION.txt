@@ -1,0 +1,1 @@
+Untested native effect: required lagged-assets denominator differs from only cached CBOperProfreturnseries. Do not call current-assets portfolio native replication.

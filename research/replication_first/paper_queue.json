@@ -2,7 +2,7 @@
   "updated_on": "2026-11-26",
   "selection_basis": "Existing handoff priority, considered sequentially; not ranked by observed backtest performance",
   "active_paper": null,
-  "active_stage": "P149_nativefactorinputs_unrecovered_untested",
+  "active_stage": "P150_native_denominator_mismatch_untested",
   "papers": [
     {
       "id": "P24",
@@ -1164,6 +1164,18 @@
         "p149_audit/METHOD_AUDIT.txt",
         "p149_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P150",
+      "title": "Accruals, cash flows, and operating profitability in the cross section of stock returns",
+      "status": "set_aside_native_denominator_mismatch_untested",
+      "reproduction": "Publishedlaggedassetdefinition differscachedcurrentassetvariant; no nativeinputpanel",
+      "signal": "No returnoutcomes tested, notempiricalfailure",
+      "evidence": [
+        "p150_audit/completion.json",
+        "p150_audit/METHOD_AUDIT.txt",
+        "p150_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1180,5 +1192,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Next distinctpaper; reopenP149onlyactualoriginal20factorinputdata or safelyboundedauthorfile accesschange."
+  "next_action_on_resume": "Next distinctpaper withfaithfulavailableinputs; reopenP150onoriginal laggedassetfactor orcompletepointintimepanelavailability."
 }
