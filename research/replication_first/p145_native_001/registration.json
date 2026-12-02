@@ -1,0 +1,10 @@
+{
+  "paper": "P145",
+  "package_sha256": "8534e2c7dd16cbeda0101705ec2e1cbc9da989c4051cc0ed9b9558696bdfee11",
+  "scope": "Original PythonTable8 all55assets with198501filter; no singleasset/model/horizon selection. Historicaldevelopment not independentconfirmation.",
+  "model": "Sort eachID byYM; requireconsecutive monthlydates. GrossRF=1+Rf, grossasset=ExRet+grossRF. Trailing12 productsdifference; sign>=0 +1,negative-1. Historicalmean priorcompletedreturns from198501sample, rolling400minperiod1. Apply bothsignals to nextmonthExRet; keep pairedvalidrows only. All55 IDs included, no datadrivenweights.",
+  "numeric_target": "After synthetic checks andfreeze read only Table8.xlsx firstfourperformancecolumns TSM_return,TSH_return,TSM_SR,TSH_SR for all55rows; maxabsdiff<=1e-8 in theirnativeunits (meanmonthlypercentage and monthlySR). Do not use savedpvalues or assetranking for selection. Anyexactzero sign differences reported.",
+  "aggregate_gate": "At eachtargetmonth equalmean of assetpaired TS MminusTSH excessreturns available for BOTH strategies. Commoneligibility, retain monthlycrossassetdependence. Positive meanpairedspread and stationarybootstrap95%lower>0 all3/12/24month10000pathsseeds145000+block, plus numericalmatch. No perasset rescue iffails.",
+  "validation": "Synthetic tests current/futuretargetexclusion, compoundingRFvsarithmetic distinction, zero sign, expandingmean, commoneligible aggregation before outcomes. Native saved perasset numerics only; aggregate not claimedpublishedportfolio.",
+  "execution": "Grossfuturesexcessreturns not funded10000accountCAGR. Need datedcontracts/rolls/multipliers/margin/collateral/costs/execution andDDuncertainty before anyleaderboardorpapertrades. No2024-2025observations/liveorders."
+}

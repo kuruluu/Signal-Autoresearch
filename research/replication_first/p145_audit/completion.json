@@ -1,0 +1,2582 @@
+{
+  "matlab": {
+    "url": "https://guofuzhou.github.io/Data_and_Matlab_code.zip",
+    "sha256": "1948504f55f4d864c28dc49a7cbaa9ae6b37d3b6e047d37389aa562f9139f5ec",
+    "members": [
+      {
+        "name": "MatLab_code/Alignment.xlsx",
+        "size": 14351,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          4,
+          42
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/",
+        "size": 0,
+        "date": [
+          2018,
+          5,
+          5,
+          9,
+          9,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA1_Fix2009_byclass.m",
+        "size": 30326,
+        "date": [
+          2018,
+          5,
+          4,
+          17,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA1_Pair2009_byclass.m",
+        "size": 48513,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          59,
+          42
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA1_TstatCum.m",
+        "size": 5533,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          48,
+          30
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA1_Wild2009_byclass.m",
+        "size": 23609,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          56,
+          44
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_AMP_EW.m",
+        "size": 4552,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          51,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_AMP_P12W.m",
+        "size": 4559,
+        "date": [
+          2018,
+          5,
+          4,
+          14,
+          11,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_AMP_Vol.m",
+        "size": 4593,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          59,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_AMP_ZT.m",
+        "size": 4538,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          3,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_FF4_EW.m",
+        "size": 4533,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          53,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_FF4_P12W.m",
+        "size": 4545,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          54,
+          52
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_FF4_Vol.m",
+        "size": 4555,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          57,
+          32
+        ]
+      },
+      {
+        "name": "MatLab_code/Appendix/TabA2_FF4_ZT.m",
+        "size": 4517,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          2,
+          10
+        ]
+      },
+      {
+        "name": "MatLab_code/Factors.xlsx",
+        "size": 40302,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          50,
+          12
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/",
+        "size": 0,
+        "date": [
+          2018,
+          5,
+          5,
+          9,
+          9,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig1_R2TSM12.pdf",
+        "size": 127753,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          0,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig2_Plot.m",
+        "size": 10113,
+        "date": [
+          2018,
+          5,
+          4,
+          17,
+          24,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig2_R2TSM136.pdf",
+        "size": 320789,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          14,
+          16
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig3_Plot.m",
+        "size": 12933,
+        "date": [
+          2018,
+          5,
+          4,
+          17,
+          25,
+          8
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig3_R2PLS.pdf",
+        "size": 379808,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          44,
+          40
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig4_Plot.m",
+        "size": 2729,
+        "date": [
+          2018,
+          5,
+          4,
+          17,
+          25,
+          38
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig4_PoolTstat.pdf",
+        "size": 161229,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig5_Plot.m",
+        "size": 3324,
+        "date": [
+          2018,
+          5,
+          4,
+          17,
+          26,
+          46
+        ]
+      },
+      {
+        "name": "MatLab_code/Figure/Fig5_PoolR2oos.pdf",
+        "size": 138163,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          38,
+          24
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/",
+        "size": 0,
+        "date": [
+          2018,
+          5,
+          5,
+          9,
+          9,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/clusterreg.m",
+        "size": 2874,
+        "date": [
+          2016,
+          7,
+          19,
+          9,
+          52,
+          22
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_GenCum.m",
+        "size": 2476,
+        "date": [
+          2018,
+          5,
+          3,
+          20,
+          54,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_GenVolD.m",
+        "size": 567,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          5,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_GenVolM.m",
+        "size": 193,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          12,
+          30
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_PLS_INS.m",
+        "size": 3742,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          39,
+          28
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_PLS_OOS.m",
+        "size": 3863,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          40,
+          40
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TRSTAlign.m",
+        "size": 708,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          57,
+          22
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHew_long.m",
+        "size": 1503,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          20,
+          8
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHew_short.m",
+        "size": 1519,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          21,
+          16
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHp12w_long.m",
+        "size": 1704,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          21,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHp12w_short.m",
+        "size": 1718,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          21,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHTab8.m",
+        "size": 1554,
+        "date": [
+          2018,
+          5,
+          3,
+          17,
+          14,
+          0
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHvol_long.m",
+        "size": 1672,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          22,
+          10
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHvol_short.m",
+        "size": 1688,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          22,
+          40
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHzt_long.m",
+        "size": 1523,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          23,
+          0
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSHzt_short.m",
+        "size": 1537,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          23,
+          12
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMew_long.m",
+        "size": 1561,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          23,
+          58
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMew_short.m",
+        "size": 1576,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          24,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMp12w_long.m",
+        "size": 1596,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          24,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMp12w_short.m",
+        "size": 1644,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          24,
+          50
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMTab8.m",
+        "size": 1516,
+        "date": [
+          2018,
+          5,
+          3,
+          17,
+          14,
+          16
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMvol_long.m",
+        "size": 1739,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          25,
+          6
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMvol_short.m",
+        "size": 1758,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          25,
+          24
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMzt_long.m",
+        "size": 1591,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          25,
+          38
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/Func_TSMzt_short.m",
+        "size": 1587,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          25,
+          54
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/ols.m",
+        "size": 3481,
+        "date": [
+          2016,
+          6,
+          6,
+          21,
+          40,
+          16
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/olsgmm.m",
+        "size": 3341,
+        "date": [
+          2012,
+          3,
+          21,
+          10,
+          8,
+          52
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/olsnw.m",
+        "size": 3756,
+        "date": [
+          2016,
+          9,
+          24,
+          11,
+          30,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Function/R2oostest.m",
+        "size": 1151,
+        "date": [
+          2017,
+          4,
+          4,
+          17,
+          30,
+          12
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/",
+        "size": 0,
+        "date": [
+          2018,
+          5,
+          5,
+          9,
+          9,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Fig1_R2TSM12.m",
+        "size": 5229,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          0,
+          32
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Fig2_R2TSM136.m",
+        "size": 6358,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          11,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Fig3_R2PLS.m",
+        "size": 10352,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          33,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Fig4_PoolTstat.m",
+        "size": 5474,
+        "date": [
+          2018,
+          5,
+          4,
+          11,
+          39,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Fig5_PoolR2.m",
+        "size": 8189,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          33,
+          42
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab1_SumStat.m",
+        "size": 1286,
+        "date": [
+          2018,
+          5,
+          3,
+          16,
+          3,
+          28
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab2_R2TSM12.m",
+        "size": 2781,
+        "date": [
+          2018,
+          5,
+          3,
+          16,
+          7,
+          42
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_FixVol.m",
+        "size": 7685,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          35,
+          0
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_FixVolCum.m",
+        "size": 7522,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          56,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_PairVol.m",
+        "size": 12666,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          53,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_PairVolCum.m",
+        "size": 12096,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          14,
+          28
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_Tstat.m",
+        "size": 1137,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          23,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_TstatCum.m",
+        "size": 1393,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          24,
+          54
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_WildVol.m",
+        "size": 5732,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          21,
+          24
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab3_WildVolCum.m",
+        "size": 5871,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          21,
+          32
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab4_Fix_byclass.m",
+        "size": 30220,
+        "date": [
+          2018,
+          5,
+          4,
+          10,
+          5,
+          46
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab4_Pair_byclass.m",
+        "size": 48407,
+        "date": [
+          2018,
+          5,
+          4,
+          9,
+          55,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab4_TstatCum.m",
+        "size": 5435,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          29,
+          46
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab4_Wild_byclass.m",
+        "size": 23499,
+        "date": [
+          2018,
+          5,
+          4,
+          9,
+          46,
+          22
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_Fix.m",
+        "size": 7327,
+        "date": [
+          2018,
+          5,
+          4,
+          9,
+          13,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_FixCum.m",
+        "size": 7242,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          13,
+          48
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_Pair.m",
+        "size": 11627,
+        "date": [
+          2018,
+          5,
+          4,
+          8,
+          29,
+          6
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_PairCum.m",
+        "size": 11540,
+        "date": [
+          2018,
+          5,
+          4,
+          8,
+          29,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_Tstat.m",
+        "size": 968,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          34,
+          32
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_TstatCum.m",
+        "size": 1191,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          35,
+          58
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_Wild.m",
+        "size": 5529,
+        "date": [
+          2018,
+          5,
+          4,
+          8,
+          40,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab5_WildCum.m",
+        "size": 5693,
+        "date": [
+          2018,
+          5,
+          4,
+          8,
+          40,
+          6
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_FixVol2009.m",
+        "size": 7724,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          56,
+          46
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_FixVolCum2009.m",
+        "size": 7561,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          57,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_PairVol2009.m",
+        "size": 12705,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          55,
+          32
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_PairVolCum2009.m",
+        "size": 12135,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          55,
+          46
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_Tstat.m",
+        "size": 1199,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          44,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_TstatCum.m",
+        "size": 1416,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          43,
+          52
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_WildVol2009.m",
+        "size": 5771,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          52,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab6_WildVolCum2009.m",
+        "size": 5910,
+        "date": [
+          2018,
+          5,
+          3,
+          21,
+          52,
+          44
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab7_EPTest.m",
+        "size": 2264,
+        "date": [
+          2018,
+          5,
+          3,
+          16,
+          6,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab8_TSMTSH.m",
+        "size": 3393,
+        "date": [
+          2018,
+          5,
+          3,
+          16,
+          25,
+          40
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_AMP_EW.m",
+        "size": 4275,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          29,
+          32
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_AMP_P12W.m",
+        "size": 4293,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          33,
+          50
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_AMP_Vol.m",
+        "size": 4304,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          38,
+          16
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_AMP_ZT.m",
+        "size": 4271,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          42,
+          6
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_FF4_EW.m",
+        "size": 4254,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          27,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_FF4_P12W.m",
+        "size": 4264,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          31,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_FF4_Vol.m",
+        "size": 4576,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          36,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Main/Tab9_FF4_ZT.m",
+        "size": 4246,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          40,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/",
+        "size": 0,
+        "date": [
+          2018,
+          5,
+          5,
+          9,
+          9,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig2_R2TSM1.mat",
+        "size": 2474,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          11,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig2_R2TSM12.mat",
+        "size": 2462,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          51,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig2_R2TSM3.mat",
+        "size": 2463,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          11,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig2_R2TSM6.mat",
+        "size": 2468,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          11,
+          28
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig3_R2PLS1.mat",
+        "size": 2367,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          50,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig3_R2PLS12.mat",
+        "size": 2368,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          42,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig3_R2PLS3.mat",
+        "size": 2354,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          57,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig3_R2PLS6.mat",
+        "size": 2364,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          6,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig4_TstatAll.mat",
+        "size": 4022,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          57,
+          22
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig4_TstatBnd.mat",
+        "size": 4042,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          57,
+          44
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig4_TstatCom.mat",
+        "size": 4021,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          57,
+          30
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig4_TstatCur.mat",
+        "size": 4019,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          57,
+          50
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig4_TstatEqt.mat",
+        "size": 4045,
+        "date": [
+          2018,
+          5,
+          3,
+          14,
+          57,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig5_PoolR2.mat",
+        "size": 1084,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          34,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Fig5_PoolR2vol.mat",
+        "size": 1089,
+        "date": [
+          2018,
+          5,
+          3,
+          15,
+          34,
+          4
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_FixVol.mat",
+        "size": 366586,
+        "date": [
+          2018,
+          2,
+          2,
+          12,
+          35,
+          54
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_FixVolCum.mat",
+        "size": 360039,
+        "date": [
+          2018,
+          2,
+          2,
+          12,
+          57,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_PairVol.mat",
+        "size": 365049,
+        "date": [
+          2018,
+          2,
+          1,
+          22,
+          20,
+          44
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_PairVolCum.mat",
+        "size": 358991,
+        "date": [
+          2018,
+          2,
+          2,
+          11,
+          40,
+          4
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_TstatAll.mat",
+        "size": 1041,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          23,
+          24
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_TstatCum_All.mat",
+        "size": 1043,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          25,
+          32
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_WildVol.mat",
+        "size": 366332,
+        "date": [
+          2018,
+          2,
+          1,
+          22,
+          18,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab3_WildVolCum.mat",
+        "size": 359509,
+        "date": [
+          2018,
+          2,
+          2,
+          10,
+          56,
+          52
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_FixBnd.mat",
+        "size": 365733,
+        "date": [
+          2018,
+          2,
+          2,
+          16,
+          35,
+          46
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_FixCom.mat",
+        "size": 361944,
+        "date": [
+          2018,
+          2,
+          2,
+          15,
+          38,
+          40
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_FixCur.mat",
+        "size": 363658,
+        "date": [
+          2018,
+          2,
+          2,
+          17,
+          3,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_FixEqt.mat",
+        "size": 362973,
+        "date": [
+          2018,
+          2,
+          2,
+          16,
+          6,
+          48
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_PairBnd.mat",
+        "size": 364396,
+        "date": [
+          2018,
+          2,
+          2,
+          16,
+          2,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_PairCom.mat",
+        "size": 362752,
+        "date": [
+          2018,
+          2,
+          2,
+          14,
+          53,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_PairCur.mat",
+        "size": 363962,
+        "date": [
+          2018,
+          2,
+          2,
+          16,
+          27,
+          30
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_PairEqt.mat",
+        "size": 363567,
+        "date": [
+          2018,
+          2,
+          2,
+          15,
+          17,
+          4
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_TstatBnd.mat",
+        "size": 1052,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          29,
+          38
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_TstatCom.mat",
+        "size": 1052,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          29,
+          36
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_TstatCur.mat",
+        "size": 1053,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          29,
+          40
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_TstatEqt.mat",
+        "size": 1057,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          29,
+          38
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_WildBnd.mat",
+        "size": 365626,
+        "date": [
+          2018,
+          2,
+          2,
+          14,
+          41,
+          54
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_WildCom.mat",
+        "size": 361767,
+        "date": [
+          2018,
+          2,
+          2,
+          13,
+          42,
+          16
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_WildCur.mat",
+        "size": 365032,
+        "date": [
+          2018,
+          2,
+          2,
+          15,
+          7,
+          22
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab4_WildEqt.mat",
+        "size": 362869,
+        "date": [
+          2018,
+          2,
+          2,
+          14,
+          12,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_Fix.mat",
+        "size": 367122,
+        "date": [
+          2018,
+          2,
+          2,
+          9,
+          37,
+          18
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_FixCum.mat",
+        "size": 364135,
+        "date": [
+          2018,
+          2,
+          2,
+          10,
+          27,
+          10
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_Pair.mat",
+        "size": 366331,
+        "date": [
+          2018,
+          2,
+          1,
+          21,
+          3,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_PairCum.mat",
+        "size": 362970,
+        "date": [
+          2018,
+          2,
+          2,
+          9,
+          9,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_TstatAll.mat",
+        "size": 1040,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          35,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_TstatCum_All.mat",
+        "size": 1038,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          36,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_Wild.mat",
+        "size": 367112,
+        "date": [
+          2018,
+          2,
+          1,
+          20,
+          59,
+          42
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab5_WildCum.mat",
+        "size": 364838,
+        "date": [
+          2018,
+          2,
+          1,
+          19,
+          6,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_FixVol2009.mat",
+        "size": 366746,
+        "date": [
+          2018,
+          2,
+          2,
+          20,
+          10,
+          6
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_FixVolCum2009.mat",
+        "size": 359734,
+        "date": [
+          2018,
+          2,
+          2,
+          20,
+          26,
+          58
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_PairVol2009.mat",
+        "size": 365241,
+        "date": [
+          2018,
+          2,
+          2,
+          18,
+          13,
+          0
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_PairVolCum2009.mat",
+        "size": 358947,
+        "date": [
+          2018,
+          2,
+          2,
+          19,
+          42,
+          2
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_TstatAll2009.mat",
+        "size": 1038,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          44,
+          28
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_TstatCum_All2009.mat",
+        "size": 1040,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          41,
+          10
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_WildVol2009.mat",
+        "size": 366463,
+        "date": [
+          2018,
+          2,
+          2,
+          17,
+          22,
+          56
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/Tab6_WildVolCum2009.mat",
+        "size": 359331,
+        "date": [
+          2018,
+          2,
+          2,
+          18,
+          2,
+          40
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_FixBnd2009.mat",
+        "size": 365676,
+        "date": [
+          2018,
+          2,
+          3,
+          11,
+          58,
+          44
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_FixCom2009.mat",
+        "size": 362093,
+        "date": [
+          2018,
+          2,
+          3,
+          11,
+          38,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_FixCur2009.mat",
+        "size": 363080,
+        "date": [
+          2018,
+          2,
+          3,
+          11,
+          55,
+          58
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_FixEqt2009.mat",
+        "size": 361899,
+        "date": [
+          2018,
+          2,
+          3,
+          11,
+          32,
+          26
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_PairBnd2009.mat",
+        "size": 364376,
+        "date": [
+          2018,
+          2,
+          3,
+          10,
+          56,
+          34
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_PairCom2009.mat",
+        "size": 362563,
+        "date": [
+          2018,
+          2,
+          3,
+          10,
+          18,
+          22
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_PairCur2009.mat",
+        "size": 363674,
+        "date": [
+          2018,
+          2,
+          3,
+          11,
+          13,
+          38
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_PairEqt2009.mat",
+        "size": 362582,
+        "date": [
+          2018,
+          2,
+          3,
+          10,
+          35,
+          0
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_TstatBnd2009.mat",
+        "size": 1050,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_TstatCom2009.mat",
+        "size": 1057,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          48,
+          46
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_TstatCur2009.mat",
+        "size": 1055,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_TstatEqt2009.mat",
+        "size": 1059,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_WildBnd2009.mat",
+        "size": 365623,
+        "date": [
+          2018,
+          2,
+          3,
+          10,
+          57,
+          18
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_WildCom2009.mat",
+        "size": 361856,
+        "date": [
+          2018,
+          2,
+          3,
+          10,
+          19,
+          6
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_WildCur2009.mat",
+        "size": 364219,
+        "date": [
+          2018,
+          2,
+          3,
+          11,
+          13,
+          54
+        ]
+      },
+      {
+        "name": "MatLab_code/Mat/TabA1_WildEqt2009.mat",
+        "size": 361816,
+        "date": [
+          2018,
+          2,
+          3,
+          10,
+          35,
+          14
+        ]
+      },
+      {
+        "name": "MatLab_code/README.txt",
+        "size": 1089,
+        "date": [
+          2018,
+          5,
+          4,
+          17,
+          32,
+          6
+        ]
+      },
+      {
+        "name": "MatLab_code/Return.mat",
+        "size": 326879,
+        "date": [
+          2018,
+          5,
+          3,
+          13,
+          38,
+          8
+        ]
+      },
+      {
+        "name": "MatLab_code/Return.xlsx",
+        "size": 1077580,
+        "date": [
+          2018,
+          5,
+          4,
+          15,
+          50,
+          0
+        ]
+      },
+      {
+        "name": "MatLab_code/Table/",
+        "size": 0,
+        "date": [
+          2018,
+          5,
+          5,
+          9,
+          9,
+          54
+        ]
+      },
+      {
+        "name": "MatLab_code/Table/Tab3_Compile.m",
+        "size": 2374,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          26,
+          24
+        ]
+      },
+      {
+        "name": "MatLab_code/Table/Tab4_Compile.m",
+        "size": 4387,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          30,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Table/Tab5_Compile.m",
+        "size": 2356,
+        "date": [
+          2018,
+          5,
+          4,
+          16,
+          37,
+          20
+        ]
+      },
+      {
+        "name": "MatLab_code/Table/Tab6_Compile.m",
+        "size": 2406,
+        "date": [
+          2018,
+          5,
+          4,
+          11,
+          43,
+          44
+        ]
+      },
+      {
+        "name": "MatLab_code/Table/TabA1_Compile.m",
+        "size": 4472,
+        "date": [
+          2018,
+          5,
+          4,
+          17,
+          4,
+          34
+        ]
+      }
+    ]
+  },
+  "python": {
+    "url": "https://guofuzhou.github.io/Python_Code.zip",
+    "sha256": "8534e2c7dd16cbeda0101705ec2e1cbc9da989c4051cc0ed9b9558696bdfee11",
+    "members": [
+      {
+        "name": "#Asset_Return.xlsx",
+        "size": 6621487,
+        "date": [
+          2018,
+          4,
+          17,
+          14,
+          4,
+          18
+        ]
+      },
+      {
+        "name": "#VME.xlsx",
+        "size": 35025,
+        "date": [
+          2018,
+          5,
+          1,
+          21,
+          5,
+          30
+        ]
+      },
+      {
+        "name": "CWtest.py",
+        "size": 578,
+        "date": [
+          2018,
+          4,
+          21,
+          12,
+          28,
+          20
+        ]
+      },
+      {
+        "name": "R2OOS.py",
+        "size": 362,
+        "date": [
+          2018,
+          4,
+          21,
+          12,
+          23,
+          56
+        ]
+      },
+      {
+        "name": "Table1_SummaryStatistics.xlsx",
+        "size": 8254,
+        "date": [
+          2018,
+          5,
+          6,
+          12,
+          23,
+          52
+        ]
+      },
+      {
+        "name": "Table1_SummaryStats.py",
+        "size": 659,
+        "date": [
+          2018,
+          4,
+          19,
+          12,
+          28,
+          14
+        ]
+      },
+      {
+        "name": "Table2_InOutTSRegression.xlsx",
+        "size": 9726,
+        "date": [
+          2018,
+          5,
+          8,
+          11,
+          22,
+          38
+        ]
+      },
+      {
+        "name": "Table2_IS&OOS.py",
+        "size": 2149,
+        "date": [
+          2018,
+          5,
+          6,
+          12,
+          22,
+          2
+        ]
+      },
+      {
+        "name": "Table3_Fixed_tvalues.py",
+        "size": 13133,
+        "date": [
+          2018,
+          5,
+          8,
+          10,
+          22,
+          52
+        ]
+      },
+      {
+        "name": "Table3_Pairs.csv",
+        "size": 954,
+        "date": [
+          2018,
+          5,
+          8,
+          1,
+          37,
+          52
+        ]
+      },
+      {
+        "name": "Table3_Pairs_tvalues.py",
+        "size": 7313,
+        "date": [
+          2018,
+          5,
+          7,
+          22,
+          41,
+          36
+        ]
+      },
+      {
+        "name": "Table3_Panel.csv",
+        "size": 949,
+        "date": [
+          2018,
+          5,
+          6,
+          15,
+          33,
+          54
+        ]
+      },
+      {
+        "name": "Table3_Panel_tvalues.py",
+        "size": 7051,
+        "date": [
+          2018,
+          5,
+          6,
+          15,
+          32,
+          6
+        ]
+      },
+      {
+        "name": "Table3_Wild.csv",
+        "size": 950,
+        "date": [
+          2018,
+          5,
+          6,
+          22,
+          51,
+          2
+        ]
+      },
+      {
+        "name": "Table3_Wild_tvalues.py",
+        "size": 10265,
+        "date": [
+          2018,
+          5,
+          7,
+          21,
+          51,
+          22
+        ]
+      },
+      {
+        "name": "Table5_Fixed_tvalues.py",
+        "size": 11800,
+        "date": [
+          2018,
+          5,
+          8,
+          10,
+          9,
+          14
+        ]
+      },
+      {
+        "name": "Table5_Pairs_tvalues.py",
+        "size": 6291,
+        "date": [
+          2018,
+          5,
+          7,
+          22,
+          57,
+          8
+        ]
+      },
+      {
+        "name": "Table5_Panel_tvalues.py",
+        "size": 5935,
+        "date": [
+          2018,
+          5,
+          7,
+          22,
+          41,
+          24
+        ]
+      },
+      {
+        "name": "Table5_Wild_tvalues.py",
+        "size": 9197,
+        "date": [
+          2018,
+          5,
+          8,
+          9,
+          49,
+          2
+        ]
+      },
+      {
+        "name": "Table6_Fixed_tvalues.py",
+        "size": 13279,
+        "date": [
+          2018,
+          5,
+          8,
+          10,
+          22,
+          26
+        ]
+      },
+      {
+        "name": "Table6_Pairs.csv",
+        "size": 949,
+        "date": [
+          2018,
+          5,
+          8,
+          8,
+          6,
+          32
+        ]
+      },
+      {
+        "name": "Table6_Pairs_tvalues.py",
+        "size": 7435,
+        "date": [
+          2018,
+          5,
+          7,
+          22,
+          0,
+          2
+        ]
+      },
+      {
+        "name": "Table6_Panel.csv",
+        "size": 949,
+        "date": [
+          2018,
+          5,
+          7,
+          21,
+          44,
+          12
+        ]
+      },
+      {
+        "name": "Table6_Panel_tvalues.py",
+        "size": 7175,
+        "date": [
+          2018,
+          5,
+          7,
+          21,
+          50,
+          18
+        ]
+      },
+      {
+        "name": "Table6_Wild.csv",
+        "size": 953,
+        "date": [
+          2018,
+          5,
+          8,
+          4,
+          38,
+          38
+        ]
+      },
+      {
+        "name": "Table6_Wild_tvalues.py",
+        "size": 10386,
+        "date": [
+          2018,
+          5,
+          7,
+          21,
+          58,
+          38
+        ]
+      },
+      {
+        "name": "Table7.py",
+        "size": 1468,
+        "date": [
+          2018,
+          4,
+          30,
+          14,
+          54,
+          58
+        ]
+      },
+      {
+        "name": "Table7.xlsx",
+        "size": 6634,
+        "date": [
+          2018,
+          5,
+          8,
+          10,
+          27,
+          12
+        ]
+      },
+      {
+        "name": "Table8.py",
+        "size": 2534,
+        "date": [
+          2018,
+          5,
+          1,
+          11,
+          31,
+          2
+        ]
+      },
+      {
+        "name": "Table8.xlsx",
+        "size": 11894,
+        "date": [
+          2018,
+          5,
+          8,
+          10,
+          26,
+          50
+        ]
+      },
+      {
+        "name": "Table9.py",
+        "size": 12746,
+        "date": [
+          2018,
+          5,
+          8,
+          11,
+          17,
+          30
+        ]
+      },
+      {
+        "name": "Table9.xlsx",
+        "size": 7503,
+        "date": [
+          2018,
+          5,
+          8,
+          11,
+          20,
+          0
+        ]
+      }
+    ]
+  }
+}
