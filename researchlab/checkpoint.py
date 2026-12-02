@@ -38,11 +38,16 @@ def selected():
 
 
 def autonomous_commit_env():
-    """Attribute automated research to Codex without changing the user's Git config."""
+    """Use the repository owner's configured identity, as requested by the user."""
     env=os.environ.copy()
+    identity={key:subprocess.check_output(
+        ['git','config','--local','--get',f'user.{key}'],cwd=ROOT,
+        text=True).strip() for key in ('name','email')}
+    if not all(identity.values()):
+        raise ValueError('Repository-local Git author name and email are required')
     for role in ('AUTHOR','COMMITTER'):
-        env[f'GIT_{role}_NAME']='Codex'
-        env[f'GIT_{role}_EMAIL']='codex@openai.com'
+        env[f'GIT_{role}_NAME']=identity['name']
+        env[f'GIT_{role}_EMAIL']=identity['email']
     return env
 
 

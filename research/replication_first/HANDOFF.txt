@@ -1473,3 +1473,6 @@ Faithful stock-level cash-flow/preferred-change/price/return panel not recovered
 
 Evidence: p163_audit/completion.json, p163_audit/METHOD_AUDIT.txt, p163_audit/quality_summary.json, p163_audit/DISPOSITION.txt
 Next step: Move to next distinct paper; preserve P163 stock-level versus annual-flow distinction; revisit only with faithful inputs or original factor data.
+
+GIT AUTHORSHIP POLICY UPDATE
+User explicitly requested autonomous research commits use their account. Future checkpoint commits read repository-local user.name/user.email for both author and committer, overriding inherited process identity without modifying saved Git config. Current identity kuruluu <151965421+kuruluu@users.noreply.github.com>. This supersedes the earlier Codex authorship policy. Existing history remains unchanged. Research execution remains autonomous.
