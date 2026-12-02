@@ -1445,6 +1445,18 @@
         "p169_audit/quality_summary.json",
         "p169_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P170",
+      "title": "Investment Performance of Common Stocks in Relation to Their Price-Earnings Ratios: A Test of the Efficient Market Hypothesis",
+      "status": "external_EP_registered_before_statistics",
+      "reproduction": "External rolling denominator differs from native fixedDecember; coverage verified",
+      "signal": "Pending registered external test",
+      "evidence": [
+        "p170_audit/completion.json",
+        "p170_audit/METHOD_AUDIT.txt",
+        "p170_external_001/registration.json"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1461,5 +1473,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper; audit Stata numeric-missing comparisons before threshold classifications and portfolio eligibility."
+  "next_action_on_resume": "Freeze selected EP inputs/code then run registered original-metadata/later external test; preserve rolling-versus-fixedDecember distinction and upstream-selection caveat."
 }

@@ -1,0 +1,8 @@
+{
+ "paper":"P170",
+ "scope":"External EP high-minus-low EW quintiles, NYSE only, monthly formation/one-month holding; annual ib divided by market cap lag6months, EP nonnegative. Annual-accounting availability6months, nextmonth return. Not native fixedDecember annual portfolio or risk-adjusted replication.",
+ "windows":{"original_metadata":["1957-01","1971-12"],"later":["1978-01","2022-12"]},
+ "source":"Pinned2023.08 EP column only, percent divide100, Sign+1 already oriented. Both full windows checked nonmissing before statistics. Upstream design selected using prior outcomes; not independent confirmation.",
+ "gate":"Bothwindows positive annual arithmetic gross mean and all3/12/24month stationary-bootstrap95% lower bounds above0;10000draws seeds170000+block original170100+block later. Ifpass separately register fixedNYSE20capscreen before filtered outcomes. Iffail no monthly/annual/fixedDecember denominator, endpoint, price-filter or weighting rescue.",
+ "limits":"Historical development, not native replication or independent confirmation. Missing native controls/vintage fidelity unresolved. Gross spread not accountCAGR; executable holdings/cost/borrow/margin needed before DD-tier admission/orders. No sealed2024-2025 observations."
+}
