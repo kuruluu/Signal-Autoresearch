@@ -1,0 +1,1 @@
+Untested: resolve formation/payoff lag mapping and matched benchmark before interpreting cached IntMom as native intermediate-momentum effect.
