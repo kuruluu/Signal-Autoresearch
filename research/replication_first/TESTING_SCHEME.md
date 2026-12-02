@@ -108,3 +108,5 @@ P137 metric alignment (cycle180): predeclare whether a paper seeks calibrated po
 
 
 Formation and payoff lag audit (cycle200): For each externally coded signal, record both feature-month lags and the portfolio engine calendar shift. Express the final predictor in holding-month coordinates before claiming native replication. A named similar strategy is not a matched control when weighting, eligibility, or holding/overlap rules differ. Resolve conventions from primary methods; do not repair a suspected off-by-one from abstract wording alone or shift returns after outcomes. P147 remains untested under this rule.
+
+Stata missing-value audit: Before testing threshold/discrete predictors, inspect every upper-bound comparison for numeric missing values, which sort above finite numbers. Require explicit finite/nonmissing eligibility before classification. Python NaN comparisons do not reproduce Stata missing ordering. Record language-semantics evidence separately from realized data prevalence or empirical effect rejection.

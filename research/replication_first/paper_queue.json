@@ -1432,6 +1432,19 @@
         "p168_audit/quality_summary.json",
         "p168_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P169",
+      "title": "Liquidity and stock returns: An alternative test",
+      "status": "set_aside_threshold_missing_value_semantics_untested",
+      "reproduction": "Documented Stata numeric missing compares above finite thresholds; native regression differs",
+      "signal": "Untested native effect; faithful raw inputs/design required",
+      "evidence": [
+        "p169_audit/completion.json",
+        "p169_audit/METHOD_AUDIT.txt",
+        "p169_audit/quality_summary.json",
+        "p169_audit/DISPOSITION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1448,5 +1461,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper; retain P168 denominator-window and portfolio/adjustment distinctions; revisit only with faithful inputs."
+  "next_action_on_resume": "Select next distinct paper; audit Stata numeric-missing comparisons before threshold classifications and portfolio eligibility."
 }

@@ -1,0 +1,1 @@
+Untested native effect. Missing-value guards and original regression design must be recovered before faithful testing. Aggregate threshold-portfolio returns cannot repair missing turnover classification or validate a native regression coefficient.

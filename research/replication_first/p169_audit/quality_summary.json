@@ -1,0 +1,8 @@
+{
+  "ordering_proxy": "positive infinity emulates numeric missing ordering only",
+  "cached_missing_category": 1,
+  "guarded_missing_category": null,
+  "actual_Stata_executed": false,
+  "source": "https://www.stata.com/support/faqs/data-management/logical-expressions-and-missing-values/",
+  "scope": "Documented language-semantics audit, not actual portfolio prevalence or returns"
+}

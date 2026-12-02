@@ -1530,3 +1530,13 @@ Synthetic current ratio0.2 for both firms: A prior annual ratios[0.1,0.1,1.0], B
 
 Evidence: p168_audit/completion.json, p168_audit/METHOD_AUDIT.txt, p168_audit/quality_summary.json, p168_audit/DISPOSITION.txt
 Next step: Select next distinct paper; retain P168 denominator-window and portfolio/adjustment distinctions; revisit only with faithful inputs.
+
+CYCLE 234 UPDATE
+Meaningful progress: True
+P169 Liquidity and stock returns: An alternative test, Datar/Naik/Radcliffe,JFM1(2)203-219,1998,DOI10.1016/S1386-4181(97)00004-9. Primary publisher https://www.sciencedirect.com/science/article/abs/pii/S1386418197000049 confirms turnover proxy and negative turnover/expected-return relation. Full paper not recovered: publisher inaccessible; University of Florida repository citation requires JavaScript. Native regression controls and timing not fully verified.
+Archived OSAPv1.3.0 ShareVol.do computes100*(volume_t+volume_t-1+volume_t-2)/(3*shares_t), excludes changing-share histories, and sets category0 below5 and1 above10. Metadata explicitly replaces native linear-regression analysis with threshold portfolio approximation, NYSE-only EW annualJune12month holding, Sign-1. Threshold portfolio is not a regression replication.
+Material missing semantics: gen ShareVol=0 if tempShareVol<5 followed by replace ShareVol=1 if tempShareVol>10 lacks nonmissing guard. Stata numeric missing values compare greater than finite numbers, so missing turnover is assigned high category. Missing lagged volume in the first two months can survive earlier dropObs exception and reach this classification. Realized prevalence and return impact unmeasured; no claim every cached portfolio is affected.
+Authoritative semantics source https://www.stata.com/support/faqs/data-management/logical-expressions-and-missing-values/ confirms numeric missing greater than nonmissing values. Synthetic emulation uses positive infinity as ordering proxy, not an actual Stata execution: missing maps1 under cached guard but remains missing under finite-value guard. No ShareVol outcomes read. Need faithful raw volume/shares/stock-return panel and native regression design before empirical testing. Set aside untested native effect, not rejection. No threshold tuning, orders, DD-tier admission or sealed2024-2025 observations.
+
+Evidence: p169_audit/completion.json, p169_audit/METHOD_AUDIT.txt, p169_audit/quality_summary.json, p169_audit/DISPOSITION.txt
+Next step: Select next distinct paper; audit Stata numeric-missing comparisons before threshold classifications and portfolio eligibility.
