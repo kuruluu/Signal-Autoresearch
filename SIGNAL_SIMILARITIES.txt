@@ -158,3 +158,5 @@ P156: Externalhiringlow-minus-highoriginal6.18%grossannualspread passed; later2.
 P157: Strong original inventory-growth spread, later estimate positive but all registered uncertainty intervals span zero. Similar attenuation/precision failure to hiring growth and NOA; correlated accounting stories are not independent validations. No causal attribution from this comparison and no executable signal established.
 
 P158: R&D/value spread strongly positive in original metadata window, later positive but all registered uncertainty intervals span zero. Similar attenuation/precision failure to several accounting signals; no independent causal or executable-edge inference. No outcome-selected rescue.
+
+P162: Book-equity growth external spread positive original/later but later uncertainty spans zero. Similar investment-family economic story to asset growth, without independent strategy validation. No causal risk inference or outcome-selected rescue.

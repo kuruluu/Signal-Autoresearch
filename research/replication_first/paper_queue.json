@@ -1335,6 +1335,21 @@
         "p161_audit/quality_summary.json",
         "p161_audit/DISPOSITION.txt"
       ]
+    },
+    {
+      "id": "P162",
+      "title": "Sustainable Growth and Stock Returns",
+      "status": "external_book_equity_growth_original_positive_later_precision_failed",
+      "reproduction": "External ratio/timing audited; native full methods unverified",
+      "signal": "Later5.663657%annual gross spread; all CIs span0, no advancement",
+      "evidence": [
+        "p162_audit/completion.json",
+        "p162_audit/METHOD_AUDIT.txt",
+        "p162_external_001/registration.json",
+        "p162_external_001/analysis_freeze.json",
+        "p162_external_001/results.json",
+        "p162_external_001/INTERPRETATION.txt"
+      ]
     }
   ],
   "run_status": "active_until_user_pause_or_stop",
@@ -1351,5 +1366,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "Select next distinct paper; preserve residual-versus-demeaning distinction and avoid cached proxy outcomes for P161."
+  "next_action_on_resume": "Move to next distinct paper; preserve P162 uncertainty failure, do not rescue with endpoints, filters or equity-definition changes."
 }

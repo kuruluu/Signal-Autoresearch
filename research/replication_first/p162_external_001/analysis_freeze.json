@@ -1,0 +1,12 @@
+{
+  "stage": "Selected Sign-1 EW quintiles annual June12month; ceq/lag12ceq bothpositive; sixmonth availability plus nextmonth return; external only",
+  "hashes": {
+    "researchlab\\p162_external.py": "820b81dfc0d80724614bf00fbc4b5a2f7d935d064616811c06b458ca0d8f2d61",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p162_external_001\\registration.json": "1daa7d9f9932f83c5a7925100c2060b4ac3ff83d8b9bb968e5c75d3c23d8ddd1",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p162_audit\\ChEQ.do": "520949bd6c3eddb12f849a210031295d10e7c573ed3b45ac72cdba65f1ce4d17",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p122_audit\\B_CompustatAnnual.do": "69b1fec6a3251c278cb48004f8396b8b016b78d34b34237618dce73e28d3e665"
+  }
+}

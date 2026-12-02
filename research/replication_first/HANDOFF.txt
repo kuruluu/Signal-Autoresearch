@@ -1456,3 +1456,9 @@ Native raw stock/market panel with correct universe, vintage and rolling regress
 
 Evidence: p161_audit/completion.json, p161_audit/METHOD_AUDIT.txt, p161_audit/quality_summary.json, p161_audit/DISPOSITION.txt
 Next step: Select next distinct paper; preserve residual-versus-demeaning distinction and avoid cached proxy outcomes for P161.
+
+CYCLE 226 UPDATE
+Meaningful progress: True
+P162 external ChEQ low-minus-high EW quintiles annualJune12month evaluated after selected formula, registration and code/data freeze. Original metadata1964Jan-2007Dec N528 annual arithmetic gross spread6.734172%, Sharpe0.639870, all3/12/24month confidence bounds positive. Later2011Jan-2022Dec N144 spread5.663657%, Sharpe0.619801. Annual95% stationary-bootstrap intervals3[-0.270976%,12.169552%],12[-1.129662%,13.529534%],24[-1.266256%,13.745484%]. All later intervals span0, so registered advancement fails; conditional size-screen not activated. Failure of precision criterion is not proof that effect is zero. Native accounting definitions, sample controls and risk interpretation remain unverified; external test not native replication. No endpoint/filter/accounting variant rescue. Historical development not independent confirmation. Gross arithmetic spread not funded CAGR; no risk-tier admission, orders or sealed2024-2025 access.
+Evidence: p162_audit/completion.json, p162_audit/METHOD_AUDIT.txt, p162_external_001/registration.json, p162_external_001/analysis_freeze.json, p162_external_001/results.json, p162_external_001/INTERPRETATION.txt
+Next step: Move to next distinct paper; preserve P162 uncertainty failure, do not rescue with endpoints, filters or equity-definition changes.
