@@ -134,3 +134,5 @@ P137postLASSOindustryrotation: originaldata/authoralgorithm1970-2016grossspreada
 P137followup: despitepositive1970-2016historicalrotation,registered2019Aug-2022FebgrossspreadnegativeandallCIsincludezero. Nativepassdidnottransferinavailable31monthwindow. Samehistorical-versus-laterevidencedistinctionasP127/P132; shortsampledoesnotprovenoeffect, butnovalidatedsignalorposthocmodelrescue.
 
 P138one-monthnativeSIIforecast:authorsavedR2OSreproducedto1.11e-14pp;1.94percentrawMSEgainbutallpairedlossCIsincludezero. LikeP136, numericalreproductionandstatisticallyreliableincrementalaccuracyaredistinct; neitherprovesexecutableprofit. Updated2021inputdefinitionmismatchseparatelypreserved. No validatedsignaladded.
+
+P140: Exact native forecast replication alone does not establish robust incremental accuracy. One-PC technical aggregate reduced MSE0.65084%, but all registered loss-bootstrap intervals includedzero. Preserve numerical success separately from advancement failure; no execution claim.

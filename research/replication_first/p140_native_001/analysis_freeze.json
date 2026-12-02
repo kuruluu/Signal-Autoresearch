@@ -1,0 +1,9 @@
+{
+  "stage": "Synthetic timing, PCA, sign, and baseline checks passed before outcomes",
+  "hashes": {
+    "researchlab\\p140_native.py": "339ec67ebbf240539daccd8ae3137149e1b3cdcc431206c67fbf2261648b07af",
+    "tests\\test_p140_native.py": "1cdbf5c7e6cd744893f1ac1ab0e65b9d273adb1ffefd5238dbc39a836689dfec",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p140_native_001\\registration.json": "9dfafe38016d98a2524d513224089d08046e4217b18bd35cbd51e7ff8f228fb5"
+  }
+}
