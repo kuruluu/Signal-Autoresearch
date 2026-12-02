@@ -1269,14 +1269,17 @@
     {
       "id": "P157",
       "title": "The Inventory Growth Spread",
-      "status": "external_inventorygrowth_registered_before_outcomes",
+      "status": "external_inventory_growth_original_positive_later_precision_failed",
       "reproduction": "Code/commondeflatorrankinvarianceaudited;externaltranslationnotnativeriskmodel",
-      "signal": "Pendingoriginalmetadata/latergrosspersistence",
+      "signal": "Later 3.247860% annual arithmetic gross spread; all CIs span zero; no advancement",
       "evidence": [
         "p157_audit/completion.json",
         "p157_audit/METHOD_AUDIT.txt",
         "p157_audit/quality_summary.json",
-        "p157_external_001/registration.json"
+        "p157_external_001/registration.json",
+        "p157_external_001/analysis_freeze.json",
+        "p157_external_001/results.json",
+        "p157_external_001/INTERPRETATION.txt"
       ]
     }
   ],
@@ -1294,5 +1297,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "FreezeInvGrowthselectedcolumnoriginalmetadata/latergrossscreen; preserveconditionalrankinvariance scopeandnativeuniverse/periodlimitations."
+  "next_action_on_resume": "Select next distinct paper, audit native formula, timing and accessible pre-2024 inputs before registering outcomes; do not rescue P157 with outcome-selected variants."
 }

@@ -154,3 +154,5 @@ P152: Cashflowvalueexternaloriginal9.18%annualgrossarithmeticspread passed; late
 P154: AuthororiginalEMpremium5.253%/yeargrossarithmetic andallCIspositive afterexplicitpercentageunit audit; preservedfaileddecimalassumption. Positivehistoricalaggregate is notlaterpersistence or executableaccountsignal. No successfulstrategycommonalityclaimed.
 
 P156: Externalhiringlow-minus-highoriginal6.18%grossannualspread passed; later2.83%over106monthsfailedprecision(allCIs span0). Limitedlaterpower, notproofzeroeffect. No successfulstrategycommonality orriskmodelcausalproof.
+
+P157: Strong original inventory-growth spread, later estimate positive but all registered uncertainty intervals span zero. Similar attenuation/precision failure to hiring growth and NOA; correlated accounting stories are not independent validations. No causal attribution from this comparison and no executable signal established.

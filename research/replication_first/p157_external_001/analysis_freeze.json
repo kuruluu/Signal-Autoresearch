@@ -1,0 +1,12 @@
+{
+  "stage": "SelectedSign-1EWdecilesannualJune12month, annualinventorylag12, sixmonthaccountingavailability andnextmonthreturn; conditionalcommondeflatorrankinvariance",
+  "hashes": {
+    "researchlab\\p157_external.py": "bbe2c103850ff0096df06c3011aff05dd85756f96996c47d5c94cf75a59933a5",
+    "research\\replication_first\\p63_archive\\PredictorLSretWide.parquet": "4835ee1ed7740cb4bd59d62bac9a2f0ea58ced855e6c1ef7c3efc8a2441958e0",
+    "research\\replication_first\\p157_external_001\\registration.json": "dab34a48570c0657eea4341719cd17c5a82d9cee9fce70f99faf5e8d6d1933d8",
+    "researchlab\\reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research\\replication_first\\p157_audit\\InvGrowth.do": "a722dfb170605c76f0e54620e898419d7b4f1008e66d11c7818a3a0788f9f1a0",
+    "research\\replication_first\\p02_audit\\01_PortfolioFunction.R": "13dd1362e40ea3ec5cb5587aa84726c026886ebd7ada11787cb49e0c5759b995",
+    "research\\replication_first\\p122_audit\\B_CompustatAnnual.do": "69b1fec6a3251c278cb48004f8396b8b016b78d34b34237618dce73e28d3e665"
+  }
+}
