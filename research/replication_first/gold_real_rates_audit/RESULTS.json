@@ -1,0 +1,29 @@
+{
+  "historical": {
+    "rows": 3526,
+    "coefficients": {
+      "intercept": 0.00023766884830263334,
+      "real_yield": -0.050767265144850825,
+      "breakeven": 0.008973099393863726
+    },
+    "hac95_real_yield": [
+      -0.06305598627939776,
+      -0.038478544010303886
+    ],
+    "r_squared": 0.055476944242858206
+  },
+  "later": {
+    "rows": 719,
+    "coefficients": {
+      "intercept": 0.0004172007400483497,
+      "real_yield": -0.06855857383090795,
+      "breakeven": -0.010231786939831634
+    },
+    "hac95_real_yield": [
+      -0.07770619901519674,
+      -0.059410948646619166
+    ],
+    "r_squared": 0.2524839354322591
+  },
+  "historical_association_supported": true
+}

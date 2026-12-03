@@ -1,0 +1,15 @@
+GLD clock and sample audit
+
+The paper identifies the fifth interval as 11:30–12:00 ET by counting
+30-minute segments from the regular 09:30 open. The target is 15:30–16:00 ET.
+It computes log interval returns. Minute closes before a boundary would
+be price proxies, with the closing auction requiring explicit treatment.
+
+Paper GLD sample: 2004-11-08 through 2019-05-30. State Street gives
+2004-11-18 as the inception and listing date. Resolve this discrepancy
+before claiming a native replication. The bounded Alpaca probe command
+was rejected by environment policy before execution. No coverage or returns
+were observed from that probe.
+
+https://doi.org/10.1016/j.resourpol.2020.101830
+https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld

@@ -1,0 +1,12 @@
+{
+  "sessions": 724,
+  "mean_mse": 3.3884877595833924e-05,
+  "model_mse": 3.388832128642792e-05,
+  "r_squared_oos": -0.00010162912893085796,
+  "mean_loss_reduction": -3.4436905939592236e-09,
+  "loss_reduction_interval": [
+    -2.1101003658091034e-07,
+    2.1264194981049296e-07
+  ],
+  "advance": false
+}

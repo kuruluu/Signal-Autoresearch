@@ -1,0 +1,1 @@
+Standalone replay matched saved aggregates exactly. Independent chronological normal-equation fit with bisect-based date lookup reproduced both MSEs to relative tolerance 1e-11. No first-release rate provenance was established.

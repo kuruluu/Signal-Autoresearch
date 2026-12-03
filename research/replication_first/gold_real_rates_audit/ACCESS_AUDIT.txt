@@ -1,0 +1,18 @@
+Gold price source disposition
+
+The official LBMA historical table requires an IBA licence and access to
+MyLBMA. No credentialed extract is available in the project, and the
+paper does not specify AM versus PM. Original Figure 6 replication remains
+data-blocked.
+
+A date-only overlap audit found 4,246 common GLD and rate observations
+from 2007-01-03 through 2023-12-29. Of these, 3,527 are within the paper
+endpoint and 719 are later. The cached GLD close is an exchange price
+with a different clock and shorter span than the London benchmark.
+The local coverage_summary.json records the GLD file hash and overlap.
+The data are adequate to register a distinct GLD association check.
+A proposed forecast must identify which rate observations were available
+before the trade, with a conservative delay if archives lack timestamps.
+No price or forecast outcomes computed in this cycle.
+
+https://www.lbma.org.uk/prices-and-data/lbma-precious-metal-prices

@@ -1,0 +1,1 @@
+Exploratory delayed rate forecast fails its advancement gate, with slightly worse squared error than the same-sample expanding mean. Same-date GLD association remains supported. Historical revised rates and the imposed delay leave other forecast definitions unresolved. No trade or ranking.

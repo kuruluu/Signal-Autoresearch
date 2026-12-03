@@ -1,0 +1,17 @@
+Candidate: Intraday return predictability: Evidence from commodity ETFs and
+their related volatility indices. DOI 10.1016/j.resourpol.2020.101830.
+Primary source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7480318/
+
+Select the published single-instrument GLD own-return specification.
+The fifth half-hour return predicts the final half-hour return in the paper.
+Reported historical slope t-statistic 3.03, in-sample R squared 0.49%,
+out-of-sample R squared 0.26%. These are published targets only.
+Fix this subclaim before local data inspection. No window scan or inclusion
+of GVZ, other ETFs, or volatility filters in this initial branch. Preserve
+related intraday timing tests in the same research family.
+
+Next audit the paper's exact formation and target timestamps, sample,
+forecast loss and benchmark. Probe date-bounded SIP minute coverage and
+document trade-price timing, auctions, early closes and missing bars.
+Treat a feasible later test as a transfer if native data are incomplete.
+No returns scored and no orders.

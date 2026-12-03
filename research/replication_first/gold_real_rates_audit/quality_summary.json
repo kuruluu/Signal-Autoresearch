@@ -1,0 +1,23 @@
+{
+  "DFII10": {
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2003-01-02&coed=2023-12-29",
+    "sha256": "7a25057c37d0a30b04246d50c1e4c14e3122eb5d456800e727a82c4432fbb4fe",
+    "first": "2003-01-02",
+    "last": "2023-12-29",
+    "observations": 5254
+  },
+  "DGS10": {
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2003-01-02&coed=2023-12-29",
+    "sha256": "653ed83d9b3411f3317a14343dd911cae33f3cb167116ef8cf40e5b4f118f7b1",
+    "first": "2003-01-02",
+    "last": "2023-12-29",
+    "observations": 5254
+  },
+  "T10YIE": {
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2003-01-02&coed=2023-12-29",
+    "sha256": "750bef05fc0715b54d52bad870247f51d8e5ddc5f5acf71a86810bde60b7a50f",
+    "first": "2003-01-02",
+    "last": "2023-12-29",
+    "observations": 5254
+  }
+}

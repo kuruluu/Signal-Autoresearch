@@ -1,0 +1,19 @@
+GLD rate publication and forecast feasibility
+
+Treasury describes closing indicative quotations as inputs to its constant-
+maturity curve. The input quote time does not establish publication time of
+the interpolated rate. The H.15 timestamp applies to a release that can
+contain prior observation dates. FRED extracts used for the same-date GLD
+regression are current revised histories. ALFRED is a candidate source to
+verify first available vintages. This cycle verified the distinction in
+official documentation, but did not recover historical vintage rows or
+establish a first-publication timestamp for each observation.
+
+A lagged mechanism diagnostic can proceed on a deliberately delayed
+current-vintage series with the remaining revision limitation explicit.
+Trading eligibility would require separate point-in-time availability
+checks. No use of same-date rates at the GLD close, no new scored outcomes.
+
+https://fred.stlouisfed.org/docs/api/fred/fred_vs_alfred.html
+https://www.federalreserve.gov/releases/h15/
+https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve

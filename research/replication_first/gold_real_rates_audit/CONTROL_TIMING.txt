@@ -1,0 +1,17 @@
+Figure 6 cites LBMA and the Federal Reserve Board. It does not identify
+AM versus PM gold fix or explicitly give the daily data series codes.
+The 10-year real constant maturity and corresponding breakeven are candidate
+proxies. Bounded FRED downloads through 2023-12-29 recovered 5,254 nonmissing
+rows each for DFII10, DGS10 and T10YIE. Hashes and date bounds are in
+quality_summary.json. These are current historical extracts, not proof of
+first-release values or timestamps.
+
+The H.15 schedule states 4:15 p.m. daily publication on business days.
+Publication date can differ from observation date. Any trading branch
+needs archived release availability or sufficient conservative delay with
+an explicit holiday policy. Never use same-date yield changes to predict
+the same-date regular close. LBMA fix choice and historical coverage
+remain open. No return regression was scored.
+
+https://www.chicagofed.org/publications/chicago-fed-letter/2021/464
+https://www.federalreserve.gov/releases/h15/

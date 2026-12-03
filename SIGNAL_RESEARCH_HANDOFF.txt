@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 376
-Registered a settlement-relative T+2 translation and prospective detectability approximation before scoring later returns.
-Evidence: dash_cash_t2_001/REGISTRATION.txt
-Next: Run the frozen calendar test and report its uncertainty.
+CYCLE 388
+Registered strict delayed GLD forecasts against an expanding historical mean before observing forecast outcomes.
+Evidence: gold_real_rates_forecast/REGISTRATION.txt
+Next: Implement and score the registered forecast with strict data alignment checks.
 
-CYCLE 377
-Scored the registered T+2 reversal across 40 verified months. Shifted correlation 0.073, paired interval [-0.440,0.378], advance=False.
-Evidence: dash_cash_t2_001/RESULTS.json
-Next: Audit post-2020 bounded coverage and preserve the registered outcome before adapting.
+CYCLE 389
+Ran the delayed GLD forecasting diagnostic. OOS R squared -0.0102% over 724 sessions. Advance=False.
+Evidence: gold_real_rates_forecast/RESULTS.json
+Next: Verify replay and close or advance the diagnostic according to the frozen criterion.
 
-CYCLE 378
-Saved an independently rerunnable T+2 scorer, reproduced the frozen aggregate exactly, and bounded added precision from the available pre-2024 extension.
-Evidence: dash_cash_t2_001/VERIFICATION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct scheduled review and publish the historical plus T+2 research wave.
+CYCLE 390
+Verified the delayed GLD result by exact replay and independently reproduced both losses with a chronological regression. Closed the registered diagnostic without tuning.
+Evidence: gold_real_rates_forecast/VERIFICATION.txt, gold_real_rates_forecast/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Complete the scheduled review and publish the association plus forecast evidence.

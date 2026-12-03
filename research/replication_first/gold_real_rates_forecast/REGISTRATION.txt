@@ -1,0 +1,23 @@
+Registered delayed GLD forecast diagnostic
+
+On each GLD session t, predict its regular open-to-close log return
+using the difference of the two latest complete DFII10 and T10YIE
+observations strictly before the previous GLD trading date. Use
+expanding OLS with intercept and these two predictors. Fit on the
+same eligible prior sessions as the expanding historical mean control.
+Use all available eligible dates from 2007 for training. Evaluate
+2021-02-16 to 2023-12-29, with every prediction fit through t-1 only.
+Matching is by strict date backward lookup with no imputation of
+missing rates. Keep the same provenance and date bounds as the
+association test. The delay is conservative for ordinary publication,
+but the rate file is a revised vintage and delayed publication or
+corrections are not independently verified.
+
+Report baseline and OLS MSE, R squared out of sample, and mean
+paired loss reduction with a 95% paired stationary bootstrap
+interval, 21-session mean block length, 5000 draws, seed 388.
+An exploratory lead requires R squared out of sample >= 0.25%
+and interval lower bound above zero. This is a forecast precision
+screen, not an economic threshold. For any future execution branch,
+require point-in-time data and an independently registered cost test.
+No orders or strategy ranking follow from this diagnostic.

@@ -1,0 +1,8 @@
+Local research cache contains GLD daily bars and SPY minute bars. No GLD
+minute file was found. Daily data cannot recover the two prescribed
+intraday intervals. The vendor's GLD listing advertises minute bars from
+the issuer's November 18 launch date, but the offered archive spans sealed
+years; use only a date-bounded extract if access is obtained. No sample
+or archive downloaded. The existing rejected Alpaca probe remains unrun.
+
+https://firstratedata.com/i/etf/GLD

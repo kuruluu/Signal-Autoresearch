@@ -1,0 +1,18 @@
+What Drives Gold Prices? Chicago Fed Letter 464, 2021
+https://www.chicagofed.org/publications/chicago-fed-letter/2021/464
+
+Select Figure 6 as a daily macro mechanism candidate after checking for the
+title and series identifier in prior registrations and cycles. The published
+regression spans 2003-01-07 to 2021-02-12 and relates daily log nominal gold
+price changes to same-date changes in TIPS yields and break-even inflation.
+Reported TIPS slope -0.011 and regression R squared 0.012. This is a published
+association; same-day rate changes are not an ex ante gold forecast.
+
+A native-style partial replication requires the specified underlying gold
+price, rate series, units, matching calendar and source vintages. The cached
+GLD daily series could support a separately registered timing transfer only.
+Before making that choice, audit official daily rate availability and gold
+benchmark licensing, then establish when each input becomes observable.
+Freeze the expected minimum economic effect and power check before looking
+at any new forecast or strategy outcomes. Keep this branch distinct from
+GLD's half-hour timing study. No new returns or orders.

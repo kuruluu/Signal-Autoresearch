@@ -1,0 +1,16 @@
+Registered GLD same-date association, separate from exact LBMA replication.
+Join complete GLD closes, DFII10 and T10YIE levels on the intersection of
+observation dates. Difference on consecutive matched observations without
+filling missing rates. Model log close change as intercept plus the change
+in real yield and breakeven, both measured in percentage points. Allow
+differences spanning market or rate holidays. Use raw close and disclose
+that intervals and benchmark timestamps differ from the paper.
+
+Primary historical fit ends 2021-02-12, starting at the first valid
+difference after 2007-01-03. Separately estimate the same model over
+2021-02-16 through 2023-12-29. Report slopes, R squared and 95% HAC
+intervals with five lags. Historical real-rate association supported if
+the upper interval bound is below zero. Later fit is a descriptive
+stability check, with no causal or trading gate. No other regressors,
+thresholds, or windows selected after outcomes. Verify input hashes and
+date bounds. Same-date rates as regressors permit no execution claim.
