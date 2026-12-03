@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 328
-Measured registered reversal trigger collisions under historical settlement schedule: {"2016": {"signals": 51, "blocked_in_full_proceeds_lock_model": 7, "eligible": 44}, "2020": {"signals": 125, "blocked_in_full_proceeds_lock_model": 19, "eligible": 106}}
-Evidence: spy_down_day_001/CONTROL_TIMING.txt
-Next: Register linked cash settlement and quote-based fill study, preserving the original rule and exploratory result.
+CYCLE 331
+Corporate action audit found 124 cash records, 61 missing payable dates and 0 repeated symbol/ex-date pairs. Preserved missing records for issuer reconciliation.
+Evidence: allocation_band_001/RETURN_INPUT_AUDIT.txt
+Next: Resolve missing action fields using issuer history and verify all coverage before evaluating allocation.
 
-CYCLE 329
-Whole-share cash settlement replay overturned the optimistic timing gate: later -0.73% CAGR at 5bps and 66.9th rotation percentile. Stress return -5.80%. Set aside cash-account variant.
-Evidence: spy_down_day_settlement_001/registration.json, spy_down_day_settlement_001/results.json, spy_down_day_settlement_001/INTERPRETATION.txt
-Next: Move to a distinct strategy with longer holding duration or lower turnover. Review after 330.
+CYCLE 332
+Recovered and cross-checked date-bounded IEF issuer distribution data: {"source": "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf", "issuer_count": 96, "provider_count": 95, "missing_from_provider": ["2016-08-01"], "missing_from_issuer": [], "payment_dates_recovered": 47, "payment_disagreements": 0, "rate_disagreements": 1, "bounded_sha256": "b050d6f804e2e288bfa819594aa08459b23af26f2ab74d2c37e52929d789d9a6"}
+Evidence: allocation_band_001/INPUT_RECOVERY.txt
+Next: Resolve SPY coverage and any IEF discrepancies before evaluating. Review due after 333.
 
-CYCLE 330
-Registered fixed 55–65 percent SPY weight band against monthly 60/40 rebalancing. Verified 2,012 raw IEF SIP sessions. No candidate performance computed.
-Evidence: allocation_band_001/registration.json, allocation_band_001/quality_summary.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Reconcile full-window corporate actions, then implement paired settlement-aware allocation replay.
+CYCLE 333
+Recovered 32 SPY issuer distributions and fixed issuer-source precedence before strategy evaluation.
+Evidence: allocation_band_001/AUDIT.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Implement paired settlement-aware allocation replay.

@@ -1,0 +1,14 @@
+{
+  "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx",
+  "spy_issuer_count": 32,
+  "missing_from_provider": [
+    "2016-03-18",
+    "2018-06-15",
+    "2023-12-15"
+  ],
+  "spy_bounded_sha256": "60547b1546c50330c0937b6f0e85423394e0a671b87481d2cd49a48f1dd9ccfa",
+  "ief_rate_disagreement_dates": [
+    "2017-11-01"
+  ],
+  "decision": "Use issuer amounts and payable dates for both ETFs. Preserve provider conflicts. No broker credit timestamps verified."
+}

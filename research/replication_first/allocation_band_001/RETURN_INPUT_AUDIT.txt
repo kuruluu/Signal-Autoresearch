@@ -1,0 +1,276 @@
+{
+  "counts": {
+    "SPY": {
+      "2016": 3,
+      "2017": 4,
+      "2018": 3,
+      "2019": 4,
+      "2020": 4,
+      "2021": 4,
+      "2022": 4,
+      "2023": 3
+    },
+    "IEF": {
+      "2016": 11,
+      "2017": 12,
+      "2018": 12,
+      "2019": 12,
+      "2020": 12,
+      "2021": 12,
+      "2022": 12,
+      "2023": 12
+    }
+  },
+  "missing_payment_dates": [
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-02-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-03-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-04-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-05-02"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-06-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-07-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-09-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-10-03"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-11-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-12-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2016-12-22"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-02-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-03-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-04-03"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-05-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-06-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-07-03"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-08-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-09-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-10-02"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-11-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-12-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2017-12-21"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-02-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-03-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-04-02"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-05-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-06-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-07-02"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-08-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-09-04"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-10-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-11-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-12-03"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2018-12-18"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-02-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-03-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-04-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-05-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-06-03"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-07-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-08-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-09-03"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-10-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-11-01"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-12-02"
+    },
+    {
+      "symbol": "IEF",
+      "ex_date": "2019-12-19"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2016-06-17"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2016-09-16"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2016-12-16"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2017-03-17"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2017-06-16"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2017-09-15"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2017-12-15"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2018-03-16"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2018-09-21"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2018-12-21"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2019-03-15"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2019-06-21"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2019-09-20"
+    },
+    {
+      "symbol": "SPY",
+      "ex_date": "2019-12-20"
+    }
+  ],
+  "duplicate_symbol_ex_date": 0,
+  "other_actions": {},
+  "response_hashes": [
+    "c7cdbb072062732eae0b7af32698fe9594e37b5b484617ef3683dd66f4e3949f",
+    "ebc25a0d7fb8bc271374c3dd4061b7fc6c6906e1447498dd4bb1f4ac3cb71161"
+  ]
+}
