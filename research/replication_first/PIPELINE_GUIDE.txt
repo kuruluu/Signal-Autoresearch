@@ -1,0 +1,28 @@
+COMPACT RESEARCH PIPELINE —2026-12-02
+Read-only examples (safe while user paused):
+python -m researchlab.pipeline paper "Momentum Crashes" --field structured_records
+python -m researchlab.pipeline paper P199 --field methods
+python -m researchlab.pipeline inspect research/replication_first/p199_ep_001/results.json
+python -m researchlab.pipeline preflight research/replication_first/PIPELINE_COMPLETED_EXAMPLE.json
+python -m researchlab.pipeline scorecard
+python -m researchlab.pipeline usage
+
+One-command future offline experiment, only after explicit resume and valid registration:
+python -m researchlab.pipeline run PATH_TO_REGISTERED_MANIFEST
+Create a new branch's manifest before running; pin registration, inputs and code SHA256, tests, runner module, expected results and source/regime/power metadata. See completed example for schema. It is deliberately not runnable because P199 is already complete. Missing hashes/coverage, existing results, paused authorization or due three-cycle review block execution. Tests and hashes/authorization recheck precede experiment; stdout/stderr retained under ignored research/data/pipeline_runs, only concise outcomes returned. Exclusive run markers prevent duplicate execution. Terminal diagnostic without results is not scientific failure; inspect logs/completion file. Never delete markers or frozen outputs merely to rerun a failed process; document a new linked repair attempt if warranted. Follow the actual exec session handle until terminal; do not restart on observation timeout. This command does not schedule research, send orders or override dataset sealing.
+
+Canonical structured records: PAPER_RECORDS.json stores concise methods/formulas/requirements/unresolvedquestions with sourceevidence pointers for recent audited papers. Extend records during method audit, not by guessing from titles. pipeline paper joins originalcatalog, aliases and queue. Field retrieval avoids dumping allhistory. These are navigational summaries, not replacements for frozen registrations or full method audit.
+
+Paper access: python -m researchlab.pipeline fetch PAPER_ID [--access-revision DOCUMENTED_CHANGE]
+Active-only wrapper over existing public-paper fetcher. Failed identical source metadata/access contexts cached7days; successful source outcomes30days with localPDF hash and text-presence verification. New metadata/access revision or expiry permits recheck; arbitrary revision changes are not a reason to retry. Cachedetails stay ignored under research/data. Do not bypass the wrapper to repeat identical failed sources without evidence. This covers the catalog public-paper path; custom data connectors need equivalent cache integration before claiming automatic coverage.
+
+Reusable components for future registrations: researchlab.reality_check.stationary_indices; researchlab.paired_losses.summarize for paired fixed-forecast loss intervals with explicit registered settings. Existing frozen experiment code remains unchanged. No automatic selection of interval settings or weakening scientific tests. Source-specific units/chronology/accounting remain separately verified. The generic coverage check validates declared metadata and hashes, not truth of power or market data; source-specific checks must still run.
+
+Reporting: pipeline scorecard supplies fixed findings/defects/calibration/retests/next-action fields for mandatory3cycle reviews; researchers must fill them with evidence, deliver report, and record_review. It does not fabricate a diagnosis or bypass the review guard.
+
+Usage: ignored research/data/pipeline_metrics.jsonl records elapsedcompute, status and nullLLMtokenfields. Optional actual_model_usage.jsonl accepts externally supplied actualusage rows with source,total_tokens,outcome_id,outcome_type(completed_investigation/resolved_blocker). Enter each actualusage once; do not duplicate overlapping totals or use goalcumulativecounts as per-run usage. pipeline usage reports recordedtokens/usefuloutcome only whenactualrecords exist; not accountbilling or proven savings. Completed scripts are not automatically useful investigations.
+
+Output policy: one bounded summary per completed investigation or exception; keep fulloutput in files. Batch independent reads/checks. Run coherent stages without extra LLMturns for trivialbookkeeping. Long processes keep meaningful progress updates at least every60seconds, and poll confirmedhandles at sensible intervals. Preserve registrationsbeforeoutcomes, fulluncertainty tests and allnegativehistory.
+Research remains paused aftercycle315. These maintenance changes are not researchcycles and do not reset firstreviewboundary318.
+
+SEARCH CACHE: before repeating an identical query, use python -m researchlab.pipeline search-cache "QUERY". Save observed search tool results in an ignored local JSON then use --result-file PATH to cache them for30days; --revision DOCUMENTED_CHANGE uses a distinct source/access context. Cache retrieval returns atmost2000characters plusfullrecordpath. It doesnotintercept webtools automatically: future researchers must consult/save it, and verify unstable facts anew as needed. Never mistakecachedsearchsnippets forprimarymethodsevidence.

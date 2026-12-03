@@ -1,0 +1,30 @@
+{
+  "registration": "research/replication_first/p199_ep_001/registration.json",
+  "registration_sha256": "e248b886e5d44a89b335c97f4731ed5dcd5044949a3cb4fc11c91b76799244cb",
+  "inputs": {
+    "research/replication_first/p199_audit/working.pdf": "6323483136b6ec5fa4c21d0cfccf4f3de4ff1447dc97654add40b569a395f9ae",
+    "research/replication_first/p140_audit/native_package.zip": "d787563cc79dd3a757972ff6a06e2f0b213407e4532ae1fdbab859bd7450003c"
+  },
+  "code": {
+    "researchlab/p199_posterior.py": "181646bfddf2f35531864fc6884d39ed3c5d4c31def6cb01cb33a62061f7276f",
+    "researchlab/p199_forecast.py": "857eecae7bb76e5b936ca931055e71f5e0b70245e8af8ebbf0c28c70a8351a77",
+    "researchlab/p199_run.py": "d4a34fbf47ed3b8bac2a113d2caddab2ed85de6e679884bd2dff50118b532609"
+  },
+  "mode": "offline",
+  "tests": [
+    "tests.test_p199_posterior"
+  ],
+  "runner": "researchlab.p199_run",
+  "results": "research/replication_first/p199_ep_001/results.json",
+  "coverage": {
+    "reviewed": true,
+    "power_status": "not_established",
+    "data_end": "2010-12-31",
+    "regime_coverage": "Long historical window; no independent later confirmation",
+    "limitations": [
+      "Partial-native revised-source inputs",
+      "No PIT certification; no executable strategy claim"
+    ]
+  },
+  "note": "Completed example: pipeline preflight/run must refuse rerun; inspect existing result instead. Never edit frozen branch to bypass this."
+}

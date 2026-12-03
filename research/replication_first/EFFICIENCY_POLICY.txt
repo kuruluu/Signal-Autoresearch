@@ -5,3 +5,5 @@ Reuseverifiedsourcehashes andsharedutilities; batchindependentchecks. Do not red
 Keepoutputsbounded; avoidprintingfullresultsJSON andthenrepeatingit incommentary/final. Streamonlymeaningfulprogress whilelongprocessruns, pollconfirmedhandles sensibly, and neverrestartonobservationtimeout. Provideconciseupdates, comprehensivefiles andmandatorythreecycle reports.
 Atreviews inspectprocessoverhead andavailableusagecounts alongsidefalsepositive/falsenegative calibration. Availablegoal cumulativeusage is not enough to inferbilling orcachedinput/output/reasoningbreakdown. Measurefuture savings; do notclaim percentagesoftotaltokens fromfilebytes alone. Do not reduce scientificaccuracy,MonteCarlopaths, chronologytests orsourcefidelity solelytosavemodeltokens.
 Userpause remains; no empiricalresearch resumed bythismaintenancechange.
+
+IMPLEMENTED unified commands, structuredpaperrecords, publicpaper failurecache, sharedpairedloss utility and bounded3cycle scorecard. Read PIPELINE_GUIDE.txt. Pipelineusage accepts actualusageexportsonly; no invented savings. Existingfrozenanalyses unchanged; researchstillpaused.

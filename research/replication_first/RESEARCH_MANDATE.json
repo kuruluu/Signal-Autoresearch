@@ -98,6 +98,9 @@
     "outputs": "Concise progress commentary and threecycle report; full results remainfiles. Defaulttooloutput bounded and avoidfullJSON+duplicatefinalnarration.",
     "caches": "Reuse pinnedsourcehashes, parsers and verifiedcalculations; do not redownload or rerun unchanged empiricaltests. Existingfrozen branches stayimmutable; futurebranches may use sharedvalidatedutilities.",
     "usage_measurement": "Reviewcompletedcycles,newpaperdispositions,successfulvalidations,toolcalls and availableactualtokenmetrics eachthreecyclecheckpoint. Do not equate handoffbyte reduction with actualbilledtokenreduction or claim per-requestcachebreakdown unavailable.",
-    "quality_floor": "No reducing data fidelity, uncertainty paths, numericalaccuracy, chronology tests or multiplicitycontrols merely to save modeltokens. Numericalwork costs compute; avoid streaming everyiteration into context."
+    "quality_floor": "No reducing data fidelity, uncertainty paths, numericalaccuracy, chronology tests or multiplicitycontrols merely to save modeltokens. Numericalwork costs compute; avoid streaming everyiteration into context.",
+    "default_commands": "researchlab.pipeline paper/preflight/run/inspect/scorecard/usage/fetch; PIPELINE_GUIDE.txt",
+    "structured_records": "PAPER_RECORDS.json",
+    "unified_runner": "One registered-manifest command for prerequisites, tests, experiment and compact summary; logs/caches ignored locally; respects pause/review and completed outputs."
   }
 }

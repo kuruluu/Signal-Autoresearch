@@ -1,0 +1,78 @@
+[
+  {
+    "canonical_id": "P07",
+    "aliases": [
+      "P197"
+    ],
+    "method_summary": "WML=author all-firm total-return winner decile10 minus loser decile1. Dynamic prior-only weight=expanding forecast mean/prior126session WML variance; mean predictor=lag bear24month indicator times prior126session market variance.",
+    "formulas": [
+      "x_t=I(product(1+market_raw[t-24:t])<1)*252*sample_var(prior126daily_market)",
+      "weight_t=prior_only_OLS_mean_t/(252*sample_var(prior126daily_WML))"
+    ],
+    "data_requirements": [
+      "Native author daily/monthly total-return deciles",
+      "Aligned daily/monthly raw market and RF",
+      "Relevant panic states and sufficiently long later data"
+    ],
+    "unresolved_questions": [
+      "Original/updated author daily-monthly leg mismatch",
+      "Later36months no panic states; dynamic Sharpe uncertainty remains",
+      "Same paper as original P07, not independent discovery"
+    ],
+    "evidence": [
+      "p197_native_001/registration.json",
+      "p197_native_001/INTERPRETATION.txt",
+      "p197_audit/ERRATA.txt"
+    ]
+  },
+  {
+    "canonical_id": "P198",
+    "aliases": [],
+    "method_summary": "Market excess return on lagged industry excess return plus lagged market, inflation, default spread, dividend yield and market volatility. Native34industry author reconstruction reproduced; fixed all34industry forecasting translation failed.",
+    "formulas": [
+      "market_excess_t=intercept+lambda*industry_excess[t-1]+controls[t-1]+error",
+      "forecast_transfer=mean(34 expanding industry-specific forecasts), macrocontrols lag2"
+    ],
+    "data_requirements": [
+      "Old33French industries plus NAREIT REIT",
+      "Native workbook controls and explicit RF definitions",
+      "Documented release/revision timing for executable claims"
+    ],
+    "unresolved_questions": [
+      "Author REIT code double-subtracts targetRF; economic singleRF branch separately reported",
+      "Revised macrocontrols are not PIT",
+      "No Holm34familywise survivor; jointnull and economic validation distinct"
+    ],
+    "evidence": [
+      "p198_replication_001/registration.json",
+      "p198_replication_001/results.json",
+      "p198_forecast_001/INTERPRETATION.txt"
+    ]
+  },
+  {
+    "canonical_id": "P199",
+    "aliases": [],
+    "method_summary": "Independent normal coefficient prior and Gamma precision prior; constrain all known-history/current fitted equity premia nonnegative. Precision-integrated posterior; fixed logDP partial-native test.",
+    "formulas": [
+      "x_t=log(D12_t/P_t)",
+      "EP: mu+beta*x>=0 over known historical and current predictor endpoints",
+      "p(theta|data) proportional NormalPrior(theta)*(.1*n*sample_var(y)+SSE(theta))^(-1.1*n/2)"
+    ],
+    "data_requirements": [
+      "Lagged DP and simple SP500 total excess returns",
+      "Posterior ESS/MCSE diagnostics",
+      "Longer independent permissible data and true input vintages for validation"
+    ],
+    "unresolved_questions": [
+      "Manuscript Eq11 versus Appendix precision-df inconsistency",
+      "Simple versus log target not established for exact replication",
+      "Positive historical R2OS, all registered loss intervals spanzero",
+      "SR stochastic-volatility constraint not tested"
+    ],
+    "evidence": [
+      "p199_ep_001/registration.json",
+      "p199_ep_001/results.json",
+      "p199_ep_001/INTERPRETATION.txt"
+    ]
+  }
+]
