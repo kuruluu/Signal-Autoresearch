@@ -1,0 +1,20 @@
+{
+  "coverage": {
+    "XLB": true,
+    "XLE": true,
+    "XLF": true,
+    "XLI": true,
+    "XLK": true,
+    "XLP": true,
+    "XLU": true,
+    "XLV": true,
+    "XLY": true
+  },
+  "expected_sessions": 2012,
+  "provider_action_counts": {
+    "cash_dividends": 287
+  },
+  "missing_payable_dates": 131,
+  "scope": "Corporate action request is process-date bounded, not proof of ex-date completeness.",
+  "bars_sha256": "783d8b862ccf92aa24df856d881caba1c445e7dd55e006e77d5b2dcb7d9ce9ed"
+}

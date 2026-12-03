@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 355
-Registered BTC/USD weekly economic transfer before outcomes, with Monday 00:01 UTC delayed fills, published 25 bps taker fee, 10/35 bps adverse fill scenarios, and exposure-matched rotations. P119 original failed forecast retained.
-Evidence: p119_spot_001/registration.json
-Next: Verify consecutive venue daily bars and minute bars at all eligible Monday decision times, then freeze data and replay.
+CYCLE 358
+Audited P06 native 52-week-high source restriction and probed fixed nine-sector ETF raw data. {'XLB': 5, 'XLE': 5, 'XLF': 5, 'XLI': 5, 'XLK': 5, 'XLP': 5, 'XLU': 5, 'XLV': 5, 'XLY': 5}
+Evidence: p06_audit/METHOD_AUDIT.txt, p06_sector_feasibility/ACCESS_AUDIT.txt
+Next: Verify corporate action feasibility and register a separate lower-turnover sector transfer before outcomes.
 
-CYCLE 356
-Verified registered BTC USD UTC calendar and minute coverage: {'daily': 334, 'first_eligible_monday': '2026-01-19', 'expected_minutes': 46, 'missing_minutes': [], 'file_sha256': '12797c8e7b6bbafe7581f2f781e84f5309f3c188e2fa8d31b0237a557a64ea34'}
-Evidence: p119_spot_001/quality_summary.json
-Next: Implement and run the frozen BTC accounting comparison if minute coverage is complete.
+CYCLE 359
+Verified raw SIP sector history and quantified corporate-action input gaps: {"coverage": {"XLB": true, "XLE": true, "XLF": true, "XLI": true, "XLK": true, "XLP": true, "XLU": true, "XLV": true, "XLY": true}, "expected_sessions": 2012, "provider_action_counts": {"cash_dividends": 287}, "missing_payable_dates": 131, "scope": "Corporate action request is process-date bounded, not proof of ex-date completeness.", "bars_sha256": "783d8b862ccf92aa24df856d881caba1c445e7dd55e006e77d5b2dcb7d9ce9ed"}
+Evidence: p06_sector_feasibility/quality_summary.json
+Next: Reconcile issuer distribution history and noncash event timing before registering execution rules.
 
-CYCLE 357
-BTC weekly transfer had base net return -12.63%, median rotation -23.90%, percentile 82.2%; gate False.
-Evidence: p119_spot_001/results.json, p119_spot_001/analysis_freeze.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Keep BTC results and select next candidate after assessing chronology and venue limitations.
+CYCLE 360
+Recovered nine-fund issuer cash history and confirmed an XLF in-kind distribution missing from the cash-only provider response. No performance outcomes.
+Evidence: p06_sector_feasibility/INPUT_RECOVERY.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Audit splits and register sector transfer on an event-aware fixed calendar before portfolio evaluation.

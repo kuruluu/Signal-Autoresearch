@@ -1,0 +1,18 @@
+{
+  "issuer": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx",
+  "counts": {
+    "XLB": 32,
+    "XLE": 33,
+    "XLF": 33,
+    "XLI": 32,
+    "XLK": 32,
+    "XLP": 32,
+    "XLU": 32,
+    "XLV": 33,
+    "XLY": 32
+  },
+  "total": 291,
+  "bounded_hash": "437140e7764a5cd2f9e92e63834f9c120e722cc6bfc5a8a47f896535c8157c1d",
+  "noncash_event": "XLF September 2016 distributed 0.139146 XLRE shares per XLF share; do not silently treat as ordinary dividend. To avoid carrying this event into formation, a prospective research design may use 2017 warmup and 2018 onward evaluation, fixed before outcomes. Verify other splits before replay.",
+  "event_source": "https://www.sec.gov/Archives/edgar/data/886982/000110465916148813/a16-17821_38424b3.htm"
+}

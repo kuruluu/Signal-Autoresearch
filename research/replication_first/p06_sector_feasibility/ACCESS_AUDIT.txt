@@ -1,0 +1,16 @@
+{
+  "first_week_session_counts": {
+    "XLB": 5,
+    "XLE": 5,
+    "XLF": 5,
+    "XLI": 5,
+    "XLK": 5,
+    "XLP": 5,
+    "XLU": 5,
+    "XLV": 5,
+    "XLY": 5
+  },
+  "expected_each": 5,
+  "native_status": "P06 stock-level replication remains input-blocked because old factor omits formation month. A nine-sector ETF rotation would be a separate transfer, with fixed 1998-era universe rather than current sector enumeration. No selection on outcome.",
+  "next": "Verify dividend/split coverage, specify split-adjusted closing high including formation date, lock long-only top-three vs same-universe equal-weight and settle sales before buying. Do not compute returns until registered."
+}
