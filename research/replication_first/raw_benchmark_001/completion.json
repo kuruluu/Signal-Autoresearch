@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "tool": "python -m researchlab.raw_benchmark research/data/raw_benchmark_001_inputs.json",
+  "source_response_hashes": [
+    "78b39152c48e9d0db007ee9471dda562569b41f3f9c3650d6c387c778eea5a18",
+    "268b21b2b7b764a26789e27d59fa1f3a460963c5e70bc56c8fd903831d043ca0"
+  ],
+  "replay": {
+    "shares": 26,
+    "entry_cost": 4.99629,
+    "ending_equity": 12059.08495,
+    "daily_close_max_drawdown": 0.0986163081690794,
+    "sessions": 231,
+    "unsettled_distributions": 0.0
+  }
+}

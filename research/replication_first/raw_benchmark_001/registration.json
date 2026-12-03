@@ -1,0 +1,11 @@
+{
+  "purpose": "Execution benchmark validation, no signal hypothesis",
+  "window": [
+    "2023-01-01",
+    "2023-12-01"
+  ],
+  "capital": 10000,
+  "feed": "Alpaca IEX raw daily SPY",
+  "rule": "Buy maximum whole shares at first open with 5 bps proportional cost, hold, mark at closes. Reconcile distributions to verified ex/pay dates. Dividend cash becomes available next session after pay. No reinvestment or terminal sale. Drawdown includes initial equity.",
+  "limits": "Partial-year diagnostic, IEX fills simulated, no inference or tier admission. Abort on unexpected corporate actions or missing sessions."
+}

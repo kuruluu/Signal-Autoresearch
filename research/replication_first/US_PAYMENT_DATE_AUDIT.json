@@ -1,0 +1,24 @@
+{
+  "source": "https://www.sec.gov/Archives/edgar/data/884394/000119312523018734/d448160d497.htm",
+  "method": "Compare date-bounded Alpaca records to ordinary prospectus timetable using final exchange session in payment month. This corroborates the schedule rather than actual broker cash availability. Model cash as spendable from the following session absent timestamp evidence.",
+  "rows": [
+    {
+      "ex_date": "2023-03-17",
+      "alpaca_pay_date": "2023-04-28",
+      "prospectus_schedule_date": "2023-04-28",
+      "matches": true
+    },
+    {
+      "ex_date": "2023-06-16",
+      "alpaca_pay_date": "2023-07-31",
+      "prospectus_schedule_date": "2023-07-31",
+      "matches": true
+    },
+    {
+      "ex_date": "2023-09-15",
+      "alpaca_pay_date": "2023-10-31",
+      "prospectus_schedule_date": "2023-10-31",
+      "matches": true
+    }
+  ]
+}
