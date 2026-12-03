@@ -1,0 +1,17 @@
+UWC termination timing audit
+
+The issuer SEC supplement specifies that trading was to halt before the
+January 9, 2015 open and that proceeds were scheduled to be sent on or about
+January 22, 2015. The archived NAV continues through January 21. The calendar
+has nine sessions from January 9 through January 21, all after the announced
+halt. Last scheduled tradable session was January 8, subject to verifying
+actual prints. Post-halt NAVs may inform a liquidation valuation check only.
+The supplement gives a scheduled payout date, not cash paid per share.
+https://www.sec.gov/Archives/edgar/data/1174610/000119312514452796/d839701d497.htm
+
+Issuer tax supplement index lists 2014 and 2015 primary ICI files. The 2013
+prospectus discloses differences between before-tax and after-distribution-tax
+since-inception returns, further reason to verify cash events before using
+the raw NAV series. Historical cash events and final payment remain open.
+https://www.proshares.com/resources/tax-and-filing-documents/tax-supplements
+https://www.sec.gov/Archives/edgar/data/1174610/000119312513404913/R430.htm

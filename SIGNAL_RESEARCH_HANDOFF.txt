@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 364
-Validated bounded input hashes and matched calendar. Implemented and replayed the registered whole-share sector strategy, including an independent hand-calculated check of costs, entitlement and T+2. Stress excess CAGR was -2.94 percentage points, below the +1 point gate.
-Evidence: p06_sector_feasibility/RESULTS.json
-Next: Preserve the failed sector transfer; audit implementation and select the next research candidate.
+CYCLE 370
+Official tax workbooks denied direct access. Located a SEC-filed shareholder report explicitly covering UWC and verified the liquidation redemption basis.
+Evidence: p178_audit/INPUT_ALTERNATIVE_AUDIT.txt
+Next: Check shareholder financial highlights and historical market data access for UWC; use event dates only when verified.
 
-CYCLE 365
-Reproduced the result exactly in a fresh process and quantified weak resolution around a 1-point edge using centered paired return resampling.
-Evidence: p06_sector_feasibility/VERIFICATION.txt
-Next: Close the sector transfer and prepare the next one-paper selection, then conduct the scheduled review.
+CYCLE 371
+Ran bounded Alpaca SIP checks with a positive 2016 SPY control. Both UWC and SPY returned zero during the required 2009–2015 span. SEC filing full-body retrieval was denied.
+Evidence: p178_audit/INPUT_ALTERNATIVE_AUDIT.txt
+Next: Record P178 disposition and identify the next candidate for the scheduled review.
 
-CYCLE 366
-Closed the P06 sector transfer with separate economic and statistical dispositions and documented why drawdown alone cannot qualify it.
-Evidence: p06_sector_feasibility/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct methodology review and choose the next one-paper branch.
+CYCLE 372
+Closed the P178 reopening with explicit requirements for a faithful price or NAV branch and preserved the partial gross result.
+Evidence: p178_audit/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct the scheduled review, publish the source audit wave and move on to the next paper.

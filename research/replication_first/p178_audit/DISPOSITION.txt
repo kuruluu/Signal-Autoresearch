@@ -1,0 +1,17 @@
+P178 reopening disposition
+
+The six-pair daily-reset result remains positive before trading costs in the
+registered 2012-draft branch. The published-version reconstruction requires
+a staggered seven-pair panel and verified historical total returns for UWC.
+Issuer NAV coverage is complete through 2015-01-21, including nine sessions
+after its trading halt. The bounded archive has 1,400 rows with SHA-256
+ac011b524f6296c58ea83851433802c10930d23535d27003552edbc56a23617c.
+Alpaca returned zero bars for both UWC and the matched historical SPY control,
+while a five-session 2016 SPY control succeeded. Verified traded closes,
+cash distribution ex-dates and actual liquidation payout remain unavailable.
+
+Reopen the historical price test on recovery of a bounded delisted-fund
+total-return series or equivalent dated prices and cash actions. The NAV
+series offers a possible sensitivity branch conditional on matched
+distribution-adjusted NAVs. Current records support no new execution,
+cost-adjusted strategy results, or risk-tier admission.

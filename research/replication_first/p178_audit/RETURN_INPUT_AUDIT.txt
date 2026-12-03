@@ -1,0 +1,19 @@
+P178 accepted-manuscript scope audit
+
+Source: https://research.cbs.dk/files/72726249/andrea_frazzini_et_al_embedded_leverage_acceptedversion.pdf
+The earlier partial test followed the 2012 draft. The accepted manuscript
+Table I extends the ETF sample to 2018 for six pairs and lists IWV/UWC
+from 2009 through 2015. A historical panel for the published version needs
+dated pair entry/exit, including UWC; a balanced seven-pair intersection
+would truncate the published scope. Figure captions may use different
+windows from Table I, so reconcile each target table with its own caption.
+
+The issuer lists historical NAV downloads at
+https://prod.proshares.com/resources/data-downloads. NAVs can support a
+separately labeled NAV sensitivity check if UWC data are available, but
+do not replace the return input for a market-price reconstruction.
+The six-pair effect and the historical SAA shortability constraint remain
+in the record. No new market outcomes or execution claims are made here.
+
+Issuer archived UWC NAV recovered. Bounded dates, unique ticker/session rows,
+positive finite levels, and digest verified. Calendar comparison: 0 missing sessions and 0 extra dates. Verify dividend and liquidation treatment before a NAV sensitivity study.

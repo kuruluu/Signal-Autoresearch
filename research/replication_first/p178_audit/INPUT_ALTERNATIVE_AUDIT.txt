@@ -1,0 +1,20 @@
+P178 distribution source check
+
+The official primary ICI tax workbook links for both 2014 and 2015 returned
+HTTP 403 on both www.proshares.com and prod.proshares.com. No workbook was
+parsed. A 2011 SEC-filed semiannual shareholder report explicitly includes
+UWC. This provides an alternate reporting route for verifying distribution
+amounts, although annual or semiannual totals alone cannot establish all
+ex-dates. The liquidation supplement confirms redemption at the prevailing
+NAV, without specifying the per-share payment amount or confirming which
+archived NAV was used. No NAV return branch has been run.
+
+https://www.proshares.com/resources/tax-and-filing-documents/tax-supplements
+https://www.sec.gov/Archives/edgar/data/1174610/000110465911005612/a11-1624_1ncsrs.htm
+https://www.sec.gov/Archives/edgar/data/1174610/000119312514452796/d839701d497.htm
+
+Bounded Alpaca SIP historical query returned zero rows for both UWC and SPY
+from 2009-06-30 through 2015-01-08. A 2016-01-04 to 2016-01-08 SPY control
+returned five sessions. This comparison isolates a coverage limitation for
+the requested vintage and does not establish UWC-specific rejection. SEC
+report full-body retrieval returned 403. Required inputs remain unresolved.
