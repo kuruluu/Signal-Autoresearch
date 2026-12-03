@@ -1,0 +1,40 @@
+{
+  "probe": "SPY 2023-01-01 to 2023-12-01",
+  "results": {
+    "bars": {
+      "counts": {
+        "SPY": 231
+      },
+      "paginated": false,
+      "fields": [
+        "c",
+        "h",
+        "l",
+        "n",
+        "o",
+        "t",
+        "v",
+        "vw"
+      ]
+    },
+    "actions": {
+      "counts": {
+        "cash_dividends": 4
+      },
+      "paginated": false,
+      "fields": [
+        "cusip",
+        "ex_date",
+        "foreign",
+        "id",
+        "payable_date",
+        "process_date",
+        "rate",
+        "record_date",
+        "special",
+        "symbol"
+      ]
+    }
+  },
+  "limits": "IEX bars require session and price reconciliation. Corporate action endpoint filters process date, so check ex-date and pay date plus issuer completeness before using in cash ledger."
+}

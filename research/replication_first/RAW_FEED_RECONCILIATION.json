@@ -1,0 +1,9 @@
+{
+  "missing_sessions": [],
+  "extra_sessions": [],
+  "duplicate_sessions": 0,
+  "issuer_ex_date_amount_matches": 3,
+  "out_of_window_actions": 1,
+  "issuer_source": "https://www.ssga.com/au/en_gb/institutional/etfs/state-street-spdr-sp-500-etf-spy",
+  "limits": "Session-date check only. Issuer page is Australian listing and its payment dates differ from US timetable. Verify US payment dates independently before sizing cash. IEX bar open is an execution proxy."
+}

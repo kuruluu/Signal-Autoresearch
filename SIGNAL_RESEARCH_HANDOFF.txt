@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 316
-InitialV3audit completed with preregistered syntheticnull/planted-effect calibration.36month.2SDpower19.4%primary12/12.6%allblockAND; nulljointgate4.5%/2.1%,conditionalbank. Bothpowerandfalsepositivecalibrationneedattention;no automaticrelaxation. P07/P197missingpanicstates warrantsuncertainlabel/source-accountingfollowup; no identifieddefectjustifiesP198/P199same-dataretests. Priorpositives/failures audited; noorders/sealeddata.
-Evidence: INITIAL_V3_METHOD_AUDIT.txt, method_calibration_001/registration.json, method_calibration_001/results.json, method_calibration_001/INTERPRETATION.txt
-Next: ACTIVE. Cycle316initialV3audit complete: inspect P07/P197native daily/monthlysource-accounting inconsistency before furtherimplementation; nosamewindowgate rescue. PreserveP198/P199uncertain/failedtransfers, nojustifiedrerunyet. Mandatorythreecycle reviewdueafter318.
+CYCLE 319
+Verified whole-share cash and dividend accounting on a synthetic position lifecycle. Prior P11 adjusted-unit test already failed and remains frozen. Documented raw data inputs needed before an execution test.
+Evidence: EXECUTION_FEASIBILITY_AUDIT.txt
+Next: Choose a distinct long-only candidate and identify date-bounded raw bars and verified corporate actions.
 
-CYCLE 317
-Momentum source audit ruled out ordinary decimal rounding as an explanation for daily/monthly disagreement in both author vintages. {"DM_data_2014_02.tar.gz": {"months": 1035, "months_with_winner_or_loser_outside_rounding_bounds": 869, "worst_unexplained_leg_gap": 0.0714112427016631}, "DM_data_2017_03.tar.gz": {"months": 1080, "months_with_winner_or_loser_outside_rounding_bounds": 907, "worst_unexplained_leg_gap": 0.08617793758828685}}
-Evidence: p197_audit/RETURN_INPUT_AUDIT.txt
-Next: Momentum rounding ruled out. Audit an independent documented momentum input or assess feasibility of a separately registered implementation before review 318.
+CYCLE 320
+Verified date-bounded Alpaca raw-data access and action schema via read-only probe: {"bars": {"counts": {"SPY": 231}, "paginated": false, "fields": ["c", "h", "l", "n", "o", "t", "v", "vw"]}, "actions": {"counts": {"cash_dividends": 4}, "paginated": false, "fields": ["cusip", "ex_date", "foreign", "id", "payable_date", "process_date", "rate", "record_date", "special", "symbol"]}}
+Evidence: RAW_FEED_PREFLIGHT.json
+Next: Reconcile returned coverage against exchange sessions and issuer records before consuming in an execution study. Review due after 321.
 
-CYCLE 318
-The two pinned French momentum files match their recorded hashes and end in August 2020. French methodology uses six size and prior-return portfolios with NYSE breakpoints. P07 uses the authors' top and bottom all-firm deciles. The French series could support a separately registered transfer, but cannot explain the author leg discrepancies or provide executable holdings. No return relationships were estimated. Prioritize a different candidate with observable holdings and a feasible cost-aware test. Source: https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html
-Evidence: p197_audit/INPUT_ALTERNATIVE_AUDIT.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
+CYCLE 321
+SPY reconciliation: {"missing_sessions": [], "extra_sessions": [], "duplicate_sessions": 0, "issuer_ex_date_amount_matches": 3, "out_of_window_actions": 1, "issuer_source": "https://www.ssga.com/au/en_gb/institutional/etfs/state-street-spdr-sp-500-etf-spy", "limits": "Session-date check only. Issuer page is Australian listing and its payment dates differ from US timetable. Verify US payment dates independently before sizing cash. IEX bar open is an execution proxy."}
+Evidence: RAW_FEED_RECONCILIATION.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Verify US payable dates, then register a distinct strategy with a feasible evaluation window.
