@@ -1,0 +1,1 @@
+BTC weekly transfer had base net return -12.63%, median rotation -23.90%, percentile 82.2%; gate False. Short venue-based fill simulation, no ranking admission. Daily close risk can miss intraday losses.

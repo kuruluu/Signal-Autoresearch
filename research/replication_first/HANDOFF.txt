@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 352
-Quote-priced allocation replay produced net return difference 1.6849% at base cost across 229 sessions. Quote snapshots cached for reproduction.
-Evidence: allocation_quote_replay_001/results.json, allocation_quote_replay_001/analysis_freeze.json
-Next: Audit matched execution schedules, settlement traces and remaining ranking evidence.
+CYCLE 355
+Registered BTC/USD weekly economic transfer before outcomes, with Monday 00:01 UTC delayed fills, published 25 bps taker fee, 10/35 bps adverse fill scenarios, and exposure-matched rotations. P119 original failed forecast retained.
+Evidence: p119_spot_001/registration.json
+Next: Verify consecutive venue daily bars and minute bars at all eligible Monday decision times, then freeze data and replay.
 
-CYCLE 353
-All four quote replay summaries reproduced exactly offline. Documented 20/30/50 tier dispositions and retained the allocation band as a candidate, pending independent execution evidence.
-Evidence: allocation_quote_replay_001/DISPOSITION.txt
-Next: Choose a distinct research lead and complete review after 354.
+CYCLE 356
+Verified registered BTC USD UTC calendar and minute coverage: {'daily': 334, 'first_eligible_monday': '2026-01-19', 'expected_minutes': 46, 'missing_minutes': [], 'file_sha256': '12797c8e7b6bbafe7581f2f781e84f5309f3c188e2fa8d31b0237a557a64ea34'}
+Evidence: p119_spot_001/quality_summary.json
+Next: Implement and run the frozen BTC accounting comparison if minute coverage is complete.
 
-CYCLE 354
-Revisited P119 on material new execution input: date-bounded BTC/USD venue-bar feasibility {'days': 334, 'rows': 334, 'first': '2026-01-01', 'last': '2026-11-30', 'continuation': False, 'source': 'https://docs.alpaca.markets/us/reference/cryptobars-1', 'prior': 'P119 native-style weekly effect positive, expanding forecast failed its frozen MSE gate. Linked venue-based execution feasibility only. Prior trial retained; no new return outcomes or rule fitted.'}
-Evidence: p119_spot_feasibility/ACCESS_AUDIT.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Audit weekly venue timing and costs for a separately registered execution transfer. Keep original P119 failure.
+CYCLE 357
+BTC weekly transfer had base net return -12.63%, median rotation -23.90%, percentile 82.2%; gate False.
+Evidence: p119_spot_001/results.json, p119_spot_001/analysis_freeze.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Keep BTC results and select next candidate after assessing chronology and venue limitations.

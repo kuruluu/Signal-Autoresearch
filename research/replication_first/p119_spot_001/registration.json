@@ -1,0 +1,12 @@
+{
+  "parent": "P119 weekly cryptocurrency momentum",
+  "classification": "Separately registered venue and economic transfer. Prior expanding forecast failed its frozen accuracy test. This branch tests economic timing with a fixed rule.",
+  "window": ["2026-01-01", "2026-11-30"],
+  "capital": 10000,
+  "rule": "UTC weeks ending Sunday. On Monday at 00:01 UTC, hold BTC if the close of the immediately preceding Sunday exceeds the close seven days earlier, otherwise hold USD. First eligible decision after two complete source weeks. No scaling, shorts, leverage or interest. Maintain exposure between decisions.",
+  "fills": "Use the open of the 00:01 UTC minute bar as a delayed fill proxy, not the close or next quote selected by outcome. Abort the fixed replay if any required Monday bar is missing. Mark each UTC day at the daily bar close. Deduct 25 bps taker fee from received asset per buy or sell and apply 10/35 bps adverse fill slippage as the base/stress scenarios respectively. BTC units are fractional; venue precision and fill feasibility require separate verification.",
+  "benchmarks": "BTC buy-and-hold entered at the same first fill, and equal-exposure rotations of the fixed weekly binary schedule. Use identical fees, fill times, cash assumptions and date window. Preserve all nonzero rotations, treating rank as descriptive because dates can be nonexchangeable.",
+  "primary": "Base-case cumulative net return advantage of at least 1 percentage point over the median rotated schedule, with a strict rotation percentile above 95%. Report buy-and-hold comparison, stress case, daily-close drawdown, and available weeks. This short exploratory window alone cannot qualify for a ranking.",
+  "source": "Alpaca US venue BTC/USD bars. Fee schedule https://docs.alpaca.markets/us/docs/crypto-fees",
+  "guard": "No earlier sealed observations, no live or paper orders for this experiment, and no alternate thresholds or timing after outcomes."
+}

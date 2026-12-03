@@ -1,0 +1,37 @@
+{
+  "decisions": 46,
+  "btc_weeks": 19,
+  "windows": [
+    "2026-01-19",
+    "2026-11-30"
+  ],
+  "10": {
+    "timing": {
+      "net_return": -0.12631716625997835,
+      "daily_close_drawdown": 0.201132054044304,
+      "trade_sides": 20
+    },
+    "buy_hold": {
+      "net_return": -0.3644317462778227,
+      "daily_close_drawdown": 0.3751605587141872,
+      "trade_sides": 1
+    },
+    "median_rotation": -0.2389524906150039,
+    "rotation_percentile": 0.8222222222222222
+  },
+  "35": {
+    "timing": {
+      "net_return": -0.16892741287486535,
+      "daily_close_drawdown": 0.22656426613558156,
+      "trade_sides": 20
+    },
+    "buy_hold": {
+      "net_return": -0.36601512508629863,
+      "daily_close_drawdown": 0.37671720904125705,
+      "trade_sides": 1
+    },
+    "median_rotation": -0.275826873281549,
+    "rotation_percentile": 0.8222222222222222
+  },
+  "gate": false
+}

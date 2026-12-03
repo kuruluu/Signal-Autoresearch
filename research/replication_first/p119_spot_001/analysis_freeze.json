@@ -1,0 +1,8 @@
+{
+  "hashes": {
+    "research/data/p119_spot_001_inputs.json": "12797c8e7b6bbafe7581f2f781e84f5309f3c188e2fa8d31b0237a557a64ea34",
+    "researchlab/btc_weekly_spot.py": "3072ea1367dc5d57951730dfb11c2db7fef0f41fcb53d73dff4cbb8327e981f4",
+    "research/replication_first/p119_spot_001/registration.json": "3dfeca8954ffb379c2ceff0ed5727f4821f7a841c76938f232a4fb1060a94f39"
+  },
+  "terminal": "Daily close mark; no forced liquidation. Final Monday contributes one partial holding day; identical evaluation dates for all portfolios."
+}
