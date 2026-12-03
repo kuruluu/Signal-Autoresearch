@@ -1,0 +1,9 @@
+{
+  "parent": "allocation_band_001",
+  "window": ["2026-01-01", "2026-11-30"],
+  "capital": 10000,
+  "design": "Start both portfolios from cash. Keep the fixed 55–65% SPY band, 60/40 target and monthly comparator. Apply T+1 sale settlement, issuer distributions spendable on the next session after payment, zero cash yield and 5/15 bps costs per side.",
+  "primary": "Difference in unannualized net return over the fixed follow-up window. Report absolute returns, daily-close drawdown, turnover, fees and allocation drift.",
+  "uncertainty": "Paired fixed-path daily log-return difference with stationary bootstrap, expected block 21 sessions, 10000 paths and seed 34201.",
+  "limits": "Short diagnostic with bar-price fill proxies. No tier admission based on this window alone. Pin verified issuer inputs and replay code before evaluating outcomes."
+}

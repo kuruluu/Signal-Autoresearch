@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 337
-Registered fixed-rule holdings-level accounting diagnostic and reconciled terminal equity versus direct fee savings from saved aggregates. The fee add-back residual is a descriptive identity, not causal attribution.
-Evidence: allocation_band_attribution_001/registration.json, allocation_band_attribution_001/AUDIT.txt
-Next: Instrument an exact replay of frozen parent accounting and verify daily contribution identities.
+CYCLE 343
+Verified separate 2026 T+1 implementation using conservation, turnover and prior-close positions. Synthetic sale on day 3 funds purchase on day 4; acquired shares appear in day 5 prior weights. Historical replay preserved. Issuer inputs remain pending.
+Evidence: allocation_band_2026_001/registration.json
+Next: Reconcile current-window issuer actions and pin inputs before the empirical run.
 
-CYCLE 338
-Implemented and froze traced allocation replay. Synthetic fee, price move, dividend accrual and equity reconciliation checks passed. Original frozen code and input hashes verified.
-Evidence: allocation_band_attribution_001/analysis_freeze.json
-Next: Run both traced portfolios and verify exact parent metrics before reporting contributions at review 339.
+CYCLE 344
+Recovered issuer inputs for all 3 SPY and 10 IEF in-window distributions; validated dates against 229 SIP sessions and froze inputs before returns.
+Evidence: allocation_band_2026_001/quality_summary.json, allocation_band_2026_001/analysis_freeze.json
+Next: Run fixed-rule paired T+1 simulation and complete the cycle 345 review.
 
-CYCLE 339
-Traced allocation replay exactly matched every parent metric and reconciled daily cash movements. Later 5bps difference by asset SPY/IEF: [207.01061500000117, 108.1215670000002] plus fee savings 2.2612878000000016
-Evidence: allocation_band_attribution_001/results.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Seek a fresh, permissible confirmation window with the same fixed allocation rules or proceed to a distinct candidate if input coverage is inadequate.
+CYCLE 345
+Band 5.2149%, monthly 3.5443%, difference 1.6706%; 95% log-growth difference interval [0.004844257286847409, 0.030072878013288295].
+Evidence: allocation_band_2026_001/results.json, allocation_band_2026_001/analysis_freeze.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Preserve short follow-up and select next distinct candidate.

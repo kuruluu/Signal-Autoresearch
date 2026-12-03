@@ -1,0 +1,56 @@
+{
+  "5": {
+    "band": {
+      "cagr": 0.05751952319576259,
+      "drawdown": 0.06346120288802481,
+      "ending_equity": 10521.492146,
+      "turnover_dollars": 12312.779999999999,
+      "fees": 6.156390000000001,
+      "waiting_sessions": 5,
+      "mean_absolute_spy_weight_drift": 0.03893265088184427,
+      "net_return": 0.05214921459999999
+    },
+    "monthly": {
+      "cagr": 0.03906081857543664,
+      "drawdown": 0.06690715827141969,
+      "ending_equity": 10354.427278000001,
+      "turnover_dollars": 10088.009999999998,
+      "fees": 5.044004999999999,
+      "waiting_sessions": 1,
+      "mean_absolute_spy_weight_drift": 0.03560128372662958,
+      "net_return": 0.03544272780000002
+    },
+    "net_return_delta": 0.016706486799999976,
+    "window_log_growth_delta_ci95": [
+      0.004844257286847409,
+      0.030072878013288295
+    ]
+  },
+  "15": {
+    "band": {
+      "cagr": 0.05641370764783438,
+      "drawdown": 0.0636463225144307,
+      "ending_equity": 10511.491220999998,
+      "turnover_dollars": 12316.369999999999,
+      "fees": 18.474555000000002,
+      "waiting_sessions": 5,
+      "mean_absolute_spy_weight_drift": 0.039283917771251155,
+      "net_return": 0.05114912209999978
+    },
+    "monthly": {
+      "cagr": 0.03813836818641492,
+      "drawdown": 0.06699042593532578,
+      "ending_equity": 10346.071371999999,
+      "turnover_dollars": 10181.829999999998,
+      "fees": 15.272745000000002,
+      "waiting_sessions": 2,
+      "mean_absolute_spy_weight_drift": 0.03515285675701465,
+      "net_return": 0.03460713719999986
+    },
+    "net_return_delta": 0.016541984899999918,
+    "window_log_growth_delta_ci95": [
+      0.0046887570120964115,
+      0.029816506827808394
+    ]
+  }
+}

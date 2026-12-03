@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "research/data/allocation_band_2026_spy_issuer.json": "f5644f419452c016a28db88f168d56ec3f1c4174459a4577510066f9c0a2c6ce",
+    "research/data/allocation_band_2026_ief_issuer.json": "0fbfbfcc4730fa07a9c92af100b23bcd69fad11facc1ac767a7dcc544d152aa4",
+    "researchlab/allocation_band_t1.py": "d5cfc0431808935ce3c55acc404c5db7652a648148b802706090b03b8b104813",
+    "researchlab/allocation_2026_distributions.py": "c54945b5aa3197c34e2bbf39df5c145226d2010a7edb5180bb075449cf3493da",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7",
+    "research/data/allocation_band_2026_probe.json": "47a7eb3c6c996b0f68d3a9aa57a200da64a647346376f1134536d7dee3a62170",
+    "research/replication_first/allocation_band_2026_001/registration.json": "a1acb10c28204e6222b55d51f6c0914a516fabcbda1fc9a7561bf2844a17caa3"
+  },
+  "stage": "Issuer dates matched SIP calendar before portfolio outcomes"
+}

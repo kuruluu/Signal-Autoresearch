@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "spy": 3,
+    "ief": 10
+  },
+  "sources": {
+    "spy": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx",
+    "ief": "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf"
+  },
+  "hashes": {
+    "research/data/allocation_band_2026_spy_issuer.json": "f5644f419452c016a28db88f168d56ec3f1c4174459a4577510066f9c0a2c6ce",
+    "research/data/allocation_band_2026_ief_issuer.json": "0fbfbfcc4730fa07a9c92af100b23bcd69fad11facc1ac767a7dcc544d152aa4"
+  }
+}

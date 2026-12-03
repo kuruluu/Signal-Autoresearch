@@ -1,0 +1,21 @@
+{
+  "start": "2012-01-01",
+  "end": "2015-12-31",
+  "coverage": {
+    "SPY": {
+      "sessions": 0,
+      "expected": 1006,
+      "matches": false,
+      "continuation": false,
+      "sha256": "c700148960d500511ad0040f8b1c3c6ebbac07572176aff49cfc66b69eec9aee"
+    },
+    "IEF": {
+      "sessions": 0,
+      "expected": 1006,
+      "matches": false,
+      "continuation": false,
+      "sha256": "c700148960d500511ad0040f8b1c3c6ebbac07572176aff49cfc66b69eec9aee"
+    }
+  },
+  "note": "Coverage probe only. Check previously viewed study history before any confirmation claim."
+}

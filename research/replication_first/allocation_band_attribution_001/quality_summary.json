@@ -1,0 +1,18 @@
+{
+  "window": [
+    "2026-01-01",
+    "2026-11-30"
+  ],
+  "counts": {
+    "SPY": {
+      "sessions": 229,
+      "complete": true
+    },
+    "IEF": {
+      "sessions": 229,
+      "complete": true
+    }
+  },
+  "source_hash": "47a7eb3c6c996b0f68d3a9aa57a200da64a647346376f1134536d7dee3a62170",
+  "limits": "Less than one year. Coverage metadata only. Reset both portfolios in cash to avoid warming through sealed years. Prior exposure to partial 2026 metadata prevents pristine holdout claim. Strategy outcomes remain uncomputed."
+}
