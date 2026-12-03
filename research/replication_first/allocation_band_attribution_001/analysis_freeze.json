@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "researchlab/allocation_band_attribution.py": "a9bb1af6d16a4cd7b2b2f26f7f83a08d4ed394190d10cd6a4447dac48d30592b",
+    "researchlab/allocation_band.py": "8c60d7a0f02d3ae0eca8e6038c048d6cd4a2a945a169866da33139e89da22caf",
+    "research/replication_first/allocation_band_001/registration.json": "6feb5590f8a7588da7454fcefaad498dc9c6382b0be72cd1bfb9dbefcd47c6ed",
+    "research/data/spy_down_day_001_sip.json": "941073d846f41782e1e92a116b63e396f1563036d8fe232fc2cfa7b8dbd56e1e",
+    "research/data/allocation_band_001_ief.json": "a9ab4f5be73d4352cf06de41d13bcb93ef6284db088012e336faddddb5a5f055",
+    "research/data/allocation_band_001_spy_issuer.json": "60547b1546c50330c0937b6f0e85423394e0a671b87481d2cd49a48f1dd9ccfa",
+    "research/data/allocation_band_001_ief_issuer.json": "b050d6f804e2e288bfa819594aa08459b23af26f2ab74d2c37e52929d789d9a6"
+  },
+  "synthetic_test": "Passed market gap, accrual, initial fees, and daily accounting conservation."
+}

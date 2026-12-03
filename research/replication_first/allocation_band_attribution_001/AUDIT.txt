@@ -1,0 +1,26 @@
+{
+  "2016": {
+    "5": {
+      "terminal_net_equity_gap": 10.147663999998258,
+      "direct_cumulative_fees_saved": 3.7916,
+      "residual_after_fee_addback": 6.356063999998258
+    },
+    "15": {
+      "terminal_net_equity_gap": 69.69170899999881,
+      "direct_cumulative_fees_saved": 9.272565,
+      "residual_after_fee_addback": 60.41914399999881
+    }
+  },
+  "2020": {
+    "5": {
+      "terminal_net_equity_gap": 317.3934698000012,
+      "direct_cumulative_fees_saved": 2.2612878000000016,
+      "residual_after_fee_addback": 315.1321820000012
+    },
+    "15": {
+      "terminal_net_equity_gap": 259.1787635000019,
+      "direct_cumulative_fees_saved": 8.204680500000002,
+      "residual_after_fee_addback": 250.97408300000188
+    }
+  }
+}

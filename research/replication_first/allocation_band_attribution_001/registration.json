@@ -1,0 +1,7 @@
+{
+  "parent": "allocation_band_001",
+  "classification": "Post-result accounting diagnostic on already-viewed paths",
+  "method": "Reproduce both frozen net paths exactly before comparison. Attribute each daily dollar equity change to prior shares times open-to-close split at opening trade, dividend accrual, and explicit transaction fees. Transfers among settled cash, receivable and unsettled sales must net to zero. Report equity-normalized prior-close stock, bond and cash exposure; cash yield zero by assumption. Report direct cumulative fee savings and remaining net-dollar contribution difference. The accounting identity does not establish causal impact of changing fees or exposure.",
+  "windows_and_costs": "Same as parent. No changes to target weights, band, dates or order rules.",
+  "verification": "Synthetic gap/transaction/dividend example, aggregate daily accounting identity and exact parent metric match. No ranking or independent confirmation."
+}

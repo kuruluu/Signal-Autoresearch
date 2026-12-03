@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 334
-Implemented paired allocation replay. Synthetic case verified equity conservation, two-session delay, and traded notional. Pinned inputs and primary uncertainty method before empirical results.
-Evidence: allocation_band_001/analysis_freeze.json
-Next: Validate full input alignment and execute registered paired replay.
+CYCLE 337
+Registered fixed-rule holdings-level accounting diagnostic and reconciled terminal equity versus direct fee savings from saved aggregates. The fee add-back residual is a descriptive identity, not causal attribution.
+Evidence: allocation_band_attribution_001/registration.json, allocation_band_attribution_001/AUDIT.txt
+Next: Instrument an exact replay of frozen parent accounting and verify daily contribution identities.
 
-CYCLE 335
-Allocation band replay completed: later 5bps CAGR difference 0.653pp, paired annual log-growth interval [0.00010372159920004222, 0.0118723464735346]. Both portfolios used matching settlement and issuer cash conventions.
-Evidence: allocation_band_001/results.json, allocation_band_001/analysis_freeze.json
-Next: Interpret the registered economic threshold, stress and drawdown evidence before review 336.
+CYCLE 338
+Implemented and froze traced allocation replay. Synthetic fee, price move, dividend accrual and equity reconciliation checks passed. Original frozen code and input hashes verified.
+Evidence: allocation_band_attribution_001/analysis_freeze.json
+Next: Run both traced portfolios and verify exact parent metrics before reporting contributions at review 339.
 
-CYCLE 336
-Allocation band used 21.2% less traded notional and 26 fewer settlement-wait sessions in later base case, with greater SPY-weight drift. Later performance hurdle met but stress uncertainty and prior-window weakness prevent promotion.
-Evidence: allocation_band_001/INTERPRETATION.txt, allocation_band_001/results.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Register exposure attribution for the unchanged allocation rule, including weights, cash drag and fees, before a linked execution study. Preserve prior results and no ranking admission.
+CYCLE 339
+Traced allocation replay exactly matched every parent metric and reconciled daily cash movements. Later 5bps difference by asset SPY/IEF: [207.01061500000117, 108.1215670000002] plus fee savings 2.2612878000000016
+Evidence: allocation_band_attribution_001/results.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Seek a fresh, permissible confirmation window with the same fixed allocation rules or proceed to a distinct candidate if input coverage is inadequate.
