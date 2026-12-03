@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 370
-Official tax workbooks denied direct access. Located a SEC-filed shareholder report explicitly covering UWC and verified the liquidation redemption basis.
-Evidence: p178_audit/INPUT_ALTERNATIVE_AUDIT.txt
-Next: Check shareholder financial highlights and historical market data access for UWC; use event dates only when verified.
+CYCLE 376
+Registered a settlement-relative T+2 translation and prospective detectability approximation before scoring later returns.
+Evidence: dash_cash_t2_001/REGISTRATION.txt
+Next: Run the frozen calendar test and report its uncertainty.
 
-CYCLE 371
-Ran bounded Alpaca SIP checks with a positive 2016 SPY control. Both UWC and SPY returned zero during the required 2009–2015 span. SEC filing full-body retrieval was denied.
-Evidence: p178_audit/INPUT_ALTERNATIVE_AUDIT.txt
-Next: Record P178 disposition and identify the next candidate for the scheduled review.
+CYCLE 377
+Scored the registered T+2 reversal across 40 verified months. Shifted correlation 0.073, paired interval [-0.440,0.378], advance=False.
+Evidence: dash_cash_t2_001/RESULTS.json
+Next: Audit post-2020 bounded coverage and preserve the registered outcome before adapting.
 
-CYCLE 372
-Closed the P178 reopening with explicit requirements for a faithful price or NAV branch and preserved the partial gross result.
-Evidence: p178_audit/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct the scheduled review, publish the source audit wave and move on to the next paper.
+CYCLE 378
+Saved an independently rerunnable T+2 scorer, reproduced the frozen aggregate exactly, and bounded added precision from the available pre-2024 extension.
+Evidence: dash_cash_t2_001/VERIFICATION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct scheduled review and publish the historical plus T+2 research wave.

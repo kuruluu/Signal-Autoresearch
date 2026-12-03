@@ -1,0 +1,7 @@
+Standalone replay exactly reproduced the preserved score. The allowed 2021–2023
+extension adds at most 36 monthly pairs to the 40 scored. Under independent
+Gaussian pairs, idealized power at absolute correlation 0.20 rises from 23.4%
+to 41.0%. It takes 194 pairs to reach 80% in that model.
+This is a planning approximation and does not calibrate the bootstrap or account
+for dependence. The 2021–2023 period was not scored. A new proxy cannot be
+used as a same-series extension without a separate registration.

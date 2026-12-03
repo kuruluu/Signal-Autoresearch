@@ -1,0 +1,11 @@
+{
+  "months": 222,
+  "sessions": 4658,
+  "correlation": -0.3879725916303897,
+  "published_correlation": -0.39,
+  "bootstrap_interval": [
+    -0.613043514629845,
+    -0.08811193120238371
+  ],
+  "partial_replication_pass": true
+}

@@ -1,0 +1,11 @@
+{
+  "months": 40,
+  "sessions": 839,
+  "shifted_correlation": 0.0725875281596858,
+  "bootstrap_interval": [
+    -0.43975435275019636,
+    0.37848193626821003
+  ],
+  "unshifted_correlation": 0.08982393849393562,
+  "advance": false
+}

@@ -1,0 +1,22 @@
+Historical partial replication, registered before local outcome calculation
+
+Primary endpoint: accepted manuscript Table 2 US CRSP VW correlation of
+T-8 through T-4 and T-3 through T-1, July 1995 to December 2013. T denotes
+last trading session of the month. Both windows are inclusive. Compound
+daily raw market total returns separately within each window. Calculate
+Pearson correlation across the 222 monthly pairs. Published target -0.39.
+Require the date panel to match all XNYS sessions, with finite returns and
+222 complete pairs. Exclude T itself and never count calendar days.
+
+Input: p24_inputs/author_daily_2021.csv, vwretd, SHA-256
+0fd863ed7fbd60ca8a256c6a8e2551ec9f721d47f91cf70a3d6c7ec0bed3ae74.
+This is a dated alternate vintage of the market series. Treat agreement
+within 0.05 absolute correlation and a paired stationary bootstrap 95%
+interval below zero as historical partial-replication evidence. Use 10,000
+draws, mean block length 12 months and seed 374. Report correlation and
+interval irrespective of gate. No follow-up test or strategy parameters
+are selected from this score. Institutional-flow causality remains untested.
+
+The sample is historical and previously available within the project.
+The result cannot qualify a trading strategy on its own. Later settlement
+regime tests, timing and fill costs require their own registered designs.

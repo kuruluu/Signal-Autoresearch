@@ -1,0 +1,23 @@
+Dash for Cash T+2 transfer. Registered before calculating later outcomes.
+
+Use the existing dated CRSP VW series ending 2020. Evaluate September 2017
+through December 2020, 40 complete months entirely within T+2. T is the
+last trading session. Shift both historical windows one session forward
+to keep the reversal start aligned with the last settlement-eligible sale
+for month-end cash. Compound T-7 through T-3 and T-2 through T, inclusive.
+Primary endpoint is Pearson correlation between the two monthly returns.
+Use stationary paired bootstrap, 10,000 draws, mean block six months,
+seed 376. Report also unshifted windows for a descriptive comparison only.
+Historical panel and later return data were available to the project before
+registration, and the later sample overlaps calendar-family research.
+SEC compliance date: https://www.sec.gov/files/rules/final/2017/34-80295.pdf
+
+For the mechanism screen, a correlation estimate at or below -0.20 and
+95% interval upper bound below zero merits cost-aware signal design.
+Uncertainty around the threshold means unresolved. The cutoff is a design
+choice, not a direct economic break-even. Under independent Gaussian
+monthly pairs, Fisher approximation at n=40 gives roughly 23% power for
+-0.20 and 71% for -0.39 at two-sided 5%. This planning approximation excludes
+serial dependence and does not calibrate the actual bootstrap or trading
+pipeline. The test is descriptive with limited resolution; no trading
+performance or evidence of institutional transactions is implied.

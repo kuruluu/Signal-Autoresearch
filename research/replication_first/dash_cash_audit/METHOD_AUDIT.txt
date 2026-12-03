@@ -1,0 +1,17 @@
+Etula, Rinne, Suominen and Vaittinen, Dash for Cash
+
+Primary manuscript: https://www.aalto.fi/sites/default/files/2021-03/dashforcashpaper_final_complete.pdf
+The paper links a pre-month-end return reversal to institutional cash needs
+and trade settlement. The manuscript describes selling pressure around T-4
+and stronger market returns on T-3 under the historical convention. This is
+a separate paper from McConnell and Xu P120. It belongs in the same calendar
+signal family, and P120's uncertain later result must remain in that record.
+
+The dated value-weighted market-return file used for P120 exists locally and
+is a candidate for the historical aggregate-return component. Institutional
+signed-flow and hourly data are separate requirements. Before computing
+returns, transcribe the paper's exact event clock, outcome table, sample
+dates and benchmark, and audit the dated return file and settlement regime
+boundaries. Register any T+2 or T+1 adaptation separately. The geometry of
+the calendar cannot be pooled blindly across settlement regimes. No new
+outcome data inspected in selecting this candidate.
