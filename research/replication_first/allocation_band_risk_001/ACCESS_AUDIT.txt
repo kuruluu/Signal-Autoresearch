@@ -1,0 +1,16 @@
+{
+  "result": {
+    "SPY": {
+      "rows": 1912,
+      "valid": 1912,
+      "continuation": false
+    },
+    "IEF": {
+      "rows": 3,
+      "valid": 3,
+      "continuation": false
+    }
+  },
+  "window": "2026-01-02 09:31:00-09:31:02 ET",
+  "purpose": "Availability and valid bid/ask size only. No realized fill evidence or strategy evaluation."
+}

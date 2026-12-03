@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 343
-Verified separate 2026 T+1 implementation using conservation, turnover and prior-close positions. Synthetic sale on day 3 funds purchase on day 4; acquired shares appear in day 5 prior weights. Historical replay preserved. Issuer inputs remain pending.
-Evidence: allocation_band_2026_001/registration.json
-Next: Reconcile current-window issuer actions and pin inputs before the empirical run.
+CYCLE 346
+Reproduced all allocation band metrics and estimated window-specific fixed-path drawdown risk at both costs.
+Evidence: allocation_band_risk_001/registration.json, allocation_band_risk_001/results.json
+Next: Audit ranking evidence and choose next distinct strategy or justified execution validation.
 
-CYCLE 344
-Recovered issuer inputs for all 3 SPY and 10 IEF in-window distributions; validated dates against 229 SIP sessions and froze inputs before returns.
-Evidence: allocation_band_2026_001/quality_summary.json, allocation_band_2026_001/analysis_freeze.json
-Next: Run fixed-rule paired T+1 simulation and complete the cycle 345 review.
+CYCLE 347
+Probed historical SIP quotes for allocation execution diagnostics: {'SPY': {'rows': 1912, 'valid': 1912, 'continuation': False}, 'IEF': {'rows': 3, 'valid': 3, 'continuation': False}}
+Evidence: allocation_band_risk_001/ACCESS_AUDIT.txt
+Next: Register a quote-based paired execution diagnostic if coverage supports it, keeping fixed allocation rules.
 
-CYCLE 345
-Band 5.2149%, monthly 3.5443%, difference 1.6706%; 95% log-growth difference interval [0.004844257286847409, 0.030072878013288295].
-Evidence: allocation_band_2026_001/results.json, allocation_band_2026_001/analysis_freeze.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Preserve short follow-up and select next distinct candidate.
+CYCLE 348
+Completed preregistered monthly quote sample for 2026: {'SPY': {'sampled': 11, 'usable': 11, 'truncated': 0, 'median_full_spread_bps': 0.27730789495551716, 'max_full_spread_bps': 0.6715781414740405}, 'IEF': {'sampled': 11, 'usable': 11, 'truncated': 0, 'median_full_spread_bps': 1.063320750703483, 'max_full_spread_bps': 1.1261895376981705}}
+Evidence: allocation_quotes_001/registration.json, allocation_quotes_001/results.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review quote availability and risk evidence before registering a full paired quote replay or moving to a distinct candidate.

@@ -1,0 +1,7 @@
+{
+  "purpose": "Quote availability and spread diagnostic, before a quote-priced allocation replay",
+  "calendar": "First regular XNYS session of every month January through November 2026. Previously probed January 2 stays included and is disclosed.",
+  "query": "SPY and IEF historical SIP quotes, 09:31:00 through 09:31:02 local New York time inclusive. Use the first record with positive bid, ask and sizes and ask at least bid. Report any empty or truncated response.",
+  "metrics": "Full quoted spread in basis points of midpoint, median and maximum across available dates. Retain native displayed size units. No fill, market impact, price improvement or executable-depth claim.",
+  "limits": "Calendar sample is not the realized order schedule. No strategy parameters or rankings change based on this test."
+}

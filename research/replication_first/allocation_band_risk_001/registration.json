@@ -1,0 +1,7 @@
+{
+  "parents": ["allocation_band_001", "allocation_band_2026_001"],
+  "classification": "Post-result risk diagnostic on existing simulated account paths",
+  "method": "Reproduce frozen portfolio metrics and resample daily net log returns within each window using stationary bootstrap. Never join windows across gaps. Every path starts at initial equity and keeps the original window length. Report empirical 95th percentile maximum drawdown and fractions exceeding 20%, 30% and 50%.",
+  "settings": "10000 paths, expected block 21 trading sessions, seed 34601 plus window index. Apply to band at both 5 and 15 bps per trade side.",
+  "limits": "Fixed-path resampling does not replay holdings, settlement, intraday marks or unobserved regimes. Historical and 2026 drawdown measures are diagnostics and do not by themselves confer ranking eligibility."
+}

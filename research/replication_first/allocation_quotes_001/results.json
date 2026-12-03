@@ -1,0 +1,16 @@
+{
+  "SPY": {
+    "sampled": 11,
+    "usable": 11,
+    "truncated": 0,
+    "median_full_spread_bps": 0.27730789495551716,
+    "max_full_spread_bps": 0.6715781414740405
+  },
+  "IEF": {
+    "sampled": 11,
+    "usable": 11,
+    "truncated": 0,
+    "median_full_spread_bps": 1.063320750703483,
+    "max_full_spread_bps": 1.1261895376981705
+  }
+}
