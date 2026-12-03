@@ -2,7 +2,7 @@ CURRENT RESEARCH HANDOFF — compact entry point
 Read this first. Read specific evidence files only when needed; do not reload the full history.
 Authoritative policy: RESEARCH_MANDATE.json; RESEARCH_PLAN_V3.txt; RESEARCH_REVIEW_POLICY.json.
 Preserved history: cycles.jsonl and HANDOFF_ARCHIVE_THROUGH_315.txt. Prior frozen registrations/results remain authoritative.
-State: paused_by_user_after_cycle315
+State: active_until_user_pause_or_stop
 Capital $10,000; separate DD50/DD30/DD20 rankings; no live orders or sealed2024–2025 observations.
 User pause/stop overrides continuation. Every3 completed cycles: stop, report, diagnose, adapt, resume only if active.
 No mandatory all-sensitivity confidence-bound screen. One preregistered primary method; assess calibration/power and execution separately.
@@ -10,19 +10,19 @@ Retest only after documented material defects and linked registration; prior out
 Canonical aliases: P196=P12 (exploratory protocol deviation); P197=P07 (new dynamic branch, shared paper/history).
 No validated funded strategy as of cycle315; do not infer future leaderboard state without checking updated evidence.
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
-Next action: User pause remains. On explicit resume first perform V3 methodology/near-miss audit (P07/P197, P198, P199 and affected apparent winners/failures), document specific defects before any linked retest; no automatic retesting for significance. Three-cycle stop/report/diagnose/adapt/resume checkpoint first due after318. Read RESEARCH_PLAN_V3.txt.
+Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 313
-P199 full71page primary author manuscript recovered and distinct canonical DOI/title verified. Audited EPposterior constraints overallhistory versus clipping, independentnormalprior and Gamma parametrization. Source2011code link belongs differentpaper; localP140 workbook potentialpartialinput identified. Needtarget/precisiondf/timingaudit before registration; no empirical outcomes.
-Evidence: p199_audit/completion.json, p199_audit/METHOD_AUDIT.txt
-Next: Finish P199 target/priorGamma df/dataalignmentaudit and register EPposterior branch before outcomes. Do not substitute forecastclipping or otherpaper code. Preserve priortrials and aliascorrections; commit nextcoherentwave.
+CYCLE 316
+InitialV3audit completed with preregistered syntheticnull/planted-effect calibration.36month.2SDpower19.4%primary12/12.6%allblockAND; nulljointgate4.5%/2.1%,conditionalbank. Bothpowerandfalsepositivecalibrationneedattention;no automaticrelaxation. P07/P197missingpanicstates warrantsuncertainlabel/source-accountingfollowup; no identifieddefectjustifiesP198/P199same-dataretests. Priorpositives/failures audited; noorders/sealeddata.
+Evidence: INITIAL_V3_METHOD_AUDIT.txt, method_calibration_001/registration.json, method_calibration_001/results.json, method_calibration_001/INTERPRETATION.txt
+Next: ACTIVE. Cycle316initialV3audit complete: inspect P07/P197native daily/monthlysource-accounting inconsistency before furtherimplementation; nosamewindowgate rescue. PreserveP198/P199uncertain/failedtransfers, nojustifiedrerunyet. Mandatorythreecycle reviewdueafter318.
 
-CYCLE 314
-P199 declaredEq11Gamma prior reconciled mathematically with conflictingAppendixdf; explicitlyregistered partialnative simpleSP500excess/logDP EPbranch. Fixed exactprecision-integrated2Dposterior, fourbatchimportanceintegration andstrictESS/MCSEgates; historical1947–2010 forecastcomparison not17predictor/SR orindependentlaterclaim. Noempiricalposteriorfit yet.
-Evidence: p199_audit/METHOD_AUDIT.txt, p199_ep_001/registration.json
-Next: Implement/independentlyvalidate P199 exactmarginalEPposterior numericalintegrator andlaggedforecasts; freezeonlyaftertests, before empiricalfits. RespectfixedESS/MCSEgate and noexactnative/SRclaim. Keepwavebatching.
+CYCLE 317
+Momentum source audit ruled out ordinary decimal rounding as an explanation for daily/monthly disagreement in both author vintages. {"DM_data_2014_02.tar.gz": {"months": 1035, "months_with_winner_or_loser_outside_rounding_bounds": 869, "worst_unexplained_leg_gap": 0.0714112427016631}, "DM_data_2017_03.tar.gz": {"months": 1080, "months_with_winner_or_loser_outside_rounding_bounds": 907, "worst_unexplained_leg_gap": 0.08617793758828685}}
+Evidence: p197_audit/RETURN_INPUT_AUDIT.txt
+Next: Momentum rounding ruled out. Audit an independent documented momentum input or assess feasibility of a separately registered implementation before review 318.
 
-CYCLE 315
-P199 registeredEPposterior code independentlytested,frozen,run768forecasts; allESS/MCSEnumericalgatespass. HistoricalR2OS+.678174%vsunconstrainedBayes/+.807727%vsmatchedmean, butall3/12/24monthlossintervalsspan0; historicalprecisiongatefails. Preservepartialnative/data/priordf caveats. Userrequestedpauseafterthiscompletedcycle; noorders/sealeddata.
-Evidence: p199_ep_001/analysis_freeze.json, p199_ep_001/results.json, p199_ep_001/INTERPRETATION.txt
-Next: USERPAUSE aftercycle315: onexplicitresume selectnextdistinctcanonicalpaper; preserve P199positiveuncertain historicalEPforecast, P196/P12protocoldeviation andP197/P07aliasrecord. Noautomaticresearchuntilresumed.
+CYCLE 318
+The two pinned French momentum files match their recorded hashes and end in August 2020. French methodology uses six size and prior-return portfolios with NYSE breakpoints. P07 uses the authors' top and bottom all-firm deciles. The French series could support a separately registered transfer, but cannot explain the author leg discrepancies or provide executable holdings. No return relationships were estimated. Prioritize a different candidate with observable holdings and a feasible cost-aware test. Source: https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html
+Evidence: p197_audit/INPUT_ALTERNATIVE_AUDIT.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.

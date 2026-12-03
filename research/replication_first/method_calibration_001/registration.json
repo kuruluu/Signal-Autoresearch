@@ -1,0 +1,21 @@
+{
+  "registered_before_simulations": true,
+  "purpose": "InitialV3audit: measure gate behavior under known null/planted synthetic effects. Not a marketedge test, candidate-specific power estimate or retrospective thresholdselection.",
+  "data_generator": "Two equal-effect loss-improvement series, stationary Gaussian AR1 rho=.3, marginalSD1, contemporaneousinnovationcorrelation.8; burn200. Nullmean0 or illustrativeplantedmean.1/.2SD. No empiricalreturns used.",
+  "sample_sizes": [
+    36,
+    72,
+    240
+  ],
+  "independent_datasets_per_size": 1000,
+  "bootstrap_paths": 1999,
+  "blocks": [
+    3,
+    12,
+    24
+  ],
+  "seed": 316001,
+  "interval": "OriginalstyleBonferroni2 two-sided97.5percent perendpoint: lowerquantile.0125. Gate requires bothendpointlowerbounds>0. Compare fixedprimary12 againstANDof3/12/24, no choosingbestblock. Report perendpoint falsepositive andjointgate rates, Wilson95% intervals.",
+  "bootstrap_bank": "One stationaryindexbank per sample-size/block shared across simulateddatasets andmean-shifts; commonrandomnumbers for paired comparisons. Simulationrates/intervals conditionalon thisbank; notunconditional acrossall bootstraprandomness.",
+  "interpretation": "Large false-negative rate may demonstrate lowpower under thesescenarios; doesnot establish economicallyworthy effectsize or justify automaticretests. No previouslyfailedcandidate promotedbythiscalibration. Future realstudy primarymethod must be justified independently from outcomes."
+}

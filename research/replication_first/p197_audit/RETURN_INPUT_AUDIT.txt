@@ -1,0 +1,13 @@
+Assuming five-decimal rounding, compounded daily lower and upper bounds allow half a unit in the last place per day and on the published monthly return. All source months matched. Gaps outside these bounds cannot be explained by ordinary rounding. The underlying construction difference remains unresolved. This audit used only the already-viewed author vintages and did not fit a signal. Keep the two frequencies separate and seek documented reconciliation before funded accounting.
+{
+  "DM_data_2014_02.tar.gz": {
+    "months": 1035,
+    "months_with_winner_or_loser_outside_rounding_bounds": 869,
+    "worst_unexplained_leg_gap": 0.0714112427016631
+  },
+  "DM_data_2017_03.tar.gz": {
+    "months": 1080,
+    "months_with_winner_or_loser_outside_rounding_bounds": 907,
+    "worst_unexplained_leg_gap": 0.08617793758828685
+  }
+}

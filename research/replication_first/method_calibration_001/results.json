@@ -1,0 +1,185 @@
+{
+  "conditional_bootstrap_bank": true,
+  "rows": [
+    {
+      "n": 36,
+      "effect_SD": 0,
+      "method": "primary12",
+      "rejection_rate": 0.045,
+      "wilson95": [
+        0.03379951228563171,
+        0.059682837936223455
+      ]
+    },
+    {
+      "n": 36,
+      "effect_SD": 0,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.021,
+      "wilson95": [
+        0.013775739567924286,
+        0.03189029506123752
+      ]
+    },
+    {
+      "n": 36,
+      "effect_SD": 0.1,
+      "method": "primary12",
+      "rejection_rate": 0.106,
+      "wilson95": [
+        0.08840506686305154,
+        0.12661041882356588
+      ]
+    },
+    {
+      "n": 36,
+      "effect_SD": 0.1,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.063,
+      "wilson95": [
+        0.049549663211729086,
+        0.0797949237046461
+      ]
+    },
+    {
+      "n": 36,
+      "effect_SD": 0.2,
+      "method": "primary12",
+      "rejection_rate": 0.194,
+      "wilson95": [
+        0.17068142956732762,
+        0.21966054662583218
+      ]
+    },
+    {
+      "n": 36,
+      "effect_SD": 0.2,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.126,
+      "wilson95": [
+        0.10685291068700914,
+        0.14800950466018614
+      ]
+    },
+    {
+      "n": 72,
+      "effect_SD": 0,
+      "method": "primary12",
+      "rejection_rate": 0.024,
+      "wilson95": [
+        0.016180168466636995,
+        0.03546290561161149
+      ]
+    },
+    {
+      "n": 72,
+      "effect_SD": 0,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.016,
+      "wilson95": [
+        0.009872242002277388,
+        0.02583206021173997
+      ]
+    },
+    {
+      "n": 72,
+      "effect_SD": 0.1,
+      "method": "primary12",
+      "rejection_rate": 0.079,
+      "wilson95": [
+        0.06384721576082919,
+        0.09737491488400823
+      ]
+    },
+    {
+      "n": 72,
+      "effect_SD": 0.1,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.056,
+      "wilson95": [
+        0.043374813385442,
+        0.07202334814973096
+      ]
+    },
+    {
+      "n": 72,
+      "effect_SD": 0.2,
+      "method": "primary12",
+      "rejection_rate": 0.22,
+      "wilson95": [
+        0.1954234933890366,
+        0.24671949136287427
+      ]
+    },
+    {
+      "n": 72,
+      "effect_SD": 0.2,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.155,
+      "wilson95": [
+        0.13389362461519208,
+        0.17874683873984096
+      ]
+    },
+    {
+      "n": 240,
+      "effect_SD": 0,
+      "method": "primary12",
+      "rejection_rate": 0.008,
+      "wilson95": [
+        0.004059195818806103,
+        0.015706334530980144
+      ]
+    },
+    {
+      "n": 240,
+      "effect_SD": 0,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.006,
+      "wilson95": [
+        0.0027526691418763745,
+        0.01302816824185209
+      ]
+    },
+    {
+      "n": 240,
+      "effect_SD": 0.1,
+      "method": "primary12",
+      "rejection_rate": 0.096,
+      "wilson95": [
+        0.07925690009839675,
+        0.11583512075793179
+      ]
+    },
+    {
+      "n": 240,
+      "effect_SD": 0.1,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.079,
+      "wilson95": [
+        0.06384721576082919,
+        0.09737491488400823
+      ]
+    },
+    {
+      "n": 240,
+      "effect_SD": 0.2,
+      "method": "primary12",
+      "rejection_rate": 0.441,
+      "wilson95": [
+        0.4105106415843448,
+        0.47194091591695075
+      ]
+    },
+    {
+      "n": 240,
+      "effect_SD": 0.2,
+      "method": "all_blocks_AND",
+      "rejection_rate": 0.415,
+      "wilson95": [
+        0.3848433602464026,
+        0.4458071886961417
+      ]
+    }
+  ]
+}

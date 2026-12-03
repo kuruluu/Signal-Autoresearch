@@ -1942,5 +1942,5 @@
   "paper_trading_authorized": true,
   "live_trading_authorized": false,
   "access_revisit_audit": "ALPACA_REVISIT_AUDIT.json",
-  "next_action_on_resume": "User pause remains. On explicit resume first perform V3 methodology/near-miss audit (P07/P197, P198, P199 and affected apparent winners/failures), document specific defects before any linked retest; no automatic retesting for significance. Three-cycle stop/report/diagnose/adapt/resume checkpoint first due after318. Read RESEARCH_PLAN_V3.txt."
+  "next_action_on_resume": "Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer."
 }

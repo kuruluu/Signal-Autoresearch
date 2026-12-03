@@ -39,8 +39,8 @@
     "2024",
     "2025"
   ],
-  "autonomous_run_status": "paused_by_user_after_cycle315",
-  "resume_condition": "Explicit user resume; after resuming, perform initial methodology/near-miss audit before new empirical tests. Mandatory three-cycle reviews auto-resume only while active.",
+  "autonomous_run_status": "active_until_user_pause_or_stop",
+  "resume_condition": "User explicitly activated goal2026-12-03; initial V3 audit now in progress; review318 remains due.",
   "research_policy": [
     "One canonical paper or registered branch at a time; join DOI/title with catalog and preserve shared prior evidence and all trials.",
     "Separate exact/partial replication, transfer, prediction and executable validation; label reproduced, promising-uncertain, contradicted, untestable or invalid-test-needing-repair with execution readiness separate.",
@@ -72,7 +72,9 @@
       "P198",
       "P199"
     ],
-    "authoritative_plan": "RESEARCH_PLAN_V3.txt"
+    "authoritative_plan": "RESEARCH_PLAN_V3.txt",
+    "initial_audit_evidence": "INITIAL_V3_METHOD_AUDIT.txt",
+    "initial_audit_completed_cycle": 316
   },
   "review_cadence": {
     "baseline_cycle": 315,
