@@ -11,7 +11,7 @@ OWN_RECORDS={'registration.json','results.json','result.json','completion.json',
              'DISPOSITION.txt','AUDIT.txt','METHOD_AUDIT.txt','TARGETS.txt','PREDICTOR_AUDIT.txt',
              'ABORTED_INPUT_CHECK.txt','CONTROL_TIMING.txt','ACCESS_AUDIT.txt','INPUT_RECOVERY.txt',
              'RETURN_INPUT_AUDIT.txt','INPUT_ALTERNATIVE_AUDIT.txt','ERRATA.txt','analysis_freeze.json','quality_summary.json',
-             'registration_addendum.json'}
+             'registration_addendum.json','REGISTRATION.txt','RESULTS.json','VERIFICATION.txt'}
 
 
 def allowed(path):
@@ -75,3 +75,4 @@ def main():
 
 
 if __name__=='__main__':main()
+

@@ -1,0 +1,35 @@
+P06 sector ETF transfer, registered before measuring strategy performance
+
+Universe: XLB XLE XLF XLI XLK XLP XLU XLV XLY. This tests transfer of the
+George and Hwang price proximity rule to a fixed, retrospective sector universe.
+It does not replicate their individual-stock portfolios.
+
+At each last regular trading session of the month, rank by raw close divided
+by the maximum of the last 252 regular-session closes including formation day.
+Break exact ties alphabetically. Allocate equally across the three highest
+ranks. Use an equal-weight portfolio of all nine as the matched comparator.
+Both begin with $10,000 and use data from 2017 onward for formation. Begin
+trading at the first eligible next open in February 2018 and mark through the
+last regular session of 2023. Report 2018–2019 and 2020–2023 as slices of the
+continuous accounts. Neither period is independent confirmation.
+
+Use whole shares, no leverage or shorts, raw opening prints as fill proxies,
+sell first, and debit 5 bp per side in the base case and 15 bp in stress.
+Determine target shares from previous close equity and prices, including
+receivables in equity, rounding down. At each eligible open buy affordable
+shares up to target in alphabetical symbol order. Retry unmet targets at
+subsequent opens until filled or replaced, using settled cash only. Settle
+sales in two sessions. Credit distributions to ex-date opening entitlements
+based on prior shares and release cash at the first session after payable date.
+Mark daily equity at close including unsettled sales and accrued distributions.
+
+Report net CAGR and excess CAGR, maximum close-to-close equity drawdown,
+turnover and cash drag. Pair daily strategy and comparator returns for a
+stationary bootstrap with mean block length 21 sessions, 5,000 draws and seed
+606. Report the central 95% interval for paired annualized growth differences.
+A candidate advances to prospective research only if excess CAGR at 15 bp
+is at least 1 percentage point for the full window, positive in both slices,
+and the stress bootstrap lower bound exceeds zero. These are fixed diagnostic
+gates. Report distance from the gates and defer any ranking or orders.
+Validate complete matched session coverage, unique distribution keys, payment
+chronology, cost/settlement arithmetic and no sealed market observations.

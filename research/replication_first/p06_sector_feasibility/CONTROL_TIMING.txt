@@ -1,0 +1,50 @@
+{
+  "scope": "Provider adjustment comparison, only 2017\u20132023. Zero detected changes does not prove issuer event completeness.",
+  "results": {
+    "XLB": {
+      "sessions": 1760,
+      "factor_changes": 932,
+      "different_closes": 1760
+    },
+    "XLE": {
+      "sessions": 1760,
+      "factor_changes": 965,
+      "different_closes": 1760
+    },
+    "XLF": {
+      "sessions": 1760,
+      "factor_changes": 0,
+      "different_closes": 0
+    },
+    "XLI": {
+      "sessions": 1760,
+      "factor_changes": 0,
+      "different_closes": 0
+    },
+    "XLK": {
+      "sessions": 1760,
+      "factor_changes": 941,
+      "different_closes": 1760
+    },
+    "XLP": {
+      "sessions": 1760,
+      "factor_changes": 0,
+      "different_closes": 0
+    },
+    "XLU": {
+      "sessions": 1760,
+      "factor_changes": 903,
+      "different_closes": 1760
+    },
+    "XLV": {
+      "sessions": 1760,
+      "factor_changes": 0,
+      "different_closes": 0
+    },
+    "XLY": {
+      "sessions": 1760,
+      "factor_changes": 924,
+      "different_closes": 1760
+    }
+  }
+}

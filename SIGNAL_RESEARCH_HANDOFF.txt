@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 358
-Audited P06 native 52-week-high source restriction and probed fixed nine-sector ETF raw data. {'XLB': 5, 'XLE': 5, 'XLF': 5, 'XLI': 5, 'XLK': 5, 'XLP': 5, 'XLU': 5, 'XLV': 5, 'XLY': 5}
-Evidence: p06_audit/METHOD_AUDIT.txt, p06_sector_feasibility/ACCESS_AUDIT.txt
-Next: Verify corporate action feasibility and register a separate lower-turnover sector transfer before outcomes.
+CYCLE 364
+Validated bounded input hashes and matched calendar. Implemented and replayed the registered whole-share sector strategy, including an independent hand-calculated check of costs, entitlement and T+2. Stress excess CAGR was -2.94 percentage points, below the +1 point gate.
+Evidence: p06_sector_feasibility/RESULTS.json
+Next: Preserve the failed sector transfer; audit implementation and select the next research candidate.
 
-CYCLE 359
-Verified raw SIP sector history and quantified corporate-action input gaps: {"coverage": {"XLB": true, "XLE": true, "XLF": true, "XLI": true, "XLK": true, "XLP": true, "XLU": true, "XLV": true, "XLY": true}, "expected_sessions": 2012, "provider_action_counts": {"cash_dividends": 287}, "missing_payable_dates": 131, "scope": "Corporate action request is process-date bounded, not proof of ex-date completeness.", "bars_sha256": "783d8b862ccf92aa24df856d881caba1c445e7dd55e006e77d5b2dcb7d9ce9ed"}
-Evidence: p06_sector_feasibility/quality_summary.json
-Next: Reconcile issuer distribution history and noncash event timing before registering execution rules.
+CYCLE 365
+Reproduced the result exactly in a fresh process and quantified weak resolution around a 1-point edge using centered paired return resampling.
+Evidence: p06_sector_feasibility/VERIFICATION.txt
+Next: Close the sector transfer and prepare the next one-paper selection, then conduct the scheduled review.
 
-CYCLE 360
-Recovered nine-fund issuer cash history and confirmed an XLF in-kind distribution missing from the cash-only provider response. No performance outcomes.
-Evidence: p06_sector_feasibility/INPUT_RECOVERY.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Audit splits and register sector transfer on an event-aware fixed calendar before portfolio evaluation.
+CYCLE 366
+Closed the P06 sector transfer with separate economic and statistical dispositions and documented why drawdown alone cannot qualify it.
+Evidence: p06_sector_feasibility/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct methodology review and choose the next one-paper branch.

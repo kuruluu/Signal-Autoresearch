@@ -1,0 +1,21 @@
+P06 independent-process replay and conditional detectability diagnostic
+
+The deterministic rerun matched the saved result exactly. The opening print
+remains a fill proxy. The early positive slice and later negative slice
+are both part of the same historical account.
+
+As a post-outcome sensitivity diagnostic, center realized daily net log
+return differences, resample 5,000 paired paths with 21-session mean block
+length and annualize their mean differences using 252 sessions. The 97.5th
+percentile of zero-edge sampling noise was 6.48%. The fraction clearing
+this empirical cutoff after adding fixed annualized log edges was {'0': 0.025, '0.01': 0.047, '0.02': 0.0818, '0.04': 0.2198}.
+The zero-edge rate is fixed by construction. The other rates describe one
+component of the gate under this particular realized return path. They do
+not estimate false-positive or false-negative rates for the full research
+pipeline, nor do they reproduce the slice or 1-point CAGR gates.
+
+Interpretation: the test had limited resolution around a 1-point annual
+edge. The observed net shortfall and negative later slice provide no basis
+to advance the registered sector rule, while the wide interval leaves
+small positive underlying effects unresolved. Preserve the outcome and
+avoid tuning the portfolio against this period.

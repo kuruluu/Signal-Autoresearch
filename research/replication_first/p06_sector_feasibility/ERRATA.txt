@@ -1,0 +1,31 @@
+{
+  "results": {
+    "XLB": {
+      "median_factor": 0.5,
+      "max_relative_deviation_bps": 2.6075619295951036,
+      "max_adjacent_change_bps": 3.0521975612840535
+    },
+    "XLE": {
+      "median_factor": 0.5,
+      "max_relative_deviation_bps": 3.926187671772219,
+      "max_adjacent_change_bps": 6.30181795432172
+    },
+    "XLK": {
+      "median_factor": 0.5,
+      "max_relative_deviation_bps": 2.0247013565488636,
+      "max_adjacent_change_bps": 3.119153108329664
+    },
+    "XLU": {
+      "median_factor": 0.5,
+      "max_relative_deviation_bps": 2.225684397951788,
+      "max_adjacent_change_bps": 3.1188153871397617
+    },
+    "XLY": {
+      "median_factor": 0.5,
+      "max_relative_deviation_bps": 1.2061271257990391,
+      "max_adjacent_change_bps": 1.662143537857208
+    }
+  },
+  "interpretation": "Cycle361 tight adjacent-ratio counts are not split dates. A proposed 3bp deviation screen failed and was preserved as an extended range diagnostic. State Street documents later splits on precisely these five tickers; magnitude check distinguishes small noise from discrete changes. No later market observations queried.",
+  "issuer_notice": "https://www.ssga.com/library-content/products/fund-docs/etfs/us/information-schedules/select-sector-spdr-fund-share-splits-faq.pdf"
+}

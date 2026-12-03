@@ -1,0 +1,16 @@
+P06 disposition
+
+The original individual-stock paper remains a separate replication question.
+The retrospective long-only sector transfer failed its registered advancement
+gate. At 15 bp per side its net annualized return was 6.83% versus 9.77% for
+the matched benchmark. Its 30.93% observed drawdown would exceed the 20% and
+30% tiers. No tier admission follows because the economic criterion failed.
+
+The earlier and later slices delivered +1.61 and -5.13 percentage points of
+annualized excess return respectively. Turnover of $613,441 versus $34,547
+helps explain the larger fee bill. These are descriptive diagnostics on a
+previously viewed period. Preserve the low-resolution finding separately.
+No revised sector rule or retest is justified by this result alone.
+
+See REGISTRATION.txt, RESULTS.json and VERIFICATION.txt for frozen design,
+aggregate outcomes and exact replay verification.

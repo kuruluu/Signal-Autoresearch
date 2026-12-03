@@ -1,0 +1,79 @@
+{
+  "first_trade": "2018-02-01",
+  "last_mark": "2023-12-29",
+  "sessions": 1488,
+  "formations": 71,
+  "cost_bps": {
+    "5": {
+      "strategy": {
+        "max_drawdown": 0.30817812729755023,
+        "turnover_dollars": 629267.9650000001,
+        "fees_dollars": 314.63398250000023,
+        "mean_settled_cash_weight": 0.010602841444165645,
+        "ending_equity": 15492.509565500039,
+        "cagr": 0.07690863411776538,
+        "slice_cagr": [
+          0.0958729302096537,
+          0.06793956026118075
+        ]
+      },
+      "benchmark": {
+        "max_drawdown": 0.35634473652009524,
+        "turnover_dollars": 33953.43999999999,
+        "fees_dollars": 16.976720000000004,
+        "mean_settled_cash_weight": 0.028837949656781364,
+        "ending_equity": 17418.085626,
+        "cagr": 0.09847523575369888,
+        "slice_cagr": [
+          0.07390888989029842,
+          0.11044318576045042
+        ]
+      },
+      "excess_cagr": -0.02156660163593349,
+      "slice_excess_cagr": [
+        0.021964040319355282,
+        -0.04250362549926967
+      ],
+      "bootstrap_interval": [
+        -0.09371851531010839,
+        0.047179500548128715
+      ]
+    },
+    "15": {
+      "strategy": {
+        "max_drawdown": 0.3093090709439392,
+        "turnover_dollars": 613440.9300000003,
+        "fees_dollars": 920.161395,
+        "mean_settled_cash_weight": 0.009857217502357914,
+        "ending_equity": 14773.645658000005,
+        "cagr": 0.0682833438689956,
+        "slice_cagr": [
+          0.08905363464030347,
+          0.0584732176969589
+        ]
+      },
+      "benchmark": {
+        "max_drawdown": 0.3569653215643894,
+        "turnover_dollars": 34546.769999999975,
+        "fees_dollars": 51.82015499999999,
+        "mean_settled_cash_weight": 0.02849755805716358,
+        "ending_equity": 17344.467114,
+        "cagr": 0.09768804603100345,
+        "slice_cagr": [
+          0.07298436569042832,
+          0.10972418372647441
+        ]
+      },
+      "excess_cagr": -0.029404702162007856,
+      "slice_excess_cagr": [
+        0.01606926894987515,
+        -0.05125096602951551
+      ],
+      "bootstrap_interval": [
+        -0.10166458234016597,
+        0.03943946198199407
+      ]
+    }
+  },
+  "advance": false
+}
