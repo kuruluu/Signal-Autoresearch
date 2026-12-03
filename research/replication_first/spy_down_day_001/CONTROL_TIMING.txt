@@ -1,0 +1,19 @@
+{
+  "results": {
+    "2016": {
+      "signals": 51,
+      "blocked_in_full_proceeds_lock_model": 7,
+      "eligible": 44
+    },
+    "2020": {
+      "signals": 125,
+      "blocked_in_full_proceeds_lock_model": 19,
+      "eligible": 106
+    }
+  },
+  "convention": "Full proceeds lock diagnostic: skip entries until prior accepted trade settles. Actual whole-share cash ledger can use residual settled cash and must account for small purchases. This is a signal-calendar audit, not a return replay.",
+  "rule_sources": [
+    "https://www.sec.gov/files/rules/final/2017/34-80295.pdf",
+    "https://www.sec.gov/exams/educationhelpguidesfaqs/t1-faq"
+  ]
+}

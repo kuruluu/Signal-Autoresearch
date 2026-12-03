@@ -1,0 +1,24 @@
+{
+  "classification": "Exploratory tactical allocation execution comparison. Related P174/P24 used allocation and 60/40 benchmarks. This branch asks whether a fixed rebalancing band improves upon monthly rebalancing at the same target weights.",
+  "capital": 10000,
+  "assets": [
+    "SPY",
+    "IEF"
+  ],
+  "target": [
+    0.6,
+    0.4
+  ],
+  "rule": "Initialize to target at first open via whole shares. At each close after initialization, rebalance next open to the target when SPY is at or outside 55\u201365% of marked equity. Comparator restores target at next open after each month-end. Pending orders cannot accumulate or trade on missing sessions.",
+  "execution": "Long-only, no leverage. Use raw SIP open proxies, settled cash, and verified dividend share entitlement and payment timing. A rebalance sells first then completes purchases at first eligible open after sale settlement. Use identical constraints for both strategies. Cash earns zero. Price or corporate-action gaps require repair before outcomes.",
+  "windows": [
+    "2016\u20132019",
+    "2020\u20132023"
+  ],
+  "cost_bps_per_side": [
+    5,
+    15
+  ],
+  "primary": "Later paired net CAGR advantage at 5bps, with a minimum worthwhile improvement of 0.5 percentage points annualized. Report turnover, time out of allocation during settlement, daily-close drawdown, and dependence-aware uncertainty before drawing conclusions. No tuning band after results.",
+  "limits": "Previously observed market history. Mark eligibility only after independent validation and risk checks."
+}
