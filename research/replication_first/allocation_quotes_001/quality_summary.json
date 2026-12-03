@@ -1,0 +1,16 @@
+{
+  "SPY": {
+    "n": 11,
+    "bid_covers": 11,
+    "ask_covers": 11,
+    "median_abs_move_bps": 4.7098225966824,
+    "max_abs_move_bps": 13.703993735316722
+  },
+  "IEF": {
+    "n": 11,
+    "bid_covers": 11,
+    "ask_covers": 11,
+    "median_abs_move_bps": 0.5463286713291993,
+    "max_abs_move_bps": 3.254325541031111
+  }
+}

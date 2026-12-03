@@ -1,0 +1,6 @@
+{
+  "purpose": "Same sample depth and displacement diagnostic; reuse known sample without confirmation claim.",
+  "size": "2026 bid and ask size in shares per Alpaca docs. Compare both displayed sides to floor(10000 times target allocation divided by quote midpoint). This is a standardized order size, not simulated actual order size.",
+  "displacement": "Signed midpoint minus daily open in bp of daily open. Report median absolute displacement and maximum.",
+  "source": "https://docs.alpaca.markets/us/v1.4.2/reference/stockquotesingle-1"
+}

@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 346
-Reproduced all allocation band metrics and estimated window-specific fixed-path drawdown risk at both costs.
-Evidence: allocation_band_risk_001/registration.json, allocation_band_risk_001/results.json
-Next: Audit ranking evidence and choose next distinct strategy or justified execution validation.
+CYCLE 352
+Quote-priced allocation replay produced net return difference 1.6849% at base cost across 229 sessions. Quote snapshots cached for reproduction.
+Evidence: allocation_quote_replay_001/results.json, allocation_quote_replay_001/analysis_freeze.json
+Next: Audit matched execution schedules, settlement traces and remaining ranking evidence.
 
-CYCLE 347
-Probed historical SIP quotes for allocation execution diagnostics: {'SPY': {'rows': 1912, 'valid': 1912, 'continuation': False}, 'IEF': {'rows': 3, 'valid': 3, 'continuation': False}}
-Evidence: allocation_band_risk_001/ACCESS_AUDIT.txt
-Next: Register a quote-based paired execution diagnostic if coverage supports it, keeping fixed allocation rules.
+CYCLE 353
+All four quote replay summaries reproduced exactly offline. Documented 20/30/50 tier dispositions and retained the allocation band as a candidate, pending independent execution evidence.
+Evidence: allocation_quote_replay_001/DISPOSITION.txt
+Next: Choose a distinct research lead and complete review after 354.
 
-CYCLE 348
-Completed preregistered monthly quote sample for 2026: {'SPY': {'sampled': 11, 'usable': 11, 'truncated': 0, 'median_full_spread_bps': 0.27730789495551716, 'max_full_spread_bps': 0.6715781414740405}, 'IEF': {'sampled': 11, 'usable': 11, 'truncated': 0, 'median_full_spread_bps': 1.063320750703483, 'max_full_spread_bps': 1.1261895376981705}}
-Evidence: allocation_quotes_001/registration.json, allocation_quotes_001/results.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review quote availability and risk evidence before registering a full paired quote replay or moving to a distinct candidate.
+CYCLE 354
+Revisited P119 on material new execution input: date-bounded BTC/USD venue-bar feasibility {'days': 334, 'rows': 334, 'first': '2026-01-01', 'last': '2026-11-30', 'continuation': False, 'source': 'https://docs.alpaca.markets/us/reference/cryptobars-1', 'prior': 'P119 native-style weekly effect positive, expanding forecast failed its frozen MSE gate. Linked venue-based execution feasibility only. Prior trial retained; no new return outcomes or rule fitted.'}
+Evidence: p119_spot_feasibility/ACCESS_AUDIT.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Audit weekly venue timing and costs for a separately registered execution transfer. Keep original P119 failure.

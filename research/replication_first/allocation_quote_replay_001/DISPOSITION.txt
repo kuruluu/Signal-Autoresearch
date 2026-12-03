@@ -1,0 +1,11 @@
+{
+  "cached_replays_exact": 4,
+  "observed_historical_daily_drawdown": 0.2115299735449634,
+  "historical_resampled_p95": 0.3467167241140112,
+  "admission": {
+    "20%": "Observed historical drawdown exceeded limit",
+    "30%": "Historical fixed-path stress exceeded limit at p95",
+    "50%": "Candidate only. Stress diagnostic below limit at p95, but early return advantage weak and quote model limited to 229 later sessions."
+  },
+  "limitations": "P95 fixed-path stress is diagnostic, not a user-specified risk tolerance. Quotes do not establish fills or full intraday loss paths."
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "allocation_band_2026_001",
+  "window": ["2026-01-01", "2026-11-30"],
+  "design": "Preserve the capital, band and monthly comparator, cash, dividend and T+1 rules. Use first positive uncrossed SIP quote with positive side sizes in 09:31:00 through 09:31:02 ET for each instrument/session. Use quote midpoint to compute target shares, bid for sells and ask for buys. Retain 5 and 15 bps as additional all-in adverse execution charges beyond the spread for conservative scenarios.",
+  "depth": "Quote sizes are shares in 2026. Cap each simulated order to displayed size, remaining cash and desired quantity. Cancel residual quantities after each attempt. If either instrument lacks a valid quote, defer the entire scheduled action to the next session, preserving settled proceeds and locked targets.",
+  "primary": "Difference in unannualized net return at 5 bps, with the original diagnostics and stress result. Report depth caps, deferred orders and drawdown. Fixed 21-session paired log-difference bootstrap using 10000 paths and seed 34201.",
+  "limits": "Same-market execution sensitivity, no independent market validation. Quotes are observed snapshots, and modeled fills omit latency, queue, replenishment and impact. Do not tune timestamps or select alternate fills based on results."
+}

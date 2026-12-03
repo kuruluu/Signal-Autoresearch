@@ -1,0 +1,9 @@
+{
+  "days": 334,
+  "rows": 334,
+  "first": "2026-01-01",
+  "last": "2026-11-30",
+  "continuation": false,
+  "source": "https://docs.alpaca.markets/us/reference/cryptobars-1",
+  "prior": "P119 native-style weekly effect positive, expanding forecast failed its frozen MSE gate. Linked venue-based execution feasibility only. Prior trial retained; no new return outcomes or rule fitted."
+}

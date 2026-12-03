@@ -1,0 +1,56 @@
+{
+  "5": {
+    "band": {
+      "net_return": 0.052026566599999935,
+      "drawdown": 0.06342667803082847,
+      "fills": 9,
+      "depth_caps": 0,
+      "deferred_sessions": 2,
+      "turnover_dollars": 12125.74,
+      "fees": 6.06287
+    },
+    "monthly": {
+      "net_return": 0.035177595299999975,
+      "drawdown": 0.06692500300741111,
+      "fills": 7,
+      "depth_caps": 0,
+      "deferred_sessions": 0,
+      "turnover_dollars": 10090.66,
+      "fees": 5.04533
+    },
+    "delta": 0.01684897129999996,
+    "log_growth_ci95": [
+      0.004922031986802811,
+      0.03026355718587652
+    ]
+  },
+  "15": {
+    "band": {
+      "net_return": 0.04951414949999977,
+      "drawdown": 0.06496407025547923,
+      "fills": 11,
+      "depth_caps": 0,
+      "deferred_sessions": 2,
+      "turnover_dollars": 12135.21,
+      "fees": 18.202815
+    },
+    "monthly": {
+      "net_return": 0.03434074119999986,
+      "drawdown": 0.06700838480850779,
+      "fills": 8,
+      "depth_caps": 0,
+      "deferred_sessions": 0,
+      "turnover_dollars": 10184.470000000001,
+      "fees": 15.276705
+    },
+    "delta": 0.015173408299999913,
+    "log_growth_ci95": [
+      0.003496274538691724,
+      0.028874848377256155
+    ]
+  },
+  "quote_cache": {
+    "days": 55,
+    "sha256": "ac05e755de5f27ec1945cacc3d8a6f560e970925a0a197e4b41c7cf1b86a19e4"
+  }
+}
