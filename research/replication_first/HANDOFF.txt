@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 322
-Compared three US SPY dividend payment records against the 2023 prospectus schedule. 3 matched. Next-session cash availability is the conservative simulation convention absent broker credit timestamps.
-Evidence: US_PAYMENT_DATE_AUDIT.json
-Next: Register a distinct strategy with observable exchange-traded holdings and a longer date-bounded evaluation period.
+CYCLE 325
+Registered previous-session SPY open-to-close decline reversal transfer before evaluation. Date-bounded IEX feed coverage: {"rows": 865, "expected": 2012, "first": "2018-11-01", "last": "2023-12-29", "full_coverage": false, "sha256": "1310e3f59b3843671937841ed8a9090fc0f6db7c92e979eefb37566ae4f81388"}
+Evidence: spy_down_day_001/registration.json, spy_down_day_001/quality_summary.json
+Next: Implement and test whole-share execution and rotation benchmark only with complete coverage. Record prior related reversal trials and cash settlement assumptions.
 
-CYCLE 323
-Ran whole-share buy-and-hold SPY execution benchmark with verified distributions and session calendar: {"shares": 26, "entry_cost": 4.99629, "ending_equity": 12059.08495, "daily_close_max_drawdown": 0.0986163081690794, "sessions": 231, "classification": "partial-year execution benchmark diagnostic"}
-Evidence: raw_benchmark_001/registration.json, raw_benchmark_001/results.json
-Next: Extend verified execution data and select a distinct candidate. P120 turn-of-month remains set aside per its failed later test.
+CYCLE 326
+Checked IEX continuation and historical SIP access for registered SPY input: {"iex_continuation": false, "sip_rows": 2012, "expected": 2012, "pages": 1, "full_coverage": true, "hashes": ["3e80811f128008ec3adf7c40cb20cad0316569d1e62fec8c9d77cee630545fa8"]}
+Evidence: spy_down_day_001/ACCESS_AUDIT.txt
+Next: Disclose feed substitution before outcomes and execute the registered whole-share comparison with the verified SIP calendar.
 
-CYCLE 324
-Reusable whole-share benchmark replay reproduced cycle 323 exactly from hash-matched inputs. Saved bounded market observations locally for replay.
-Evidence: raw_benchmark_001/completion.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Select and register a distinct cost-aware signal using verified inputs.
+CYCLE 327
+SPY reversal exploratory screen passed later rotation gate at 5 bps but had negative net CAGR at 15 bps and in the earlier period. No ranking admission.
+Evidence: spy_down_day_001/results.json, spy_down_day_001/INTERPRETATION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Verify fill feasibility and settlement before further evaluation of the fixed rule.

@@ -1,0 +1,9 @@
+{
+  "feed": "SIP replaces incomplete IEX before outcomes",
+  "input_sha256": "941073d846f41782e1e92a116b63e396f1563036d8fe232fc2cfa7b8dbd56e1e",
+  "cash": "Immediate reuse of proceeds is a research approximation. Benchmark uses identical cash convention. No drawdown tier admission without settlement modeling and independent confirmation.",
+  "drawdown": "Daily close equity including flat sessions and starting capital.",
+  "CAGR": "Actual elapsed calendar days, 365.25-day year, fixed registered windows. Each window resets to $10,000. Prior session feature may cross window boundary when available. First source session excluded from rotation eligibility.",
+  "comparison": "Strict percentile: fraction of nonzero rotations with lower CAGR. Report close drawdown at each cost.",
+  "prior_evidence": "Related short-term reversal and overnight research exists. The fixed -1% intraday trigger followed by next-session intraday holding is an exploratory transfer."
+}

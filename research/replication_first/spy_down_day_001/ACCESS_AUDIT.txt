@@ -1,0 +1,10 @@
+{
+  "iex_continuation": false,
+  "sip_rows": 2012,
+  "expected": 2012,
+  "pages": 1,
+  "full_coverage": true,
+  "hashes": [
+    "3e80811f128008ec3adf7c40cb20cad0316569d1e62fec8c9d77cee630545fa8"
+  ]
+}

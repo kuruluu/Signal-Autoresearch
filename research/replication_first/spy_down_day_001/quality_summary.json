@@ -1,0 +1,8 @@
+{
+  "rows": 865,
+  "expected": 2012,
+  "first": "2018-11-01",
+  "last": "2023-12-29",
+  "full_coverage": false,
+  "sha256": "1310e3f59b3843671937841ed8a9090fc0f6db7c92e979eefb37566ae4f81388"
+}

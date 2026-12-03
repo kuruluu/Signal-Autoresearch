@@ -1,0 +1,16 @@
+{
+  "classification": "Exploratory short-term reversal transfer on executable ETF shares",
+  "trigger": "If previous session raw close / previous session open - 1 <= -1%, buy at next regular-session open and liquidate at same close. Fixed threshold, no overnight exposure.",
+  "benchmark": "Same-session SPY open-to-close exposure with signal calendar circularly shifted. Preserve trade counts and clustering, evaluate all nonzero rotations as an exploratory timing reference. Compare both compounded net results and arithmetic per-trade net return.",
+  "windows": [
+    "2016-01-01 to 2019-12-31",
+    "2020-01-01 to 2023-12-29"
+  ],
+  "capital": 10000,
+  "cost_bps_per_side": [
+    5,
+    15
+  ],
+  "primary": "Later net CAGR advantage above median exposure-matched rotation by at least 1 percentage point and observed advantage above 95% of rotations at 5 bps. Report 15 bps sensitivity and 50/30/20 observed drawdown only.",
+  "limits": "Reused history, circular shifts assume exchangeability and are descriptive under regime shifts, power unestablished, IEX price proxies, inspect session coverage before outcomes, require intraday eligible fills and model cash settlement before funded ranking. No parameter search."
+}

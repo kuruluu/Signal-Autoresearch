@@ -1,0 +1,39 @@
+{
+  "2016-01-01": {
+    "5": {
+      "trades": 51,
+      "cagr": -0.0036108922797233323,
+      "median_rotation": -0.009962063348821382,
+      "rotation_percentile": 0.7460159362549801,
+      "drawdown": 0.09361673735206788,
+      "mean_trade_return": -0.00019474828022546898
+    },
+    "15": {
+      "trades": 51,
+      "cagr": -0.02849183439220182,
+      "median_rotation": -0.034473928027367484,
+      "rotation_percentile": 0.7410358565737052,
+      "drawdown": 0.15446597954484276,
+      "mean_trade_return": -0.0021744620204322074
+    }
+  },
+  "2020-01-01": {
+    "5": {
+      "trades": 125,
+      "cagr": 0.019684801443998756,
+      "median_rotation": -0.02169946361413566,
+      "rotation_percentile": 0.96318407960199,
+      "drawdown": 0.12150113067882307,
+      "mean_trade_return": 0.0006920050685832042
+    },
+    "15": {
+      "trades": 125,
+      "cagr": -0.04194665061782199,
+      "median_rotation": -0.07982525617272906,
+      "rotation_percentile": 0.9592039800995025,
+      "drawdown": 0.24442960467047525,
+      "mean_trade_return": -0.0012989434595977666
+    }
+  },
+  "primary_gate": true
+}
