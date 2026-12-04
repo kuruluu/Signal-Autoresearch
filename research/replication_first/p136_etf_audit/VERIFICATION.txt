@@ -1,0 +1,1 @@
+All 202 monthly rows checked against independent dated slicing, including strict formation predating entry. Independent expanding closed-form slope reproduced both forecast errors within relative tolerance 1e-13. Replay matched saved aggregate exactly. Adjusted ETF opens and closes are return proxies; execution and costs were outside the forecast test.

@@ -1,0 +1,15 @@
+{
+  "SPY": {
+    "sessions": 4278,
+    "sha256": "7019af1ceeac8b4305fc321f882de1ec3669253f250793cdc941f93744432640"
+  },
+  "EFA": {
+    "sessions": 4278,
+    "sha256": "e7b617c3a0e59d014de293b91386d042e68e9624c0e1475a46bb267e8a6279a3"
+  },
+  "planning": {
+    "target_months": 120,
+    "initial_eligible_training_months": 82,
+    "optimistic_power_at_standardized_loss_effect_0_2": 0.5913165187285687
+  }
+}

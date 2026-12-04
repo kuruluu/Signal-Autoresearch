@@ -1,0 +1,13 @@
+Native US input requirements, Bank of Italy version section 2.2
+
+Month-end SPX tail volatility is derived from OptionMetrics IvyDB US
+European-style S&P 500 index options. The paper considers 8–45-day
+expiries, valid positive bids and spreads, and expiries with at least
+five matched call-put strikes for estimating forward moneyness. The
+tail uses deep out-of-the-money puts and a 30-day ATM volatility input
+from the IvyDB volatility surface. Treasury curve rates also enter
+the calculation. A sparse chain or broad volatility index cannot
+supply these inputs. The working-paper landing page did not expose
+a downloadable factor or replication package in this audit.
+https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1311/index.html
+https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1311/en_Tema_1311.pdf

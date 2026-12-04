@@ -1,0 +1,12 @@
+{
+  "test_months": 120,
+  "initial_train_months": 82,
+  "r_squared_oos": -0.040763862229351355,
+  "mean_mse": 0.001893443414701033,
+  "model_mse": 0.0019706274811969785,
+  "loss_reduction_interval": [
+    -0.00013192519212521265,
+    -2.2745747516711836e-05
+  ],
+  "advance": false
+}

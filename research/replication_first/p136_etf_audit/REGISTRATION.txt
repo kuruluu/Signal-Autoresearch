@@ -1,0 +1,24 @@
+P136 investable EFA forecast transfer
+
+Use the verified SPY and EFA daily panels, 2007–2023. Forecast log
+EFA adjusted first-session opening price to last-session adjusted close
+return for each calendar month, using an expanding OLS intercept and
+the prior calendar month's SPY adjusted close at the penultimate session
+divided by the adjusted close at the preceding month-end, in log units.
+This preserves the native last-session omission convention. EFA trades
+on the US clock and the transfer uses ETF total-return proxies in place
+of country excess returns. Fit only on target months already completed
+before forecast entry, beginning February 2007 where both predictor
+endpoints exist: in practice first eligible target March 2007 because
+the preceding month-end needed for January's predictor is absent.
+Compare against the expanding arithmetic mean of the same prior targets.
+
+Score January 2014 to December 2023. Report out-of-sample R squared and
+paired mean squared error reduction with a 95% stationary bootstrap
+interval, 10,000 draws, mean block 12 months, seed 392. Exploratory
+advancement requires 1% out-of-sample R squared and positive lower bound
+of loss reduction. Power of an i.i.d. normal approximation at 120 months
+for a 0.2-standard-deviation paired loss effect is around 59%; this
+does not calibrate the bootstrap or translate effect size to R squared.
+Account-level fees, financing, sizing and fill risk are outside this
+forecast test and require separate registration. No orders or rankings.

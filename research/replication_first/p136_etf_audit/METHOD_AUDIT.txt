@@ -1,0 +1,19 @@
+P136 historical native result and execution-transfer candidate
+
+The prior project reproduction matched all ten author forecast statistics,
+with aggregate MSE gain 1.97785% and uncertainty intervals spanning zero.
+Do not reopen the historical specifications or select a favorable country.
+
+A distinct transfer can test whether lagged SPY returns improve an EFA
+forecast. EFA supplies diversified developed ex-US exposure in a USD-listed
+vehicle, but it includes Canada and closes in the United States. The choice
+is fixed by investable scope before outcomes. Use the native paper's
+excluding-last-session US predictor convention initially. An ETF transfer
+requires a timing-consistent target beginning after forecast formation,
+a matched historical-mean benchmark and cost-aware execution if warranted.
+The revised benchmark, universe and periods imply separate evidence.
+Audit effective monthly sample, dependence and potential detectability
+before freezing any forecasting rule. No outcomes viewed.
+
+Prior evidence: p136_native_001/registration.json, results.json, DISPOSITION.txt
+Paper: https://doi.org/10.1111/jofi.12041

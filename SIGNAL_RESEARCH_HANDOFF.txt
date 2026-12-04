@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 388
-Registered strict delayed GLD forecasts against an expanding historical mean before observing forecast outcomes.
-Evidence: gold_real_rates_forecast/REGISTRATION.txt
-Next: Implement and score the registered forecast with strict data alignment checks.
+CYCLE 394
+Verified all 202 monthly rows and both forecast errors with independent date slicing and closed-form expanding regression. Closed the EFA transfer.
+Evidence: p136_etf_audit/VERIFICATION.txt, p136_etf_audit/DISPOSITION.txt
+Next: Select a distinct candidate with bounded native data and better sample resolution.
 
-CYCLE 389
-Ran the delayed GLD forecasting diagnostic. OOS R squared -0.0102% over 724 sessions. Advance=False.
-Evidence: gold_real_rates_forecast/RESULTS.json
-Next: Verify replay and close or advance the diagnostic according to the frozen criterion.
+CYCLE 395
+Selected Rubin and Ruzzi Treasury tail-risk research as a distinct option-implied predictor candidate. Confirmed the native claim differs from a broad VIX proxy.
+Evidence: treasury_equity_tail_audit/METHOD_AUDIT.txt
+Next: Audit the paper data definitions and locate a bounded author factor or replication package.
 
-CYCLE 390
-Verified the delayed GLD result by exact replay and independently reproduced both losses with a chronological regression. Closed the registered diagnostic without tuning.
-Evidence: gold_real_rates_forecast/VERIFICATION.txt, gold_real_rates_forecast/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Complete the scheduled review and publish the association plus forecast evidence.
+CYCLE 396
+Transcribed the native SPX option-chain and surface prerequisites. No downloadable author factor surfaced on the working-paper landing page.
+Evidence: treasury_equity_tail_audit/ACCESS_AUDIT.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct the review and preserve the exact input requirements before moving to another candidate.

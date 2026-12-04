@@ -1,0 +1,17 @@
+Rubin and Ruzzi, Equity Tail Risk in the Treasury Bond Market
+https://arxiv.org/abs/2007.05933
+https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1311/en_Tema_1311.pdf
+
+The paper uses option-implied downside tail volatility to predict one-month
+Treasury excess returns. No canonical title or arXiv identifier matched the
+prior registration and cycle search. Select the primary Treasury forecasting
+claim before examining data. The next audit must identify its precise tail
+measure, contract filters, bond maturities, data vintage, sample, controls
+and prior-only benchmark. A public author factor or dated replication
+archive could preserve the predictor without reconstructing every option.
+
+Local IEF/TLT histories can support a registered ETF transfer if the
+actual dated signal is recovered. Broad implied volatility is economically
+different from left-tail volatility; do not use VIX as a native substitute.
+Monthly horizon and overlapping targets require a precision review before
+any forecast test. No new return observations or orders.
