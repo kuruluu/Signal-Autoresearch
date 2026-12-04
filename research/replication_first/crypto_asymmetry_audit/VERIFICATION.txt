@@ -1,0 +1,7 @@
+Exact fresh replay matched the saved output. Independent scalar variance
+recursion reproduced both means to relative tolerance 1e-12. Initial
+positive-minus-negative coefficient: -0.019872. Positive contrasts:
+0 of 10 fits. At least 3 optimizer
+starts converged for each model-quarter pair. Persistence was near the
+registered ceiling in 0 of 20 model-quarter fits.
+These fit diagnostics do not change the prior-only loss result.

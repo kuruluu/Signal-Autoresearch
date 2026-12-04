@@ -1,0 +1,12 @@
+Bitcoin volatility forecast disposition
+
+The asymmetric model reduced mean out-of-sample QLIKE by 0.000231
+over 882 days (95% interval -0.002440 to 0.002637), below the 0.01
+threshold. Independent recurrence and optimizer checks found no
+demonstrated numerical defect. The asymmetric fit estimated the
+positive-shock variance coefficient below the negative coefficient
+in all ten quarterly fits. This alternate Bitcoin index and model
+does not reproduce the broader direction reported for many coins.
+The exact paper Bitcoin estimate remains unresolved. No different
+coins, horizons, losses or parameters were chosen after scoring.
+No trade-sizing test or ranking follows.

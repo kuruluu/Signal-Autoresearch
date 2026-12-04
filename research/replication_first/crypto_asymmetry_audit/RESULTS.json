@@ -1,0 +1,273 @@
+{
+  "test_days": 882,
+  "symmetric_loss": 3.5875180824148556,
+  "asymmetric_loss": 3.5872870518556534,
+  "loss_reduction": 0.00023103055920213413,
+  "interval": [
+    -0.0024404786596270195,
+    0.0026365334716251273
+  ],
+  "advance": false,
+  "fits": [
+    {
+      "quarter": "2016Q1",
+      "train_days": 1825,
+      "symmetric": {
+        "parameters": [
+          0.9271912036900432,
+          0.7992708050976565,
+          0.19857015050453927,
+          0.19857015050453927
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9978409556021958,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.9258866301154219,
+          0.799538869952625,
+          0.18838519813718996,
+          0.20825749397260646
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9978602160075232,
+        "positive_minus_negative": -0.019872295835416498
+      }
+    },
+    {
+      "quarter": "2016Q2",
+      "train_days": 1916,
+      "symmetric": {
+        "parameters": [
+          0.8589868981264133,
+          0.8058671416169666,
+          0.1919527335767032,
+          0.1919527335767032
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9978198751936698,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.861006862947605,
+          0.8056249417433494,
+          0.18275141053697536,
+          0.20169094344123603
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9978461187324551,
+        "positive_minus_negative": -0.018939532904260675
+      }
+    },
+    {
+      "quarter": "2016Q3",
+      "train_days": 2007,
+      "symmetric": {
+        "parameters": [
+          0.7790317516979843,
+          0.8112930668535486,
+          0.18665039233492572,
+          0.18665039233492572
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9979434591884744,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.7822799180407483,
+          0.8109563090541773,
+          0.18067255320277673,
+          0.19333104320522748
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9979581072581793,
+        "positive_minus_negative": -0.012658490002450756
+      }
+    },
+    {
+      "quarter": "2016Q4",
+      "train_days": 2099,
+      "symmetric": {
+        "parameters": [
+          0.7723418981517214,
+          0.8009052657589721,
+          0.1973652941128881,
+          0.1973652941128881
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9982705598718602,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.7740231225993697,
+          0.8008265769950256,
+          0.18909941054638615,
+          0.20581017848955646
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9982813715129969,
+        "positive_minus_negative": -0.016710767943170307
+      }
+    },
+    {
+      "quarter": "2017Q1",
+      "train_days": 2191,
+      "symmetric": {
+        "parameters": [
+          0.6659454894355334,
+          0.8088578001541827,
+          0.1895352382709237,
+          0.1895352382709237
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9983930384251064,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.6692415412894452,
+          0.8085235956085862,
+          0.18200382381731073,
+          0.19775668667619622
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984038508553397,
+        "positive_minus_negative": -0.015752862858885497
+      }
+    },
+    {
+      "quarter": "2017Q2",
+      "train_days": 2281,
+      "symmetric": {
+        "parameters": [
+          0.6871197989365673,
+          0.8053529299489303,
+          0.19305588378791916,
+          0.19305588378791916
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984088137368494,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.6906674868271335,
+          0.8049475757880828,
+          0.18741674443962575,
+          0.19952191755912407
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984169067874578,
+        "positive_minus_negative": -0.012105173119498325
+      }
+    },
+    {
+      "quarter": "2017Q3",
+      "train_days": 2372,
+      "symmetric": {
+        "parameters": [
+          0.6910359150896105,
+          0.803047035221945,
+          0.1953953452123541,
+          0.1953953452123541
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984423804342991,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.6946834296998887,
+          0.802642493272988,
+          0.19046340263277525,
+          0.20115004286244362
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984492160205974,
+        "positive_minus_negative": -0.010686640229668365
+      }
+    },
+    {
+      "quarter": "2017Q4",
+      "train_days": 2464,
+      "symmetric": {
+        "parameters": [
+          0.7219834726041181,
+          0.7988221976685631,
+          0.1996422487241445,
+          0.1996422487241445
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984644463927076,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.7282282415344776,
+          0.7983876223779469,
+          0.18759089013879976,
+          0.2125836245472699
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984748797209817,
+        "positive_minus_negative": -0.024992734408470135
+      }
+    },
+    {
+      "quarter": "2018Q1",
+      "train_days": 2556,
+      "symmetric": {
+        "parameters": [
+          0.7166204740765658,
+          0.8024728363611033,
+          0.19592608054841854,
+          0.19592608054841854
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9983989169095219,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.7237927561807581,
+          0.8019627727168451,
+          0.1857426440254865,
+          0.20714912009256045
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9984086547758686,
+        "positive_minus_negative": -0.021406476067073965
+      }
+    },
+    {
+      "quarter": "2018Q2",
+      "train_days": 2646,
+      "symmetric": {
+        "parameters": [
+          0.6892925277873675,
+          0.8087070393421051,
+          0.189619252914522,
+          0.189619252914522
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9983262922566271,
+        "positive_minus_negative": 0.0
+      },
+      "asymmetric": {
+        "parameters": [
+          0.6989266311326087,
+          0.8077442726066045,
+          0.1787355400115604,
+          0.20245939780224878
+        ],
+        "converged_starts": 3,
+        "persistence": 0.9983417415135092,
+        "positive_minus_negative": -0.02372385779068839
+      }
+    }
+  ]
+}

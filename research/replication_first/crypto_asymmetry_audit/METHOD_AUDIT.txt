@@ -1,0 +1,17 @@
+Baur and Dimpfl, Asymmetric Volatility in Cryptocurrencies
+https://www.sciencedirect.com/science/article/pii/S016517651830421X
+https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID3347617_code841421.pdf?abstractid=3347617
+
+Select Bitcoin's conditional volatility asymmetry as a single first test.
+This is distinct from P119 Bitcoin return predictability. The paper uses
+threshold GARCH and a quantile-based asymmetry measure and reports that
+positive shocks are more destabilizing for most cryptocurrencies.
+Confirm Bitcoin's individual published estimate, threshold convention,
+calendar and source before registering a selected specification. The
+local bounded Coin Metrics Bitcoin history is a candidate alternate
+vintage for a partial mechanism check, contingent on overlap.
+
+Volatility predictability can inform drawdown-aware sizing only if it
+improves an ex ante volatility baseline. Directional returns, turnover,
+costs and sizing then require a distinct account test. No outcome data
+viewed for this candidate and no new orders.

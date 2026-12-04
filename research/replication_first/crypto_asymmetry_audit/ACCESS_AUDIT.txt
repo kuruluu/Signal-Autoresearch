@@ -1,0 +1,20 @@
+Baur and Dimpfl data and model access
+
+Canonical DOI 10.1016/j.econlet.2018.10.008. The publisher and
+institutional record verify the broad finding and threshold GARCH plus
+quantile-regression methods. Neither exposed a verified Bitcoin-specific
+row, exact date bounds or the innovation distribution in this audit.
+Do not interpret the cross-cryptocurrency abstract as a Bitcoin coefficient.
+
+Coin Metrics cached Bitcoin PriceUSD covers 2,708 distinct consecutive
+UTC dates 2011-01-01 through 2018-05-31. SHA-256:
+d2c805f40c645f840587e5d04351053d6c9a32444dd575a4771527b70c79f070.
+Scipy is present. Exact native replication is unresolved; a separately
+registered GJR-GARCH benchmark comparison can test the broad
+volatility-asymmetry mechanism with this alternate price index.
+No performance was scored; an initial metadata inspection printed five
+already-cached early prices before a list/dict error. The corrected
+coverage check used dates only.
+
+https://research-repository.uwa.edu.au/en/publications/asymmetric-volatility-in-cryptocurrencies/
+https://doi.org/10.1016/j.econlet.2018.10.008

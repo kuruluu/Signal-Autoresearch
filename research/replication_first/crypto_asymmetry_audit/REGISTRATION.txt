@@ -1,0 +1,30 @@
+Bitcoin volatility mechanism transfer, pre-outcome registration
+
+Use the fingerprinted Coin Metrics UTC daily Bitcoin PriceUSD index.
+Compute percentage log returns without clipping. Compare symmetric
+GARCH(1,1) and GJR-GARCH(1,1) with the same zero-mean Gaussian
+quasi-likelihood. Variance recursion:
+h[t]=omega+beta*h[t-1]+a_pos*r[t-1]^2 when r[t-1]>=0,
+and use a_neg for negative returns. The symmetric model constrains
+a_pos=a_neg. Seed h with the unconditional variance implied by each
+fit. Constrain omega>0, beta/a_pos/a_neg>=0 and
+beta+(a_pos+a_neg)/2<=.999. Fit with deterministic documented starts;
+report convergence and boundary solutions. The sign contrast is
+a_pos minus a_neg.
+
+Initial training runs through 2015-12-31. Test 2016-01-01 to
+2018-05-31, with expanding fits frozen within each calendar quarter
+and daily conditional state updates using yesterday's return only.
+Score the common set of dates, with no fallback fit or skipped quarter.
+Primary loss is log(h)+r^2/h. Compare daily paired loss reduction
+(symmetric minus asymmetric); use a stationary bootstrap with mean
+block 21 calendar days, 10,000 draws and seed 420. Report both mean
+losses and the 95% interval. Advancement to sizing research requires
+mean loss reduction of at least 0.01 and positive lower interval
+bound. Report sign contrast in the initial and subsequent fits.
+The threshold is exploratory and not an account profitability gate.
+
+Exact native replication remains unresolved. Matching provider, sample,
+innovation law and numerical Bitcoin target have not been verified.
+Both models use a prior-only fit on the same bounded historical history.
+No orders, strategy returns or ranking claims.
