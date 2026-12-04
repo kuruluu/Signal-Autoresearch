@@ -1,0 +1,29 @@
+Prospective allocation-band validation
+
+Fixed prospective window: first regular session on or after 2026-12-07
+through last regular session on or before 2027-12-31. Start each simulated
+ledger with $10,000 cash. Candidate is the existing 55–65% band around 60%
+SPY / 40% IEF. Comparator is the existing monthly reset to 60/40. Preserve
+the versioned quote replay spec: first valid SIP quote in 09:31:00–09:31:02
+ET, midpoint target sizing, bid/ask fill proxy, displayed shares limits,
+whole shares, T+1, issuer cash dates, 5/15 bp adverse charges beyond spread,
+zero cash yield, and paired deferral when quotes are unavailable for an
+action. Use the last available regular close to measure next-session signals
+after initialization. Preserve each day's inputs and replay code hash
+before inspecting overall results. Stop sampling only for documented
+data integrity, user direction or a fixed terminal date.
+
+Primary endpoint: full-window annualized paired net log-growth difference
+at 15 bp stress. Advance for ranking review only if at least 0.50 percentage
+points annualized, 95% lower bound above zero on the paired 21-session
+stationary bootstrap (10,000 resamples, seed 397), and observed drawdown
+within the tier under consideration. Report each tier, both cost scenarios,
+CAGR and drawdown, trial multiplicity, coverage and modeled fill limits.
+Require at least 240 paired regular-session marks and 95% valid quote
+observability on jointly scheduled action sessions. An acquisition gap is
+missing evidence, not zero return. No promotion on interim summaries.
+Historical and 2026 through November results informed candidate selection.
+
+This registration authorizes a shadow replay using quotes and issuer records.
+No orders have been placed. A future paper-order protocol needs a separate
+eligibility review and aggregate capital reconciliation. No sealed dates.

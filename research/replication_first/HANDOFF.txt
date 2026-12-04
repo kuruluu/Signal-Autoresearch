@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 394
-Verified all 202 monthly rows and both forecast errors with independent date slicing and closed-form expanding regression. Closed the EFA transfer.
-Evidence: p136_etf_audit/VERIFICATION.txt, p136_etf_audit/DISPOSITION.txt
-Next: Select a distinct candidate with bounded native data and better sample resolution.
+CYCLE 400
+Implemented and synthetically verified forward-window issuer cash distribution parsing and reconciliation without changing the historical replay.
+Evidence: allocation_forward_001/VERIFICATION.txt
+Next: Wire bounded live issuer ingestion when the forward window begins; continue separate candidate research meanwhile.
 
-CYCLE 395
-Selected Rubin and Ruzzi Treasury tail-risk research as a distinct option-implied predictor candidate. Confirmed the native claim differs from a broad VIX proxy.
-Evidence: treasury_equity_tail_audit/METHOD_AUDIT.txt
-Next: Audit the paper data definitions and locate a bounded author factor or replication package.
+CYCLE 401
+Added the terminal-only allocation forward scorer with availability, risk and economic gate checks. Verified it against the full synthetic registered calendar.
+Evidence: allocation_forward_001/VERIFICATION.txt
+Next: Resume independent paper research while prospective market observations accrue.
 
-CYCLE 396
-Transcribed the native SPX option-chain and surface prerequisites. No downloadable author factor surfaced on the working-paper landing page.
-Evidence: treasury_equity_tail_audit/ACCESS_AUDIT.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct the review and preserve the exact input requirements before moving to another candidate.
+CYCLE 402
+Wired issuer snapshots to dated files with source hashes and verified filtering and reconciliation on synthetic sources.
+Evidence: allocation_forward_001/VERIFICATION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct review and publish the forward infrastructure wave.

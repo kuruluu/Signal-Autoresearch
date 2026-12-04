@@ -1,0 +1,7 @@
+Synthetic checks verified registered completed dates, no partial pair written on transport failure, explicit missing quote status, and idempotent local capture. No real forward session has been observed. Quote access, daily closing marks and issuer cash capture remain to be validated. No scheduling or orders.
+
+Synthetic issuer worksheets and page fields verify forward-window filtering, capital-gain inclusion, a cross-year payable date, and detection of a disappeared event. The IEF JSON start offset initially skipped the opening brace and was corrected before successful verification. No live issuer snapshot or split audit was performed.
+
+Terminal scorer verified on synthetic fixed prices across the entire registered calendar. It refused early scoring and missing sessions, accepted the reconciled action fixture, and made no tier eligible on zero relative growth. Review output does not update the leaderboards.
+
+Dated synthetic issuer snapshot captured both source hashes, excluded later ex-dates and rejected insertion before an existing checkpoint. Live issuer retrieval and split certification remain outstanding.
