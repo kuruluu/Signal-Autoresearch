@@ -1,0 +1,12 @@
+VXM transfer source check
+
+Cboe provides a daily futures settlement report listing VXM separately from
+VX and a DataShop product with trades and associated quote fields. The public
+report snapshot alone cannot supply the synchronized mini futures and hedge
+trade history required by the funded test. A candidate dated Cboe CDN URL
+for the December 2023 VXM expiry returned HTTP 403; this does not establish
+that all VXM data are unavailable. No paid data acquired. Reopen with a
+bounded authorized VXM and hedge extract plus sufficient margin evidence.
+
+https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily
+https://datashop.cboe.com/cfe-futures-trades

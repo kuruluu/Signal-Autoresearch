@@ -1,0 +1,19 @@
+VIX basis input-unit defect and linked repair registration
+
+The original reconstruction mixed pre-rescaling futures quotes with spot
+VIX on its regular scale. Official CFE circular CFE-IC-2007-003 specifies
+that from March 26, 2007, all existing and new VX contracts were displayed
+at one-tenth of the old quoted price. The multiplier rose from $100 to
+$1,000. For example, the locally archived May 31, 2006 formation mark
+was 159.0 against a spot close of 16.44. The CFE price represents 15.90
+index points. Both raw Close and Settle have the original scale.
+
+Apply 0.1 independently to each dated entry or final settlement strictly
+before 2007-03-26, and 1.0 afterward. Convert before subtracting spot or
+computing futures changes, including contracts that straddle the boundary.
+Use no data-selected thresholds or outlier removals. All other choices,
+targets and bootstrap calculations stay fixed from REGISTRATION.txt.
+Preserve RESULTS.json as the original invalid-input run. This is a
+correction for a documented source-unit defect on previously viewed data.
+
+https://cdn.cboe.com/resources/regulation/circulars/general/CFE-IC-2007-003.pdf

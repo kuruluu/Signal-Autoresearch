@@ -1,0 +1,520 @@
+{
+  "F06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_F06_VX.csv",
+    "rows": 40,
+    "first": "2005-11-18",
+    "last": "2006-01-18",
+    "sha256": "d9a42b27df146c1ac496ae0006aa472a2e4246cf0bbda528e617a25c03446a72"
+  },
+  "G06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_G06_VX.csv",
+    "rows": 186,
+    "first": "2005-05-23",
+    "last": "2006-02-15",
+    "sha256": "9cc20d32136ab971e1a9c7c0388c63ac228d04e31487ff7fcb7cf324ebae11f5"
+  },
+  "H06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_H06_VX.csv",
+    "rows": 43,
+    "first": "2006-01-20",
+    "last": "2006-03-22",
+    "sha256": "7b0d713748def616003cab70979a312759334de13e2665948335f6cc69c42316"
+  },
+  "J06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_J06_VX.csv",
+    "rows": 42,
+    "first": "2006-02-17",
+    "last": "2006-04-19",
+    "sha256": "43b2a125da5c50718f1a93b1801d39bd1698908001a5c48257d4526b07ae339c"
+  },
+  "K06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K06_VX.csv",
+    "rows": 187,
+    "first": "2005-08-19",
+    "last": "2006-05-17",
+    "sha256": "a1af70546771e3499892f06a5c0c58b1ca8b53047f64f6662430b1bd52d194b9"
+  },
+  "M06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_M06_VX.csv",
+    "rows": 43,
+    "first": "2006-04-21",
+    "last": "2006-06-21",
+    "sha256": "8180741ba76e256a13de88ba1a1effb072833dc60773a05815fec656343a8da8"
+  },
+  "N06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_N06_VX.csv",
+    "rows": 42,
+    "first": "2006-05-19",
+    "last": "2006-07-19",
+    "sha256": "8d32e252587a6ae0fb3742de3f4d69ba0b7f8727b776dbcced68b204ce3f3d3b"
+  },
+  "Q06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Q06_VX.csv",
+    "rows": 164,
+    "first": "2005-12-21",
+    "last": "2006-08-16",
+    "sha256": "37e6e8f08c5b17b9715c7ac6d3bb4e5e2ca45ce0bcae522cb1513af96cc92535"
+  },
+  "U06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_U06_VX.csv",
+    "rows": 42,
+    "first": "2006-07-24",
+    "last": "2006-09-20",
+    "sha256": "dbb7f27bf488693a0e47b0be1f6d98ce7ac01416cc7b835f3261d13a08b0c7e2"
+  },
+  "V06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_V06_VX.csv",
+    "rows": 43,
+    "first": "2006-08-18",
+    "last": "2006-10-18",
+    "sha256": "34e02bf21ade9ba48465f95252f08630210dd41af33e6cc25c2e764a82b2df9b"
+  },
+  "X06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_X06_VX.csv",
+    "rows": 177,
+    "first": "2006-03-08",
+    "last": "2006-11-15",
+    "sha256": "33324f00c80dc704a770a24e0ef1bca05089aabb671eceaa3d375bead4dcb7bb"
+  },
+  "Z06": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Z06_VX.csv",
+    "rows": 64,
+    "first": "2006-09-21",
+    "last": "2006-12-20",
+    "sha256": "c2a994439662e9e77de4cb70766dfe465dc284a54fe8a863de72c3ca7a6589a4"
+  },
+  "F07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_F07_VX.csv",
+    "rows": 59,
+    "first": "2006-10-20",
+    "last": "2007-01-17",
+    "sha256": "b8990377e95d2a06e6d39d66a89ee5afe043c65f063f37c610c5e1191562d4a8"
+  },
+  "G07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_G07_VX.csv",
+    "rows": 237,
+    "first": "2006-03-08",
+    "last": "2007-02-14",
+    "sha256": "f9dea23d8b5493853054a3a34859d0a3f3ca1f0fa72dbb84f5cef0c3902629a3"
+  },
+  "H07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_H07_VX.csv",
+    "rows": 103,
+    "first": "2006-10-20",
+    "last": "2007-03-21",
+    "sha256": "c07b9f8bec01acc19e6500f5d767b7c74eee9eb1a53bf95c9e5ce019d5582d07"
+  },
+  "J07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_J07_VX.csv",
+    "rows": 122,
+    "first": "2006-10-20",
+    "last": "2007-04-18",
+    "sha256": "da3290835aa00ea2eebcc7d09c7a8a32fd67ebe1c55307a19437ec610ee822b1"
+  },
+  "K07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K07_VX.csv",
+    "rows": 290,
+    "first": "2006-03-22",
+    "last": "2007-05-16",
+    "sha256": "27f4589669b502f2702205ca1006e7ea64783ea663d833ec41026ab35b3f96c8"
+  },
+  "M07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_M07_VX.csv",
+    "rows": 122,
+    "first": "2006-11-17",
+    "last": "2007-06-20",
+    "sha256": "3dc09d27c27385bb5d1f2d7b6b02f1fa9cec62ae75af8eb6fd60dc3318cc8f92"
+  },
+  "N07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_N07_VX.csv",
+    "rows": 125,
+    "first": "2007-01-19",
+    "last": "2007-07-18",
+    "sha256": "17d2006d64f9e3297be53af089ff3139fe88142d957f0beaab6199a10bec5408"
+  },
+  "Q07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Q07_VX.csv",
+    "rows": 295,
+    "first": "2006-06-21",
+    "last": "2007-08-22",
+    "sha256": "dd90b5bc10d7d306f4b760c159c7034bf2646b769623599370fee8258639a8c0"
+  },
+  "U07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_U07_VX.csv",
+    "rows": 125,
+    "first": "2007-03-23",
+    "last": "2007-09-19",
+    "sha256": "796606d6a3224207528118969e09dcef4a5a63dc14b1f891390f96f050de8388"
+  },
+  "V07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_V07_VX.csv",
+    "rows": 126,
+    "first": "2007-04-20",
+    "last": "2007-10-17",
+    "sha256": "5120052404deb80c26f7a824634bed9fb817386137e360c597de78a83a553617"
+  },
+  "X07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_X07_VX.csv",
+    "rows": 252,
+    "first": "2006-11-21",
+    "last": "2007-11-21",
+    "sha256": "1b9222b1cbb3ccebfc7b8a024feffd2ca6bdba27a3d88c443a5548f24e8696da"
+  },
+  "Z07": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Z07_VX.csv",
+    "rows": 150,
+    "first": "2007-05-18",
+    "last": "2007-12-19",
+    "sha256": "ef15321abe899c2f4281e64598c212285149df69b41114493aeb50c09bbe66dc"
+  },
+  "F08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_F08_VX.csv",
+    "rows": 125,
+    "first": "2007-07-20",
+    "last": "2008-01-16",
+    "sha256": "bddc41f083e22e4fddf68b098cf7bc65088d715224f1fcb02c4e3c37e635f73e"
+  },
+  "G08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_G08_VX.csv",
+    "rows": 253,
+    "first": "2007-02-16",
+    "last": "2008-02-19",
+    "sha256": "c6dcbe7ea07eeb067ff49fea4ab6cadebed2d0ae593a0624533e71d8286eb968"
+  },
+  "H08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_H08_VX.csv",
+    "rows": 124,
+    "first": "2007-09-21",
+    "last": "2008-03-19",
+    "sha256": "c149234c8966cde8d2508c3fb18e4650d31515842dfc42cef01d2ca39fb66424"
+  },
+  "J08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_J08_VX.csv",
+    "rows": 123,
+    "first": "2007-10-19",
+    "last": "2008-04-16",
+    "sha256": "685dd9e26d401dce60e89fff2d5a492d2350aebe9cdcf682adfd30c94c241ab2"
+  },
+  "K08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K08_VX.csv",
+    "rows": 525,
+    "first": "2006-04-21",
+    "last": "2008-05-21",
+    "sha256": "b6c2b3898a9d2478f86049d3586a02872ab86a46f12bb558fa9ef9322592f530"
+  },
+  "M08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_M08_VX.csv",
+    "rows": 252,
+    "first": "2007-06-20",
+    "last": "2008-06-18",
+    "sha256": "eeda196f29ed40c969e485e750b618dcf21cfe9853e73982f040fc56b4dd2f3f"
+  },
+  "N08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_N08_VX.csv",
+    "rows": 142,
+    "first": "2007-12-21",
+    "last": "2008-07-16",
+    "sha256": "98eeee0a95fbcedb708c28264c38a36011b109fa55401270644853416a9055c7"
+  },
+  "Q08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Q08_VX.csv",
+    "rows": 252,
+    "first": "2007-08-22",
+    "last": "2008-08-20",
+    "sha256": "1db08f6847296ba78600976199c22abd5b67681ced2909ff8641aad9e59367a1"
+  },
+  "U08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_U08_VX.csv",
+    "rows": 126,
+    "first": "2008-03-20",
+    "last": "2008-09-17",
+    "sha256": "e93965c073e91c7d7c668dae704df98b71ccc44038f34ce6e8750655d85f3056"
+  },
+  "V08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_V08_VX.csv",
+    "rows": 131,
+    "first": "2008-04-18",
+    "last": "2008-10-22",
+    "sha256": "5f493125bbc9d7a345f7bc4dc67c58aa791aba3eb9775945bf5b25562485d65c"
+  },
+  "X08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_X08_VX.csv",
+    "rows": 252,
+    "first": "2007-11-21",
+    "last": "2008-11-19",
+    "sha256": "c5a2b0b221025b1d336dcbe143b1c4aa71922ae8225676a7b1354739a407fefa"
+  },
+  "Z08": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Z08_VX.csv",
+    "rows": 232,
+    "first": "2008-01-18",
+    "last": "2008-12-17",
+    "sha256": "3319142be531c9b289c7f18e958d52ec3d09d42ac54a7525dc12656c2509afc2"
+  },
+  "F09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_F09_VX.csv",
+    "rows": 192,
+    "first": "2008-04-18",
+    "last": "2009-01-21",
+    "sha256": "b9ae1a33dc45315e6731efa46e5e3b137440af538cc87723c97604a4f4be2741"
+  },
+  "G09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_G09_VX.csv",
+    "rows": 253,
+    "first": "2008-02-19",
+    "last": "2009-02-18",
+    "sha256": "c11ab65a98969952f03145f672c9d2f90fdb8ebc23e7befe6ec7f97bace802fd"
+  },
+  "H09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_H09_VX.csv",
+    "rows": 208,
+    "first": "2008-05-21",
+    "last": "2009-03-18",
+    "sha256": "124c8f3fa26c1aa50bd88b176103aaf426c726a928ba2dbad3fd637dcbcaf89d"
+  },
+  "J09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_J09_VX.csv",
+    "rows": 206,
+    "first": "2008-06-20",
+    "last": "2009-04-15",
+    "sha256": "b22a453d4ad58269931210ef5375835d33ceb01ccacb1ef69ccc2cb9e65fdf0a"
+  },
+  "K09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K09_VX.csv",
+    "rows": 205,
+    "first": "2008-07-29",
+    "last": "2009-05-20",
+    "sha256": "578c32bb3e60b60f6ec380e8675525bfa9384da725d1a5515314e82140c51d4b"
+  },
+  "M09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_M09_VX.csv",
+    "rows": 202,
+    "first": "2008-08-28",
+    "last": "2009-06-17",
+    "sha256": "4cba3c482f2dab9bf800fd0ab9e1e69d29c2afec2df3635d6ff406d38c607735"
+  },
+  "N09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_N09_VX.csv",
+    "rows": 214,
+    "first": "2008-07-18",
+    "last": "2009-07-22",
+    "sha256": "ef71fb9142e23c3d8ee1ffe8429e6f0ffab5f2503f195ed6a3f98afaef4b21dd"
+  },
+  "Q09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Q09_VX.csv",
+    "rows": 208,
+    "first": "2008-10-22",
+    "last": "2009-08-19",
+    "sha256": "7819182326171e9e5ae51ddfb24a0e6b8e2edb28b59a46caf7b94a3214694a34"
+  },
+  "U09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_U09_VX.csv",
+    "rows": 205,
+    "first": "2008-11-21",
+    "last": "2009-09-16",
+    "sha256": "6e0986aada1b5279aa36711d89952abecc28a1c9e7b479ef68fed805496f4db9"
+  },
+  "V09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_V09_VX.csv",
+    "rows": 217,
+    "first": "2008-12-11",
+    "last": "2009-10-21",
+    "sha256": "fd362e2daad15249bcac969186ffba3063646fd43f4300153adb34767ef7da81"
+  },
+  "X09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_X09_VX.csv",
+    "rows": 218,
+    "first": "2009-01-09",
+    "last": "2009-11-18",
+    "sha256": "827e8717ebc4dfcac9761a1bbbb44ad1b19b7a1199388de626862b4638042db1"
+  },
+  "Z09": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Z09_VX.csv",
+    "rows": 152,
+    "first": "2009-05-13",
+    "last": "2009-12-16",
+    "sha256": "827f55ac4391f64190f1839da4b54fa8aa4719810b708c35c299c1df63f04e9d"
+  },
+  "F10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_F10_VX.csv",
+    "rows": 156,
+    "first": "2009-06-09",
+    "last": "2010-01-20",
+    "sha256": "3ae116ddaa6a6e769dfa95f13697b601c18d1919e066bf384085158db14c1dcc"
+  },
+  "G10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_G10_VX.csv",
+    "rows": 159,
+    "first": "2009-07-01",
+    "last": "2010-02-17",
+    "sha256": "90c362ba139cb13419ae9d48c73fa1564c54e1f514737fd1c75d741f30cfbef2"
+  },
+  "H10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_H10_VX.csv",
+    "rows": 150,
+    "first": "2009-08-12",
+    "last": "2010-03-17",
+    "sha256": "a651567fe0d7b97c34355732c18b19005ce074b87989cfdde944f95bf2c68f9e"
+  },
+  "J10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_J10_VX.csv",
+    "rows": 154,
+    "first": "2009-09-10",
+    "last": "2010-04-21",
+    "sha256": "bbccd1d89c19cd7ee4d48dfdaea411f7b548ef215fe81434796b4f1e1981c56b"
+  },
+  "K10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K10_VX.csv",
+    "rows": 174,
+    "first": "2009-09-10",
+    "last": "2010-05-19",
+    "sha256": "e6149d5b706345972e8873669fee15a2a3381e40be349bc9f2a28c926f820d19"
+  },
+  "M10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_M10_VX.csv",
+    "rows": 168,
+    "first": "2009-10-15",
+    "last": "2010-06-16",
+    "sha256": "9b64f85a4c38275f29e62ddf1b42dcc56952151a213b2a46680dc26157c417dd"
+  },
+  "N10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_N10_VX.csv",
+    "rows": 174,
+    "first": "2009-11-10",
+    "last": "2010-07-21",
+    "sha256": "763cc0ba681b934a9fc3c4b8cce4ff076a469d3430ee5979b33ebb8be1fe57a0"
+  },
+  "Q10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Q10_VX.csv",
+    "rows": 174,
+    "first": "2009-12-09",
+    "last": "2010-08-18",
+    "sha256": "5355342658c4186629e873b51ca6e051960ad07c06902a0c5a30d832a0696931"
+  },
+  "U10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_U10_VX.csv",
+    "rows": 171,
+    "first": "2010-01-12",
+    "last": "2010-09-15",
+    "sha256": "aeba02ee44fbc5a9c16046c5979a68cd04439a56a40b154a75481e14a3ccc7c1"
+  },
+  "V10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_V10_VX.csv",
+    "rows": 176,
+    "first": "2010-02-10",
+    "last": "2010-10-20",
+    "sha256": "5549a86a572f7c5d572fbd07b05744288d2485d365ff19731f06cd6fe2ffa911"
+  },
+  "X10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_X10_VX.csv",
+    "rows": 176,
+    "first": "2010-03-11",
+    "last": "2010-11-17",
+    "sha256": "b6584d30fa0b3da062698c1ee92c175719f1d12962958b1582e653f998bcfb80"
+  },
+  "Z10": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Z10_VX.csv",
+    "rows": 177,
+    "first": "2010-04-14",
+    "last": "2010-12-22",
+    "sha256": "de5b2291a942f77245aa68745a494b768108182a47edd2b0ba9390f80c25d4d2"
+  },
+  "F11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_F11_VX.csv",
+    "rows": 174,
+    "first": "2010-05-13",
+    "last": "2011-01-19",
+    "sha256": "ad8e031d725ec296e5d7b72dbbb23be8d8f9ac4d5df0c38db792bfa796b4c71e"
+  },
+  "G11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_G11_VX.csv",
+    "rows": 176,
+    "first": "2010-06-09",
+    "last": "2011-02-16",
+    "sha256": "2623402e9c7b0009c507a44f1f65c1a275b5818692446263f4e9d244f76adb7e"
+  },
+  "H11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_H11_VX.csv",
+    "rows": 172,
+    "first": "2010-07-13",
+    "last": "2011-03-16",
+    "sha256": "fff753ba3b24941e03ea7f006534b6ca4551ba9b2cfd441a6ba2707d6145074a"
+  },
+  "J11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_J11_VX.csv",
+    "rows": 176,
+    "first": "2010-08-11",
+    "last": "2011-04-20",
+    "sha256": "45a8a5c1cc0f824e1213f205ab2a954a148416ad07fc9dce05e895246ee12207"
+  },
+  "K11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K11_VX.csv",
+    "rows": 172,
+    "first": "2010-09-14",
+    "last": "2011-05-18",
+    "sha256": "75fd3c4ddbcba8a2702c2086cf37284682596d94e53e418cbede5fb46b6222a8"
+  },
+  "M11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_M11_VX.csv",
+    "rows": 169,
+    "first": "2010-10-14",
+    "last": "2011-06-15",
+    "sha256": "4fd04271e39dcd52c33cce7a1d8ad47c725a82f326272590e4749866af422402"
+  },
+  "N11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_N11_VX.csv",
+    "rows": 174,
+    "first": "2010-11-10",
+    "last": "2011-07-20",
+    "sha256": "47304e8a6b0adf1f6877321b37078d77e27473548ce545924424b78f055fcfc9"
+  },
+  "Q11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Q11_VX.csv",
+    "rows": 176,
+    "first": "2010-12-07",
+    "last": "2011-08-17",
+    "sha256": "2376d2cd88d72c42660c4bde0ac20404114bbbeeb046901de1f429b8f6b2a0d5"
+  },
+  "U11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_U11_VX.csv",
+    "rows": 179,
+    "first": "2011-01-06",
+    "last": "2011-09-21",
+    "sha256": "63eff26f1492fd24bab4886ebaff7bb97d805cc872d26802f188c8169e776fd7"
+  },
+  "V11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_V11_VX.csv",
+    "rows": 173,
+    "first": "2011-02-14",
+    "last": "2011-10-19",
+    "sha256": "a870b7854635baff74d32fe93fab5f5a2b3471a0d5797d45398846ae997eea91"
+  },
+  "X11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_X11_VX.csv",
+    "rows": 174,
+    "first": "2011-03-14",
+    "last": "2011-11-16",
+    "sha256": "99da1becac78bc27aaa10ca1b63247862e8f5edfdd33da96c5c993cf3a6e4650"
+  },
+  "Z11": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_Z11_VX.csv",
+    "rows": 169,
+    "first": "2011-04-25",
+    "last": "2011-12-21",
+    "sha256": "f49786fda02509a3d095167601bf32f792c03449039621102a59ce85a11ac59b"
+  },
+  "F12": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_F12_VX.csv",
+    "rows": 166,
+    "first": "2011-05-23",
+    "last": "2012-01-18",
+    "sha256": "c1a5d120de89335d49c548fa6b733820ee332ab18d12eb85c75014f4de189b5b"
+  },
+  "G12": {
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_G12_VX.csv",
+    "rows": 167,
+    "first": "2011-06-20",
+    "last": "2012-02-15",
+    "sha256": "8d6eb05cc661d8a34425b0e4e1aa104732782f2cbd507760e129b1316d0fb16d"
+  }
+}

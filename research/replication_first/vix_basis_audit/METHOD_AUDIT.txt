@@ -1,0 +1,19 @@
+Simon and Campasano, The VIX Futures Basis: Evidence and Trading Strategies
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2094510
+https://www.efmaefm.org/0efmameetings/EFMA%20ANNUAL%20MEETINGS/2013-Reading/papers/VIX%20paper_EFMA.pdf
+
+The working manuscript studies 2006–2011. The predicted distinction is
+between the basis forecasting a subsequent futures move and forecasting
+the VIX index move. Select this contrast as the initial replication task
+before inspecting returns. Check the exact contract selection, forecast
+horizon, overlap treatment and price timing. Do not substitute a
+back-adjusted continuous future or use spot VIX as a tradable asset.
+The local cache has a bounded VIX spot file. Official CFE contract
+archives cover the historical years:
+https://www.cboe.com/markets/us/futures/market-statistics/historical-data/settlement-archive
+
+Verify per-contract file availability and field definitions first. A
+settlement-price reproduction cannot demonstrate fill quality, minimum
+contract affordability, variation margin or hedge capital feasibility.
+Those require separate evidence before a $10,000 strategy can advance.
+No outcome data inspected.

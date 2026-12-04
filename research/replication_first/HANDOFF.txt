@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 400
-Implemented and synthetically verified forward-window issuer cash distribution parsing and reconciliation without changing the historical replay.
-Evidence: allocation_forward_001/VERIFICATION.txt
-Next: Wire bounded live issuer ingestion when the forward window begins; continue separate candidate research meanwhile.
+CYCLE 409
+Verified that the archive final-day Close and Settle can differ and recovered an independent auction-input workbook. The workbook does not contain an aggregate settlement value.
+Evidence: vix_basis_audit/CONTROL_TIMING.txt
+Next: Preserve numerical replication limits and evaluate the feasibility of the distinct registered five-day trading approach.
 
-CYCLE 401
-Added the terminal-only allocation forward scorer with availability, risk and economic gate checks. Verified it against the full synthetic registered calendar.
-Evidence: allocation_forward_001/VERIFICATION.txt
-Next: Resume independent paper research while prospective market observations accrue.
+CYCLE 410
+Quantified VX and VXM contract exposure against the three drawdown tiers and documented why dated margin and hedge availability are required for a funded replay.
+Evidence: vix_basis_audit/DISPOSITION.txt
+Next: Assess bounded VXM archive availability and preserve the experimental distinction before the review.
 
-CYCLE 402
-Wired issuer snapshots to dated files with source hashes and verified filtering and reconciliation on synthetic sources.
-Evidence: allocation_forward_001/VERIFICATION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct review and publish the forward infrastructure wave.
+CYCLE 411
+Identified official mini futures settlement and trade-data routes. A bounded public contract URL returned 403 and synchronized hedge and margin inputs remain unrecovered.
+Evidence: vix_basis_audit/INPUT_ALTERNATIVE_AUDIT.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Complete the scheduled review and publish the VIX replication and implementation limits.

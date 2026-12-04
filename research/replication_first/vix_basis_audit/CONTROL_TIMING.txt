@@ -1,0 +1,19 @@
+VIX Table 3 terminal price audit
+
+Cboe December 21, 2011 Z11 contract row contains Close 23.70 and Settle
+21.36. The official contemporaneous settlement series workbook has
+122 option rows and ten columns for auction inputs, but no independent
+aggregate final-settlement field. It cannot on its own certify the full
+71-contract final settlement series. The final row is not an ordinary
+tradable close. The corrected results used Settle and remain preserved.
+
+The paper's Table 3 caption specifies futures cash settlement and refers
+to one-month spot changes. It does not fully resolve the spot target
+clock relative to the mid-month SOQ, given the limited source description.
+No alternative dependent variable was scored to force agreement.
+The original contract archive and the independent auction input workbook
+are retained locally. Workbook SHA-256:
+817f92f42193a24051c441a64efa1231a2311c823d68a3f09b9305639565d3aa
+
+https://www.cboe.com/us/futures/market_statistics/historical_data/settlement_archive/
+https://cdn.cboe.com/resources/futures/archive/settlements/Vix_Series_12212011.xls

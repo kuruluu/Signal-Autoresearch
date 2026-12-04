@@ -1,0 +1,25 @@
+VIX basis translation feasibility, $10,000 account
+
+Post-rescale contract exposure is $1,000 per VX point for standard VX and
+$100 per point for VXM. On one unhedged VX contract, 2, 3 and 5 adverse
+points equal $2,000, $3,000 and $5,000, or 20%, 30% and 50% of starting
+capital. On one VXM these shocks are $200, $300 and $500. They are unit
+checks, not drawdown forecasts and not hedged P&L.
+
+The May 19, 2026 CFE notice gives a dated example of June 2026 VX initial
+margin at $9,702 and maintenance at $8,820. This is a stress illustration
+of collateral pressure, not a current broker quote or historical margin
+input. It would leave $298 before hedge margin, fees or variation margin.
+Exact affordability requires session-specific margin, offset rules and
+house requirements. The paper's equity futures hedge needs separately
+dated futures data and integer lot sizing. VXM is a distinct instrument;
+historical VX quotes cannot establish VXM spread, size or fill prices.
+
+No capital-ranked run. If reopening, obtain bounded, actual VXM and
+hedge prices, dated margin, realistic synchronized order timing, broker
+availability and a preregistered jointly funded ledger. Keep the
+corrected historical effect separate from this prospective question.
+
+https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+https://www.cboe.com/markets/us/futures/product-level-system-parameters
+https://cdn.cboe.com/resources/margin_updates/2026/CFEMargins20260519.pdf
