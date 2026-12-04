@@ -1,0 +1,17 @@
+P118 timing reconstruction disposition
+
+All 83 ex-date events reconciled. The original cash-release assumption
+was replaced with verified issuer payable dates plus the original
+next-session availability convention. Original event amounts, signal,
+windows, costs and thresholds were held fixed. Same market sample.
+
+Strategy advantage at base costs remained 0.452883 percentage points
+annualized versus the no-signal control. The adverse-cost advantage
+remained 0.361362 points within numerical precision. Neither drawdown
+compliance nor the primary economic decision changed. The corrected
+stress ledgers show roughly $65–$66 more ending cash matched by lower
+receivables, without a change in equity. The date audit measured
+eligibility at scheduled rebalances, rather than changed filled orders.
+
+Keep the historical mechanism finding and both execution runs. No further
+retune, ranking or order is warranted by this repair.

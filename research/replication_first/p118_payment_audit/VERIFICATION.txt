@@ -1,0 +1,72 @@
+A hand-calculated account test verified ex-date entitlement, spendable cash
+only after the actual payable date, and unchanged equity when the cash
+moves from receivable to settled cash. The older assumed-lag run retained
+the receivable. Both used the same positions and trade cost.
+
+Comparison deltas by account (issuer minus assumed payment dates):
+{
+  "strategy": {
+    "net_cagr": 0.0,
+    "daily_close_max_drawdown": 1.1102230246251565e-16,
+    "fills": 0,
+    "ending_cash": 0.0,
+    "ending_shares": 0,
+    "ending_receivable": 0.0
+  },
+  "control": {
+    "net_cagr": 0.0,
+    "daily_close_max_drawdown": -3.3306690738754696e-16,
+    "fills": 0,
+    "ending_cash": 0.0,
+    "ending_shares": 0,
+    "ending_receivable": 0.0
+  },
+  "fixed50": {
+    "net_cagr": 0.0,
+    "daily_close_max_drawdown": 0.0,
+    "fills": 0,
+    "ending_cash": 0.0,
+    "ending_shares": 0,
+    "ending_receivable": 0.0
+  },
+  "buyhold": {
+    "net_cagr": 0.0,
+    "daily_close_max_drawdown": 1.1102230246251565e-16,
+    "fills": 0,
+    "ending_cash": 0.0,
+    "ending_shares": 0,
+    "ending_receivable": 0.0
+  },
+  "stress": {
+    "net_cagr": 0.0,
+    "daily_close_max_drawdown": -1.1102230246251565e-16,
+    "fills": 0,
+    "ending_cash": 64.90300000000389,
+    "ending_shares": 0,
+    "ending_receivable": -64.90299999999998
+  },
+  "stress_control": {
+    "net_cagr": 4.440892098500626e-16,
+    "daily_close_max_drawdown": -4.440892098500626e-16,
+    "fills": 0,
+    "ending_cash": 66.48600000000079,
+    "ending_shares": 0,
+    "ending_receivable": -66.48600000000002
+  },
+  "later_reset_strategy": {
+    "net_cagr": 0.0,
+    "daily_close_max_drawdown": 0.0,
+    "fills": 0,
+    "ending_cash": 0.0,
+    "ending_shares": 0,
+    "ending_receivable": 0.0
+  },
+  "later_reset_control": {
+    "net_cagr": 0.0,
+    "daily_close_max_drawdown": 0.0,
+    "fills": 0,
+    "ending_cash": 0.0,
+    "ending_shares": 0,
+    "ending_receivable": 0.0
+  }
+}

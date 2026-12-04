@@ -1,0 +1,10 @@
+{
+  "type": "post-run verification fingerprints",
+  "sha256": {
+    "researchlab/p118_payment.py": "ec9d0d8e813d87baca2df22121a9aac74c5d0771755cec4ff00571a4a2275902",
+    "researchlab/p118_strategy.py": "8e8dee1500a1cba0dfe8870b55630cd0319eadbb37df098d9ee12c7bb743b19b",
+    "research/replication_first/p118_payment_audit/issuer_cash_events.json": "476582ad14b0c7b8800684e652c6b6f40866f3a27b5431d1e705c35cd7681f2e",
+    "research/replication_first/p118_payment_audit/REGISTRATION.txt": "abf1c7f8b0e4812738e108d18d39dd0d11da5704194c17fb17c5828e69da28f8",
+    "research/replication_first/p118_payment_audit/RESULTS.json": "d6b3524cbb0f7afbed260801e9f58a4c6ee499028b8881755ee6cbde3854997f"
+  }
+}

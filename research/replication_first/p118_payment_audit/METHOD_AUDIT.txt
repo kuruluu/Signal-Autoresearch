@@ -1,0 +1,13 @@
+P118 dividend-payment execution audit
+
+The registered SPY overnight allocation gained 0.45 percentage points
+annualized against the matched control, missing its 1-point economic
+hurdle and uncertainty gate. Its cash ledger delayed distributions
+by assumed 60/120 calendar days. The shared issuer SPY archive now
+provides 32 actual ex-date/payable-date entries for 2016–2023.
+This supplies inputs for diagnosing modeled cash timing. It does
+not cover the entire 2003–2023 simulation. Compare event amounts
+and release calendars before deciding whether a potentially material
+defect warrants a linked retest. Retain the original result and
+do not change the signal, cost, risk or portfolio thresholds.
+No strategy outcomes recalculated in this audit.

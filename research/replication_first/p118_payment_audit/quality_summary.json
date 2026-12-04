@@ -1,0 +1,21 @@
+{
+  "issuer_count": 83,
+  "prior_count": 83,
+  "matched_count": 83,
+  "amounts_more_than_half_cent_apart": 0,
+  "maximum_absolute_amount_difference": 0.003430999999999962,
+  "issuer_only": 0,
+  "original_only": 0,
+  "release_changes_at_rebalance": {
+    "60": {
+      "events": 2,
+      "rebalance_dates": 2
+    },
+    "120": {
+      "events": 81,
+      "rebalance_dates": 80
+    }
+  },
+  "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx",
+  "workbook_sha256": "8a300282cc92565346d8e0a9d0bacda343524d6c6e168fe331e8f13deb139837"
+}

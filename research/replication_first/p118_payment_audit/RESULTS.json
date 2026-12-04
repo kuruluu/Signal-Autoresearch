@@ -1,0 +1,141 @@
+{
+  "summary": {
+    "strategy": {
+      "net_cagr": 0.05909719687391113,
+      "daily_close_max_drawdown": 0.18527110845216022,
+      "ending_equity": 32439.439474670417,
+      "fills": 73,
+      "ending_cash": 11919.151579650887,
+      "ending_shares": 43,
+      "ending_receivable": 81.958
+    },
+    "control": {
+      "net_cagr": 0.054568363997067104,
+      "daily_close_max_drawdown": 0.2883247436861588,
+      "ending_equity": 29711.835742347717,
+      "fills": 54,
+      "ending_cash": 8714.331849769591,
+      "ending_shares": 44,
+      "ending_receivable": 83.86399999999999
+    },
+    "fixed50": {
+      "net_cagr": 0.05197425678406509,
+      "daily_close_max_drawdown": 0.3145651449889323,
+      "ending_equity": 28249.24848756027,
+      "fills": 62,
+      "ending_cash": 13455.552563243864,
+      "ending_shares": 31,
+      "ending_receivable": 59.086
+    },
+    "buyhold": {
+      "net_cagr": 0.08769899503513923,
+      "daily_close_max_drawdown": 0.5103833072622385,
+      "ending_equity": 56010.11720763779,
+      "fills": 1,
+      "ending_cash": 7811.301454219818,
+      "ending_shares": 101,
+      "ending_receivable": 192.506
+    },
+    "stress": {
+      "net_cagr": 0.05690618780119672,
+      "daily_close_max_drawdown": 0.1857843726291828,
+      "ending_equity": 31091.38673661805,
+      "fills": 73,
+      "ending_cash": 11525.530836715703,
+      "ending_shares": 41,
+      "ending_receivable": 78.146
+    },
+    "stress_control": {
+      "net_cagr": 0.05329257038921886,
+      "daily_close_max_drawdown": 0.29215493233832945,
+      "ending_equity": 28983.752059906,
+      "fills": 57,
+      "ending_cash": 8463.464164886469,
+      "ending_shares": 43,
+      "ending_receivable": 81.958
+    },
+    "later_reset_strategy": {
+      "net_cagr": 0.10317707814765842,
+      "daily_close_max_drawdown": 0.112087543977484,
+      "ending_equity": 14794.963320541385,
+      "fills": 11,
+      "ending_cash": 5727.859366928104,
+      "ending_shares": 19,
+      "ending_receivable": 36.214
+    },
+    "later_reset_control": {
+      "net_cagr": 0.08484139145609437,
+      "daily_close_max_drawdown": 0.23112879140569598,
+      "ending_equity": 13838.138669692995,
+      "fills": 7,
+      "ending_cash": 4293.818718521119,
+      "ending_shares": 20,
+      "ending_receivable": 38.12
+    }
+  },
+  "bootstrap": [
+    {
+      "block_quarters": 4,
+      "paths": 10000,
+      "seed": 118104,
+      "cagr_advantage_ci95": [
+        -0.018225190383509567,
+        0.02723542629263156
+      ],
+      "strategy_cagr_5_50_percentile": [
+        0.033684116159385505,
+        0.058575114384474714
+      ],
+      "strategy_drawdown_95_percentile": 0.2270720832480401
+    },
+    {
+      "block_quarters": 8,
+      "paths": 10000,
+      "seed": 118108,
+      "cagr_advantage_ci95": [
+        -0.015902723513944894,
+        0.02414103960319254
+      ],
+      "strategy_cagr_5_50_percentile": [
+        0.03396053670158474,
+        0.05903045507538185
+      ],
+      "strategy_drawdown_95_percentile": 0.22162884493559196
+    },
+    {
+      "block_quarters": 12,
+      "paths": 10000,
+      "seed": 118112,
+      "cagr_advantage_ci95": [
+        -0.014254742168977996,
+        0.022178535541301985
+      ],
+      "strategy_cagr_5_50_percentile": [
+        0.0340740739671081,
+        0.05908934430053525
+      ],
+      "strategy_drawdown_95_percentile": 0.2142607091265739
+    }
+  ],
+  "cagr_advantage": {
+    "strategy": {
+      "modeled_dates": 0.0045288328768440245,
+      "issuer_dates": 0.0045288328768440245
+    },
+    "stress": {
+      "modeled_dates": 0.0036136174119782982,
+      "issuer_dates": 0.003613617411977854
+    },
+    "later_reset_strategy": {
+      "modeled_dates": 0.018335686691564046,
+      "issuer_dates": 0.018335686691564046
+    }
+  },
+  "primary_gate_pass": false,
+  "provisional_drawdown_compliance": {
+    "0.5": true,
+    "0.3": true,
+    "0.2": false
+  },
+  "independent_confirmation": false
+}

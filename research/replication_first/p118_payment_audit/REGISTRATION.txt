@@ -1,0 +1,20 @@
+Linked P118 cash timing reconstruction, registered before rerun
+
+Use the complete verified issuer payable dates for all 83 original events.
+Preserve original ex-dates and per-share dividend amounts to isolate timing.
+Credit on first trading session strictly after issuer payable date, retaining
+the original conservative cash availability convention. Preserve holdings,
+forecasts, quarterly rebalance schedule, costs, fee reserves, benchmarks,
+drawdown and bootstrap thresholds as registered for P118_strategy_001.
+Apply date substitution symmetrically to all strategies and benchmark
+ledgers and in both scenarios. Stress retains third-session entry and
+10 bp charges; modeled 120-day dividend delay is an isolated design
+assumption, not retained in the actual-dates stress variant. Keep the
+prior stress result in its original artifact.
+
+The date audit found only two base-case rebalance dates with a different
+payment eligibility state and 80 under the stress assumption. Changes
+can affect integer trade sizing and resulting paths. Report both net
+CAGR differences versus before repair, drawdown and whether the original
+gate changes. Same underlying market sample, no independent validation.
+No orders or ranking admission based solely on this reconstruction.

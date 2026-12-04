@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 409
-Verified that the archive final-day Close and Settle can differ and recovered an independent auction-input workbook. The workbook does not contain an aggregate settlement value.
-Evidence: vix_basis_audit/CONTROL_TIMING.txt
-Next: Preserve numerical replication limits and evaluate the feasibility of the distinct registered five-day trading approach.
+CYCLE 415
+Completed actual-date P118 reconstruction. Base and later CAGR gaps unchanged; stress gap differs only by floating-point precision. Primary gate still fails.
+Evidence: p118_payment_audit/RESULTS.json
+Next: Verify cash path distinctions and freeze final disposition.
 
-CYCLE 410
-Quantified VX and VXM contract exposure against the three drawdown tiers and documented why dated margin and hedge availability are required for a funded replay.
-Evidence: vix_basis_audit/DISPOSITION.txt
-Next: Assess bounded VXM archive availability and preserve the experimental distinction before the review.
+CYCLE 416
+Verified the date repair on a hand-calculated cash example and compared all eight observed account summaries. Preserved post-run fingerprints and the unchanged economic decision.
+Evidence: p118_payment_audit/VERIFICATION.txt, p118_payment_audit/analysis_freeze.json
+Next: Close timing repair and prepare the next candidate and scheduled review.
 
-CYCLE 411
-Identified official mini futures settlement and trade-data routes. A bounded public contract URL returned 403 and synchronized hedge and margin inputs remain unrecovered.
-Evidence: vix_basis_audit/INPUT_ALTERNATIVE_AUDIT.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Complete the scheduled review and publish the VIX replication and implementation limits.
+CYCLE 417
+Closed the P118 timing repair with separate accounting and investment dispositions.
+Evidence: p118_payment_audit/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct the scheduled review and publish this completed research wave.
