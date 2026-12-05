@@ -1,0 +1,19 @@
+Correction to candidate intake: the paper's native asset is USO ETF,
+not an outright WTI futures contract. Section 2 uses Refinitiv Tick
+History one-minute USO observations from April 10, 2006 through July
+31, 2019, with a minimum of 500 trades per day and a final 3,240-day
+sample. The selected predictor is 10:30–11:00 ET and the target is
+15:30–16:00 ET. The first interval's overnight convention is irrelevant
+to this selected predictor. The target includes the closing-price
+benchmark, so any fill replay must distinguish continuous quotes and
+closing auction execution.
+
+The native effect focuses on Wednesday announcements at 10:30 ET.
+Shifted or delayed releases require explicit historical date/time
+verification before assigning the event class. The present EIA schedule
+illustrates exceptions but does not certify the historical release mask.
+Native Refinitiv sample and bounded USO minute inputs remain unrecovered.
+No outcomes scored.
+
+https://digital.library.adelaide.edu.au/server/api/core/bitstreams/aee73b81-111e-4bef-9e0e-7b1164f368a1/content
+https://www.eia.gov/petroleum/supply/weekly/schedule.php

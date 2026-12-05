@@ -1,0 +1,16 @@
+Bounded USO minute probe succeeded on 2019-07-31, the paper endpoint.
+Alpaca SIP returned 379 of 390 possible regular-session minute bars
+between 09:30 and 15:59 ET, with the first and last buckets present.
+Counts and timestamps only were inspected. Require exact interval
+boundary checks and no forward fill. This one-day probe establishes
+partial source feasibility, not native Refinitiv or full date coverage.
+
+Four archived EIA release pages dated January 4 and 10, 2018 and
+January 4 and 9, 2019 included release dates but no explicit clock time
+matching the searched formats. Wednesday dates alone still do not
+certify 10:30 release. A proxy branch may use documented Wednesday
+events with the hour assumption disclosed, distinct from a native test.
+
+https://www.eia.gov/petroleum/supply/weekly/archive/
+
+Paced recovery: 350 of 353 dates have all four bars. 3 dates remain excluded pending documented coverage. No returns were calculated.

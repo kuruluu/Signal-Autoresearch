@@ -1,0 +1,1 @@
+The Wednesday release proxy did not advance. Its small forecast improvement was uncertain and the initial slope was negative. The data recovery distinguished HTTP 429 errors from missing endpoint bars. Preserve the registered result. Reopen exact paper replication only on verified release clocks and comparable native input definitions.

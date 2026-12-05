@@ -1,0 +1,17 @@
+Intraday Return Predictability in the Crude Oil Market: The Role of
+EIA Inventory Announcements
+https://digital.library.adelaide.edu.au/items/13d367dd-06b2-4eca-8d21-4dfeb46c4f55
+
+Select the reported positive association of the third half-hour return
+with the last half-hour on EIA inventory announcement days. This is
+distinct from a surprise-magnitude regression and does not require
+consensus forecast inputs for the selected claim. Exact contract roll,
+announcement clock, source date range and regular-session definitions
+must be audited before mapping these ordinal intervals to timestamps.
+Use verified dated release times rather than a Wednesday proxy.
+
+Native WTI futures and possible USO timing transfer are distinct. Daily
+WTI price data already in the repo cannot identify either half-hour
+return. Locate bounded intraday history and event calendars before
+registration. Respect any access restrictions and sealed data bounds.
+No strategy score or raw intraday data accessed during selection.

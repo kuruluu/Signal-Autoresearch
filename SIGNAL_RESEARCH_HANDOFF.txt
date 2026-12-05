@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 443
-Registered SPY open-to-close preholiday transfer with same-weekday hour-matched controls and settled whole-share sizing.
-Evidence: ariel_spy_001/REGISTRATION.txt
-Next: Build date-only matched event panel and verify coverage before implementation and scoring.
+CYCLE 452
+Registered fixed USO forecast proxy with prior-only fitting, initial slope direction and matched mean benchmark.
+Evidence: oil_eia_audit/REGISTRATION.txt
+Next: Score registered model and check exact timestamps and dates.
 
-CYCLE 444
-Scored frozen preholiday SPY test with 56 matched sessions and synthetic settlement verification. Advance=False.
-Evidence: ariel_spy_001/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct methodology review before any interpretation changes.
+CYCLE 453
+Verified all 350 USO timestamps and ran the fixed forecast. OOS relative MSE reduction 0.6094%; advance=False.
+Evidence: oil_eia_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct scheduled methodology review before any additional work.
 
-CYCLE 445
-Verified both historical and modern results on fresh replay and checked all match and early-close exclusions. Closed the SPY execution proxy branch.
-Evidence: ariel_spy_001/VERIFICATION.txt, ariel_spy_001/DISPOSITION.txt
-Next: Publish the completed holiday research wave and select the next candidate.
+CYCLE 454
+Independently reproduced both USO forecast errors and closed the proxy branch. Saved publishable bounded coverage provenance.
+Evidence: oil_eia_audit/VERIFICATION.txt, oil_eia_audit/DISPOSITION.txt
+Next: Publish the draft replication wave and select the next distinct candidate.

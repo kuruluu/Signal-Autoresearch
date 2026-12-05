@@ -1,0 +1,1 @@
+Fresh replay matched exactly. Independent prior-only scalar slope reproduced both mean squared errors to relative tolerance 1e-12. Raw bar and release hour limitations remain.

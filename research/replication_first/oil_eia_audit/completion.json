@@ -1,0 +1,47 @@
+{
+  "archived_wednesdays": 353,
+  "complete_endpoints": 236,
+  "errors": {
+    "HTTP Error 429: Too Many Requests": 114
+  },
+  "missing_by_endpoint": {
+    "1": 1,
+    "2": 2,
+    "3": 1
+  },
+  "coverage_by_year": {
+    "2016": {
+      "expected": 45,
+      "complete": 45
+    },
+    "2017": {
+      "expected": 44,
+      "complete": 43
+    },
+    "2018": {
+      "expected": 42,
+      "complete": 42
+    },
+    "2019": {
+      "expected": 44,
+      "complete": 42
+    },
+    "2020": {
+      "expected": 46,
+      "complete": 46
+    },
+    "2021": {
+      "expected": 46,
+      "complete": 9
+    },
+    "2022": {
+      "expected": 44,
+      "complete": 5
+    },
+    "2023": {
+      "expected": 42,
+      "complete": 4
+    }
+  },
+  "sha256": "ecf94883509ff598722acf039f65e8b3d7176be11ba81d242e29f317d8ca6cdd"
+}

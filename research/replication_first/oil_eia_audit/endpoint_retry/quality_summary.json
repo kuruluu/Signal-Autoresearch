@@ -1,0 +1,30 @@
+{
+  "complete": 350,
+  "previous_complete": 236,
+  "expected": 353,
+  "failures": {
+    "2017-10-25": {
+      "missing": [
+        1
+      ]
+    },
+    "2019-07-03": {
+      "missing": [
+        2,
+        3
+      ]
+    },
+    "2019-11-27": {
+      "missing": [
+        2
+      ]
+    }
+  },
+  "remaining": [
+    "2017-10-25",
+    "2019-07-03",
+    "2019-11-27"
+  ],
+  "source_sha256": "ecf94883509ff598722acf039f65e8b3d7176be11ba81d242e29f317d8ca6cdd",
+  "reconciled_sha256": "711e02e2a5e2000955510f1528e99b7df3c3b64b400aec4f051d610d437ed3d5"
+}

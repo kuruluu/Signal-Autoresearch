@@ -1,0 +1,17 @@
+USO Wednesday release transfer, registered before scoring
+
+Use reconciled 350 dated USO SIP endpoint rows, SHA-256 711e02e2a5e2000955510f1528e99b7df3c3b64b400aec4f051d610d437ed3d5.
+Use dates appearing in the archived Wednesday release series and
+treat 10:30 ET as an unverified release time assumption. The signal is
+log(10:59 bucket close / 10:30 bucket open). Target is log(15:59 bucket
+close / 15:30 bucket open). These proxied regular session trades exclude
+the separately timed closing auction and are not executable NBBO fills.
+No filling absent endpoints. Use 2016-2019 for initial training.
+Test 2020-2023, fitting OLS intercept and slope on all prior dates on
+each Wednesday, versus the expanding mean on the same prior targets.
+Report OOS MSE reduction and paired stationary bootstrap 95% interval
+of daily squared error differences, 10000 draws, mean length 8 events,
+seed 452. Report initial slope and count per window. Require relative
+MSE gain of at least 0.5%, positive interval lower bound and positive
+initial slope to motivate registered cost and execution research.
+This is a separate proxy study with no account P&L or ranking.
