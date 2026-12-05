@@ -1,0 +1,20 @@
+Coinbase Exchange BTC-USD hourly candle probes returned unique
+timestamps for Jan 2–5 in 2020–2023. Endpoint includes the end bucket
+in these probes and its docs warn responses may include earlier
+buckets. Filter by actual candle close timestamp and hard-bound every
+request. Do not use an incomplete daily candle as a signal.
+
+Seven specific Binance COIN-M monthly contract archives returned
+HTTP 200 across 2021–2023. These include a March 2024 expiry contract
+archive for December 2023 observations only; contract maturity is
+not an observation date. The exchange documents last-Friday quarterly
+expiry at 08:00 UTC. Use exact calendar expiry and OBS timestamp,
+not a label for the current or next quarterly contract.
+
+https://docs.cdp.coinbase.com/exchange/reference/exchangerestapi_getproductcandles
+https://www.binance.com/en/support/faq/detail/a3401595e1734084959c61491bc0dbe3
+
+Proposed transfer uses Coinbase USD spot and Binance USD-quoted
+coin-margined futures. It avoids the USDT conversion gap but retains
+venue differences. Availability requests inspected timestamps only.
+No market outcomes scored and no sealed observation dates requested.

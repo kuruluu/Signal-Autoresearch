@@ -1,0 +1,1 @@
+Independent explicit 30/90-day windows, SciPy adjusted skew and QR regression reproduced all four MSEs to 1e-10 relative tolerance across 79 origins. Training rows were independently restricted by outcome end timestamp.

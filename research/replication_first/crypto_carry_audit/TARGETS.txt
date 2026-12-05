@@ -1,0 +1,18 @@
+BIS 2023 PDF Table 8 regresses outcomes on standardized constant
+one-month BTC basis sourced from Skew. Distinguish subsequent
+one- and three-month BTC spot returns and realized skew from the
+contemporaneous one-month risk reversal. The CME panel reports a
+negative one-month return slope that is not significant at the
+paper's indicated thresholds; three-month spot return and realized
+skew slopes are negative and significant. Do not treat Table 8 as
+a binary crash classification target.
+
+https://www.bis.org/publications/working-paper-1087-crypto-carry.pdf
+
+Matching date contracts across maturities is necessary to reconstruct
+constant maturity. A front continuous futures series does not retain
+the information to do that. For feasibility, check separately dated
+contract and matched quote currency spot archive files, including
+stamp, delivery date metadata, available bars and gap handling.
+A public exchange OHLC proxy would be labeled venue-specific.
+No raw observed market values retrieved or scored.

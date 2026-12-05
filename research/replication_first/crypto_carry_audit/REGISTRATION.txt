@@ -1,0 +1,37 @@
+Pre-outcome registration: cross-venue BTC futures basis diagnostic
+
+Fetch only 2021-01-01 through 2023-12-31 observation buckets.
+Use Coinbase BTC-USD and Binance BTCUSD COIN-M individually dated
+quarterly contracts. At 00:00 UTC each Monday, use both markets'
+last fully closed hourly candle for the prior 23:00 bucket. Require
+positive volume and exact timestamps in both. Among positive-volume
+contracts with 14 to 110 days to official expiry select the nearest.
+Use annualized log futures/spot premium with actual days and 365.
+Do not switch based on realized outcomes, fill missing quotes or
+use a perpetual replacement. Validate timestamp, maturity and volume.
+Maturity can extend into 2024 while all observation buckets end in 2023.
+
+Primary outcome is realized skew of the next 90 daily BTC-USD log
+returns, measured from the signal close, as a transfer of BIS Table 8.
+Use the sample adjusted Fisher skew and require all 91 spot closes.
+Secondary outcome is 90-day BTC log return. Fit each outcome
+separately. Use expanding OLS benchmark with intercept, trailing
+30-day log return, trailing 30-day sample daily volatility and
+log days to expiry. Augmented fit adds annualized log basis. Candidate
+and benchmark use identical training dates and information cutoffs.
+Use weekly training origins from first complete feature row and
+include labels only once the full 90-day outcome has ended. Require
+at least 35 usable past origins without evaluating test outcomes.
+
+Evaluate scheduled Mondays from 2022-04-04 through 2023-10-02
+inclusive, retaining only complete matched origins with outcomes
+inside bounds. Require at least 60. Report missing origins and
+mean paired squared-error reduction in percent of baseline MSE.
+Compute 95% percentile intervals over 5000 paired circular moving
+block draws with block length 13 calendar weeks, seed 529, retaining
+missing origin slots. Report candidate basis coefficient sign count
+and return prediction results as diagnostics. Advance to a separately
+registered spot risk-filter test only if the skew interval lower bound
+is above zero and the median basis coefficient is negative. This is
+a nearest-quarter proxy with cross-venue pricing. No trading P&L
+or historical quote fill is claimed. No sealed dates or orders.

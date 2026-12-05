@@ -1,0 +1,16 @@
+January 2023 bounded Binance archive probe, hourly open timestamps:
+Spot BTCUSDT and COIN-M BTCUSD_230331 and BTCUSD_230630 each returned
+744 UTC hourly rows, all with nonzero reported volume. USD-M
+BTCUSDT_230331 also returned 744; BTCUSDT_230630 returned HTTP 404.
+No prices were scored or printed. Exact source path templates:
+https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/
+https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_230331/1h/
+https://github.com/binance/binance-public-data
+
+COIN-M quarterly coverage can support a venue-specific basis proxy.
+The futures quote is USD while sampled spot is USDT. Obtain aligned
+USD spot or a timestamp-matched conversion before subtracting futures
+and spot. Quarterly expiries cannot generally bracket 30 days all
+year. Prefer a registered annualized nearest-contract proxy with a
+maturity band and separate bracketing diagnostic if feasible. Label
+the venue and collateral convention. No claim of native Skew recovery.

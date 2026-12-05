@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 522
-Verified all eight same-day groups against issuer additional distribution releases; broker special flags alone would miss them.
-Evidence: muni_cef_january_audit/ERRATA.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and score frozen monthly test after checking ordinary distribution cadence.
+CYCLE 530
+Captured all 1095 spot closes and 156 weekly basis observations from 48 bounded contract-month files. No missing weekly timestamps.
+Evidence: crypto_carry_audit/quality_summary.json
+Next: Implement and verify matured-label forecasts before scoring.
 
-CYCLE 523
-Scored 82 months and seven yearly contrasts. January residual 7.26 bp, paired mean 33.95 bp, p=0.703 and leave-one-out crossed zero. Failed advancement.
-Evidence: muni_cef_january_audit/RESULTS.json, muni_cef_january_audit/DISPOSITION.txt
-Next: Verify arithmetic, action treatment and report the failed modern diagnostic.
+CYCLE 531
+Scored 79 complete BTC forecasts. Adding basis increased skew MSE 2.88 percent and had a positive skew slope in all fits. Return MSE also worsened.
+Evidence: crypto_carry_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review the proxy failure, verify scoring and publish the wave.
 
-CYCLE 524
-Verified all seven January contrasts and exact sign-flip result independently. Closed modern candidate without quote replay.
-Evidence: muni_cef_january_audit/VERIFICATION.txt
-Next: Publish the completed research wave and move to another paper.
+CYCLE 532
+Independently reconstructed both BTC targets and reproduced all four forecast MSEs on 79 fixed origins.
+Evidence: crypto_carry_audit/VERIFICATION.txt
+Next: Publish the failed crypto transfer and proceed to the next paper.

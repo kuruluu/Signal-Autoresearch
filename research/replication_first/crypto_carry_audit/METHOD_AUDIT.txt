@@ -1,0 +1,15 @@
+Crypto Carry, BIS Working Paper 1087.
+https://www.bis.org/publications/working-paper-1087-crypto-carry
+
+The authors report that high futures basis predicts future crash risk
+in BTC and ETH. Separate that forecast claim from a hedged cash-and-
+carry trade. The first route to an executable signal is an unlevered
+spot risk filter: lower exposure when the independently measured basis
+predicts downside. Compare to the same asset's matched exposure and
+volatility/momentum risk filters, with fees and spread counted.
+
+First recover the paper's exact basis construction and tail outcome,
+plus a source that can serve matched futures and spot observations
+through 2023 without sealed dates. Check settlement timestamp,
+contract expiry and liquidity. Perpetual funding is a separate proxy,
+not identical to a dated futures basis. No market data or orders used.
