@@ -1,0 +1,17 @@
+The 20 national municipal-name entries reduce to 13 provisional
+January 2017 symbols after the seven September 2016 mergers:
+NAD NEA NEV NIM NMI NMZ NUV NUW NVG NXP NXQ NXR NZF.
+
+Adds verified Select portfolio lineages and NIM from dated filings:
+https://www.sec.gov/Archives/edgar/data/883618/000089180417000730/ncsrs.htm
+https://www.sec.gov/Archives/edgar/data/890119/000089180417000440/ncsr.htm
+Still verify ambiguous general-income mandates before naming a complete
+cohort. No current fund list was used.
+
+Bounded raw Alpaca SIP daily request for January 3–6, 2017 gave four
+bars for each of all 13 tickers. A January–March 2017 corporate-action
+probe returned three cash distribution records for each ticker, no split
+rows and no continuation page. These are presence checks, not proof of
+correctness, complete date coverage or payment timing. Validate later
+exits, duplicate actions and source-specific payment fields before an
+account replay. No prices or cash distribution amounts were scored.

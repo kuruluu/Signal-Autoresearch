@@ -1,0 +1,17 @@
+Bounded 2017–2023 SIP calendar audit covered 13 provisional tickers.
+Ten have all 1,760 scheduled daily bars. NEV has all 1,365 bars through
+2022-06-03. NXQ and NXR each have all 1,240 bars through 2021-12-03.
+No internal missing sessions or duplicate dates. The NXP annual
+report confirms NXQ and NXR merged into NXP before the December 6
+session. Together with NEV-to-NZF these are the only early terminal
+histories observed for the provisional list.
+
+https://www.sec.gov/Archives/edgar/data/883618/000182126822000127/nxp.htm
+
+No return magnitudes were inspected or scored. For a January-only
+transfer all three exits occurred outside a January holding period.
+Any broader matched-month analysis must apply the same eligibility
+rule to both arms and specify action treatment in advance. Confirm the
+other income-labelled roster mandates before finalizing the cohort.
+
+Independent pandas monthly aggregation matched all seven paired returns to 1e-10 bp and independently enumerated the same 128 sign-flip states.

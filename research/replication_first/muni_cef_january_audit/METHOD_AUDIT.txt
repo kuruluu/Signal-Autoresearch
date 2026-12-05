@@ -1,0 +1,23 @@
+Candidate: tax-loss selling and the January effect in municipal bond
+closed-end funds. Starks, Yong and Zheng (2006):
+https://onlinelibrary.wiley.com/doi/full/10.1111/j.1540-6261.2006.01011.x
+Author-hosted precursor:
+https://www.bus.umich.edu/pdf/mitsui/workshopdocs/ZhengJanuaryEffect.pdf
+Carrion and Zhang extension:
+https://doi.org/10.1111/jfir.12384
+
+The original authors report January seasonality in closed-end fund
+market returns, with no corresponding effect for underlying assets.
+The extension reports a smaller January effect in municipal ETFs
+and different evidence on the tax-loss mechanism. Prioritize the
+closed-end fund price/NAV wedge rather than pooling wrappers.
+
+A credible reconstruction needs a point-in-time universe including
+funds that merged or liquidated, unadjusted market prices and actual
+cash distributions, NAV as published, and fund structure and leverage
+flags. Do not select from a current survivor list. An executable test
+would use a known December drawdown or discount, next eligible
+historical quotes, and matched comparisons with the same duration.
+First verify published effect definitions and assess earlier blocked
+data attempts for point-in-time fund coverage. Only publication text
+was reviewed; no sealed observations were requested.

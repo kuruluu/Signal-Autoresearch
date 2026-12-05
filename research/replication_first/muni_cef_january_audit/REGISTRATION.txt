@@ -1,0 +1,35 @@
+Pre-outcome modern sponsor diagnostic, 2017–2023
+
+Use the 13 identified national municipal common-share histories from
+the August 2016 roster after its documented September consolidation:
+NAD NEA NEV NIM NMI NMZ NUV NUW NVG NXP NXQ NXR NZF. The ambiguous
+Multi-Market, Flexible Investment and Global High Income funds have
+dated filings documenting broader or taxable mandates and are excluded.
+Call this a fixed sponsor cohort, not a marketwide replication.
+
+For each calendar month use raw first-session open to last-session
+close, counting verified per-share cash distributions with ex dates
+strictly after entry and through exit as receivables. Cash is not
+reinvested. Verify all split and distribution inputs before scoring.
+Allocate equal weight across roster funds listed on entry. Omit June
+2022 and December 2021 from the entire paired comparison because
+confirmed intra-month mergers would require fractional cash and
+conversion pricing. Report this fixed exclusion and retain every
+eligible pre-exit month. Use MUB and the same boundaries and cash
+distribution handling as the municipal asset benchmark.
+
+For each year compare the January cohort minus MUB return to that
+year's mean cohort minus MUB return in other eligible months.
+Report the seven paired spreads, their mean, an exhaustive two-sided
+sign-flip probability under year-level symmetry, and a leave-one-year-
+out range. Also report gross cohort January and non-January means.
+For preliminary advancement require a positive January residual,
+paired mean above 25 bp, sign-flip p <=0.10 and every leave-one-year-
+out mean positive. Only then register a separate quote and cost replay
+with $10000. Bar data are a diagnostic and cannot qualify for ranking.
+No sealed dates. No market outcomes scored before registration.
+
+Mandate exclusions:
+https://www.sec.gov/Archives/edgar/data/838131/000119312516703054/d171687dncsr.htm
+https://www.sec.gov/Archives/edgar/data/1573312/000119312513226306/d511420dn2a.htm
+https://www.sec.gov/Archives/edgar/data/1615905/000119312514305175/d772175dn148c.htm

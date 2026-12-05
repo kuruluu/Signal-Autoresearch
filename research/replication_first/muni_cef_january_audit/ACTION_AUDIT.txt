@@ -1,0 +1,75 @@
+Coverage audit only. Review same-ex-date groups against issuer records before summing or removing.
+[
+  {
+    "symbol": "NEV",
+    "date": "2020-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  },
+  {
+    "symbol": "NEV",
+    "date": "2021-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  },
+  {
+    "symbol": "NIM",
+    "date": "2020-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  },
+  {
+    "symbol": "NIM",
+    "date": "2021-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  },
+  {
+    "symbol": "NMI",
+    "date": "2021-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  },
+  {
+    "symbol": "NUW",
+    "date": "2021-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  },
+  {
+    "symbol": "NVG",
+    "date": "2020-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  },
+  {
+    "symbol": "NVG",
+    "date": "2021-12-14",
+    "rows": 2,
+    "same_rate": false,
+    "special_flags": [
+      "False"
+    ]
+  }
+]

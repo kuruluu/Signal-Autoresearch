@@ -1,0 +1,15 @@
+Issuer releases dated Dec 1, 2020 and Dec 1, 2021 identify additional
+capital-gain distributions on Dec 14 in those years. Each of the
+eight same-day pairs has one rate that exactly matches the issuer's
+sum of short- and long-term capital gains: NEV, NIM, NVG in 2020,
+and NEV, NIM, NMI, NUW, NVG in 2021. The other record is distinct.
+The broker's special flag is false for all these rows and cannot
+identify the additional payment alone.
+
+https://www.nasdaq.com/press-release/seven-nuveen-closed-end-funds-declare-capital-gains-2020-12-01
+https://www.businesswire.com/news/home/20211201006194/en/Seven-Nuveen-Closed-End-Funds-Declare-Capital-Gains
+
+Keep the two records per confirmed cash event date, while checking
+ordinary distribution cadence and amounts and both merge-month
+exclusions. Do not count source tax components as extra payments.
+No monthly returns calculated.

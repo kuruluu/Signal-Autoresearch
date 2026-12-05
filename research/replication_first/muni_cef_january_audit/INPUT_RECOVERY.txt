@@ -1,0 +1,13 @@
+Issuer notice confirms NEV merged into NZF before the June 6, 2022
+session at 0.93046184 common shares per NEV share, based on June 3 NAV.
+Alpaca bounded raw SIP daily bars for May 31–June 8, 2022 returned four
+NEV dates through June 3 and seven NZF dates through June 8. Only dates
+were inspected. This demonstrates a recoverable defunct identifier
+and exchange event, not an exhaustive membership history. For a
+modern transfer, predefine a historical sponsor cohort from an issuer
+or SEC list and track all exits. Separately verify fractional-share
+consideration and any distributions before scoring a merger replay.
+
+https://www.nasdaq.com/press-release/nuveen-municipal-closed-end-funds-announce-completion-of-reorganization-2022-06-06
+https://www.sec.gov/Archives/edgar/data/1469392/000182126822000277/nev.htm
+No sealed dates requested or outcomes scored.

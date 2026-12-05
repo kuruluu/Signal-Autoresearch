@@ -1,0 +1,15 @@
+Historical roster source: Nuveen transfer-agency Schedule A, effective
+August 1, 2016, filed as a SEC exhibit. The roster includes national
+and state municipal closed-end funds, including NEV and NMI, plus
+unrelated funds. Its sponsor and date scope is suitable for constructing
+a historically fixed cohort; it is not a marketwide list.
+https://www.sec.gov/Archives/edgar/data/1276533/000119312516757242/d215885dex99k3.htm
+
+The indexed exhibit was readable, while a direct workspace fetch returned
+403. The list uses legal names and does not provide a ticker mapping.
+Before scoring, freeze the inclusion rule based on historical investment
+mandate and join SEC CIK, contemporaneous ticker and merger history.
+Include every in-scope member or report missing members explicitly.
+Start evaluation after verified public filing, with no 2024–2025
+observations. Keep individual-fund outcome periods distinct from the
+native 1990–2000 study. No prices or returns accessed here.

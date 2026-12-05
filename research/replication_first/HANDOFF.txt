@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 507
-Coverage audit found 93 possible pairs with unchanged post-release quote windows. Proposed a common bounded pre-release midpoint amendment before scoring.
-Evidence: gas_storage_audit/CONTROL_TIMING.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and register the amendment before bounded recapture.
+CYCLE 522
+Verified all eight same-day groups against issuer additional distribution releases; broker special flags alone would miss them.
+Evidence: muni_cef_january_audit/ERRATA.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and score frozen monthly test after checking ordinary distribution cadence.
 
-CYCLE 508
-Recovered all 186 amended decision quotes, met the minimum with 93 pairs, and ran the registered transfer.
-Evidence: gas_storage_audit/amended/RESULTS.json
-Next: Independently verify score, quote ages, fill treatment and disposition.
+CYCLE 523
+Scored 82 months and seven yearly contrasts. January residual 7.26 bp, paired mean 33.95 bp, p=0.703 and leave-one-out crossed zero. Failed advancement.
+Evidence: muni_cef_january_audit/RESULTS.json, muni_cef_january_audit/DISPOSITION.txt
+Next: Verify arithmetic, action treatment and report the failed modern diagnostic.
 
-CYCLE 509
-Verified UNG amended replay exactly and confirmed final pre-release quote selection independently on six dates. Closed the delay overlay.
-Evidence: gas_storage_audit/VERIFICATION.txt, gas_storage_audit/DISPOSITION.txt
-Next: Publish completed research and move to the next paper.
+CYCLE 524
+Verified all seven January contrasts and exact sign-flip result independently. Closed modern candidate without quote replay.
+Evidence: muni_cef_january_audit/VERIFICATION.txt
+Next: Publish the completed research wave and move to another paper.

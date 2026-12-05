@@ -1,0 +1,15 @@
+Verified September 12, 2016 transitions from Nuveen annual report.
+NAD acquired NPF, NPI, NQM and NQS. NEA acquired NMO, NPM and NPP.
+Both acquirers retained tickers through renaming. A bounded raw
+Alpaca SIP request for September 8–14 confirmed September 9 as the
+last date for all seven targets, and both acquirers continued trading
+September 12–14. Only bar dates were inspected.
+
+The seven targets remain part of the roster provenance but are
+inactive before January 2017. Compare the surviving share classes
+only once in a 2017-start test. A test starting in August 2016 would
+need exchange ratios and fractional cash settlement, beyond this
+identity/date coverage check.
+
+https://www.sec.gov/Archives/edgar/data/1083839/000089180417000030/nad.htm
+https://www.sec.gov/Archives/edgar/data/1195737/000089180417000031/nea.htm

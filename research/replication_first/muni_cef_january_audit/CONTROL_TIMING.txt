@@ -1,0 +1,27 @@
+Historical cohort eligibility, set before return acquisition
+
+Use only registered Nuveen closed-end funds listed in the SEC Schedule A
+effective August 1, 2016. Include exchange-listed common shares of
+open-ended-life CEFs with a national U.S. municipal bond mandate at the
+roster date. Exclude single-state mandates, fixed termination dates, and
+strategies primarily investing in taxable municipals or other assets.
+Open-ended-life refers to the life of the listed closed-end vehicle.
+High-yield municipal and leveraged funds remain eligible, with mandates
+flagged for interpretation. Confirm each mandate from dated fund filings.
+Follow renamings and legal events with CIK and issuer notices. Keep all
+eligible historical members, including later exits; never refill a gap
+with a current fund. No historical returns are used to settle membership.
+
+Verified first lineage examples:
+CIK 1137887, NZF, formerly Nuveen Dividend Advantage Municipal Fund 3,
+later Nuveen Municipal Credit Income Fund.
+CIK 1090116, NVG, renamed from Nuveen Enhanced AMT-Free Municipal
+Credit Opportunities Fund to Nuveen AMT-Free Municipal Credit Income Fund.
+CIK 1450445, NUW, Nuveen AMT-Free Municipal Value Fund.
+Names near the roster date can change. Map adjacent names by CIK rather
+than matching substrings or assuming name differences identify new funds.
+
+https://www.sec.gov/Archives/edgar/data/1137887/000089180417000033/nzf.htm
+https://www.sec.gov/Archives/edgar/data/1090116/000089180417000032/nvg.htm
+https://www.sec.gov/Archives/edgar/data/1450445/000089180417000027/nuw.htm
+https://www.sec.gov/Archives/edgar/data/1619221/000101322816003935/adt1408_497.txt

@@ -1,0 +1,22 @@
+Native CRSP monthly returns plus CDA/Wiesenberger classification for
+1990–2000 remain unavailable in the workspace. Previous holdings audit
+found no substitute covering names, returns, and delisting outcomes.
+The official WRDS product documentation identifies CRSP return and
+identifier sources; it does not supply the paper's sample here.
+
+Modern secondary route: SEC N-CEN archive documentation includes
+ticker, period-end NAV per share and market price. The dated rendered
+N-CEN filing for Nuveen Municipal Income Fund (NMI) confirms these
+fields exist for an actual municipal CEF. Period-end NAV is stale
+by the filing's public availability date. Use the filing for historical
+membership as of public filing, not for a contemporaneous daily signal.
+The bulk 2022 Q4 N-CEN ZIP returned HTTP 403 to direct workspace access.
+No same-day or monthly coverage for the broader universe has been proven.
+
+https://www.sec.gov/data-research/sec-markets-data/form-n-cen-data-sets
+https://www.sec.gov/files/ncen_readme.pdf
+https://www.sec.gov/Archives/edgar/data/830271/000114554922001637/xslFormN-CEN_X01/primary_doc.xml
+
+Next investigate bounded dated SEC individual filings, or a predefined
+historical sponsor cohort with verifiable delistings. One filing
+proves schema feasibility, not broad coverage. No returns calculated.

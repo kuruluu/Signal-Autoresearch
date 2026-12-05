@@ -1,0 +1,24 @@
+{
+  "sessions": 1760,
+  "symbols": 14,
+  "distributions": 1124,
+  "same_ex_date_count": 8,
+  "out_of_session_count": 0,
+  "other_actions": 0,
+  "records_by_symbol": {
+    "MUB": 84,
+    "NAD": 85,
+    "NEA": 86,
+    "NEV": 67,
+    "NIM": 86,
+    "NMI": 85,
+    "NMZ": 84,
+    "NUV": 84,
+    "NUW": 86,
+    "NVG": 87,
+    "NXP": 84,
+    "NXQ": 60,
+    "NXR": 60,
+    "NZF": 86
+  }
+}

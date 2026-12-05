@@ -1,0 +1,421 @@
+{
+  "source": "https://www.sec.gov/Archives/edgar/data/1276533/000119312516757242/d215885dex99k3.htm",
+  "effective_date": "2016-08-01",
+  "rows": [
+    {
+      "line": 46,
+      "name": "Nuveen All Cap Energy MLP Opportunities Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 48,
+      "name": "Nuveen AMT-Free Municipal Income Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 50,
+      "name": "Nuveen AMT-Free Municipal Value Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 52,
+      "name": "Nuveen Arizona Premium Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 54,
+      "name": "Nuveen Build America Bond Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 56,
+      "name": "Nuveen Build America Bond Opportunity Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 58,
+      "name": "Nuveen California AMT-Free Municipal Income Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 60,
+      "name": "Nuveen California Dividend Advantage Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 62,
+      "name": "Nuveen California Dividend Advantage Municipal Fund 2",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 63,
+      "name": "Nuveen California Dividend Advantage Municipal Fund 3",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 65,
+      "name": "Nuveen California Municipal Value Fund 2",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 67,
+      "name": "Nuveen California Municipal Value Fund, Inc.",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 69,
+      "name": "Nuveen California Select Tax-Free Income Portfolio",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 71,
+      "name": "Nuveen Connecticut Premium Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 73,
+      "name": "Nuveen Core Equity Alpha Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 75,
+      "name": "Nuveen Credit Strategies Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 77,
+      "name": "Nuveen Diversified Dividend and Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 79,
+      "name": "Nuveen Dividend Advantage Municipal Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 81,
+      "name": "Nuveen Dow 30^{SM} Dynamic Overwrite Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 83,
+      "name": "Nuveen Energy MLP Total Return Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 84,
+      "name": "Nuveen Enhanced AMT-Free Municipal Credit Opportunities Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 86,
+      "name": "Nuveen Enhanced Municipal Credit Opportunities Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 88,
+      "name": "Nuveen Enhanced Municipal Value Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 90,
+      "name": "Nuveen Flexible Investment Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 92,
+      "name": "Nuveen Floating Rate Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 94,
+      "name": "Nuveen Floating Rate Income Opportunity Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 96,
+      "name": "Nuveen Georgia Dividend Advantage Municipal Fund 2",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 98,
+      "name": "Nuveen Global Equity Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 100,
+      "name": "Nuveen Global High Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 102,
+      "name": "Nuveen High Income 2020 Target Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 104,
+      "name": "Nuveen High Income December 2018 Target Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 105,
+      "name": "Nuveen High Income December 2019 Target Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 107,
+      "name": "Nuveen High Income November 2021 Target Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 109,
+      "name": "Nuveen Intermediate Duration Municipal Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 111,
+      "name": "Nuveen Intermediate Duration Quality Municipal Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 113,
+      "name": "Nuveen Investment Quality Municipal Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 115,
+      "name": "Nuveen Maryland Premium Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 117,
+      "name": "Nuveen Massachusetts Premium Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 119,
+      "name": "Nuveen Michigan Quality Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 121,
+      "name": "Nuveen Minnesota Municipal Income Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 123,
+      "name": "Nuveen Missouri Premium Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 124,
+      "name": "Nuveen Mortgage Opportunity Term Fund 2",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 126,
+      "name": "Nuveen Mortgage Opportunity Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 128,
+      "name": "Nuveen Multi-Market Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 130,
+      "name": "Nuveen Municipal 2021 Target Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 140,
+      "name": "Nuveen Municipal High Income Opportunity Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 142,
+      "name": "Nuveen Municipal Income Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 144,
+      "name": "Nuveen Municipal Market Opportunity Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 146,
+      "name": "Nuveen Municipal Value Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 148,
+      "name": "Nuveen NASDAQ 100 Dynamic Overwrite Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 150,
+      "name": "Nuveen New Jersey Dividend Advantage Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 151,
+      "name": "Nuveen New Jersey Municipal Value Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 153,
+      "name": "Nuveen New York AMT-Free Municipal Income Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 155,
+      "name": "Nuveen New York Dividend Advantage Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 157,
+      "name": "Nuveen New York Municipal Value Fund 2",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 159,
+      "name": "Nuveen New York Municipal Value Fund, Inc.",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 161,
+      "name": "Nuveen New York Select Tax-Free Income Portfolio",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 163,
+      "name": "Nuveen North Carolina Premium Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 165,
+      "name": "Nuveen Ohio Quality Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 167,
+      "name": "Nuveen Pennsylvania Investment Quality Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 169,
+      "name": "Nuveen Pennsylvania Municipal Value Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 170,
+      "name": "Nuveen Performance Plus Municipal Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 172,
+      "name": "Nuveen Preferred and Income Term Fund",
+      "review": "term_or_taxable_name_exclude"
+    },
+    {
+      "line": 174,
+      "name": "Nuveen Preferred Income Opportunities Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 176,
+      "name": "Nuveen Preferred Securities Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 178,
+      "name": "Nuveen Premier Municipal Income Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 180,
+      "name": "Nuveen Premium Income Municipal Fund 2, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 182,
+      "name": "Nuveen Premium Income Municipal Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 184,
+      "name": "Nuveen Real Asset Income and Growth Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 186,
+      "name": "Nuveen Real Estate Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 188,
+      "name": "Nuveen S&P 500 Buy-Write Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 190,
+      "name": "Nuveen S&P 500 Dynamic Overwrite Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 191,
+      "name": "Nuveen Select Maturities Municipal Fund",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 193,
+      "name": "Nuveen Select Quality Municipal Fund, Inc.",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 195,
+      "name": "Nuveen Select Tax-Free Income Portfolio",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 197,
+      "name": "Nuveen Select Tax-Free Income Portfolio 2",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 199,
+      "name": "Nuveen Select Tax-Free Income Portfolio 3",
+      "review": "municipal_verify_mandate"
+    },
+    {
+      "line": 201,
+      "name": "Nuveen Senior Income Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 203,
+      "name": "Nuveen Short Duration Credit Opportunities Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 205,
+      "name": "Nuveen Tax-Advantaged Dividend Growth Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 207,
+      "name": "Nuveen Tax-Advantaged Total Return Strategy Fund",
+      "review": "other_verify_if_ambiguous"
+    },
+    {
+      "line": 209,
+      "name": "Nuveen Texas Quality Income Municipal Fund",
+      "review": "state_name_exclude"
+    },
+    {
+      "line": 211,
+      "name": "Nuveen Virginia Premium Income Municipal Fund",
+      "review": "state_name_exclude"
+    }
+  ]
+}

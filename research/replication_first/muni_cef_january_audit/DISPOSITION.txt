@@ -1,0 +1,7 @@
+Cadence check found at least one distribution in every eligible fund
+month. MUB consistently has no January ex-date and two in December,
+consistent with its dated year-end summary, including 2022:
+https://www.ishares.com/us/literature/tax-information/2022-ishares-distribution-summary-stamped.pdf
+Amounts are broker action observations with independently reconciled
+same-date groups, not independently verified against each issuer line.
+The registered first-open entry does not receive entry-date dividends.

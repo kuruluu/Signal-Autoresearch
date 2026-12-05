@@ -1,0 +1,23 @@
+Author-hosted working manuscript reports 168 CEFs over 1990–2000,
+including three defunct funds. CRSP monthly stock file supplies price,
+shares outstanding, volume and returns, with CDA/Wiesenberger
+classification. Working manuscript Table 2 targets equal-weight
+monthly fund returns of 2.21% in January vs -0.19% across other months.
+Verify final paper numbers separately before exact replication.
+
+Correction to initial audit: the working manuscript's underlying
+asset control is a municipal bond index used as a proxy for NAV.
+Fund-level NAV is needed to directly decompose discount returns,
+not to reproduce the paper's index-controlled baseline. The
+mechanism regression uses November–December trading volume relative
+to February–October volume, with January return relative to average
+February–October return from the preceding year.
+
+SEC Form N-PORT is a possible modern fund universe source. Its
+availability begins after the original sample; it cannot supply
+historical monthly trading prices or replace official fund NAV known
+at a signal timestamp. Need filing dates, stable identifier joins,
+and coverage tests for merged/liquidated funds.
+https://www.sec.gov/data-research/sec-markets-data/form-n-port-data-sets
+https://www.bus.umich.edu/pdf/mitsui/workshopdocs/ZhengJanuaryEffect.pdf
+No new market observations requested.
