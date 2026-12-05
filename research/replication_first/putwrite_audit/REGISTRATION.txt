@@ -1,0 +1,25 @@
+PUT index overlap test, registered before returns
+
+Compare legacy Cboe PUT index with adjusted SPY close on the 3,020
+matched sessions January 3, 2007 to December 31, 2018. SPY is an
+investable total-return proxy for the paper's S&P 500 total return index.
+Exclude the two PUT-only holiday rows from both series. Verify all dated
+levels, monotonic unique dates, matching boundaries and frozen hashes.
+Start both synthetic index accounts at $10,000. No additional costs
+or implementation assumptions in this descriptive index comparison.
+The PUT index methodology embeds collateral return.
+
+Report CAGR, annualized daily volatility, daily max drawdown, monthly
+max drawdown and paired annualized log-return difference. For monthly
+drawdown include initial mark as peak baseline. Report paired 95%
+stationary daily block interval with mean length 21 sessions, 10000
+draws, seed 468. Also report mechanically observed tier eligibility
+for the drawdown alone. No strategy admission from these statistics.
+This is an overlap comparison rather than a numerical replication of
+the report's June 1986–December 2018 sample. Do not compare its metrics
+directly to the report's full-sample targets.
+
+PUT CSV SHA-256:
+db14ebf8ca3a5e806a2c0f364cc583c2b9c61f5d2d83364531892bba23596589
+SPY CSV SHA-256:
+7019af1ceeac8b4305fc321f882de1ec3669253f250793cdc941f93744432640

@@ -1,0 +1,17 @@
+Oleg Bondarenko, Historical Performance of Put-Writing Strategies (2019),
+Cboe-hosted research report. Do not presume independent peer review.
+https://cdn.cboe.com/resources/education/research_publications/PutWriteCBOE19_v14_by_Prof_Oleg_Bondarenko_as_of_June_14.pdf
+
+Select the monthly PUT index risk/return reconstruction and compare with
+the reported benchmark before opening new series. Verify exact dates,
+total-return benchmark, index collateral interest and whether performance
+is calculated on daily or monthly observations. The study reports
+historical PUT CAGR 9.54% and maximum drawdown 32.7%. Monthly PUT
+replication is separate from weekly WPUT and any executable strategy.
+
+Acquire only date-bounded index inputs through 2023. Avoid downloading
+unbounded historical index files that contain sealed years. An index
+replay cannot establish option fills or $10,000 eligibility. The
+cash-secured SPX notional and possible smaller-product transfer require
+separate lot, strike, collateral, liquidity and settlement verification.
+No strategy outcomes or orders.

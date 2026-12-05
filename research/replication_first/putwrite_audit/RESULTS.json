@@ -1,0 +1,36 @@
+{
+  "sessions": 3020,
+  "excluded": [
+    "2007-07-04",
+    "2007-09-03"
+  ],
+  "stats": {
+    "put": {
+      "cagr": 0.054219247716082775,
+      "annualized_volatility": 0.13965154260406756,
+      "daily_max_drawdown": 0.37094054745740934,
+      "monthly_max_drawdown": 0.3265736313067241,
+      "drawdown_within": {
+        "0.2": false,
+        "0.3": false,
+        "0.5": true
+      }
+    },
+    "spy": {
+      "cagr": 0.07040973239358461,
+      "annualized_volatility": 0.19751508644566312,
+      "daily_max_drawdown": 0.5518946926475171,
+      "monthly_max_drawdown": 0.5078482229692466,
+      "drawdown_within": {
+        "0.2": false,
+        "0.3": false,
+        "0.5": false
+      }
+    }
+  },
+  "annual_log_gap": -0.015241059248478753,
+  "paired_interval": [
+    -0.05817263387405921,
+    0.02975983037231071
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source": "https://web.archive.org/web/20190418001942id_/http://www.cboe.com/publish/scheduledtask/mktdata/datahouse/putdailyprice.csv",
+  "archive_digest": "U5V7LAPIGM227ZHJAVXV2CIVH7MGLWN7",
+  "sha256": "db14ebf8ca3a5e806a2c0f364cc583c2b9c61f5d2d83364531892bba23596589",
+  "dated_rows": 3096,
+  "first": "2007-01-03",
+  "last": "2019-04-17"
+}

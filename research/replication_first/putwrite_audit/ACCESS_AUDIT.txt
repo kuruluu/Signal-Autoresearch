@@ -1,0 +1,1 @@
+Recovered a pre-2024 Cboe legacy CSV through a pinned archive capture and independently verified its CDX digest. Inspected only date coverage. A broad search incidentally surfaced a current issuer factsheet snippet containing sealed 2024–2025 annual values. No current factsheet downloaded or used in any calculation. No returns scored.
