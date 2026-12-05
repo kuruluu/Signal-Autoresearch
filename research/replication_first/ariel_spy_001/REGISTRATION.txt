@@ -1,0 +1,33 @@
+SPY preholiday open-to-close transfer, registered before outcomes
+
+Evaluate 2016–2023 for the same eight recurring holiday families as
+the historical branch, using XNYS regular closures and the preceding
+actual trading session. Include early closes when they are the actual
+preholiday session. Use the raw daily SPY open and close as entry and
+exit proxies for the actual session clock, with next-year closure
+metadata permitted solely to identify the prior December event.
+
+Compare with one earlier non-event day of the same weekday per event.
+Choose the latest such day strictly before the event, within 28 calendar
+days, matching the early-close versus full-day classification when
+possible. If no matched early close exists, exclude the pair from the
+primary comparison before opening prices. Prohibit duplicate controls,
+and choose in increasing event date order. Preserve event-only results
+and excluded counts descriptively. This stricter control prevents hour
+differences from being confused with preholiday performance.
+
+Simulate separate $10,000 all-cash accounts buying whole shares at each
+selected session open and selling all units at that session close. No
+leverage, financing or cash yield. T+3 before September 5, 2017 and T+2
+afterward. Subsequent buys use settled proceeds only. No intraday
+distribution entitlement. Fees 5 and 15 bp per side, charged once.
+Report event counts, net CAGR, equity drawdown at daily close, matched
+net event-return gap and paired yearly-sum bootstrap. Use 10,000 draws,
+one-year mean block length and seed 443. The primary diagnostic advances
+only if the 15 bp event account has positive CAGR, CAGR exceeds the
+control by at least 0.5 percentage points, and the 95% lower bound of
+the mean paired yearly log-growth gap is positive. No admission to
+rankings from daily fill proxies or previously viewed history alone.
+
+Input SPY.csv SHA-256:
+7019af1ceeac8b4305fc321f882de1ec3669253f250793cdc941f93744432640

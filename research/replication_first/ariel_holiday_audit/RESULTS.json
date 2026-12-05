@@ -1,0 +1,27 @@
+{
+  "historical": {
+    "events": 155,
+    "other_days": 4865,
+    "mean_preholiday": 0.003508885294193548,
+    "mean_other": 0.00026437742876382316,
+    "mean_gap": 0.003244507865429725,
+    "compounded_preholiday": 0.7166811597551286,
+    "compounded_other": 2.1284745378508925,
+    "log_return_share_preholiday": 0.32148285325900244,
+    "paired_interval": [
+      0.002091150029894279,
+      0.004748379589364594
+    ]
+  },
+  "post_test": {
+    "events": 32,
+    "other_days": 979,
+    "mean_preholiday": 0.0018749078062500002,
+    "mean_other": 0.0006314137373442288,
+    "mean_gap": 0.0012434940689057714,
+    "compounded_preholiday": 0.06154639471795091,
+    "compounded_other": 0.808657623821947,
+    "log_return_share_preholiday": 0.0915616169715728
+  },
+  "historical_direction_supported": true
+}

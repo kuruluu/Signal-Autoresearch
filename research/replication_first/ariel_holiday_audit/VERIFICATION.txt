@@ -1,0 +1,32 @@
+{
+  "calendar_only_sessions_matching_regular_closure": 60,
+  "event_counts_by_year": {
+    "1963": 8,
+    "1964": 8,
+    "1965": 7,
+    "1966": 8,
+    "1967": 8,
+    "1968": 8,
+    "1969": 8,
+    "1970": 7,
+    "1971": 7,
+    "1972": 8,
+    "1973": 8,
+    "1974": 8,
+    "1975": 8,
+    "1976": 7,
+    "1977": 8,
+    "1978": 8,
+    "1979": 8,
+    "1980": 8,
+    "1981": 8,
+    "1982": 7,
+    "1983": 8,
+    "1984": 8,
+    "1985": 8,
+    "1986": 8
+  },
+  "original_events": 155,
+  "post_test_events": 32,
+  "event_definition": "Eight named recurring holiday families; Washington Birthday and Presidents Day combined, Election Day excluded. Last CRSP observed session strictly before observed closure."
+}

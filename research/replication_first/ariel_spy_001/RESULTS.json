@@ -1,0 +1,54 @@
+{
+  "events": 63,
+  "pairs": 56,
+  "excluded": 7,
+  "by_cost": {
+    "5": {
+      "matched_event": {
+        "cagr": 0.0015649357807689945,
+        "drawdown": 0.03810016612230327,
+        "trades": 56
+      },
+      "matched_control": {
+        "cagr": -0.013331443173068891,
+        "drawdown": 0.10477558584212643,
+        "trades": 56
+      },
+      "all_events": {
+        "cagr": -0.0018352637335337096,
+        "drawdown": 0.066340639785193,
+        "trades": 63
+      },
+      "mean_event_log_gap": 0.002136292504382061,
+      "annual_gap_interval": [
+        -0.009459133257872754,
+        0.03628739920689216
+      ],
+      "cagr_gap": 0.014896378953837885
+    },
+    "15": {
+      "matched_event": {
+        "cagr": -0.012202253694470588,
+        "drawdown": 0.10476006245459613,
+        "trades": 56
+      },
+      "matched_control": {
+        "cagr": -0.02678644581730727,
+        "drawdown": 0.19488318586578313,
+        "trades": 56
+      },
+      "all_events": {
+        "cagr": -0.01731694759493474,
+        "drawdown": 0.14027823978178344,
+        "trades": 63
+      },
+      "mean_event_log_gap": 0.0021205550500585876,
+      "annual_gap_interval": [
+        -0.009276405670276633,
+        0.03596187979098281
+      ],
+      "cagr_gap": 0.014584192122836681
+    }
+  },
+  "advance": false
+}

@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 436
-Measured positive-regime episode coverage and the earliest date both models could train, without opening forecast targets.
-Evidence: cross_asset_regime_audit/VERIFICATION.txt
-Next: Use independent episode support to decide whether to close this transfer.
+CYCLE 443
+Registered SPY open-to-close preholiday transfer with same-weekday hour-matched controls and settled whole-share sizing.
+Evidence: ariel_spy_001/REGISTRATION.txt
+Next: Build date-only matched event panel and verify coverage before implementation and scoring.
 
-CYCLE 437
-Closed the ETF sign-regime branch after the date audit showed all 315 trainable evaluation sessions came from one nonnegative episode.
-Evidence: cross_asset_regime_audit/DISPOSITION.txt
-Next: Select a distinct candidate and preserve this coverage failure.
+CYCLE 444
+Scored frozen preholiday SPY test with 56 matched sessions and synthetic settlement verification. Advance=False.
+Evidence: ariel_spy_001/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct methodology review before any interpretation changes.
 
-CYCLE 438
-Selected Ariel preholiday returns and identified bounded CRSP inputs with repeatable scheduled events.
-Evidence: ariel_holiday_audit/METHOD_AUDIT.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct review, then audit exact original event definitions and historical calendar counts.
+CYCLE 445
+Verified both historical and modern results on fresh replay and checked all match and early-close exclusions. Closed the SPY execution proxy branch.
+Evidence: ariel_spy_001/VERIFICATION.txt, ariel_spy_001/DISPOSITION.txt
+Next: Publish the completed holiday research wave and select the next candidate.

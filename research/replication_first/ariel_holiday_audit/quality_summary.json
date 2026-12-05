@@ -1,0 +1,20 @@
+{
+  "events_by_name": {
+    "Christmas": 18,
+    "New Year's Day": 14,
+    "Washington's Birthday": 1,
+    "Good Friday": 17,
+    "July 4th": 17,
+    "Labor Day": 17,
+    "Thanksgiving": 17,
+    "President's Day": 16,
+    "Memorial Day": 16,
+    "Election Day": 3
+  },
+  "missing_market_dates": 60,
+  "extra_market_dates": 0,
+  "original_events": 105,
+  "post_test_events": 31,
+  "matched_events": 136,
+  "initial_calendar_error": "Requested December 1, 1962 which predates first session December 3; corrected by using the already bounded calendar session index."
+}

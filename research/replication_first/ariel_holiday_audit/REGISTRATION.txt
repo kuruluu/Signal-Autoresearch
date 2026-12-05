@@ -1,0 +1,24 @@
+Ariel preholiday partial reconstruction, registered before returns
+
+Use dated CRSP value-weighted daily returns in p24_inputs/author_daily_2021.csv
+with SHA-256 0fd863ed7fbd60ca8a256c6a8e2551ec9f721d47f91cf70a3d6c7ec0bed3ae74.
+Use the XNYS named recurring closure series over January 1963 to January
+5, 1987. Include New Year, Washington Birthday/Presidents Day, Good Friday,
+Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas.
+Include weekdays absent from CRSP as closed dates. For each closure choose
+the last observed date before it and assign by that trading date's year.
+Do not add Election Day, ad hoc events or normal weekends. Freeze the
+155 original and 32 post-test events from the prior count audit.
+
+Primary endpoint: arithmetic daily mean on preholiday sessions minus
+arithmetic daily mean on other sessions in 1963–1982. Use paired annual
+summaries of each group's return sum and count. Stationary bootstrap
+resamples whole calendar years with mean block length 3 years, 10,000
+draws, seed 441. Report 95% interval. For directional historical support
+require the lower bound above zero. Also report the preholiday share of
+the cumulative sum of log returns and separate compounded return
+attribution inputs. Do not claim those share metrics exactly match the
+paper. Report the same descriptive endpoints for 1983–1986 with no
+advancement gate, since four year blocks offer limited inference.
+Benchmark and event labels differ potentially from the original. No
+execution claim or later window tested in this registration.
