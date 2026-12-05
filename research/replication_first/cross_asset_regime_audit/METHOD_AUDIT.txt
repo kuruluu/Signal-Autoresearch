@@ -1,0 +1,14 @@
+Miori and Cucuringu, Returns-Driven Macro Regimes and Characteristic
+Lead-Lag Behaviour between Asset Classes, arXiv:2209.00268v2 (2022).
+https://arxiv.org/abs/2209.00268v2
+
+The preprint groups periods by cross-asset relative performance and
+examines conditional lead-lag relationships. Exact replication requires
+the underlying indices and historical regime definitions. The available
+SPY, IEF, TLT and GLD panels could support a smaller distinct transfer
+if the audit identifies a specific directional hypothesis and a cluster
+label observable at formation. Determine whether native labels use the
+full sample and whether the reported lags are descriptive or predictive.
+Do not use same-window returns to determine a regime label for a trade
+inside that window. Screen event counts and a matched no-regime baseline
+before registering any transfer. No strategy returns inspected.

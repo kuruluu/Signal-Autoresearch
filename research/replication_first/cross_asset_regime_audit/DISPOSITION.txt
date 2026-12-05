@@ -1,0 +1,10 @@
+The first historical date with 60 completed observations in each sign
+regime was September 29, 2022. From then through the allowed December
+2023 endpoint, all 315 potentially scored sessions fell inside the same
+nonnegative episode. The 375 nonnegative labels in full history include
+326 contiguous sessions in that episode. Overlapping rolling windows
+make these labels dependent. Truncating to the first qualified date
+would therefore not test comparative forecast performance across
+regimes. Close the fixed two-ETF sign-regime branch for insufficient
+regime support. Preserve both chronology checks and the pre-score abort.
+No inference about realized strategy performance or ranking follows.

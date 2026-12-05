@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 427
-Ran frozen BTC breakout with fee and delay checks. Stress Sharpe gap -0.229, advancement=False.
-Evidence: btc_breakout_audit/RESULTS.json
-Next: Independently verify net returns, alignment and paired uncertainty.
+CYCLE 436
+Measured positive-regime episode coverage and the earliest date both models could train, without opening forecast targets.
+Evidence: cross_asset_regime_audit/VERIFICATION.txt
+Next: Use independent episode support to decide whether to close this transfer.
 
-CYCLE 428
-Reproduced the Bitcoin transfer and independently verified account values and decision timing.
-Evidence: btc_breakout_audit/VERIFICATION.txt
-Next: Close the failed diagnostic and conduct the three-cycle review.
+CYCLE 437
+Closed the ETF sign-regime branch after the date audit showed all 315 trainable evaluation sessions came from one nonnegative episode.
+Evidence: cross_asset_regime_audit/DISPOSITION.txt
+Next: Select a distinct candidate and preserve this coverage failure.
 
-CYCLE 429
-Closed the fixed Bitcoin breakout transfer after verification.
-Evidence: btc_breakout_audit/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct methodology review and publish the completed wave.
+CYCLE 438
+Selected Ariel preholiday returns and identified bounded CRSP inputs with repeatable scheduled events.
+Evidence: ariel_holiday_audit/METHOD_AUDIT.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct review, then audit exact original event definitions and historical calendar counts.

@@ -5,3 +5,5 @@ Synthetic issuer worksheets and page fields verify forward-window filtering, cap
 Terminal scorer verified on synthetic fixed prices across the entire registered calendar. It refused early scoring and missing sessions, accepted the reconciled action fixture, and made no tier eligible on zero relative growth. Review output does not update the leaderboards.
 
 Dated synthetic issuer snapshot captured both source hashes, excluded later ex-dates and rejected insertion before an existing checkpoint. Live issuer retrieval and split certification remain outstanding.
+
+Pre-window preflight verified every frozen fingerprint and the end-to-end request and storage path with cached historical quote shape and a synthetic closing mark. Regenerated timestamps were fixtures only. No provider requests or prospective records were made.

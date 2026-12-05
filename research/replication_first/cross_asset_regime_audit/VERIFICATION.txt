@@ -1,0 +1,33 @@
+{
+  "first_eligible_date": "2022-09-29",
+  "sessions_after_both_regimes_trainable": 315,
+  "nonnegative_episodes": [
+    {
+      "first": "2021-06-17",
+      "last": "2021-06-18",
+      "sessions": 2
+    },
+    {
+      "first": "2021-06-29",
+      "last": "2021-07-19",
+      "sessions": 14
+    },
+    {
+      "first": "2021-10-06",
+      "last": "2021-11-04",
+      "sessions": 22
+    },
+    {
+      "first": "2021-11-11",
+      "last": "2021-11-26",
+      "sessions": 11
+    },
+    {
+      "first": "2022-09-14",
+      "last": "2023-12-29",
+      "sessions": 326
+    }
+  ],
+  "total_nonnegative_sessions": 375,
+  "interpretation": "Coverage diagnostic only. No target forecasts or performance measured. Adjacent labels use heavily overlapping history."
+}

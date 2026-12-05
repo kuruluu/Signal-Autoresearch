@@ -1,0 +1,17 @@
+Robert Ariel, High Stock Returns before Holidays (1990).
+https://doi.org/10.1111/j.1540-6261.1990.tb03731.x
+
+Select the US broad-market preholiday effect. The article reports that
+the eight annual preholiday sessions contributed more than one third
+of cumulative market return in 1963–1982, with 1983–1986 as a post-test.
+Audit event definitions and return weighting before scoring. Ordinary
+weekends, exceptional closures and early closes must be treated according
+to the paper. Later exchange calendar rules should be separate and
+verified. Existing p24_inputs/author_daily_2021.csv supplies dated CRSP
+value-weighted returns and is a candidate alternate vintage.
+
+The lead shares calendar-family multiplicity with P120 and Dash for
+Cash, though the event definition differs. Before registering any
+trade, check event coverage and overlap with month-end, and distinguish
+close-to-close historical effects from attainable execution timestamps.
+No return outcomes accessed for this selection.

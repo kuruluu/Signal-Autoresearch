@@ -1,0 +1,11 @@
+{
+  "SPY": {
+    "sha256": "7019af1ceeac8b4305fc321f882de1ec3669253f250793cdc941f93744432640",
+    "rows": 4278
+  },
+  "IEF": {
+    "sha256": "3e4508996a0ff3149e272c881e20db43f3f8971aef0c7ba3a244a97ec3fc119e",
+    "rows": 4278
+  },
+  "evaluation_sessions": 2012
+}

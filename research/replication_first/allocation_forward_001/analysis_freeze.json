@@ -1,0 +1,16 @@
+{
+  "first": "2026-12-07",
+  "last": "2027-12-31",
+  "expected_sessions": 269,
+  "prospective_records_at_freeze": 0,
+  "sha256_canonical_lf": {
+    "research/replication_first/allocation_forward_001/REGISTRATION.txt": "3563c0d2298d34bccc2564f8135ac52d4fe7138f46980ceaae90956d5ce92b5f",
+    "researchlab/allocation_forward_capture.py": "cff2ed303a0d09b1e548bd1c373fe27c70f94f878dec8b095f0972241ecb4680",
+    "researchlab/allocation_forward_distributions.py": "8b45c4078d6f619bd99d2149a539a2faff53ab901b9f0531d0bd3a804ad7b160",
+    "researchlab/allocation_forward_score.py": "6e1e3e15f8b78e968bbff3f5c189b434f759d317d31a27ce0c34ee406bfa0b3d",
+    "researchlab/allocation_quote_replay.py": "1a5f3c5694d519592f831e2d625b834bfcbc784f183383659d4acc332cd889f8",
+    "researchlab/allocation_quotes.py": "98e95ab1bb88a5849b65e1a1913c33ea1ea43542ad14e8bab6a8f638f475b166",
+    "researchlab/allocation_2026_distributions.py": "c54945b5aa3197c34e2bbf39df5c145226d2010a7edb5180bb075449cf3493da",
+    "researchlab/reality_check.py": "c519f8e3399bfcffc47c60a0fd208c0c626f54f47c58fc229639d850b7ff27c7"
+  }
+}

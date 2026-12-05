@@ -1,0 +1,19 @@
+Causal two-ETF regime transfer, registered before forecasts
+
+For each session t, use the prior close-to-close SPY log return as the
+predictor. The regime at t is the sign of the 252-session rolling Pearson
+correlation of same-session SPY and IEF adjusted close log returns through
+t-1. Zero belongs to the nonnegative regime. Predict session t IEF adjusted
+open-to-close log return. The prior close and regime are known before entry.
+Use expanding OLS with intercept and one slope per regime. Benchmark is
+expanding pooled OLS on the same eligible data. Require 60 observations in
+each training regime before forecasting. Stop if the first evaluation fit
+does not qualify. Update daily and use only completed earlier targets.
+
+Score 2016 through 2023. Report counts, baseline and model MSE, relative
+reduction and paired stationary bootstrap 95% interval for loss reduction
+using 5,000 draws, 21-session mean block, seed 434. Advancement for separate
+economic research requires at least 0.25% relative reduction and a positive
+interval lower bound. No additional thresholds, assets or lags. This is a
+distinct ETF test, not the native clustered-index result. No simulated
+fills, funding or account performance.

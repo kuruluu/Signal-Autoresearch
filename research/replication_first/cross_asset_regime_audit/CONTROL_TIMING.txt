@@ -1,0 +1,12 @@
+The authors use a daily Bloomberg panel (231 series, September 2005
+through July 2022), clustering trailing correlation matrices, and
+then testing multiple lags within inferred regimes. Their reported
+strategy comparison is described as based on in-sample analysis.
+Local ETF daily data cannot reconstruct these proprietary regimes.
+A separate transfer will isolate whether a prior-only regime improves
+a fixed stock-to-Treasury forecast over its pooled counterpart. Fix SPY
+and IEF based on previously verified common execution research. No
+model, price change or trading outcomes examined. Verify regime counts
+using only training data before fitting any scored model.
+
+Primary paper sections 2 and 3: https://arxiv.org/pdf/2209.00268

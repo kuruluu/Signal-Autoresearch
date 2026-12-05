@@ -1,0 +1,6 @@
+The registered first fit stopped before any forecast scores. Its training
+sample contained 2,013 negative-correlation sessions and zero nonnegative
+sessions, below the required 60 in each regime. A synthetic timing check
+passed. This is a coverage failure, not a forecast-accuracy result.
+Preserve the abort. A revised study would need justified training
+coverage or separately registered regime definitions before scoring.
