@@ -1,0 +1,15 @@
+UNG SIP feasibility probe on three ordinary Thursdays: 2016-06-09,
+2020-06-11 and 2023-06-08. All nine windows at 10:30, 10:35 and
+11:00 ET had a valid quote within two seconds. Only presence was
+reported; no prices or returns were scored. The dates were probes, not
+assertions that each individual release notice was archived.
+
+EIA standard Thursday 10:30 ET and its 2020–2022 performance review
+support a conditional ordinary-week design. The historical archive
+search did not recover a complete list of exceptions. A viable
+fallback is to limit to 2020–2022, exclude all weeks around federal
+holidays and any known schedule disruptions before scoring, and state
+that the remaining dates are inferred using EIA policy. Pair each
+with same-clock adjacent-weekday controls screened against releases
+and market-calendar events. This would not include exception dates
+or serve as exact NYMEX replication.

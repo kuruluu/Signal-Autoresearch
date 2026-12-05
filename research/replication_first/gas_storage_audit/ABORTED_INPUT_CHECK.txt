@@ -1,0 +1,16 @@
+{
+  "windows": 976,
+  "missing_by_window": {
+    "delayed": 14,
+    "five": 16,
+    "decision": 40,
+    "immediate": 1
+  },
+  "pairs": {
+    "complete": 63,
+    "incomplete": 59,
+    "decision_only": 30
+  },
+  "registered_minimum": 80,
+  "scored": false
+}

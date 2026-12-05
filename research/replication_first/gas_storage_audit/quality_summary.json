@@ -1,0 +1,10 @@
+{
+  "weeks": 156,
+  "counts": {
+    "eligible": 122,
+    "federal_holiday": 31,
+    "missing_or_short_session": 3
+  },
+  "calendar_sha256": "8e35de6bc34f483c8506dc662c93297dd3df70e2d9efe44cfcdf4d89f1172422",
+  "timing_source": "EIA ordinary Thursday schedule; no confirmed exceptions outside exclusions"
+}

@@ -1,0 +1,3 @@
+{
+  "amendment": "Before recapture or outcome calculation, replace the decision quote\nfor both days of every week with complete non-decision windows with\nthe last eligible SIP quote in [10:29:00, 10:30:00) ET. Fetch in\ndescending order with pagination, explicitly rejecting timestamps\nat or after 10:30. Use this common rule regardless of the original\ndecision quote availability. Freeze original post-release quotes.\nReport decision quote age and retain the original 80 complete\npair minimum, bootstrap and execution gates. Keep the original\ncapture and failed coverage audit intact. No price outcome was\ncalculated in designing this amendment.\r\n"
+}

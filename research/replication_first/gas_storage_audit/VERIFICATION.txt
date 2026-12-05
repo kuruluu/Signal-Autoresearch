@@ -1,0 +1,8 @@
+Synthetic check at a $100 decision midpoint and $103 terminal midpoint:
+buy at $101 under $10,000 budget fills 99 of 100 shares. Including
+opportunity cost for one missed share gives 102 bp shortfall. Selling
+100 shares at $99 gives 100 bp shortfall. Both assertions passed.
+The scorer refuses incomplete or duplicate capture files.
+A flat-quote control produced zero volatility difference on 122 pairs and did not advance.
+Verified timestamp and quote validity on an interim snapshot of 406 records.
+Amended replay exactly matched the aggregate output hash. Six fresh ascending scans identified the same final pre-release quote as the descending capture.

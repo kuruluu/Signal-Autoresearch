@@ -1,0 +1,18 @@
+The original paper's Table II targets 10:30–10:35 ET and 10:30–11:00
+ET in the EIA subperiod. Reported robust variance-test statistics
+were 17.02 and 11.54 respectively with all weekdays, falling to 1.68
+and 0.08 after excluding Thursdays. These are variance tests, not
+estimated trading returns. Use both windows as fixed mechanism targets.
+
+EIA metadata confirms Thursday 10:30 ET as the usual release and
+an exception schedule for affected weeks. The current schedule page
+cannot supply a historical panel on its own. The EIA 2020–2022
+performance review confirms releases followed the established schedule
+in that period, but that does not identify each historical holiday
+exception. For a conditional regular-release study, verify each date
+or restrict to predeclared ordinary weeks backed by archival records.
+Do not substitute storage week-ending dates for announcement dates.
+
+https://ir.eia.gov/ngs/methodology.html
+https://ir.eia.gov/ngs/wngsrevaluation_2024.pdf
+No price or storage observation panel downloaded in this cycle.

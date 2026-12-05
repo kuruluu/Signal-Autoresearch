@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 495
-Verified deterministic returns and independently recomputed one month-end window using scalar bond prices and repo accrual.
-Evidence: treasury_month_end_audit/VERIFICATION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review the duration mismatch and register a matched diagnostic if warranted.
+CYCLE 507
+Coverage audit found 93 possible pairs with unchanged post-release quote windows. Proposed a common bounded pre-release midpoint amendment before scoring.
+Evidence: gas_storage_audit/CONTROL_TIMING.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and register the amendment before bounded recapture.
 
-CYCLE 496
-Scored registered matched Treasury diagnostic on 219 months. Advance=False.
-Evidence: treasury_month_end_audit/matched/REGISTRATION.txt, treasury_month_end_audit/matched/RESULTS.json
-Next: Persist reusable matched-test scorer and verify output before characterizing the transfer.
+CYCLE 508
+Recovered all 186 amended decision quotes, met the minimum with 93 pairs, and ran the registered transfer.
+Evidence: gas_storage_audit/amended/RESULTS.json
+Next: Independently verify score, quote ages, fill treatment and disposition.
 
-CYCLE 497
-Saved reusable matched scorer and verified exact replay. Both original and matched contrasts fail advancement.
-Evidence: treasury_month_end_audit/matched/VERIFICATION.txt
-Next: Publish the Treasury wave and identify the next paper.
+CYCLE 509
+Verified UNG amended replay exactly and confirmed final pre-release quote selection independently on six dates. Closed the delay overlay.
+Evidence: gas_storage_audit/VERIFICATION.txt, gas_storage_audit/DISPOSITION.txt
+Next: Publish completed research and move to the next paper.

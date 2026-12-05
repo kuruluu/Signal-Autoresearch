@@ -1,0 +1,19 @@
+Linn and Zhu (2004), Natural gas prices and the gas storage report:
+Public news and volatility in energy futures markets.
+https://doi.org/10.1002/fut.10115
+https://www.ou.edu/content/dam/price/Management/Energy%20Institute/docs/Linn%20and%20Zhu%20JFM%202004.pdf
+
+The paper contrasts American Gas Association releases with initial EIA
+releases and reports elevated NYMEX natural gas futures volatility at
+the in-session announcement and for up to 30 minutes afterward. This
+motivates an execution timing experiment for otherwise identical trades.
+An increase in realized volatility gives no direction by itself and
+does not establish positive option returns after premiums and spreads.
+
+First recover the exact sampling and volatility targets and a dated EIA
+schedule including holiday exceptions. Test matched same-clock quote
+windows in a liquid natural gas vehicle with verified historical depth.
+For any execution-cost test fix buy and sell demand symmetrically before
+outcomes and measure all-in fill shortfall versus a common decision
+midpoint, including the cost of waiting. Keep futures-native replication
+separate from proxy transfer. No market observations requested here.
