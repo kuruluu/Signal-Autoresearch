@@ -1,0 +1,51 @@
+DBC executable transfer registration, frozen before scoring
+
+Use calendar from Alpaca and DBC SIP quotes for first regular session
+of each quarter, 2016Q2 through 2023Q4, plus the final regular session
+of 2023 for liquidation. Select the first valid quote from 09:31 to
+09:35 ET inclusive, with positive size on both sides and bid <= ask.
+Paginate until resolved. If any required boundary is missing, stop
+and report coverage before scoring. Use date-bounded queries only.
+
+At the start of quarter t form the equal-weight log USD-per-currency
+return for AUD, CAD, NZD and ZAR between the last jointly available
+daily FX observations at least seven calendar days before the start
+of t-1 and t. Invert CAD and ZAR. This buffer leaves time for public
+release. Flag any joint observation more than seven further calendar
+days behind its cutoff. Use only FX observations within 1992–2023.
+
+Forecast DBC simple return from one scheduled quote midpoint to the
+next, including cash distributions with ex-date after entry and on
+or before exit. Verify endpoint coverage, split history, ex dates and
+payable dates. At origin t, the latest fitting row is t-2, whose
+return ends at the t-1 boundary. Use expanding OLS on identical rows
+with an intercept and DBC return from t-2 to t-1 as the benchmark.
+The candidate adds the FX basket. Require at least 12 complete training
+rows. Score 2020Q2 through 2023Q4 using identical dates and label the
+history as overlapping-era evidence. Use final 2023 session for the
+last partial-quarter exit. Report paired forecast MSE as a diagnostic.
+
+Replay separate 10000 USD cash accounts. Each forecast goes fully
+long DBC if positive, otherwise cash. Use whole shares, no leverage,
+and zero cash interest in both accounts. If already long and the signal
+stays long, retain shares. Apply asks to buys and bids to sells, plus
+2 bps each side at base and 10 bps each side under stress. Limit quantity
+to displayed quote depth in shares with a single immediate attempt;
+keep any unfilled remainder in cash or shares and report it. On final
+session attempt liquidation and value any residual at stressed bid.
+Cash distributions accrue as a receivable on ex-date based on shares
+held at prior close, and enter spendable cash on payable date. Use daily
+raw closes to mark equity including receivables. If splits exist,
+stop before scoring and reconcile quantities and prices.
+
+Report daily maximum drawdown, net annualized return, average daily
+DBC weight, trades, and paired bootstrap uncertainty. Resample aligned
+quarterly account equity returns in circular blocks of four quarters,
+5000 draws, seed 486, 95% percentile interval of mean excess log return.
+Also run a 50% DBC target allocation rebalanced on the same schedule
+under the same costs and fills as an exposure diagnostic. Tag any result
+as preliminary given only 15 scored quarters. Advance only if stress
+CAGR is positive, beats both benchmarks, improvement versus DBC-only
+has a fully positive interval, and observed daily drawdown is <=50%.
+Any advance requires prospective or independent validation before
+ranking. No 2024 or 2025 data and no actual orders.

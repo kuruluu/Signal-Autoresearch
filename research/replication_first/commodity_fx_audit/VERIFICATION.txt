@@ -1,0 +1,4 @@
+Fresh bounded FRED replay exactly matched recorded aggregate results.
+Audited all 150 fitted design matrices and training target vectors against
+the independently sliced panel through origin t-2. All matched.
+This verifies array alignment. Historical publication vintages remain unverified.

@@ -1,0 +1,28 @@
+DBC is the candidate instrument. Its sponsor identifies a February 2006
+inception, NYSE Arca listing and a diversified commodity futures portfolio
+with Treasury and cash-equivalent collateral. Use fund returns with cash
+distributions and splits accounted for; fund expenses and roll effects
+are embedded in its returns. Do not charge them twice.
+
+Sponsor source:
+https://www.invesco.com/us/en/financial-products/etfs/invesco-db-commodity-index-tracking-fund.html
+The search excerpt incidentally included rows labeled 2025 in the webpage's
+chart summary. Those rows were not used or intentionally retrieved. No
+DBC historical prices were requested in this cycle.
+
+Proposed executable transfer: forecast quarterly DBC returns directly
+with as-of FX inputs and a DBC-only benchmark. The forecast inputs and
+training data must be available by the signal timestamp. Quarter-end
+currency observations are eligible only after verified release, or use
+a fixed lagged anchor with a documented conservative buffer. Match the
+candidate's rebalance schedule and permitted position sizes against the
+forecast benchmark. Add a static allocation as an exposure diagnostic,
+and measure the contribution of broad USD moves before attributing
+results to commodity-exporter currencies. Avoid mechanically labeling
+this same-era proxy transfer as independent out-of-sample confirmation.
+
+Existing Alpaca SIP quote selection implements a 09:31 ET window and
+validates price, size and timestamps. Its public helper is restricted
+to SPY/IEF in 2026. Reuse the validation logic and keep a separate DBC
+symbol/date guard. Verify data coverage and cash distribution availability
+before committing to scored dates. Reserve 2024 and 2025.

@@ -1,0 +1,10 @@
+Full capture reached distribution validation after passing 32 boundary
+quotes and daily session/close coverage. Raw inputs were not saved because
+the broker endpoint omits payable_date. Its process_date is not assumed
+to mean payable date. Two 2018 ex dates also need reconciliation.
+
+A search limited by a pre-2024 date filter nevertheless returned incidental
+references to 2024/2025 distributions in snippets. Those references were
+excluded. Next use specific pre-2024 SEC filings and fund notices to verify
+each historical distribution and distinguish duplicate or corrected records.
+No strategy was scored.

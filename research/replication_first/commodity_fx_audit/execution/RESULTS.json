@@ -1,0 +1,68 @@
+{
+  "quarters": 15,
+  "mse": [
+    0.012089423112246254,
+    0.01536728401680416
+  ],
+  "base": {
+    "baseline": {
+      "cagr": 0.20411910087263885,
+      "max_drawdown": 0.27291659571386073,
+      "average_weight": 0.9292752814435052,
+      "trades": 4,
+      "unfilled_shares": 555,
+      "terminal_shares": 555
+    },
+    "candidate": {
+      "cagr": 0.09198149540772915,
+      "max_drawdown": 0.2729312397869563,
+      "average_weight": 0.7301311855463483,
+      "trades": 2,
+      "unfilled_shares": 293,
+      "terminal_shares": 293
+    },
+    "static": {
+      "cagr": 0.11017264062353016,
+      "max_drawdown": 0.14782776904617556,
+      "average_weight": 0.5059538948132,
+      "trades": 16,
+      "unfilled_shares": 6,
+      "terminal_shares": 6
+    },
+    "excess_mean_log_return_interval": [
+      -0.05762908415937127,
+      3.5088796791408566e-06
+    ]
+  },
+  "stress": {
+    "baseline": {
+      "cagr": 0.20326476810711025,
+      "max_drawdown": 0.27292674028673003,
+      "average_weight": 0.9293006936969541,
+      "trades": 4,
+      "unfilled_shares": 553,
+      "terminal_shares": 553
+    },
+    "candidate": {
+      "cagr": 0.09156401976290462,
+      "max_drawdown": 0.27279720412400654,
+      "average_weight": 0.7296537860982691,
+      "trades": 2,
+      "unfilled_shares": 292,
+      "terminal_shares": 292
+    },
+    "static": {
+      "cagr": 0.10976513214649053,
+      "max_drawdown": 0.1479783567898848,
+      "average_weight": 0.5060555088112577,
+      "trades": 16,
+      "unfilled_shares": 6,
+      "terminal_shares": 6
+    },
+    "excess_mean_log_return_interval": [
+      -0.05739086476996272,
+      -1.1147059689783739e-05
+    ]
+  },
+  "advance": false
+}

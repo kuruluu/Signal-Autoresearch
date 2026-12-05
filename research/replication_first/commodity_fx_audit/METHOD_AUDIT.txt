@@ -1,0 +1,19 @@
+Chen, Rogoff and Rossi (2010), Can Exchange Rates Forecast Commodity Prices?
+https://doi.org/10.1162/qjec.2010.125.3.1145
+https://rogoff.scholars.harvard.edu/sites/g/files/omnuum5901/files/rogoff/files/125-3-1145.pdf
+https://rogoff.scholars.harvard.edu/sites/g/files/omnuum5901/files/rogoff/files/crr2014a.pdf
+
+The authors report commodity-currency predictive power for global commodity prices.
+Their follow-up confirms a one-quarter-ahead horizon for currencies of Australia,
+Canada, Chile, New Zealand and South Africa. Retain that horizon for the first
+test. A shorter horizon would require a separately registered transfer.
+
+The published article points to data and code on the authors' sites. Exact
+replication requires the original FX and global commodity index inputs, including
+their aggregation and sample dates, plus the original benchmark and forecast
+windows. Availability of the package remains unverified. For a tradable transfer,
+a commodity futures fund introduces roll and fees absent from a commodity price
+index. Test an FX-augmented forecast against a commodity-only forecast on aligned
+quarterly dates before scoring executable holdings with costs.
+
+Reviewed the paper and follow-up only. No market data or strategy outcomes viewed.

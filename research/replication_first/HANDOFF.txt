@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 475
-Registered BLS payroll return decomposition and the cost-aware matched SPY accounts before viewing outcomes.
-Evidence: macro_release_audit/REGISTRATION.txt
-Next: Validate matching and score the fixed account replay.
+CYCLE 487
+Validated all 32 execution boundaries and daily price coverage. Located a corporate-action schema gap and two 2018 ex dates requiring issuer reconciliation before scoring.
+Evidence: commodity_fx_audit/CONTROL_TIMING.txt
+Next: Reconcile historical cash distributions with dated issuer or SEC primary sources.
 
-CYCLE 476
-Ran registered payroll-only SPY timing test on 93 matched events, including overnight/regular return decomposition. Advance=False.
-Evidence: macro_release_audit/RESULTS.json
-Next: Verify account-result replay and prepare review.
+CYCLE 488
+Reconciled four issuer distributions and removed one broker row matching a record date. Completed the bounded replay capture.
+Evidence: commodity_fx_audit/INPUT_RECOVERY.txt, commodity_fx_audit/quality_summary.json
+Next: Implement and score the preregistered replay.
 
-CYCLE 477
-Verified payroll timing decomposition and matched account replay, preserving the failure and official date list.
-Evidence: macro_release_audit/VERIFICATION.txt, macro_release_audit/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct required review before publishing the release research wave.
+CYCLE 489
+DBC executable transfer failed. Stressed FX CAGR 9.16 percent versus 20.33 percent DBC-only and 10.98 percent static. Residual terminal shares marked at the stressed bid.
+Evidence: commodity_fx_audit/execution/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review failure and publish verified commodity FX wave.

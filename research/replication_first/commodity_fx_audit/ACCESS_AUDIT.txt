@@ -1,0 +1,14 @@
+Author replication index:
+https://rogoff.scholars.harvard.edu/sites/g/files/omnuum5901/files/rogoff/files/material_to_replicate_crr_a.pdf
+
+The indexed PDF text identifies two distinct packages. It labels the 2009
+version as the code for the published 2010 paper and the corrected version
+as the code for the 2014 follow-up. Use the version tied to each result.
+The indexed text does not expose the embedded destinations. Direct workspace
+retrieval of the PDF returned HTTP 403 from both Harvard paths, so the
+underlying archives and their data coverage remain unverified.
+Alternate path checked:
+https://scholar.harvard.edu/sites/scholar.harvard.edu/files/rogoff/files/material_to_replicate_crr_a.pdf
+
+No market outcomes viewed. Next check alternate author sites and identify
+a dated FX and commodity panel for a separate test if recovery fails.

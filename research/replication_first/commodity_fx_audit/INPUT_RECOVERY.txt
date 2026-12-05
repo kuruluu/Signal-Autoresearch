@@ -1,0 +1,10 @@
+Issuer filings confirm one 2018 distribution with record date
+2018-12-26. Alpaca duplicated the same rate under that date, so retain
+only the earlier broker ex-date 2018-12-24. Join issuer payable dates
+to four broker ex dates and require matching per-share rates.
+2018: https://www.sec.gov/Archives/edgar/data/1328237/000156459019005072/dbc-10k_20181231.htm
+2019: https://www.sec.gov/Archives/edgar/data/1328237/000156459020007544/dbc-10k_20191231.htm
+2022/2023: https://www.sec.gov/Archives/edgar/data/1328237/000095017024019059/dbc-20231231.htm
+SEC search surfaced links to later filings incidentally. Only filings
+covering returns through 2023 were inspected. No later results used.
+Captured 1951 closes, 32 quotes and four distributions to local input.

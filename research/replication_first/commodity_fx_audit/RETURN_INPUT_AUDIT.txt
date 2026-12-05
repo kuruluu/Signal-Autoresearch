@@ -1,0 +1,13 @@
+Date-bounded DBC execution-coverage probe. Alpaca historical SIP returned
+eligible positive-size, non-crossed quotes within 09:31:00–09:31:02 ET
+on 2016-04-01, 2020-10-01 and 2023-10-02. On 2018-07-02 the two-second
+window was empty; starting at the same time with a four-minute window
+found the first valid quote at 09:31:04.071993 ET. No prices or returns
+were printed, scored, or used in the design.
+
+The corporate actions endpoint returned five cash distributions and no
+split rows in a non-paginated response for 2016-01-01 through 2023-12-31.
+This checks endpoint availability only. Validate dates, entitlement,
+cash credit, and completeness before replay. Apply a fixed window to
+both accounts and handle missing quotes identically. No sealed dates
+were requested.

@@ -1,0 +1,29 @@
+Quarterly commodity-currency proxy forecast, preregistered before scoring
+
+Data: date-bounded 1992–2023 FRED DEXUSAL, DEXCAUS, DEXUSNZ, DEXSFUS
+and PALLFNFINDEXM. Work with arithmetic quarterly means for commodity
+index levels and with last jointly available daily rates per quarter for FX.
+At each quarter-end t, define FX as the equally weighted change in log USD
+per foreign currency from t-1 to t; invert CAD and ZAR before taking logs.
+Require the joint FX date to be within seven calendar days of quarter-end
+and require all three index months in every quarter. Flag gaps before scoring.
+
+Forecast target: log commodity index change from quarter t to t+1.
+Benchmark: OLS intercept and lagged commodity growth ending in t-1.
+Candidate: same specification plus the contemporaneous FX basket change.
+Both models refit using an expanding window of origins through t-2 so
+training targets end by t-1. This gives commodity inputs one full quarter
+of lag. The lag is an assumed availability buffer; the series uses revised
+data and cannot establish actual historical vintages.
+
+Evaluate identical origins from 2005Q1 through 2023Q3 with at least 40
+training origins per forecast. Primary statistic is paired mean squared
+error improvement as a percentage of benchmark MSE. Quantify uncertainty
+by resampling paired errors using 5,000 circular moving-block draws
+(block size 4 quarters, seed 481), taking the percentile 95% interval.
+Report 2005–2013 and 2014–2023 origins separately as stability diagnostics.
+Also report a historical-mean benchmark with the same training boundaries.
+Advance to a separately registered tradable test only if the primary
+interval is wholly positive and both subperiods show lower candidate MSE.
+This test uses no leveraged positions or trading outcomes and cannot
+qualify on its own for any drawdown ranking. No sealed dates requested.
