@@ -1,0 +1,15 @@
+Post-review diagnostic registered before calculating matched contrasts.
+
+Reuse the exact original set of 230 complete months. Within each month,
+select an earlier window with three session intervals and the same
+number of calendar days as the late window. Require its exit on or
+before the late entry. Among eligible earlier windows choose the exit
+closest to the middle of the trading month by session index, breaking
+ties by earliest exit. Drop unmatched months from both sides and report
+their count. Apply the same 10-year zero pricing and repo subtraction.
+Compute the late-minus-control paired mean in bp and its 95% percentile
+interval using 5000 contiguous circular bootstrap draws with six-month
+blocks and seed 496. Preserve the excluded months as missing slots in
+the bootstrap calendar. Report subperiod means as diagnostics. Advance
+to separately registered IEF testing only if the paired interval lower
+bound is positive. The original gate and result are unchanged.

@@ -1,0 +1,3 @@
+Fresh aggregate replay exactly matched. An independent scalar price ratio and calendar-day repo sum matched the vectorized result to 1e-14 for December 2017.
+gsw_archive.xlsx SHA256 15b2670b2eb67752fe8a14da2dd7edac52358c957540350ab1572bceac0129a5
+repo_archive.xlsx SHA256 0b2da5f73587dc12d892bbb07541c90af12117bc45ee116baa0d94f8dee34329

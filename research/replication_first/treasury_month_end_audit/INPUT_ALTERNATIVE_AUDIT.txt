@@ -1,0 +1,9 @@
+Recovered date-bounded GSW parameters from a research code repository:
+https://github.com/miabrahams/PricingTermStructure/blob/6108a7ef99b74d65d1e23139f7270e6db86ece38/data/gsw_ns_params.xlsx
+The repository loader attributes its data to the Federal Reserve Board.
+Pinned workbook contains 7001 dated records from 1989-12-29 to
+2018-01-19 with BETA0 through BETA3, TAU1 and TAU2. It predates the
+sealed years. Independently validate curve evaluation and date joins
+before scoring. The full-month overlap with the NY Fed dealer survey
+is at most March 1998 through December 2017. Keep both raw archives
+local and label the comparison a partial replication.

@@ -1,0 +1,18 @@
+Published Table 1 example: about 25 bp per month of excess return on
+a 10-year zero over the final three trading days, 1990–2018. Compute
+the exact remaining maturity using calendar days divided by 365 and
+the Svensson curve. Carry overnight GC across non-trading calendar days
+with the paper's 360-day denominator.
+
+Federal Reserve curve source and model:
+https://www.federalreserve.gov/data/nominal-yield-curve.htm
+Do not download the rolling unrestricted file while 2024–2025 is sealed.
+Search for a dated archival vintage or date-filterable distribution.
+
+NY Fed primary dealer overnight Treasury GC survey:
+https://www.newyorkfed.org/markets/opolicy/operating_policy_180309
+Downloaded the static March 2018 release and checked first-column dates:
+5008 dated rows from 1998-02-20 through 2018-02-28. This misses early and
+late segments of the original sample. An overlap test is feasible if
+matching GSW inputs are recovered. Do not silently splice in SOFR for
+an exact replication. No return calculations run.

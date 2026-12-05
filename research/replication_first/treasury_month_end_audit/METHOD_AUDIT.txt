@@ -1,0 +1,15 @@
+Predictable End-of-Month Treasury Returns, author manuscript:
+https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2019/12/17-19.Schwarz.pdf
+
+The paper prices rolling-maturity zeros from the GSW Treasury curve
+and subtracts GC repo over the relevant calendar-day gaps. It compares
+the last t trading days with other days in the same month. The authors
+report their strongest results around three to five days and larger
+effects at longer maturities. Use three days as the initial fixed target
+without optimizing exit or best maturity. Check calendar and price
+construction before scoring. A separate executable transfer can match
+three-session exposure in IEF and compare after costs, including the
+interaction with Treasury auction settlement where data permit.
+First verify original GSW curve and repo history availability. Preserve
+the distinction between native repo-financed returns and a cash account.
+No market data accessed or outcome scored in this cycle.

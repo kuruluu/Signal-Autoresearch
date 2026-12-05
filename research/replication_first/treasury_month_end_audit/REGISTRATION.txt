@@ -1,0 +1,26 @@
+Preregistration for partial native Treasury month-end test
+
+Use the 10-year GSW zero, rolling from prior month-end to month-end
+for the paper's non-month-end and final-three-session comparisons.
+Primary unit is a monthly pair, with earlier path from prior month-end
+to three trading days before current month-end, and late path from that
+boundary to current month-end. For each path buy a fresh 10-year zero
+at start and mark the same zero at end, aging it by actual days / 365.
+Use continuously compounded Svensson yields in decimals. Subtract the
+sum of overnight GC repo rates times actual gaps / 360, using percent
+rates in decimal form and the rate on the funding interval start.
+Use the curve's dated observation sequence for trading boundaries.
+Exclude a month from both arms if any required overnight observation
+is missing. Before scoring verify curve/repo input fields and record
+months dropped. Unscored coverage check: 238 candidate months in March
+1998–December 2017, 233 with repo at all expected starts, 238 with repo
+at all late-path starts.
+
+Report late and earlier average monthly excess in bps, standard errors,
+late positive fraction, and paired late-minus-earlier mean. The paper's
+approximately 25 bp late mean is a magnitude reference from a broader
+sample. For the late mean and paired difference report circular moving-
+block percentile 95% intervals using six-month blocks, 5000 draws and
+seed 493. Require both lower bounds above zero to advance the historical
+effect toward IEF testing. Record 1998–2007 and 2008–2017 subperiod means
+as diagnostics. No same-era result will qualify a trading strategy.

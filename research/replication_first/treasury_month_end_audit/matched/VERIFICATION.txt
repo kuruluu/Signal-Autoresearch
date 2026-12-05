@@ -1,0 +1,1 @@
+Reusable scorer reproduced all registered matched diagnostic statistics exactly.

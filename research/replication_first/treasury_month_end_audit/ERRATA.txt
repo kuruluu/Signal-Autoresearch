@@ -1,0 +1,7 @@
+The date-only coverage count of 233 included three months with an
+explicit No data marker on a required repo date. Treat these markers
+as missing under the registered coverage rule. Eight months in total
+were excluded before any return was scored, yielding 230 pairs.
+The earlier interval has more time at risk than the late window.
+The registered whole-window contrast is preserved; any equal-duration
+comparison should be separately specified as a diagnostic or transfer.
