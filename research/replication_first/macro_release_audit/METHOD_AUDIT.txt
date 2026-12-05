@@ -1,0 +1,18 @@
+Savor and Wilson, How Much Do Investors Care About Macroeconomic Risk?
+https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2014/04/0906.pdf
+
+Selected the scheduled macro announcement versus other-session equity
+return contrast. The available author working paper reports a composite
+announcement premium. Verify final published sample and separate event
+definition before interpreting any component. Published employment,
+inflation and policy release clocks can differ; due-date heuristics
+must not replace primary release records. A payroll-only study is a
+fixed separate transfer if composite or old data cannot be recovered.
+The original close-to-close effect can include returns before the
+cash-market open, so intraday or overnight ETF exposure must be named
+and tested separately with cost and settlement accounting.
+
+P49 and P126 FOMC-related studies remain distinct and count in the
+broader scheduled-event family. Existing dated broad-market returns
+can support a historical diagnostic conditional on event recovery.
+No new return observations or orders.

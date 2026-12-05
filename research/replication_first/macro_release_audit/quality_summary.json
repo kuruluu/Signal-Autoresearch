@@ -1,0 +1,19 @@
+{
+  "reports": 96,
+  "matching_regular_market_dates": 94,
+  "market_closed": [
+    "2021-04-02",
+    "2023-04-07"
+  ],
+  "source_urls": [
+    "https://www.bls.gov/schedule/2016/home.htm",
+    "https://www.bls.gov/schedule/2017/home.htm",
+    "https://www.bls.gov/schedule/2018/home.htm",
+    "https://www.bls.gov/schedule/2019/home.htm",
+    "https://www.bls.gov/schedule/2020/home.htm",
+    "https://www.bls.gov/schedule/2021/home.htm",
+    "https://www.bls.gov/schedule/2022/home.htm",
+    "https://www.bls.gov/schedule/2023/home.htm"
+  ],
+  "sha256": "a14bdde368519a6d7b4a35a5b6540e656b3a346f782976265a0bcade89e16b60"
+}

@@ -1,0 +1,16 @@
+Savor and Wilson published comparison: 1958–2009 average market excess
+return of 11.4 bp on composite announcement dates versus 1.1 bp otherwise.
+That joint inflation, employment and interest-rate result is not a
+payroll-only target.
+
+BLS 2023 schedule lists 12 Employment Situation releases at 08:30 ET.
+Date-only verified excerpt: 01-06, 02-03, 03-10, 04-07, 05-05, 06-02,
+07-07, 08-04, 09-01, 10-06, 11-03, 12-08. April 7 is a Good Friday
+candidate and needs venue overlap verification before forming a trade.
+Schedules for 2019 and 2020 also exist. The initial direct batch HTTP
+request was denied 403, so no complete local 2016–2023 panel was
+generated. Browser search excerpts establish a separate recovery route.
+No release surprise values or return outcomes scored.
+
+https://www.cambridge.org/core/product/identifier/S002210901300015X/type/journal_article
+https://www.bls.gov/schedule/2023/home.htm

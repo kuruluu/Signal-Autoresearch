@@ -1,0 +1,33 @@
+Payroll-only SPY timing transfer, registered before returns
+
+Use the 94 BLS Employment Situation dates matching SPY sessions during
+2016–2023. Preserve both closed Good Friday dates as exclusions.
+Select one earlier non-event session of the same weekday per event,
+within 28 calendar days, matching the early-close classification.
+Process events in order and never reuse control dates. Restrict control
+dates to the same 2016–2023 window. If no match, exclude that pair with
+the reason before viewing returns.
+
+Compute paired adjusted close-to-open and adjusted open-to-close log
+returns. Sum them for the close-to-close decomposition. The overnight
+diagnostic includes the 08:30 release and cannot be captured by entering
+at the regular open. Report mean paired differences for all components.
+Primary historical tradability diagnostic uses independent $10,000
+whole-share, open-to-close accounts on the matched events and controls.
+Reuse the prior Ariel simulator: raw opens/closes, buy and sell same
+session, T+3 before September 5 2017 otherwise T+2, no dividends
+on an intraday position, no leverage, borrowing, cash yield or external
+financing, costs 5 and 15 bp per side.
+Advance only if stressed candidate CAGR is positive, net CAGR exceeds
+control by at least +0.5 percentage points and 95% lower bound on
+paired annualized log-equity growth difference is positive. Paired
+stationary bootstrap uses daily account returns, length 21 sessions,
+10000 draws and seed 475. Report CAGR, daily drawdown, pair counts,
+fill counts and both cost cases. Prior research viewed this market span.
+This is a payroll-only proxy and does not replicate the composite
+published result. No strategy rank or trade follows directly.
+
+SPY data SHA-256:
+7019af1ceeac8b4305fc321f882de1ec3669253f250793cdc941f93744432640
+BLS date list SHA-256 with normalized LF:
+a14bdde368519a6d7b4a35a5b6540e656b3a346f782976265a0bcade89e16b60

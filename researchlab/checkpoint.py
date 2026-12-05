@@ -6,7 +6,8 @@ from paperlab.credentials import read_credentials
 ROOT=Path(__file__).resolve().parents[1]
 ROOT_FILES={'.gitignore','README.md','SIGNAL_RESEARCH_HANDOFF.txt','SIGNAL_SIMILARITIES.txt',
             'config.json','pyproject.toml','research.ps1','run.ps1'}
-RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/protocol.json'}
+RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/protocol.json',
+                'research/replication_first/macro_release_audit/RELEASE_DATES.txt'}
 OWN_RECORDS={'registration.json','results.json','result.json','completion.json','INTERPRETATION.txt',
              'DISPOSITION.txt','AUDIT.txt','METHOD_AUDIT.txt','TARGETS.txt','PREDICTOR_AUDIT.txt',
              'ABORTED_INPUT_CHECK.txt','CONTROL_TIMING.txt','ACCESS_AUDIT.txt','INPUT_RECOVERY.txt',
