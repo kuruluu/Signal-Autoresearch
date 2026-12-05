@@ -1,0 +1,7 @@
+{
+  "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2011-01-01&end_time=2018-12-31&page_size=10000",
+  "sha256": "258bb2c984f166dd1f4f7b922a4df91b71bb2dad0ef1063d51a3556e493414d8",
+  "rows": 2922,
+  "first": "2011-01-01",
+  "last": "2018-12-31"
+}

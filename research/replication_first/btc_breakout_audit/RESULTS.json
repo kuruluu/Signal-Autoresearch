@@ -1,0 +1,70 @@
+{
+  "scored_days": 2870,
+  "first_fill": "2011-02-21",
+  "last_mark": "2018-12-31",
+  "cost_bps": {
+    "10": {
+      "strategy": {
+        "cagr": 0.8307442216512517,
+        "max_drawdown": 0.6410279105708899,
+        "drawdown_within": {
+          "0.5": false,
+          "0.3": false,
+          "0.2": false
+        },
+        "ending_equity": 1157794.6455221425,
+        "fills": 256,
+        "exposure": 0.12369337979094076
+      },
+      "buyhold": {
+        "cagr": 1.9092217893427916,
+        "max_drawdown": 0.9274863345469115,
+        "drawdown_within": {
+          "0.5": false,
+          "0.3": false,
+          "0.2": false
+        },
+        "ending_equity": 44074516.99495138,
+        "fills": 1,
+        "exposure": 1.0
+      },
+      "strategy_sharpe": 1.4216368704222389,
+      "benchmark_sharpe": 1.5587071633278935,
+      "sharpe_gap": -0.13707029290565464
+    },
+    "25": {
+      "strategy": {
+        "cagr": 0.7434270017205016,
+        "max_drawdown": 0.642640599126151,
+        "drawdown_within": {
+          "0.5": false,
+          "0.3": false,
+          "0.2": false
+        },
+        "ending_equity": 788609.3350963605,
+        "fills": 256,
+        "exposure": 0.12369337979094076
+      },
+      "buyhold": {
+        "cagr": 1.9086674499153826,
+        "max_drawdown": 0.9274863345469115,
+        "drawdown_within": {
+          "0.5": false,
+          "0.3": false,
+          "0.2": false
+        },
+        "ending_equity": 44008570.08672958,
+        "fills": 1,
+        "exposure": 1.0
+      },
+      "strategy_sharpe": 1.3294033196228603,
+      "benchmark_sharpe": 1.5585250874371142,
+      "sharpe_gap": -0.22912176781425386
+    }
+  },
+  "stress_paired_sharpe_interval": [
+    -0.8466702602336065,
+    0.4973976196964178
+  ],
+  "advance": false
+}

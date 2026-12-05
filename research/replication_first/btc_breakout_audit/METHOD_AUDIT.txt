@@ -1,0 +1,18 @@
+Gerritsen et al., The profitability of technical trading rules in the Bitcoin market
+https://dirkgerritsen.nl/uploads/gerritsen_et_al_2020_bitcoin_trading_rules.pdf
+https://www.sciencedirect.com/science/article/pii/S1544612319303770
+
+Focus the next paper on the published trading-range-breakout family.
+Use one long/cash variant grounded in the paper, fixed before local
+outcomes. Audit the exact rule, lookback, holding logic and Sharpe
+benchmark before choosing it. Preserve the full count of the paper's
+tested variants. This differs from P119 weekly return regression and
+the most recent volatility forecast. It shares a trend hypothesis family
+with prior price-only rules.
+
+The cached Coin Metrics index ends May 2018 while the paper ends January
+2019. The original comparison also used 2010 history for initial
+moving-average warmup. Any result on the current cache needs an explicit
+partial label. A later permitted venue-specific price series and matched
+execution timestamps would be required to assess fills and costs.
+No returns inspected following candidate selection.

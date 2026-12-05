@@ -1,0 +1,33 @@
+Bitcoin 50-day breakout transfer, registered before outcomes
+
+Use the fingerprinted Coin Metrics UTC BTC PriceUSD series 2011-01-01
+through 2018-12-31. On each day compare the index level to the maximum
+of the preceding 50 calendar-day observations, excluding today. Strict
+breakout above that maximum selects long. Every other valid signal
+selects cash, including equality. Form the signal before the next
+daily mark, enter or exit at that next mark, and measure return to the
+following mark. This extra delay and index fill proxy define a separate
+causal timing transfer. Score all eligible dates with a complete
+next-mark trade and subsequent mark, beginning after warmup.
+
+Start both accounts from $10,000. Compare against always-long Bitcoin
+from the same first fill at the same fee. Use fractional spot units,
+zero cash yield, whole portfolio allocation when long, no leverage
+and no shorting. Charge 10 and 25 bp per trade side as all-in cost
+sensitivities. Mark terminal equity without forced liquidation. Adjust
+equity at each rebalance for fees exactly once and report fills,
+exposure, net CAGR and daily max drawdown. The index is a price proxy,
+so no fill or broker availability claim follows.
+
+Primary endpoint: annualized Sharpe difference at 25 bp, with
+zero benchmark cash rate. Use paired stationary bootstrap on daily net
+returns, mean block length 21 days, 10,000 paths, seed 426. Advance
+to execution research only if stressed net CAGR is positive, annualized
+Sharpe exceeds buy-and-hold by at least 0.10 and the paired 95% lower
+bound is positive. The threshold is a diagnostic selection criterion.
+Report 50/30/20% observed drawdown comparisons without ranking.
+No other lookbacks, rule variants or cost overrides. Alternate price
+source, sample and cash assumptions preclude a native replication claim.
+
+Input SHA-256:
+258bb2c984f166dd1f4f7b922a4df91b71bb2dad0ef1063d51a3556e493414d8

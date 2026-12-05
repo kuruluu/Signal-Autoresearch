@@ -1,0 +1,9 @@
+The Methods state last sample date December 31, 2018 while the abstract
+and statistical discussion refer to January 2019. Use explicit Methods
+endpoint in the bounded alternate series. Appendix date/timing and cash
+benchmark need separate handling. Strategy 2 holds BTC only upon a buy
+signal, using cash on sell and neutral days. It does not stay invested
+until a downside breakout. Published lookbacks are 50/150/200 days.
+Select 50 as the shortest listed breakout horizon before outcomes.
+Coin Metrics is neither Mt Gox nor CoinMarketCap; a partial transfer
+must preserve that difference and missing warmup. No outcomes scored.

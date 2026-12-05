@@ -1,0 +1,1 @@
+Exact replay matched all saved aggregates. Independent cash and fractional-unit accounting verified trades, exposure, ending equity and drawdown for both accounts and fee scenarios. Trade decisions used the preceding daily mark and the 50 marks before it.
