@@ -1,0 +1,15 @@
+Databento documents CME Globex historical depth coverage beginning
+in June 2010 and a protocol change in May 2017. A bounded 2017–2023
+ES trades and MBP-1 request, plus bounded MES quotes over its listing
+period, is therefore a plausible modern partial test. Verify schema,
+aggressor flag availability, contract symbology and terms before use.
+https://databento.com/docs/datasets/glbx-mdp3
+https://databento.com/docs/api-historical/basics?lang=python
+
+No Databento credentials are exposed to this workspace environment.
+The historical endpoint requires provider access. The journal article
+page was inaccessible during supplement verification, and the NY Fed
+landing page did not expose a data/code link in the indexed text.
+No open replication tick panel was verified. Store this as a candidate
+data blocker and revisit when appropriately bounded trades and quotes
+become available. No request for any paid entitlement or raw data made.

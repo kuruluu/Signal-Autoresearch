@@ -1,0 +1,50 @@
+{
+  "release_count": 95,
+  "range": [
+    "2016-01-12",
+    "2023-12-08"
+  ],
+  "missing_months": [
+    "2019-01"
+  ],
+  "release_clock_et": "12:00:00",
+  "source_sha256": {
+    "oce-wasde-report-data-2016-01-to-2020-12.zip": "1cffbc4aa0ec436c832afb306b19631eaac42c2aaf3fffbf8dd9923052bfefb5",
+    "oce-wasde-report-data-2021-01.csv": "97de043d57311428fd97f0bc818d28caa49b7ab702dc63d0dda19dda8dedd611",
+    "oce-wasde-report-data-2021-02.csv": "2a9a3652a6070c6f783763baa84a879b26c1d7cf3f9febdcfed5fe391df400bc",
+    "oce-wasde-report-data-2021-03.csv": "56e243514492c6689c3210b9c3e790ea4ed338c781308ac0a32308e92d3f1868",
+    "oce-wasde-report-data-2021-04.csv": "d9b53ced9d775ce4fe791ca1dd1d10a8b049b1b6d8e028abca36aabac4a17c3c",
+    "oce-wasde-report-data-2021-05.csv": "18bb4d0e9791b4516783d569e0e41fb1cf78b94e8becaf405526bb5cfce78192",
+    "oce-wasde-report-data-2021-06.csv": "42703b936e220e36608aefb3c37491e903fd5f9ee916cc5e7f7edb1eb03c00eb",
+    "oce-wasde-report-data-2021-07.csv": "79177041ebfca324ebbe0a24dbb585dd464e446e12c00357c2e05437861d0f3e",
+    "oce-wasde-report-data-2021-08.csv": "fd12efc19d48d2abb791460cb6b681a4973c4c6c499160be9bc1593c56dd9402",
+    "oce-wasde-report-data-2021-09.csv": "ab03e8474ad438b73492d141c5319db68e902bf2a0b04b76497e3f3bfcf21c76",
+    "oce-wasde-report-data-2021-10.csv": "f8f9f619a52c6698081032ddad974db6920ff3b78dbdfe6e54f532172d247acd",
+    "oce-wasde-report-data-2021-11.csv": "d19da221bc1e5639994eb7ab1f7d6c00ef952fc5b71a8ab337644f2857e38831",
+    "oce-wasde-report-data-2021-12.csv": "6a5e31cf3788fdd48f188f3d9261728f17f441d0b12a7727ec935ef74ff8b086",
+    "oce-wasde-report-data-2022-01.csv": "6f47150a013611cf9956cf19a27c8ae7a70b7eb0381354a6601c15ddd58bbf1c",
+    "oce-wasde-report-data-2022-02.csv": "a4bcc1284d25779b24f194b80d938b1d2020f9fa486d87612daf8641ede556b6",
+    "oce-wasde-report-data-2022-03.csv": "44ef24029652393eac5ac0b078a3999653e7e038ce979c77db96693bd573ec48",
+    "oce-wasde-report-data-2022-04.csv": "99f0ed99e4f83af9a2cfaf276005c1a98e6301bfac24c29b6dc54461c2615489",
+    "oce-wasde-report-data-2022-05.csv": "bd67790fd8c4fdb5567ddd85e090f8d900e1a8931fa29ae3aad6522bd8ef8655",
+    "oce-wasde-report-data-2022-06.csv": "8c6aaacd36168aa28c9f9c11fe9c3aea8570f49822e6b207fa97c22d0741dff3",
+    "oce-wasde-report-data-2022-07.csv": "203421046b9d3712aaf5da7fc8036bc82851109315e6414766469f5ffda9e028",
+    "oce-wasde-report-data-2022-08.csv": "3cef4a99dd5cd2bff1c4bf14e717f061fb93bdfb638f30d227c6075efa5cc252",
+    "oce-wasde-report-data-2022-09.csv": "059abb11c127c4165006d012bd659a50a9b6f5f7eabba933e88886e18183e540",
+    "oce-wasde-report-data-2022-10.csv": "2a10fb1353a3119352776282fccce17b7015cfce154361d1764a48d01505a4f3",
+    "oce-wasde-report-data-2022-11.csv": "bf924ac77e945baf6ee02641f9c423eb52aef5662ad1d11cd656249d12f62cf2",
+    "oce-wasde-report-data-2022-12.csv": "de3a08249ba6cce1074d0bc6b9c7e0af9fdbd7c16de8efaf9316e1ae98a8eb12",
+    "oce-wasde-report-data-2023-01.csv": "232299f407b45aff9030a071cebc85cfb9bc342ccb77d8928c1b9df52ff3b549",
+    "oce-wasde-report-data-2023-02.csv": "4d8426eeb40bcc8a820f7411e90cec7a33b7e2e03088f5e5626f83db6c4619e4",
+    "oce-wasde-report-data-2023-03.csv": "9b8842bb335103beb2270ebc66aa5abba00f739cbdfbbcfffc9a2f3bdf6a15be",
+    "oce-wasde-report-data-2023-04.csv": "f705b2e8f5388159812317508771ce9433c75704e6c84fe4611b93b8c4de4f71",
+    "oce-wasde-report-data-2023-05.csv": "e7384e79f0a4ceaa59bb06c808c15e58e31c9a732922cd574c730c5a8c92be68",
+    "oce-wasde-report-data-2023-06.csv": "486fa51ae524086cff1f91a9b9e055d7e54dd0bc0ce2ab0c916c9881a54947ee",
+    "oce-wasde-report-data-2023-07.csv": "abdbfa20a79be73a04bb5b0484ff9bb63a3a8eae953e45889563a599e50e5307",
+    "oce-wasde-report-data-2023-08.csv": "2397541413967847a06bb49e9129e56d24839eeda2d47b9287643879b91a29dd",
+    "oce-wasde-report-data-2023-09.csv": "ffbdfce60e7b02c6d0bb407ae52e1872918bccd56473921223c36ce2885a8ec1",
+    "oce-wasde-report-data-2023-10.csv": "59905f5c4ebe6f247c6d2c92a2f2c2e697e15013a9da4a3f31402c5e32c9e6d0",
+    "oce-wasde-report-data-2023-11.csv": "6eaeec7577af66c16d8950ec4adca815f69eb502697a1f229e5065da39491da9",
+    "oce-wasde-report-data-2023-12.csv": "dc54139bc20db03f780d453d176a7e449652f3d8586bd5864beb1f681136f12f"
+  }
+}

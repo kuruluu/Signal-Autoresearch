@@ -1,0 +1,20 @@
+USDA Azure edge directly served both the bounded 2016–2020 historical
+ZIP (one combined CSV) and July 2023 monthly CSV. Both schemas include
+release date, release time, marketing year, status, unit, and value.
+Metadata scan found 59 unique releases from 2016-01-12 through
+2020-12-10, all reporting noon release time. The archived sequence
+has one fewer month than the nominal calendar range. Reconcile that
+gap before using consecutive vintages.
+
+Exact balance sheet filters: ReportTitle =
+U.S. Soybeans and Products Supply and Use (Domestic Measure);
+Commodity = Oilseed, Soybean; Region = United States; Unit =
+Million Bushels. Relevant attributes are Ending Stocks and Use, Total.
+July 2023 includes three marketing years with different flags.
+Fix the active marketing-year convention and join comparable
+vintages before computing revisions. Reject an annual label roll
+where the prior report lacks the newly designated marketing year.
+
+https://usda.azureedge.us/sites/default/files/documents/oce-wasde-report-data-2016-01-to-2020-12.zip
+https://usda.azureedge.us/sites/default/files/documents/oce-wasde-report-data-2023-07.csv
+Raw metadata and field coverage checked; no price outcomes scored.

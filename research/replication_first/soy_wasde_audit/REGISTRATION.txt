@@ -1,0 +1,39 @@
+Pre-outcome SOYB WASDE mechanism and directional diagnostic
+
+Evaluate noon ET WASDE dates from January 2018 through December 2023.
+Use the active U.S. soybean marketing year beginning September 1.
+Define the pre-release stocks-to-use ratio from the previous published
+report for that same marketing year. Compare it with an expanding
+median of all prior available active-year ratios, starting in 2016,
+with at least 23 historical ratios. Strictly below is low; equality
+is ordinary. Freeze every classification and matching date without
+using market prices. Record the gap before February 2019.
+
+Pair each full-session event with the first unused full-session weekday
+at offsets -7, +7, -14, +14 calendar days in that order, bounded by
+2018–2023. Exclude any date with a WASDE release. Assign controls in
+chronological event order. Keep matched event/control quality together.
+Require at least 45 observed pairs and at least 15 in each regime.
+
+Capture the last valid positive-size, uncrossed SIP quote in
+[11:58,12:00) and the first valid quote in [12:05,12:06) and
+[12:30,12:31), all America/New_York. Do not replace a failed control
+after viewing prices. Score the event-minus-control difference in
+absolute log-midpoint move from decision to 12:05. Primary regime
+contrast is low minus ordinary mean event-control difference.
+Report both regime means and the 12:30 persistence as diagnostics.
+Bootstrap with paired circular calendar blocks of six release months,
+5000 draws, seed 540, retaining missing scheduled slots. Advance the
+volatility mechanism only if both overall and regime-contrast 95%
+interval lower bounds exceed zero.
+
+Separate directional diagnostic: compute current minus previous stocks-
+to-use for the same marketing year. Among nonzero revisions, sign an
+event's 12:05 to 12:30 return opposite to the revision. Pair with the
+same signed control return and report midpoint advantage and a paired
+bootstrap interval, with the same resampling. No shorting assumptions
+or hypothetical execution gains. Consider an executable transfer only
+if midpoint advantage is positive with lower interval above zero and
+both revision directions have positive point estimates. Use a separate
+registered $10000 quote replay if warranted. No price data outcomes
+were scored before this registration. No orders and no sealed dates.

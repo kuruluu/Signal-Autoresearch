@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 530
-Captured all 1095 spot closes and 156 weekly basis observations from 48 bounded contract-month files. No missing weekly timestamps.
-Evidence: crypto_carry_audit/quality_summary.json
-Next: Implement and verify matured-label forecasts before scoring.
+CYCLE 542
+Started resumable SOYB capture over 426 frozen quote windows and verified 43 checkpoint records.
+Evidence: soy_wasde_audit/calendar_quality.json
+Next: Monitor capture to completion and verify paired regime coverage.
 
-CYCLE 531
-Scored 79 complete BTC forecasts. Adding basis increased skew MSE 2.88 percent and had a positive skew slope in all fits. Return MSE also worsened.
-Evidence: crypto_carry_audit/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review the proxy failure, verify scoring and publish the wave.
+CYCLE 543
+Scored 53 SOYB pairs. Absolute release moves were larger, but low-inventory interaction interval crossed zero and delayed directional average was negative.
+Evidence: soy_wasde_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and verify the fixed results, then publish the wave.
 
-CYCLE 532
-Independently reconstructed both BTC targets and reproduced all four forecast MSEs on 79 fixed origins.
-Evidence: crypto_carry_audit/VERIFICATION.txt
-Next: Publish the failed crypto transfer and proceed to the next paper.
+CYCLE 544
+Independent midpoint-ratio replay reproduced SOYB headline estimates and exact pair exclusions.
+Evidence: soy_wasde_audit/VERIFICATION.txt
+Next: Publish the failed transfer and choose the next distinct paper.

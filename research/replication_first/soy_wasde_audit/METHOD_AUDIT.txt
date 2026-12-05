@@ -1,0 +1,20 @@
+Adjemian (2012), Quantifying the WASDE Announcement Effect.
+https://doi.org/10.1093/ajae/aar131
+https://www.ers.usda.gov/amber-waves/2012/june/wasde
+
+Paper studies cotton, soybeans and hard red winter wheat futures,
+not corn. It estimates an announcement volatility effect and reports
+greater impact for soybeans and wheat when inventories are low.
+Its rapid-incorporation finding is a reason to test remaining
+post-release information before committing to a trading rule.
+
+Focus first on soybeans. Verify dates and carryover measures as
+published in historical WASDE vintages. For a modern mechanism test,
+use an inventory condition known before the release and compare
+release windows with matched weekdays and times. A separate possible
+directional transfer uses the released U.S. stock-to-use revision
+after a conservative processing delay, with matched benchmark and
+net returns. A published revision is not an analyst surprise; keep
+that distinction. If reliable soybean futures quotes are unavailable,
+audit SOYB market coverage as a fund proxy with futures-roll exposure.
+No market observations collected.

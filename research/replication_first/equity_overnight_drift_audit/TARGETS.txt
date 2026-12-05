@@ -1,0 +1,18 @@
+2022 staff-report vintage: Refinitiv Datascope Select tick trades and
+quotes for ES; core near-continuous sample January 1998–December 2020.
+Returns are best bid/offer midquote changes. Closing relative signed
+volume uses signed trade quantities, not the sign of a daily return.
+Table V conditions hourly returns on closing RSV. The appendix
+examines a 15:15–16:15 ET variant; do not assume that fixed clock is
+the primary sample-wide definition because maintenance hours change.
+DST comparisons exclude London/New York offset different from five
+hours in portions of the paper. Exact main-window mechanics require
+further extraction or original code.
+
+A methodological search incidentally surfaced a later follow-up
+abstract spanning later years. Its outcomes were excluded from this
+audit. Do not query any later market observations.
+https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr917.pdf
+https://doi.org/10.1093/rfs/hhad020
+No original data package was verified. Next check publication
+supplement and bounded futures archive provider coverage.

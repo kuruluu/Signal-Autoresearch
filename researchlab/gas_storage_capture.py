@@ -30,8 +30,9 @@ def quote_window(date, window):
 
 
 class Capture:
-    def __init__(self, broker):
+    def __init__(self, broker, symbol="UNG"):
         self.broker = broker
+        self.symbol = symbol
         self.lock = threading.Lock()
         self.next_request = 0.0
 
@@ -42,7 +43,7 @@ class Capture:
                 time.sleep(delay)
                 self.next_request = time.monotonic() + 0.36
             try:
-                return self.broker.request("/v2/stocks/UNG/quotes", params, data=True)
+                return self.broker.request(f"/v2/stocks/{self.symbol}/quotes", params, data=True)
             except ApiError as exc:
                 if exc.status not in (429, 500, 502, 503, 504) or attempt == 4:
                     raise

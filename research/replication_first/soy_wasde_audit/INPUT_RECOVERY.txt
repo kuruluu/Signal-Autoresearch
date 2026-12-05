@@ -1,0 +1,16 @@
+USDA historical WASDE index identifies as-published values and monthly
+2021–2023 files plus a 2016–2020 ZIP. Direct USDA host requests for
+the bounded ZIP and July 2023 CSV returned 403. USDA Azure edge host
+served the bounded 2016–2020 ZIP (2,419,809 bytes, HTTP 200), and the
+official ESMIS July 2023 PDF served successfully (947,047 bytes).
+The probe checked access and file sizes only.
+
+https://www.usda.gov/historical-wasde-report-data-3
+https://usda.azureedge.us/sites/default/files/documents/oce-wasde-report-data-2016-01-to-2020-12.zip
+https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/s7527s86m/cc08jx83b/wasde0723.pdf
+
+SOYB SIP presence check in 15-second windows from 11:59:45,
+12:05 and 12:30 ET on July 2016, 2020 and 2023 sample release days
+found eight valid quotes out of nine. The 2020 pre-release window
+was empty. Before scoring, choose a single timing convention and
+use a strictly pre-release quote with age limits. No prices scored.

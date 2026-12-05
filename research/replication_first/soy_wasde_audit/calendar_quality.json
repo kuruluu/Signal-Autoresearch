@@ -1,0 +1,10 @@
+{
+  "release_count": 71,
+  "matched": 71,
+  "matched_regimes": {
+    "low": 43,
+    "ordinary": 28
+  },
+  "calendar_sha256": "c1f0d869409872664dba7911da1fb9b8b0ab04fa274504aed268de4a31078d99",
+  "vintages_sha256": "6ec23c1a98c8e3c1bc1f524ddd9d453919879693206a9bc1a6e55e9c800c1eba"
+}

@@ -9,7 +9,8 @@ ROOT_FILES={'.gitignore','README.md','SIGNAL_RESEARCH_HANDOFF.txt','SIGNAL_SIMIL
 RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/protocol.json',
                 'research/replication_first/macro_release_audit/RELEASE_DATES.txt',
                 'research/replication_first/muni_cef_january_audit/roster_screen.json',
-                'research/replication_first/muni_cef_january_audit/ACTION_AUDIT.txt'}
+                'research/replication_first/muni_cef_january_audit/ACTION_AUDIT.txt',
+                'research/replication_first/soy_wasde_audit/calendar_quality.json'}
 OWN_RECORDS={'registration.json','results.json','result.json','completion.json','INTERPRETATION.txt',
              'DISPOSITION.txt','AUDIT.txt','METHOD_AUDIT.txt','TARGETS.txt','PREDICTOR_AUDIT.txt',
              'ABORTED_INPUT_CHECK.txt','CONTROL_TIMING.txt','ACCESS_AUDIT.txt','INPUT_RECOVERY.txt',

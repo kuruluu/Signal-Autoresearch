@@ -1,0 +1,17 @@
+Boyarchenko, Larsen and Whelan, The Overnight Drift.
+https://www.newyorkfed.org/research/staff_reports/sr917
+https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr917.pdf
+
+The staff report studies near-continuous S&P 500 futures and reports
+about 1.48 bp per day in its 02:00–03:00 ET window. It also reports
+asymmetry after U.S. selloffs versus rallies. Prioritize verifying
+the conditional effect because the small unconditional drift faces
+commissions, spread and whole-contract granularity at USD 10,000.
+Record calendar conventions from the paper before specifying a new
+test, including U.S./European daylight-saving mismatches.
+
+Find bounded ES intraday records for the paper-side measurement and
+independent MES bid/ask/depth for any executable transfer. A regular
+session ETF proxy cannot observe this hour. Assess overnight margin,
+point value, tick size, roll and holiday constraints before a replay.
+No futures data acquired and no orders requested.
