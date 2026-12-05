@@ -1,0 +1,17 @@
+Lou, Yan and Zhang, Anticipated and Repeated Shocks in Liquid Markets
+https://doi.org/10.1093/rfs/hht034
+https://personal.lse.ac.uk/LOUD/Shocks.pdf
+
+Select the reported price recovery after Treasury auctions. Identify
+the exact maturity, sample, reference security, auction event clock
+and holding horizon from the author manuscript before outcomes.
+Official Fiscal Data provides dated auction and announcement metadata:
+https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data
+Request only bounded historical fields. Audit reopenings, cash
+management and dominance of regular auctions. Widening yield and
+rising bond price have opposite signs. Do not treat constant-maturity
+yield changes as dollar returns or an executable on-the-run series.
+
+Potential IEF transfer requires a separate registration, matched
+timing comparator, yield and price distinction and several-day holding
+cost accounting. No data outcomes examined in paper selection.

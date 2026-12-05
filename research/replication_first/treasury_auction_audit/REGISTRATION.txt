@@ -1,0 +1,43 @@
+IEF post-auction transfer, registered before outcomes
+
+Use verified Treasury note auction dates in 2016–2023 for records with
+either current term or original term of 10-Year. Include reopenings.
+Require a recorded announcement date before the auction and a regular
+exchange session on the auction date. Keep the 145-event date eligibility
+audit, including the retained five-session edge buffer. Use raw IEF bars
+and issuer distributions. No sealed data. No assertion of exact replication.
+
+For candidate and control, simulate independent ,000 cash accounts.
+Candidate enters at the next exchange open after auction and exits at
+the sixth post-auction open, hence five open-to-open intervals. Control
+enters ten exchange sessions before the candidate entry and exits five
+sessions after its own entry. Both have the same weekday where no closure
+intervenes. That earlier interval serves as a timing comparator and can
+overlap another auction. Do not recompute control dates based on returns.
+Exclude pairs with either scheduled entry outside 2016–2023. Report
+calendar counts and that comparator's possible auction contamination.
+
+Each account independently skips entries while holding or when full sale
+proceeds are still unsettled. Exit first, and skip a same-session entry.
+Whole shares, long only, no cash yield or leverage. Debit 5 or 15 bp per
+side from opening fill proxies. For sale before 2017-09-05, settle after
+three exchange sessions, otherwise after two. Record issuer entitlement
+at ex-date before opening fills, recognize the receivable in close equity
+and spend only from the first session strictly after payable date.
+Both accounts mark daily from 2016 first to 2023 last trading session.
+No held shares at the terminal mark. Report event, skip and fill counts.
+
+Also report descriptive gross adjusted-open post/pre event returns on the
+eligible paired dates (without account constraints). This mechanism screen
+is separate from the raw-share ledger. Primary economic endpoint is
+annualized net CAGR difference at 15 bp. Advance only if candidate CAGR
+positive, difference at least +0.5 percentage points and lower 95% bound
+for annualized paired log-growth difference above zero. Stationary paired
+daily bootstrap, 10,000 paths, 21-session mean block, seed 463. Report
+observed drawdown versus 20/30/50% thresholds as diagnostics. No ranking,
+fill or independent confirmation claim follows from this development test.
+
+Frozen SHA-256:
+research/data/treasury_10y_auction_metadata.json 5f3762d76a6bd66e942fe7ec5c04bd0824380d896e9e2875c7ad3c40037c67ad
+research/data/IEF.csv 3e4508996a0ff3149e272c881e20db43f3f8971aef0c7ba3a244a97ec3fc119e
+research/data/allocation_band_001_ief_issuer.json b050d6f804e2e288bfa819594aa08459b23af26f2ab74d2c37e52929d789d9a6

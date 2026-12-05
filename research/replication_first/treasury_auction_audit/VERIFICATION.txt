@@ -1,0 +1,27 @@
+{
+  "historical_term_counts": {
+    "9-Year 6-Month": 5,
+    "10-Year": 112,
+    "9-Year 9-Month": 30,
+    "9-Year 11-Month": 22,
+    "9-Year 3-Month": 1,
+    "9-Year 10-Month": 1
+  },
+  "historical_exact_term_dates": 111,
+  "historical_original_term_inclusive_dates": 170,
+  "modern_feasible_events": 145,
+  "modern_exclusions": [
+    "2019-06-21"
+  ],
+  "modern_event_counts_by_year": {
+    "2016": 18,
+    "2017": 18,
+    "2018": 18,
+    "2019": 19,
+    "2020": 18,
+    "2021": 18,
+    "2022": 18,
+    "2023": 18
+  },
+  "overlap_pairs_in_five_session_windows": 6
+}

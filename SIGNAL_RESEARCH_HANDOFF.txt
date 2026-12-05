@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 457
-Froze fifth-to-final half-hour GLD forecasts, bounded SIP hash and fixed prior-only benchmark.
-Evidence: gld_intraday_audit/REGISTRATION.txt
-Next: Score the registered GLD forecast.
+CYCLE 463
+Froze the IEF five-session auction transfer, earlier matched holding windows, account costs and settled-cash mechanics.
+Evidence: treasury_auction_audit/REGISTRATION.txt
+Next: Implement and score the fixed replay; verify issuer event coverage first.
 
-CYCLE 458
-Scored fixed GLD half-hour transfer. OOS MSE reduction -0.056% on 746 sessions. Advance=False.
-Evidence: gld_intraday_audit/RESULTS.json
-Next: Independently verify forecast timing and complete the scheduled review.
+CYCLE 464
+Ran the registered IEF auction replay with 144 paired events and hand-checked entitlement and settlement. Advance=False.
+Evidence: treasury_auction_audit/RESULTS.json
+Next: Independently verify result, series and comparator limitations before review.
 
-CYCLE 459
-Independently verified GLD forecast losses and closed the fixed SIP branch.
-Evidence: gld_intraday_audit/VERIFICATION.txt, gld_intraday_audit/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct scheduled review and publish the completed research wave.
+CYCLE 465
+Verified the IEF replay and clarified the auction-overlap count for controls. Closed fixed implementation without retuning.
+Evidence: treasury_auction_audit/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct required review and publish the result.

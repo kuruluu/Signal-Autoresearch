@@ -1,0 +1,8 @@
+Fresh replay exactly reproduced the saved account results. The IEF transfer
+lost money under both cost scenarios and failed the registered threshold.
+The main output counts 38 control windows containing an auction among
+retained paired events; counting all archived matching auction dates gives
+39 control windows. Control contamination limits inference
+about the event mechanism. It does not alter the candidate account loss.
+The raw opening prints are execution proxies. Preserve the test without
+retuning, and keep the unresolved historical security-price study separate.

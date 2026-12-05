@@ -1,0 +1,25 @@
+{
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=cusip%2Cauction_date%2Cannouncemt_date%2Cissue_date%2Cmaturity_date%2Csecurity_term%2Coriginal_security_term%2Creopening&filter=auction_date%3Agte%3A1980-01-01%2Cauction_date%3Alte%3A2023-12-31%2Csecurity_type%3Aeq%3ANote&sort=auction_date%2Ccusip&page%5Bsize%5D=5000",
+  "sha256": "5f3762d76a6bd66e942fe7ec5c04bd0824380d896e9e2875c7ad3c40037c67ad",
+  "selected": 450,
+  "windows": {
+    "original": {
+      "rows": 171,
+      "unique_dates": 170,
+      "reopening": {
+        "Yes": 59,
+        "No": 112
+      },
+      "known_prior_announcement": 170
+    },
+    "modern": {
+      "rows": 146,
+      "unique_dates": 146,
+      "reopening": {
+        "Yes": 98,
+        "No": 48
+      },
+      "known_prior_announcement": 145
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "events": 144,
+  "control_windows_with_auction": 38,
+  "gross_adjusted_open_mean_post": -0.0003370835482659762,
+  "gross_adjusted_open_mean_pre": 0.0008695688179725527,
+  "cost_bps": {
+    "5": {
+      "candidate": {
+        "cagr": -0.026992175941955687,
+        "drawdown": 0.23598461510956759,
+        "drawdown_within": {
+          "0.2": false,
+          "0.3": true,
+          "0.5": true
+        },
+        "round_trips": 117,
+        "skipped": 27
+      },
+      "control": {
+        "cagr": 0.003096027454782213,
+        "drawdown": 0.099543251379,
+        "drawdown_within": {
+          "0.2": true,
+          "0.3": true,
+          "0.5": true
+        },
+        "round_trips": 117,
+        "skipped": 27
+      },
+      "interval": [
+        -0.06418507993514184,
+        0.002220197712777986
+      ],
+      "cagr_gap": -0.0300882033967379
+    },
+    "15": {
+      "candidate": {
+        "cagr": -0.05478823660263099,
+        "drawdown": 0.38956935073474197,
+        "drawdown_within": {
+          "0.2": false,
+          "0.3": false,
+          "0.5": true
+        },
+        "round_trips": 117,
+        "skipped": 27
+      },
+      "control": {
+        "cagr": -0.025779428519123293,
+        "drawdown": 0.23261812828742023,
+        "drawdown_within": {
+          "0.2": false,
+          "0.3": true,
+          "0.5": true
+        },
+        "round_trips": 117,
+        "skipped": 27
+      },
+      "interval": [
+        -0.06396652295695321,
+        0.0026118052485166257
+      ],
+      "cagr_gap": -0.029008808083507698
+    }
+  },
+  "advance": false
+}
