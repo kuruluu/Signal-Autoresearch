@@ -1,0 +1,17 @@
+GLD fifth-to-final half-hour proxy, registered before forecasts
+
+Use the bounded 2016–2023 SIP endpoint cache with SHA-256 b54fec990467de5799baa3f88819906ebc0707293e5d0ff15772ff5f4cbc3720.
+Signal is log(11:59 close / 11:30 open). Target is log(15:59 close /
+15:30 open), regular New York time. Exclude partial sessions and the
+three full sessions without an endpoint. Estimate expanding OLS with
+intercept using the completed prior eligible sessions. Compare with
+their expanding mean. Initial training ends December 2020 and the
+fixed forecast evaluation covers January 2021 through December 2023.
+
+Report initial slope and MSE for both forecasts. Estimate 95% interval
+for paired daily squared-error difference using 10,000 stationary
+bootstrap draws, mean block 21 sessions, seed 457. For advancement to
+cost research, require positive initial slope, at least 0.25% relative
+MSE improvement and positive interval lower bound. No variant search.
+This is a later SIP transfer. Bar prices proxy the boundary prices,
+with no separately timed closing auction, actual fills or account P&L.

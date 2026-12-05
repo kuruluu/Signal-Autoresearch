@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 452
-Registered fixed USO forecast proxy with prior-only fitting, initial slope direction and matched mean benchmark.
-Evidence: oil_eia_audit/REGISTRATION.txt
-Next: Score registered model and check exact timestamps and dates.
+CYCLE 457
+Froze fifth-to-final half-hour GLD forecasts, bounded SIP hash and fixed prior-only benchmark.
+Evidence: gld_intraday_audit/REGISTRATION.txt
+Next: Score the registered GLD forecast.
 
-CYCLE 453
-Verified all 350 USO timestamps and ran the fixed forecast. OOS relative MSE reduction 0.6094%; advance=False.
-Evidence: oil_eia_audit/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct scheduled methodology review before any additional work.
+CYCLE 458
+Scored fixed GLD half-hour transfer. OOS MSE reduction -0.056% on 746 sessions. Advance=False.
+Evidence: gld_intraday_audit/RESULTS.json
+Next: Independently verify forecast timing and complete the scheduled review.
 
-CYCLE 454
-Independently reproduced both USO forecast errors and closed the proxy branch. Saved publishable bounded coverage provenance.
-Evidence: oil_eia_audit/VERIFICATION.txt, oil_eia_audit/DISPOSITION.txt
-Next: Publish the draft replication wave and select the next distinct candidate.
+CYCLE 459
+Independently verified GLD forecast losses and closed the fixed SIP branch.
+Evidence: gld_intraday_audit/VERIFICATION.txt, gld_intraday_audit/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Conduct scheduled review and publish the completed research wave.

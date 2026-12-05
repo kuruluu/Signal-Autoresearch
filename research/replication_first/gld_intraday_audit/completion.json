@@ -1,0 +1,51 @@
+{
+  "sha256": "b54fec990467de5799baa3f88819906ebc0707293e5d0ff15772ff5f4cbc3720",
+  "years": {
+    "2016": {
+      "full_sessions": 251,
+      "complete": 251,
+      "missing": []
+    },
+    "2017": {
+      "full_sessions": 249,
+      "complete": 249,
+      "missing": []
+    },
+    "2018": {
+      "full_sessions": 248,
+      "complete": 248,
+      "missing": []
+    },
+    "2019": {
+      "full_sessions": 249,
+      "complete": 249,
+      "missing": []
+    },
+    "2020": {
+      "full_sessions": 251,
+      "complete": 251,
+      "missing": []
+    },
+    "2021": {
+      "full_sessions": 251,
+      "complete": 250,
+      "missing": [
+        "2021-05-05"
+      ]
+    },
+    "2022": {
+      "full_sessions": 250,
+      "complete": 249,
+      "missing": [
+        "2022-11-02"
+      ]
+    },
+    "2023": {
+      "full_sessions": 248,
+      "complete": 247,
+      "missing": [
+        "2023-08-14"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+The GLD SIP fifth-to-final interval transfer did not improve prior-only squared-error prediction. The negative initial slope and interval crossing zero independently fail the advancement criteria. No variant search, trading simulation, or ranking follows.

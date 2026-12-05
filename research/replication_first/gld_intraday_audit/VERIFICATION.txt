@@ -1,0 +1,1 @@
+Fresh replay exactly matched saved output. Independent expanding least-squares reproduced both MSEs to relative tolerance 1e-12. Fixed timestamps and exact archive fingerprint checked at replay. The auction and early native history remain unverified.
