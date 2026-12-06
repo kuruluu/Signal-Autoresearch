@@ -1,0 +1,10 @@
+Cycle 612 — native target and modern cohort feasibility
+
+Published primary sort forms quintiles from the preceding five trading days of shorting, skips one day, and combines overlapping 20-session value-weighted holding cohorts in calendar time. The reported aggregate risk-adjusted light-minus-heavy spread is 1.16% per 20 sessions (t=3.67). Data are proprietary NYSE system orders, so FINRA aggregate off-exchange volume is a separate transfer with no order-account replication claim.
+https://doi.org/10.1111/j.1540-6261.2008.01324.x
+
+Verified a complete 30-stock DIA schedule dated October 31, 2019 and published before 2020. A fixed-vintage modern study can use the full schedule and keep constituents even after removal. The roster includes United Technologies; the 2020 corporate reorganization requires identifying ticker continuity and actual distributions before any holdings that cross it can be scored. Normalize symbols by historically effective dates and avoid present-day index membership.
+https://www.sec.gov/Archives/edgar/data/1041130/000119312519320843/d823731dn30d.htm
+
+Seven bounded CNMS probes in 2019–2023 parsed, including March 16, 2020 and the November 24, 2023 early close. The 2017 and 2018 probes returned HTTP 403. Several files from 2019–2021 have later server modification dates, while 2022 and 2023 samples have same-day timestamps. FINRA describes post-close daily publication, but original vintage integrity is unverified. A backtest using current archive must explicitly carry this caveat and skip one full eligible session before entry. No stock returns retrieved or scored.
+https://www.finra.org/sites/default/files/NoticeDocument/p120044.pdf

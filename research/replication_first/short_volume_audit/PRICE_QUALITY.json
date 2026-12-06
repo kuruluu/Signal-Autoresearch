@@ -1,0 +1,62 @@
+{
+  "input_sha256": "36308fc385968d62773a4b5e2907ee0057897276f95477f4394a281e31f8f15b",
+  "sessions": 1006,
+  "missing_by_symbol": {
+    "MMM": 0,
+    "AXP": 0,
+    "AAPL": 0,
+    "BA": 0,
+    "CAT": 0,
+    "CVX": 0,
+    "CSCO": 0,
+    "KO": 0,
+    "DOW": 0,
+    "XOM": 0,
+    "GS": 0,
+    "HD": 0,
+    "INTC": 0,
+    "IBM": 0,
+    "JNJ": 0,
+    "JPM": 0,
+    "MCD": 0,
+    "MRK": 0,
+    "MSFT": 0,
+    "NKE": 0,
+    "PFE": 0,
+    "PG": 0,
+    "TRV": 0,
+    "UTX": 0,
+    "UNH": 0,
+    "VZ": 0,
+    "V": 0,
+    "WBA": 0,
+    "WMT": 0,
+    "DIS": 0
+  },
+  "actions": {
+    "PFE": {
+      "event": "2020-11-17",
+      "prior": "2020-11-16",
+      "distribution": "Viatris",
+      "spin_only_factor": 1.0,
+      "all_factor": 1.0002556810967442,
+      "adjustment_detected": false
+    },
+    "MRK": {
+      "event": "2021-06-03",
+      "prior": "2021-06-02",
+      "distribution": "Organon",
+      "spin_only_factor": 1.0,
+      "all_factor": 1.0000409229516944,
+      "adjustment_detected": false
+    },
+    "IBM": {
+      "event": "2021-11-04",
+      "prior": "2021-11-03",
+      "distribution": "Kyndryl",
+      "spin_only_factor": 1.0,
+      "all_factor": 1.000080647652299,
+      "adjustment_detected": false
+    }
+  }
+}

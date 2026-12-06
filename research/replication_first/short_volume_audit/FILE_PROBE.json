@@ -1,0 +1,61 @@
+[
+  {
+    "date": "20170103",
+    "http": 403,
+    "rows": 0
+  },
+  {
+    "date": "20180102",
+    "http": 403,
+    "rows": 0
+  },
+  {
+    "date": "20190102",
+    "http": 200,
+    "rows": 7862,
+    "header": "Date|Symbol|ShortVolume|ShortExemptVolume|TotalVolume|Market",
+    "lastModified": "Wed, 27 Oct 2021 15:49:15 GMT"
+  },
+  {
+    "date": "20200102",
+    "http": 200,
+    "rows": 8172,
+    "header": "Date|Symbol|ShortVolume|ShortExemptVolume|TotalVolume|Market",
+    "lastModified": "Fri, 21 May 2021 05:38:06 GMT"
+  },
+  {
+    "date": "20200316",
+    "http": 200,
+    "rows": 8205,
+    "header": "Date|Symbol|ShortVolume|ShortExemptVolume|TotalVolume|Market",
+    "lastModified": "Fri, 21 May 2021 06:02:38 GMT"
+  },
+  {
+    "date": "20210104",
+    "http": 200,
+    "rows": 9151,
+    "header": "Date|Symbol|ShortVolume|ShortExemptVolume|TotalVolume|Market",
+    "lastModified": "Fri, 21 May 2021 07:41:28 GMT"
+  },
+  {
+    "date": "20220103",
+    "http": 200,
+    "rows": 10351,
+    "header": "Date|Symbol|ShortVolume|ShortExemptVolume|TotalVolume|Market",
+    "lastModified": "Mon, 03 Jan 2022 22:19:58 GMT"
+  },
+  {
+    "date": "20230103",
+    "http": 200,
+    "rows": 9987,
+    "header": "Date|Symbol|ShortVolume|ShortExemptVolume|TotalVolume|Market",
+    "lastModified": "Tue, 03 Jan 2023 22:16:30 GMT"
+  },
+  {
+    "date": "20231124",
+    "http": 200,
+    "rows": 9330,
+    "header": "Date|Symbol|ShortVolume|ShortExemptVolume|TotalVolume|Market",
+    "lastModified": "Fri, 24 Nov 2023 22:15:54 GMT"
+  }
+]

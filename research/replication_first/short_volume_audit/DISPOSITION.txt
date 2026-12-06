@@ -1,0 +1,7 @@
+Cycle 618 — independently verified FINRA exploratory result
+
+Exact offline replay verified input manifest and all aggregate results. Independent calculation ranked exact rational five-session volume fractions and reproduced both pooled mean contrasts within 1e-14 over 960 formations. Both coverage gates passed after excluding the 20 UTX/RTX-crossing formations. Confirmed spin-off entitlements were included at the registered holding boundaries.
+
+Low-minus-high +24.2 bp per 20 sessions with 95% interval -72.6 to +119.1 bp. Low-minus-universe +21.8 bp pooled, but -11.3 bp during 2020–2021. The low-minus-high early estimate was only +1.5 bp. These overlapping formation returns describe cross-sectional spreads and do not establish live strategy CAGR or net profitability.
+
+Close the fixed transfer without retuning. No scoring defect was found. The large-cap cohort is narrow, the archives do not establish original versions, and FINRA off-exchange volume mixes flow motives. Reopen for a distinct preregistered mechanism only if better archived venue/trader data or an independent and broader dated cohort becomes available. Exact original NYSE study remains deferred. No trades placed. To replay, use researchlab.finra_short_score with local JSON inputs named in its manifest. Raw trading inputs remain local.

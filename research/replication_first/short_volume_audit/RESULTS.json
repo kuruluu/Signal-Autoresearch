@@ -1,0 +1,78 @@
+{
+  "input_sha256": {
+    "volume": "c2cfcfa649e78ff958154898274920c1147c79e781916ff6f0b096058750f547",
+    "prices": "36308fc385968d62773a4b5e2907ee0057897276f95477f4394a281e31f8f15b",
+    "entitlements": "686de886158441fca0812958a9b5d83c6324bbeaafb121b9854cd3570ce63db0"
+  },
+  "groups": {
+    "pooled": {
+      "nominal": 980,
+      "paired": 960,
+      "coverage": 0.9795918367346939,
+      "low_minus_high": 0.002418540054844633,
+      "low_minus_high_ci95": [
+        -0.0072620577077757605,
+        0.011911993709529056
+      ],
+      "low_minus_universe": 0.0021783986589053836,
+      "low_minus_universe_ci95": [
+        -0.0036203758949701873,
+        0.007881784414739166
+      ]
+    },
+    "2020-2021": {
+      "nominal": 501,
+      "paired": 481,
+      "coverage": 0.9600798403193613,
+      "low_minus_high": 0.00014554939310039956,
+      "low_minus_high_ci95": [
+        -0.009850976491373648,
+        0.010565668348898948
+      ],
+      "low_minus_universe": -0.0011307760983098288,
+      "low_minus_universe_ci95": [
+        -0.008966281923577886,
+        0.006054740413381435
+      ]
+    },
+    "2022-2023": {
+      "nominal": 479,
+      "paired": 479,
+      "coverage": 1.0,
+      "low_minus_high": 0.004701021283026212,
+      "low_minus_high_ci95": [
+        -0.011743843327682645,
+        0.020944407869172132
+      ],
+      "low_minus_universe": 0.005501390429720661,
+      "low_minus_universe_ci95": [
+        -0.002363745442053171,
+        0.01325439780962823
+      ]
+    }
+  },
+  "excluded_formations": {
+    "2020-03-04": "UTX reorganization",
+    "2020-03-05": "UTX reorganization",
+    "2020-03-06": "UTX reorganization",
+    "2020-03-09": "UTX reorganization",
+    "2020-03-10": "UTX reorganization",
+    "2020-03-11": "UTX reorganization",
+    "2020-03-12": "UTX reorganization",
+    "2020-03-13": "UTX reorganization",
+    "2020-03-16": "UTX reorganization",
+    "2020-03-17": "UTX reorganization",
+    "2020-03-18": "UTX reorganization",
+    "2020-03-19": "UTX reorganization",
+    "2020-03-20": "UTX reorganization",
+    "2020-03-23": "UTX reorganization",
+    "2020-03-24": "UTX reorganization",
+    "2020-03-25": "UTX reorganization",
+    "2020-03-26": "UTX reorganization",
+    "2020-03-27": "UTX reorganization",
+    "2020-03-30": "UTX reorganization",
+    "2020-03-31": "UTX reorganization"
+  },
+  "coverage_pass": true,
+  "advance": false
+}

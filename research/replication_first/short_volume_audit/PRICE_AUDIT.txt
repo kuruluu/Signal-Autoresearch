@@ -1,0 +1,9 @@
+Cycle 615 — adjusted opening-price coverage and action check
+
+Alpaca SIP opens with all adjustments and unmapped historical symbols covered all 1,006 sessions for all 30 identities after switching UTX to RTX on April 3, 2020. Vendor spin-off-only opens had no adjustment-factor change around the issuer-confirmed Viatris, Organon and Kyndryl regular-way dates. The all-adjustment factors were also effectively one across those sessions. Complete bar dates alone are insufficient for total-return-consistent crossing intervals.
+
+The 2022 3M/Neogen and 2023 J&J/Kenvue transactions were shareholder exchange offers. A passive simulated holder does not tender, so these are not automatic new-share entitlements in this test.
+https://news.3m.com/2022-09-01-3M-Finalizes-Separation-of-its-Food-Safety-Business-and-Merger-of-the-Business-with-Neogen-Accepts-Shares-Tendered-in-Exchange-Offer
+https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-final-results-of-exchange-offer-and-finalizes-separation-of-kenvue-inc
+
+Next independently verify distributions and value entitlement using regular-way opens. Freeze a deterministic valuation convention before running any rankings. Retain whole-date gaps for unresolved mandatory actions; without an entitlement correction, four non-overlapping 20-session disruption blocks in 2020–2021 would reduce paired coverage below 85%. No low/high strategy contrasts scored.

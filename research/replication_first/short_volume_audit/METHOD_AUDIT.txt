@@ -1,0 +1,13 @@
+Cycle 611 — Boehmer, Jones and Zhang (2008), Which Shorts Are Informed?
+https://doi.org/10.1111/j.1540-6261.2008.01324.x
+https://business.columbia.edu/faculty/research/which-shorts-are-informed
+
+Original native target: cross-sectional predictive content of NYSE short orders over the following trading month, with order/account classes from proprietary 2000–2004 NYSE system order data. Verify exact published formation period, scaling and return contrasts before selecting modern horizons.
+
+FINRA daily files measure publicly disseminated off-exchange reported trades; they omit exchange activity and can count a facilitating dealer short sale associated with a customer long sale. They measure short volume flow rather than outstanding short interest. Treat any public FINRA design as a separate venue-specific transfer, and use same-source total volume in the denominator. Do not infer institutional or informed accounts from aggregate short volume.
+https://www.finra.org/sites/default/files/2019-07/information-notice-051019.pdf
+https://syndication.finra.org/content/short-interest-what-it-what-it-not
+
+Direct bounded GET of FINRA CNMS files yielded 8,172 symbol rows on 2019-12-31 and 9,900 on 2023-12-29; 2016-01-04 was not recovered from the two tested URL forms. No prices or forward returns examined. Next verify coverage depth, historical release convention, and which complete dated roster can be mapped to price series with delistings before registering a transfer.
+https://cdn.finra.org/equity/regsho/daily/CNMSshvol20191231.txt
+https://cdn.finra.org/equity/regsho/daily/CNMSshvol20231229.txt

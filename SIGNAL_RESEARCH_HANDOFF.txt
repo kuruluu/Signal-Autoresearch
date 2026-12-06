@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 608
-Captured dated NOAA and equity inputs with reproducible digests; cloud present for 3907/4046 historical and 1981/1997 modern full sessions before seasonal baseline checks. No effects scored.
-Evidence: sunshine_audit/INPUT_QUALITY.json
-Next: Score frozen historical and modern claims with subperiod coverage checks and fixed portfolio costs.
+CYCLE 616
+Verified issuer entitlement ratios and six SIP opens, froze reinvested spin-off valuation and UTX whole-date exclusion before scoring.
+Evidence: short_volume_audit/ENTITLEMENT_AUDIT.txt
+Next: Run registered FINRA low-vs-high and low-vs-universe contrasts with digest and coverage verification.
 
-CYCLE 609
-Scored registered sunshine protocols. Historical slope changed sign by subperiod; modern slopes were opposite the hypothesis and pooled base/stress CAGRs were -4.27%/-9.69%. Advance=False.
-Evidence: sunshine_audit/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Verify the frozen replay, write disposition, and publish with the Friday earnings audit in the next wave.
+CYCLE 617
+Scored 960 matched formations. Low-minus-high +24.2 bp, 95% interval -72.6 to +119.1 bp; the early subperiod low-minus-universe was negative. Coverage passed, advancement failed.
+Evidence: short_volume_audit/RESULTS.json
+Next: Verify independent calculation and assess near-miss decision in the next methodology review.
 
-CYCLE 610
-Verified exact sunshine replay and independently checked seasonal classification and cash ledger; closed the signal without retuning.
-Evidence: sunshine_audit/DISPOSITION.txt
-Next: Select next hypothesis with public point-in-time signal and realistic post-cost mechanism.
+CYCLE 618
+Exact block replay and independently computed rational rankings and spreads agree across 960 formations. Verified wide uncertainty and early long-only underperformance.
+Evidence: short_volume_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Document reopening criteria and publish coherent FINRA audit without raw inputs.

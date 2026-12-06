@@ -1,0 +1,5 @@
+Alpaca corporate-action endpoint probe for the full roster and RTX returned one spin-off row (Viatris), one name-change row (UTX/RTX), nine cash mergers and five stock mergers. The reported merger acquirers are roster companies, but their acquired securities were outside the roster; those trades are not shareholder entitlement events for the acquirer shares. The issuer confirms Pfizer's distribution and SEC filings independently identify Merck/Organon and IBM/Kyndryl, neither of which was found as a spin-off row in this probe. Verify source-adjustment response across each mandatory distribution before accepting any crossing interval.
+https://www.sec.gov/Archives/edgar/data/78003/000119312520294847/d82880dex991.htm
+https://www.sec.gov/Archives/edgar/data/310158/000119312521180657/d190548d8k.htm
+https://www.sec.gov/Archives/edgar/data/1867072/000110465921134456/tm2131654d1_8k.htm
+https://docs.alpaca.markets/us/reference/stockbars

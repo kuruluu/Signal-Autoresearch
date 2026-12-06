@@ -1,0 +1,18 @@
+{
+  "input_sha256": "c2cfcfa649e78ff958154898274920c1147c79e781916ff6f0b096058750f547",
+  "coverage": {
+    "2020-2021": {
+      "files": 505,
+      "sessions": 505,
+      "signal_eligible": 501,
+      "formations": 501
+    },
+    "2022-2023": {
+      "files": 501,
+      "sessions": 501,
+      "signal_eligible": 479,
+      "formations": 479
+    }
+  },
+  "errors": {}
+}

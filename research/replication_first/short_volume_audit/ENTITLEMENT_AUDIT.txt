@@ -1,0 +1,14 @@
+Cycle 616 — entitlement valuation locked before scoring
+
+Issuer-reported child shares per parent share and regular-way ex distribution date:
+PFE -> VTRS 0.124079 on 2020-11-17.
+MRK -> OGN 0.1 on 2021-06-03.
+IBM -> KD 0.2 on 2021-11-04.
+https://www.sec.gov/Archives/edgar/data/78003/000119312520298356/d72492d8k.htm
+https://www.pfizer.com/news/press-release/press-release-detail/pfizer-announces-details-when-issued-and-ex-distribution
+https://www.sec.gov/Archives/edgar/data/1821825/000182182522000002/ogn-20211231.htm
+https://www.merck.com/news/merck-announces-completion-of-organon-co-spinoff/
+https://www.sec.gov/Archives/edgar/data/1867072/000155837021016281/kd-20210930x10q.htm
+
+Verified six positive unadjusted regular-way SIP opening marks on the three specified dates. Local entitlement input SHA-256 686de886158441fca0812958a9b5d83c6324bbeaafb121b9854cd3570ce63db0.
+For entry earlier than ex-date and exit at or after ex-date, multiply parent adjusted-open gross return by 1 + ratio times child raw opening mark divided by parent raw opening mark on ex-date. This values the child at the opening mark and treats the proceeds as reinvested in parent stock at that open. Diagnostic fractional convention abstracts from cash-in-lieu and fill constraints. An entry at the ex-date open receives no distribution. No adjustment twice: PRICE_QUALITY documents the vendor spin-only factor is exactly one for these events. Retain whole-date exclusion for any formation holding through 2020-04-03 UTX/RTX reorganization, as that discontinuity has not been independently valued. Excluding those 20 feasible formations leaves 481 of 501 early signal formations before other data gates. Do not change original sample or coverage threshold. No ranked forward return aggregates were computed.
