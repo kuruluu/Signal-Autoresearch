@@ -1,0 +1,13 @@
+{
+  "events": 244,
+  "tickers": 75,
+  "counts": {
+    "routine": 92,
+    "opportunistic": 152
+  },
+  "exclusions": {
+    "outside_full_window": 2,
+    "mixed": 3
+  },
+  "canonical_sha256": "a45e6063169ce2d150bd746901be54a1ec4db4870743e4e649c8bea75f4a6ca5"
+}

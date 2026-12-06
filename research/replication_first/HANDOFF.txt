@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 542
-Started resumable SOYB capture over 426 frozen quote windows and verified 43 checkpoint records.
-Evidence: soy_wasde_audit/calendar_quality.json
-Next: Monitor capture to completion and verify paired regime coverage.
+CYCLE 558
+Captured bounded raw stock bars and corporate actions for 76 symbols. Four opportunistic events lack complete bar coverage. No outcomes scored.
+Evidence: inside_routine_audit/market_quality.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and reconcile window-level actions and ticker identity before matching.
 
-CYCLE 543
-Scored 53 SOYB pairs. Absolute release moves were larger, but low-inventory interaction interval crossed zero and delayed directional average was negative.
-Evidence: soy_wasde_audit/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and verify the fixed results, then publish the wave.
+CYCLE 559
+Built 48 outcome-blind matches, but the routine arm had only 11 issuers versus the required 15. Stopped before computing holding returns.
+Evidence: inside_routine_audit/MATCH_AUDIT.txt
+Next: Verify coverage failure and publish audit. Revisit with a broader historical universe or longer bounded sample.
 
-CYCLE 544
-Independent midpoint-ratio replay reproduced SOYB headline estimates and exact pair exclusions.
-Evidence: soy_wasde_audit/VERIFICATION.txt
-Next: Publish the failed transfer and choose the next distinct paper.
+CYCLE 560
+Reproduced the 48 matches and verified the routine issuer shortfall without computing forward returns.
+Evidence: inside_routine_audit/DISPOSITION.txt
+Next: Move to a distinct candidate; preserve the historical universe gap.

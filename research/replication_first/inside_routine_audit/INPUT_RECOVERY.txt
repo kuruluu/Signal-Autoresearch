@@ -1,0 +1,17 @@
+Recovered a quarter-partitioned Parquet mirror of SEC Form 3/4/5
+tables. Sampled only 2023 Q4 submission, nonderiv_trans, and
+reportingowner. File metadata: 38,108 submission records, 57,852
+non-derivative transaction records, 42,436 reporting owner records.
+The sampled submission FILING_DATE range is 2023-10-02–2023-12-29.
+Verified joins by accession number, issuer and owner CIK fields,
+transaction code and original-submission-date field. No acceptance
+timestamp was found in the submission schema. An official individual
+EDGAR filing index confirms date/time is obtainable at accession level.
+Prefer next regular session after filing date for a daily test and
+validate real EDGAR acceptance where needed. Pin mirrors before bulk
+collection and validate quarters and authenticity against filed records.
+
+https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/insider_transactions
+https://www.sec.gov/Archives/edgar/data/829224/000112760223027911/0001127602-23-027911-index.htm
+Only schema, record counts and filing-date bounds were inspected
+in the mirror. Do not ingest owner address fields. No returns scored.

@@ -1,0 +1,20 @@
+Pinned mirror revision 10990903244941e14a354db9882057f32968a2a7.
+2023 Q4 audit: unique accession in submission and unique accession plus
+row key in nonderiv_trans. Both transaction and owner rows join to a
+submission without orphans. 34,786 original Form 4 submissions,
+507 Form 4/A submissions, and 7,131 purchase-code acquisition rows
+across 3,780 original filings. All purchase filings had a reporting
+owner; 731 had more than one owner. A naive owner join would inflate
+event counts. Establish co-reporting treatment and amendment policy
+based only on information available at each historical entry.
+
+Fixed historical universe alternative: SPY September 2018 schedule of
+investments in an SEC-filed annual report. This can define cohort
+membership before a later signal sample. Need deterministic company
+and share-class mapping, classification of sold or acquired members,
+and sufficient purchase events before scoring. Do not use a current
+S&P 500 member list for survivorship-sensitive testing.
+https://www.sec.gov/Archives/edgar/data/884394/000119312518334730/d613130dn30d.htm
+https://huggingface.co/datasets/syncster-data/economic-data/tree/10990903244941e14a354db9882057f32968a2a7/sec/insider_transactions
+
+Only required columns read, no addresses. No stock prices requested.

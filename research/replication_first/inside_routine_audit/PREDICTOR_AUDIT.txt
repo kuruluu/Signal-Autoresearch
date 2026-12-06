@@ -1,0 +1,16 @@
+Built preliminary issuer-owner calendar classifications using
+open-market non-derivative P/S records flagged as non-swap, original
+Form 4, and accessions with exactly one distinct owner CIK. Modeled
+year start as strictly before January 1 on filing date. Require
+an eligible trade in each previous trade year. Shared month across
+all three years labels routine; otherwise opportunistic.
+
+This operational screen is an issuer-owner implementation, not a
+claim of exact paper sample reproduction. Mixed-owner filings are
+excluded rather than counted once per owner. Before scoring collapse
+multiple qualifying rows within a filing and reconcile later 4/A
+handling without look-ahead. The 19,448 labeled rows from 2020–2023
+are candidate trades before listing, common-share, duplicate-event,
+and issuer-universe filters. No price outcomes acquired.
+
+https://huggingface.co/datasets/syncster-data/economic-data/tree/10990903244941e14a354db9882057f32968a2a7/sec/insider_transactions

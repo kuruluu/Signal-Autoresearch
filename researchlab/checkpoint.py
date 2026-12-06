@@ -10,7 +10,10 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                 'research/replication_first/macro_release_audit/RELEASE_DATES.txt',
                 'research/replication_first/muni_cef_january_audit/roster_screen.json',
                 'research/replication_first/muni_cef_january_audit/ACTION_AUDIT.txt',
-                'research/replication_first/soy_wasde_audit/calendar_quality.json'}
+                'research/replication_first/soy_wasde_audit/calendar_quality.json',
+                *{'research/replication_first/inside_routine_audit/' + name for name in (
+                    'ISSUER_MAP_AUDIT.txt','PAIR_COVERAGE.txt','MATCH_AUDIT.txt',
+                    'identifier_quality.json','event_quality.json','market_quality.json')}}
 OWN_RECORDS={'registration.json','results.json','result.json','completion.json','INTERPRETATION.txt',
              'DISPOSITION.txt','AUDIT.txt','METHOD_AUDIT.txt','TARGETS.txt','PREDICTOR_AUDIT.txt',
              'ABORTED_INPUT_CHECK.txt','CONTROL_TIMING.txt','ACCESS_AUDIT.txt','INPUT_RECOVERY.txt',

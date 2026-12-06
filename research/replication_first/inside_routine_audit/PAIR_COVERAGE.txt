@@ -1,0 +1,6 @@
+Coverage-only probe, no stock outcomes requested. Collapsed issuer/ticker/filing-date groups and excluded mixed classifications. Greedy same-issuer and ticker matching within 180 calendar days without replacement gives the counts below. Match assignment may use later routine events for retrospective diagnostic only.
+{
+  "unique_issuer_ticker_filing_days": 246,
+  "pairs_within_180_days": 6,
+  "paired_issuers": 5
+}

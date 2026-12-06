@@ -1,0 +1,1 @@
+Unscored coverage failure reproduced. All 48 routine events are distinct, but span only 11 issuers. No holding-period returns calculated. Reopen if a separately registered broader historical cohort increases issuer coverage.

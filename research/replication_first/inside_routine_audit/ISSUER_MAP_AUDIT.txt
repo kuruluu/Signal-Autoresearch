@@ -1,0 +1,17 @@
+A conservative normalized-name join against 2017–2019 filings
+uniquely maps 373 of 506 SPY positions, covering 68.57% of filed
+market value. It leaves 127 unmatched and six attached to multiple
+CIKs. This is a name-resolution diagnostic, not ticker or share-class
+verification. Important large companies and dual-class shares can
+remain unmatched even where other firms map cleanly. No fuzzy name
+suggestion was admitted automatically, no surviving-company list used,
+and no price outcomes scored. Next use contemporaneous ticker/CIK
+sources and verify the common-share identifier before registration.
+Corrected a text-encoding artifact in extracted issuer names (stray
+capital A-circumflex before nonbreaking spaces) and normalized terminal
+SEC jurisdiction markers such as /DE/. Re-ran the same conservative
+exact-name join without using returns. Unique matches increased from
+373 to 466 of 506 positions, covering 93.73% of filed value. Thirty-four
+positions remain unmatched and six ambiguous. Five mapped CIKs cover
+multiple share classes. Keep these class rows separate when resolving
+the filed security title to a quote ticker.

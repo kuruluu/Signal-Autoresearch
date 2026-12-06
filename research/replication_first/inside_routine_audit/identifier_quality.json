@@ -1,0 +1,10 @@
+{
+  "holdings": 506,
+  "coverage": {
+    "unique": 466,
+    "unmatched": 34,
+    "ambiguous": 6
+  },
+  "multiple_schedule_rows_same_cik": 5,
+  "unique_match_value_fraction": 0.9373325992769493
+}

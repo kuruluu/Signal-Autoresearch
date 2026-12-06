@@ -1,0 +1,16 @@
+{
+  "pairs": 48,
+  "unique_issuers": [
+    28,
+    11
+  ],
+  "rejected_by_routine_flag": {
+    "false": 4
+  },
+  "mean_paired_standardized_difference": [
+    -0.14226102787782444,
+    0.15786597742640188,
+    0.11245268864520265
+  ],
+  "passed": false
+}

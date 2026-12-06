@@ -1,0 +1,16 @@
+{
+  "symbols": 76,
+  "events": 244,
+  "events_missing_bars": {
+    "opportunistic": 4
+  },
+  "actions": {
+    "cash_dividends": 1001,
+    "name_changes": 7,
+    "cash_mergers": 9,
+    "stock_and_cash_mergers": 2,
+    "reverse_splits": 2,
+    "stock_mergers": 4,
+    "forward_splits": 3
+  }
+}

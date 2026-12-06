@@ -1,0 +1,42 @@
+Cross-stock insider diagnostic, registered before stock outcomes
+
+Use original Form 4 single-owner issuer histories and the cycle 554
+common-share filter. Require a unique 2018 roster mapping and one mapped
+share class for the issuer. Use simple alphabetic filing tickers only.
+Collapse same issuer/ticker/filing date into one event and exclude mixed
+classifications. Exclude transactions flagged as swaps. At the event use
+only the original filing as seen at the time. Do not retroactively
+exclude an event because a correction arrived later. Carry missing
+or ambiguous identities and report them by classification.
+
+Use 2020–2023 events. Enter at the next regular session open strictly
+after filing date and exit at the open 20 sessions after entry. Require
+all entry/exit marks to be inside the bounded period. Before pricing,
+verify event ticker continuity and flag mergers, ticker changes, and
+liquidations. Do not substitute successors. Report returned and missing
+windows by cohort and stop if either loses more than 10% of otherwise
+eligible observations to price or corporate-action coverage.
+
+Use 20-session prior close-to-close momentum and volatility and log
+median raw dollar volume, through the last session strictly before
+entry. Within each calendar quarter of entry standardize these inputs
+using pooled eligible events. For each opportunistic event in filing
+date order, match the nearest routine event by Euclidean distance,
+breaking ties by earlier date then ticker, without replacement. Require
+filing separation at most 45 calendar days and absolute distance at most
+one pooled standard deviation on each of the three matching variables.
+Stop before scoring if fewer than 40 matches or 15 issuers per arm.
+No same-stock requirement in this separately labeled diagnostic.
+
+Primary is paired opportunistic minus routine 20-session simple return,
+after subtracting each event's same-window SPY return. Use validated
+split/dividend adjustments, reporting limitations and sensitivity to
+repeated issuers. Compute 95% interval from 5000 paired circular
+three-month calendar-block bootstrap draws, seed 556; retain empty
+calendar months and group pairs by opportunistic entry month. Report
+leave-one-issuer-out means (remove pairs touching the omitted issuer).
+Advance to a separate USD 10000 execution simulation only if mean
+exceeds 25 bp, interval lower bound is positive, and all leave-one-
+issuer-out means are positive. Log matching balance. Cross-stock
+matching does not identify causal effects and does not support ranking
+without an executable portfolio test. No sealed data or actual orders.

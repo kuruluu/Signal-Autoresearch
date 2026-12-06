@@ -1,0 +1,11 @@
+Pre-outcome filing-side coverage only. Common/ordinary security-title and ticker syntax checks are provisional; verify the actual share class and time-valid ticker for replay. Multiple historical classes are flagged outside these counts.
+{
+  "matched_single_class_filings": 510,
+  "preliminary_common_share_filings": 505,
+  "issuers": 74,
+  "same_date_ticker_conflicts": 0,
+  "filings_by_class": {
+    "False": 199,
+    "True": 306
+  }
+}

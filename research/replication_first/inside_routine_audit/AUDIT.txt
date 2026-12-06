@@ -1,0 +1,11 @@
+Extracted SEC September 30, 2018 SPY Schedule of Investments common
+stock rows from lines 70–703 of the filing's indexed rendering.
+The 506 rows sum exactly to the filed Total Common Stocks value.
+Retained the source names and source line numbers locally for mapping.
+This establishes a pre-signal cohort with separate share classes;
+it does not establish issuer CIK or signal-time ticker matches.
+Do not treat a successor stock as a new entrant and do not use
+later membership to fill mapping gaps. Resolve ambiguities and
+missing historical prices before scoring; preserve unmatched cases.
+https://www.sec.gov/Archives/edgar/data/884394/000119312518334730/d613130dn30d.htm
+No signal-window price observations collected.

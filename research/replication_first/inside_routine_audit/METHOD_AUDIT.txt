@@ -1,0 +1,19 @@
+Cohen, Malloy and Pomorski, Decoding Inside Information.
+https://www.nber.org/papers/w16454
+https://corpgov.law.harvard.edu/2012/02/03/decoding-inside-information/
+https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets
+
+The authors distinguish recurring calendar-month insider trades from
+opportunistic trades using prior history. Investigate the insider-level
+definition and trade-level sensitivity separately. A modern executable
+long-only test would compare eligible open-market opportunistic buys
+with routine buys and matched benchmark exposures. Require public
+filing acceptance/dissemination before entry, not transaction date.
+Compare conventional raw trade codes, deduplicate amendments and
+co-reporting owners, and freeze a security universe with historical
+identifier joins and complete exits.
+
+SEC quarterly Form 3/4/5 archive index provides bounded pre-2024
+packages. Verify downloaded schema, filing timestamp availability
+and amendment linkage before acquisition of returns. No portfolio
+outcomes scored. No market observations requested.

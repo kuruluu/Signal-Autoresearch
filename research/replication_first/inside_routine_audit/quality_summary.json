@@ -1,0 +1,481 @@
+{
+  "revision": "10990903244941e14a354db9882057f32968a2a7",
+  "quarters": [
+    {
+      "quarter": "2017q1",
+      "date_range": [
+        "2017-01-03",
+        "2017-03-31"
+      ],
+      "rows": {
+        "submission": 70217,
+        "nonderiv_trans": 106323,
+        "reportingowner": 75076
+      },
+      "hashes": {
+        "submission": "b3d4e9a5f400f0fed1c266a133c5dd77b03af24bba567d8287db49cfafc827e4",
+        "nonderiv_trans": "3eda861ffc76b8d0319bfa619cf60866c9dcb7460ba31331a4c429f1ff8524e5",
+        "reportingowner": "be936d2ce637a7b677c68ca1bd3301fc813dd10e67fcd6328a5a03458e538e03"
+      }
+    },
+    {
+      "quarter": "2017q2",
+      "date_range": [
+        "2017-04-03",
+        "2017-06-30"
+      ],
+      "rows": {
+        "submission": 53955,
+        "nonderiv_trans": 72124,
+        "reportingowner": 59204
+      },
+      "hashes": {
+        "submission": "2fa19909f04414f3567f954ba6bd728819bbecdf7f194a1f72ba0726e0b2ea7b",
+        "nonderiv_trans": "42aebbc996aa5d2d72bda311970a15f052f7f29d0f4cdc893963ef8e56642d6d",
+        "reportingowner": "853206661f6efa7ed7abc4be713c286fe4dac77d99e60b8437587d1481906001"
+      }
+    },
+    {
+      "quarter": "2017q3",
+      "date_range": [
+        "2017-07-03",
+        "2017-09-29"
+      ],
+      "rows": {
+        "submission": 37451,
+        "nonderiv_trans": 52857,
+        "reportingowner": 40793
+      },
+      "hashes": {
+        "submission": "9dac7372414360d74ab82c6aa0c96de8393169dafefaa36e8d3840229a77ce01",
+        "nonderiv_trans": "4c229af4e47e82571652fc767aa5e8392eef8ef3af535c0605106a89deb8a8ec",
+        "reportingowner": "24fb042db1580e7b14400231210969305ecf94f2be79b7748ff9a6a437204d5c"
+      }
+    },
+    {
+      "quarter": "2017q4",
+      "date_range": [
+        "2017-10-02",
+        "2017-12-29"
+      ],
+      "rows": {
+        "submission": 40873,
+        "nonderiv_trans": 60811,
+        "reportingowner": 45566
+      },
+      "hashes": {
+        "submission": "87e10d5d6a22dde18926c0291a423220e478a42da0c557e02a1f093c96f4a0f3",
+        "nonderiv_trans": "5567cf52561e05f6019eaf8278e0673b5136e2caea21afcc0b623571b5d70504",
+        "reportingowner": "d598989e6d8a9a700e1e0c7a602a51c342022f449ea0302e79b6c16762032c81"
+      }
+    },
+    {
+      "quarter": "2018q1",
+      "date_range": [
+        "2018-01-02",
+        "2018-03-30"
+      ],
+      "rows": {
+        "submission": 68559,
+        "nonderiv_trans": 105102,
+        "reportingowner": 72759
+      },
+      "hashes": {
+        "submission": "35666b3e98c91ba854d984344bcfb5eb42215ba0d100d497051a065e5b21943e",
+        "nonderiv_trans": "dd0b41aa53980aec71a9cce901521a5ea9af16497ac2c0f784304e1e21589fc6",
+        "reportingowner": "7ec2e658e3e09e4662319d5691d0bc07fec1fe2b6cafe40fdabb010e1a34e986"
+      }
+    },
+    {
+      "quarter": "2018q2",
+      "date_range": [
+        "2018-04-02",
+        "2018-06-29"
+      ],
+      "rows": {
+        "submission": 53913,
+        "nonderiv_trans": 72030,
+        "reportingowner": 58722
+      },
+      "hashes": {
+        "submission": "a7efda7dffaf20a3e993209ec81fe9544e3755bb7a90fb4895392b764cc3da0d",
+        "nonderiv_trans": "fec82cc5fdf6ba00dd38c991c52f413a1d979c25b6c6c0e28e06b306eff1a4a8",
+        "reportingowner": "92a33c004c8c1605cfc7d883fd74fd381a99e26977ac5a7851790e487662a336"
+      }
+    },
+    {
+      "quarter": "2018q3",
+      "date_range": [
+        "2018-07-02",
+        "2018-09-28"
+      ],
+      "rows": {
+        "submission": 38571,
+        "nonderiv_trans": 57676,
+        "reportingowner": 42976
+      },
+      "hashes": {
+        "submission": "ee2bcc54723ef3a3e9fcace7ef4c145cb85ba997ec9a71c5494c7f8a0e819837",
+        "nonderiv_trans": "e16cce071cabb7ca9c0e1baaeb5f71b70cde513dbad7f7dfdd742343f7f6e6c6",
+        "reportingowner": "a13177b630cbbc48f25e6b686876a798d842366fcdd1de6658b786a1c2c35c2c"
+      }
+    },
+    {
+      "quarter": "2018q4",
+      "date_range": [
+        "2018-10-01",
+        "2018-12-31"
+      ],
+      "rows": {
+        "submission": 41008,
+        "nonderiv_trans": 71126,
+        "reportingowner": 45143
+      },
+      "hashes": {
+        "submission": "33f1e24775ccd61be0220ede0f0cbce87f6c20eff27afba4188b0a93bd2d78ed",
+        "nonderiv_trans": "a6c095f244c92c7e43c82ba197aea5a1aeedef422cc2819417f83a7881cf3c2c",
+        "reportingowner": "e875d72e1c91fe338507247b630da07a571ed8e0a5548ef47bc51f442713f1e1"
+      }
+    },
+    {
+      "quarter": "2019q1",
+      "date_range": [
+        "2019-01-02",
+        "2019-03-29"
+      ],
+      "rows": {
+        "submission": 67537,
+        "nonderiv_trans": 107842,
+        "reportingowner": 71271
+      },
+      "hashes": {
+        "submission": "e9411931b75249323c76710a9944dcffd958a085aae39bb4980487b5776e37c5",
+        "nonderiv_trans": "3a582fcb3ddd8d87a074dc72dd4744948ceaaf34f2611958ac6aeed487e23e0c",
+        "reportingowner": "bf4ebd258e613834cc5ef961a60194e84c2de2984fbd3f37b753ec67500f2057"
+      }
+    },
+    {
+      "quarter": "2019q2",
+      "date_range": [
+        "2019-04-01",
+        "2019-06-28"
+      ],
+      "rows": {
+        "submission": 53007,
+        "nonderiv_trans": 72587,
+        "reportingowner": 58174
+      },
+      "hashes": {
+        "submission": "70d7524ad32c0da6e652ce85014edd5cba6427b1791641a699eddd503fe2c825",
+        "nonderiv_trans": "214d9d668f67c2722793d1a898d14ac657338c8152c15de73eae46f50deb62c3",
+        "reportingowner": "ca7a128260c2a25de7b3d028656611a318036fc9a295a8a75a093c991b938a46"
+      }
+    },
+    {
+      "quarter": "2019q3",
+      "date_range": [
+        "2019-07-01",
+        "2019-09-30"
+      ],
+      "rows": {
+        "submission": 37647,
+        "nonderiv_trans": 56014,
+        "reportingowner": 41570
+      },
+      "hashes": {
+        "submission": "8417f63c45536e1dfafa459dac237273d992d1bf354e0eff74e79d683d39c4c8",
+        "nonderiv_trans": "0e8e78b755dd8bd9083b08f9a33c984921e9fa365f42e0886ddbaf19e1482fd0",
+        "reportingowner": "d7dc2e65e987e74049ee5adb8cba1bb72cee6ab950140e4b8bf0063a5dc5c14a"
+      }
+    },
+    {
+      "quarter": "2019q4",
+      "date_range": [
+        "2019-10-01",
+        "2019-12-31"
+      ],
+      "rows": {
+        "submission": 38145,
+        "nonderiv_trans": 57423,
+        "reportingowner": 42020
+      },
+      "hashes": {
+        "submission": "b44606ec441cd86204cb45c092893fafda5cb907c6632b2320311381a4b9c965",
+        "nonderiv_trans": "a824e7ce4b079f0a1dbbc8c0d1039d5e66e3e4dd09537c8e45cbc0b619a1f83a",
+        "reportingowner": "00d39d0dd613910d0703d87f07fb5f85cd9b3c8d4ab17190d1d2a8c24d682e93"
+      }
+    },
+    {
+      "quarter": "2020q1",
+      "date_range": [
+        "2020-01-02",
+        "2020-03-31"
+      ],
+      "rows": {
+        "submission": 69408,
+        "nonderiv_trans": 105852,
+        "reportingowner": 73693
+      },
+      "hashes": {
+        "submission": "02c27ac271ef1df99a2cf02f209ba06bc4c3ff83e06f33b99210164caabdc719",
+        "nonderiv_trans": "19a83498e4c5a1ccd8105a92a07672ffe93a8b47c0240310a5ae2e4815489a97",
+        "reportingowner": "887546bb15c7612569035cf995577de102ed794d957cdbe0ea8507ac51943f4e"
+      }
+    },
+    {
+      "quarter": "2020q2",
+      "date_range": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "rows": {
+        "submission": 51459,
+        "nonderiv_trans": 70429,
+        "reportingowner": 55817
+      },
+      "hashes": {
+        "submission": "fdbc352b64423d362a21250abad9f4d8e6d57cea65f5e3740b8fe6d7567099bc",
+        "nonderiv_trans": "0e530425ba410b354f67b8e515c3289105354e669016aa34e1695e10721bf04f",
+        "reportingowner": "80ea3d5e77a350bf4e0e1b7434dfefb1ca0fa4237dfad2416ee435739e5b24c9"
+      }
+    },
+    {
+      "quarter": "2020q3",
+      "date_range": [
+        "2020-07-01",
+        "2020-09-30"
+      ],
+      "rows": {
+        "submission": 39096,
+        "nonderiv_trans": 60619,
+        "reportingowner": 43766
+      },
+      "hashes": {
+        "submission": "342f65b913d05e22f4528c4fbf9b27d24991deea914a12ce1c19299e78b6b4db",
+        "nonderiv_trans": "6edd736c250a254432f53d644666c682d512f8aa68660288bfa71f9136641129",
+        "reportingowner": "2f4392320e841a36ff7cf73552ffb7b5fa3b03340699ee67f1fe1acf2a63944a"
+      }
+    },
+    {
+      "quarter": "2020q4",
+      "date_range": [
+        "2020-10-01",
+        "2020-12-31"
+      ],
+      "rows": {
+        "submission": 43607,
+        "nonderiv_trans": 72973,
+        "reportingowner": 49045
+      },
+      "hashes": {
+        "submission": "53eac8501e8122c0dcfc79ca78611986bf98a5c8e4883e302ecca752c05ff0fc",
+        "nonderiv_trans": "3e416da849e4b41719f412ee819757b905cb7993c282200b0df6f5a0f7272c8a",
+        "reportingowner": "09e82b8109b13e5c57ad16facf746701fdf871c5d642193bc7a59a94d7bc981c"
+      }
+    },
+    {
+      "quarter": "2021q1",
+      "date_range": [
+        "2021-01-04",
+        "2021-03-31"
+      ],
+      "rows": {
+        "submission": 74944,
+        "nonderiv_trans": 125620,
+        "reportingowner": 81046
+      },
+      "hashes": {
+        "submission": "3357a3e69660759cccb2d0c7b122fa72ad2870467c0b8b3b9e3113977dc830a4",
+        "nonderiv_trans": "435cb16e247fa146425b641666f0b2a71d78fa58f2494eac4e264b95c95e5771",
+        "reportingowner": "5c708fc9d7c2bcca4e7f55df26eba469e80ea0a742a0cf576f5fa730c036142c"
+      }
+    },
+    {
+      "quarter": "2021q2",
+      "date_range": [
+        "2021-04-01",
+        "2021-06-30"
+      ],
+      "rows": {
+        "submission": 58798,
+        "nonderiv_trans": 89108,
+        "reportingowner": 66036
+      },
+      "hashes": {
+        "submission": "8d6d4b00a1527c6782e54cdaee625518ef0d157b0abc3ee83b7866b69160ab90",
+        "nonderiv_trans": "0b8b1f8444124ea212a0e200ef628a2d73727c25e535121ef2e02f0d0dd1b771",
+        "reportingowner": "f586ac82231757863219869b57c017ec14561002af2e2161c9908acf30ca1c36"
+      }
+    },
+    {
+      "quarter": "2021q3",
+      "date_range": [
+        "2021-07-01",
+        "2021-09-30"
+      ],
+      "rows": {
+        "submission": 44057,
+        "nonderiv_trans": 74002,
+        "reportingowner": 50774
+      },
+      "hashes": {
+        "submission": "d51a3d8fff303e6aa14391b4462daacc0a62a3b64ca753aa433bd50ee76c06c2",
+        "nonderiv_trans": "f9c9bf59d76963d246c663a62132d2abfed1982eecadcc90c3254ab1aa70f178",
+        "reportingowner": "cb0e888616945e44f8316e165974afd4e0532b8cf5852a23c1bfe7d73a123ab9"
+      }
+    },
+    {
+      "quarter": "2021q4",
+      "date_range": [
+        "2021-10-01",
+        "2021-12-30"
+      ],
+      "rows": {
+        "submission": 46675,
+        "nonderiv_trans": 80096,
+        "reportingowner": 52858
+      },
+      "hashes": {
+        "submission": "095abce0d09ccefb083ed8b665d170bb01eff3fa1d00be3de8eb22c3f8cb1cc8",
+        "nonderiv_trans": "0194d09bc4c8eaa505308a08180d10b1fdc2ae21866246251cfd41791f3e65d9",
+        "reportingowner": "cce65f2a71cb379b13584bfc554b094035a3d5fdfdce6adcf511886662451d17"
+      }
+    },
+    {
+      "quarter": "2022q1",
+      "date_range": [
+        "2022-01-03",
+        "2022-03-31"
+      ],
+      "rows": {
+        "submission": 71395,
+        "nonderiv_trans": 110327,
+        "reportingowner": 76260
+      },
+      "hashes": {
+        "submission": "957e04ba70ff4c8b94915332dc683081d9be1e7e1652a48be341d28147a6a198",
+        "nonderiv_trans": "c08c9acddef1d78d7e1e1f894d035a0bc425979efe83475120650a3e6101a92c",
+        "reportingowner": "a41713ccba984dd0cf30b4c9a3fefd0bb121adb0087e7ecea19a049ce019b21b"
+      }
+    },
+    {
+      "quarter": "2022q2",
+      "date_range": [
+        "2022-04-01",
+        "2022-06-30"
+      ],
+      "rows": {
+        "submission": 55261,
+        "nonderiv_trans": 69774,
+        "reportingowner": 60772
+      },
+      "hashes": {
+        "submission": "e4a77074003e23f8b157f7ca13c98f02267c057ef5bddb8c193ba9721d2ac4b2",
+        "nonderiv_trans": "442b6789876f0763541d59d0bb26d423f8703fb27a79bc26b96b2c52205da4ab",
+        "reportingowner": "782931094ab8cb725df81617693d466e8f4c798e3589125a587022b3770ecd3a"
+      }
+    },
+    {
+      "quarter": "2022q3",
+      "date_range": [
+        "2022-07-01",
+        "2022-09-30"
+      ],
+      "rows": {
+        "submission": 37955,
+        "nonderiv_trans": 53743,
+        "reportingowner": 41986
+      },
+      "hashes": {
+        "submission": "72e999312a32aa8d051f965ec33d50db246b3c1edd5f31610650d15136dbcf9b",
+        "nonderiv_trans": "b7fdaa59593162dae93f8f56d335a7b9f4c6a7c680d8ed37cb011cf44b8074f9",
+        "reportingowner": "f045b3a663fdfa2b845cb1f563d068725969e72271142c6c245485482ed4289d"
+      }
+    },
+    {
+      "quarter": "2022q4",
+      "date_range": [
+        "2022-10-03",
+        "2022-12-30"
+      ],
+      "rows": {
+        "submission": 38307,
+        "nonderiv_trans": 58429,
+        "reportingowner": 42965
+      },
+      "hashes": {
+        "submission": "6daba6c94fd15e800b95562901ce3fe0bb1db416db39bc443783936b082d1d08",
+        "nonderiv_trans": "89d9874c4f8a6e0362eea2ed4e74f3b7998e035aa1c1bd7d034f138a4dbb055d",
+        "reportingowner": "3c92811154b2b9a2d672462abced200dba9a2f533a275c79761bcaefdbff2fc5"
+      }
+    },
+    {
+      "quarter": "2023q1",
+      "date_range": [
+        "2023-01-03",
+        "2023-03-31"
+      ],
+      "rows": {
+        "submission": 69457,
+        "nonderiv_trans": 106093,
+        "reportingowner": 73681
+      },
+      "hashes": {
+        "submission": "8f26d68d4ff1202c12a81c6309627ec08ac26150c5ff16e1a21decb006174ef3",
+        "nonderiv_trans": "d0f2d953a89ec392000e49eacc9ad96a8a3f99fd778e6d89db50cc56bf4b9e27",
+        "reportingowner": "fdf5ab3ce1a73fe0fad6d1fa5be9edfcf17d59074912dc2233496c9ad98337d2"
+      }
+    },
+    {
+      "quarter": "2023q2",
+      "date_range": [
+        "2023-04-03",
+        "2023-06-30"
+      ],
+      "rows": {
+        "submission": 55207,
+        "nonderiv_trans": 68588,
+        "reportingowner": 60049
+      },
+      "hashes": {
+        "submission": "49a128205979e6f1076b239cbdf89e126aa325f35777b0f056ad5d9ffbe9ecd9",
+        "nonderiv_trans": "c54f8b6904c322b4b1471c93978775e61fb525180ffb1969a5a83766fd3548ab",
+        "reportingowner": "31f5c523cb2aa444bcf8a08c588fb679296060ea5cdd4ba5a5dcc2b6d6a1e935"
+      }
+    },
+    {
+      "quarter": "2023q3",
+      "date_range": [
+        "2023-07-03",
+        "2023-09-29"
+      ],
+      "rows": {
+        "submission": 37036,
+        "nonderiv_trans": 53078,
+        "reportingowner": 41243
+      },
+      "hashes": {
+        "submission": "b963b76f201c92447bacd2b1066ba9b88cd935166759660ad43ce34e6ecbf918",
+        "nonderiv_trans": "65a9a74fb7eadef298b19f4aa1617843c487cfad93c766743623a763055c6237",
+        "reportingowner": "5e994f96c40af89aa857e103ca2dd34a466fdf887876ac412d19658608bd7426"
+      }
+    },
+    {
+      "quarter": "2023q4",
+      "date_range": [
+        "2023-10-02",
+        "2023-12-29"
+      ],
+      "rows": {
+        "submission": 38108,
+        "nonderiv_trans": 57852,
+        "reportingowner": 42436
+      },
+      "hashes": {
+        "submission": "cdc8e2be8d2efe38ef94b9c86e3b42e98d1bb554d979118eaec37902f380272d",
+        "nonderiv_trans": "ef7d6c8c0e0ab26117eab273c8677085e8b0e6af9e91d3681db3932e2e3707dd",
+        "reportingowner": "b376b0669ff933984b570fdf9f4c699a2bf9cd27386b853d4200b1765fa7cceb"
+      }
+    }
+  ]
+}

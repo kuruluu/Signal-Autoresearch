@@ -1,0 +1,18 @@
+Author copy requires at least one transaction in each of the three
+preceding years to classify a trader. Routine traders traded in at
+least one common calendar month across those three years. Other
+eligible traders are opportunistic. Classifications are fixed at year
+start; traders lacking the history are unclassified. The paper also
+reports a trade-level alternative, distinct from the primary rule.
+
+https://static1.squarespace.com/static/5f6349cae367a31c2bc8d676/t/5f74a5522faa5a39493dd96d/1601480022374/pomalco.pdf
+
+SEC submission table documents FILING_DATE and PERIOD_OF_REPORT; the
+individual EDGAR filing index can show acceptance time. The bounded
+2023 Q4 ZIP returned 403 from direct workspace access. Continue with
+dated EDGAR source alternatives before calling the data viable. If
+only filing date is verified, start no earlier than the next scheduled
+regular session and validate the date's publication semantics.
+https://www.sec.gov/files/insider_transactions_readme.pdf
+https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q4_form345.zip
+No individual transactions or quotes scored.
