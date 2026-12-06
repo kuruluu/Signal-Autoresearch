@@ -1,0 +1,7 @@
+Cycle 596 — WTI commercial pressure disposition
+
+Original multi-market futures replication: deferred pending individual futures settlements and matching historical inputs.
+Registered USO execution test: deferred pending original release timing and vintage evidence.
+Exploratory USO mechanism: coverage passed and stability failed. 14-day lag high-minus-low was +42.4 bp pooled (95% interval -52.4 to +140.3 bp; 538 weeks), +78.5 bp in 2013–2019 and -9.8 bp in 2020–2023. The 21-day lag was +13.3 bp pooled and -115.3 bp in 2020–2023. No test variant is admitted to rankings. Subperiod signs and lag sensitivity argue against optimizing the same historical sample. No paper orders were placed.
+
+Reproduce with python -m researchlab.wti_cot_exploratory. The command fetches bounded inputs and writes the source snapshot locally. Use --verify to replay that snapshot against the stored aggregate result. Current provider data may differ from the captured digest. Raw USO bars and WTI inputs remain local.

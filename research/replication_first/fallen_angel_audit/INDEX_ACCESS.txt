@@ -1,0 +1,10 @@
+Cycle 584 — fallen-angel benchmark data access
+
+The September 2023 ANGL prospectus confirms ICE US Fallen Angel High Yield 10% Constrained as the benchmark. The dated prospectus verifies the fund-to-index link.
+https://www.sec.gov/Archives/edgar/data/1137360/000113736023000625/vefallenangelhighyieldbond.htm
+
+ICE advertises historical constituent data and constituent-level rebalancing through its platform. Neither a public download nor H0CF-specific depth and publication timestamps were verified. An archive request should include H0CF and the predecessor benchmark, constituent identifiers, additions and deletions, effective dates, and archived announcement or file publication timestamps.
+https://www.ice.com/insights/fixed-income/the-index-of-tomorrow-starts-with-decades-of-market-history
+https://www.ice.com/fixed-income-data-services/fixed-income/index-trial
+
+Index addition and rating downgrade are separate events. A fund event study would require independently dated event labels, the time those labels were observable, and a credit- and duration-matched comparator. Native replication still requires insurer constraints and transactions. Keep this candidate unscored pending access. Mixed-date search snippets were excluded from evidence and no sealed observations entered a test.

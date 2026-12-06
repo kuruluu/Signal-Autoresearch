@@ -1,0 +1,6 @@
+Cycle 590 — Alpaca USO coverage
+
+Bounded daily raw bar audit, 2013 through 2023 inclusive. SIP starts 2016-01-04, with 2012 of 2768 regular sessions over the registered window. IEX starts 2020-04-21 with 865 sessions. Neither independently supports the registered early subperiod. No candidate returns were calculated. Do not switch the primary test dates based on this feed.
+The corporate-actions endpoint returns an April 29, 2020 1-for-8 split. The issuer's September 2020 filing confirms the effective trading date and ratio. Verify fractional share cash-in-lieu and completeness across the study before simulation.
+https://www.sec.gov/Archives/edgar/data/1327068/000110465920122378/uso-20200930x10q.htm
+Next: check an independent pre-2016 source with raw opens and overlap for reconciliation, while preserving the registered gate.

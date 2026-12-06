@@ -1,0 +1,17 @@
+Cycle 586 — release and settlement source coverage
+
+CFTC weekly legacy HTML exists back to 2005. The archive explicitly identifies its dates as report dates, not release dates, and the archive alone does not establish first-vintage values.
+https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalViewable/index.htm
+
+Verified regulator exceptions, scheduled publication -> actual publication (Eastern dates):
+2023-02-24 -> 2023-03-10
+2023-03-03 -> 2023-03-14
+2023-03-10 -> 2023-03-16
+2023-03-17 -> 2023-03-21
+This is a partial exception list, not a completed release calendar. CFTC also identifies historical corrections, so reconciling report date and release date alone does not establish a first vintage. Archive search showed later schedule metadata, which was excluded. No sealed market observations were retrieved for testing.
+https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+
+CME identifies DataMine End of Market as a subscription route to contract settlement prices. No entitled or equivalent local contract settlement panel was found in the research file inventory. Need a bounded source with individual expiry identifiers and execution fields before scoring native futures. Settlement marks alone cannot demonstrate achievable fills.
+https://www.cmegroup.com/articles/faqs/access-to-cme-group-settlement-data-faq.html
+
+Next: check public contract-expiry coverage and whether a separately registered ETF transfer could be aligned to one unambiguous CFTC market. If neither is feasible, defer this candidate.

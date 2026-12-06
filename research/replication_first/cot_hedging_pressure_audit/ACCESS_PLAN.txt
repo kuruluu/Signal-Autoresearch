@@ -1,0 +1,12 @@
+Cycle 585 — de Roon, Nijman and Veld (2000), Hedging Pressure Effects in Futures Markets
+https://doi.org/10.1111/0022-1082.00253
+
+The paper links futures risk premia to own-market and cross-market hedging pressure. First verify the published market groups, pressure construction, contract return series and controls. Treat a modern public COT implementation as a separate test unless the original inputs and specification are recovered.
+
+CFTC provides year-bounded futures-only positions. Tuesday is the position snapshot, while publication is normally at 3:30 p.m. Eastern on Friday and can be delayed. The 2023 ION incident produced a backlog. Reconstruct release dates from regulator archives and exceptions before scoring. Omit dates with ambiguous publication or correction timing from the primary test. Use the next eligible session after verified publication for any trading simulation. Legacy commercial classification is a proxy for hedging pressure.
+https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm
+https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
+https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+https://www.cftc.gov/PressRoom/PressReleases/8662-23
+
+No observations or returns scored. Next data checks: dated legacy release files and contract-level settlements with expiry and roll metadata, bounded through 2023. Require executable contract sizing, margin, roll and costs before portfolio admission.

@@ -1,0 +1,12 @@
+Cycle 587 — WTI fund transfer feasibility
+
+Direct GET of the June 27, 2023 legacy NYMEX report returned HTTP 200. It distinguishes WTI-PHYSICAL 067651 from financially settled WTI 06765A. Select the physical code by identity and audit label changes across years.
+https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/deanymesf062723.htm
+
+USO's 2023 prospectus links its benchmark to short-term light sweet crude futures but permits other oil exposures. Fund shares embed roll, collateral, tracking and expenses. The local USO reconciled bars were deliberately collected around EIA days and cannot supply a complete COT weekly evaluation. Keep this distinct from the original multi-market futures study.
+https://www.sec.gov/Archives/edgar/data/1327068/000117120023000408/i23378_uso-424b3.htm
+
+USL offers a second candidate tied to the same underlying commodity with a 12-month benchmark. Use USO as the primary transfer instrument for shorter-duration exposure and USL only as a prespecified sensitivity if coverage permits. Lock sample, timing, benchmark, position definition and costs before fetching returns. A long-or-cash transfer avoids assuming historical borrow and must beat an exposure-matched control in addition to reporting buy-and-hold comparison.
+https://www.sec.gov/Archives/edgar/data/1405528/000117120023000284/i23237_usl-424b3.htm
+
+No public expiry-level futures panel verified. No new return outcomes read or scored. Next action is to register the USO transfer test and acquire separate bounded weekly endpoints after release-date reconciliation.

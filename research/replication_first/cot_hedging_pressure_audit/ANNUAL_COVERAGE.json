@@ -1,0 +1,72 @@
+[
+  {
+    "year": 2010,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2010.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2011,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2011.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2012,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2012.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2013,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2013.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2014,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2014.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2015,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2015.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2016,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2016.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2017,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2017.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2018,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2018.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2019,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2019.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2020,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2020.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2021,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2021.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2022,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2022.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2023,
+    "url": "https://www.cftc.gov/files/dea/history/deacot2023.zip",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?%24select=report_date_as_yyyy_mm_dd&%24limit=1000&%24where=cftc_contract_market_code%3D%27067651%27%20AND%20report_date_as_yyyy_mm_dd%20between%20%272010-01-01%27%20and%20%272023-12-31%27",
+  "total": 730,
+  "annual": [
+    {
+      "year": "2010",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2011",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2012",
+      "rows": 53,
+      "unique_dates": 53
+    },
+    {
+      "year": "2013",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2014",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2015",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2016",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2017",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2018",
+      "rows": 53,
+      "unique_dates": 53
+    },
+    {
+      "year": "2019",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2020",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2021",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2022",
+      "rows": 52,
+      "unique_dates": 52
+    },
+    {
+      "year": "2023",
+      "rows": 52,
+      "unique_dates": 52
+    }
+  ],
+  "note": "Observation dates only; original publication dates and revisions not established. ZIP via Python got 403; PowerShell probe of 2023 ZIP returned 200."
+}

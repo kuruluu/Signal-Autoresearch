@@ -1,0 +1,16 @@
+Cycle 594 — frozen CFTC exception decisions for WTI-COT-USO-E01
+
+Match physical WTI by stable CFTC 067651. The regulator's rename table maps CRUDE OIL, LIGHT SWEET to WTI PHYSICAL with the same ID.
+https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+
+Exclude inclusive observation-date windows already registered:
+2013-10-01 — 2013-11-05, federal shutdown.
+2015-06-30, premature incomplete July 3 release.
+2018-12-24 — 2019-02-26, federal shutdown and backlog.
+2023-01-31 — 2023-03-14, ION incident and backlog.
+https://www.cftc.gov/PressRoom/PressReleases/6745-13
+https://www.cftc.gov/PressRoom/PressReleases/7864-19
+
+Add 2020-12-21 and 2021-06-15 for explicitly documented market-wide release delays, under the registered mechanical exclusion. July 2014 release was early and the regulator confirmed identical content. September 2018 corrections concerned concentration ratios outside the three pressure inputs. Other reviewed market-specific corrections did not list 067651. These checks address documented disruptions and do not verify original figures across the whole sample.
+
+Freeze before scoring: an eligible report's median must use the previous 52 usable reports. Drop its next-week return when the next nominal row is excluded or if either endpoint is out of range. Use the original nominal observation sequence to construct four-week bootstrap blocks and retain missing rows inside sampled blocks so gaps do not compress the calendar. Coverage denominator is all nominal observation weeks in each evaluation subperiod, including excluded weeks and end-of-sample endpoint loss. Report only exploratory results and apply the registered coverage gate.

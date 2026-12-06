@@ -1,0 +1,10 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1356998400&period2=1454284800&interval=1d&events=div%2Csplits",
+  "pre2016_required_sessions": 756,
+  "pre2016_nonnull_sessions": 756,
+  "overlap_sessions": 19,
+  "overlap_within_one_cent": 18,
+  "maximum_open_deviation_usd": 0.01,
+  "source_adjustment": "Observed 8x raw-open units; verify adjustment and action reconciliation before use",
+  "notes": "No candidate returns scored. Stooq date-bounded probe returned zero parsed bar rows."
+}

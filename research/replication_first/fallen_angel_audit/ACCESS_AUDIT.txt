@@ -1,0 +1,16 @@
+A primary S&P Global ratings announcement for Ford verifies that
+individual 2020 crossover events can be researched from agency
+releases. A single agency action does not necessarily determine
+ICE index eligibility, which needs the applicable rating and
+rebalance methodology.
+https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/2327663
+
+Search surfaced sponsor commentary naming specific additions and
+deletions, but no complete dated panel or proof that absent mentions
+mean zero events. Some indexed commentary returned later-period
+observations incidentally despite the query date filter. Those
+observations were excluded. Use only confirmed dated source files
+for any model. Do not build an event-study sample from prominent
+case studies or infer event-free months from missing blog posts.
+Next check dated periodic index statistics or a historical holdings
+panel with independent rating metadata. No return scoring performed.

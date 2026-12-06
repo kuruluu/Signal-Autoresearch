@@ -11,6 +11,12 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                 'research/replication_first/muni_cef_january_audit/roster_screen.json',
                 'research/replication_first/muni_cef_january_audit/ACTION_AUDIT.txt',
                 'research/replication_first/soy_wasde_audit/calendar_quality.json',
+                *{'research/replication_first/cot_hedging_pressure_audit/' + name for name in (
+                    'ACCESS_PLAN.txt','RELEASE_COVERAGE.txt','WTI_TRANSFER.txt','ANNUAL_COVERAGE.json',
+                    'API_DATE_COVERAGE.json','USO_ACCESS.txt','USO_PRICE_COVERAGE.json',
+                    'EARLY_USO_COVERAGE.json','VINTAGE_PROBE.txt','EXPLORATORY_REGISTRATION.txt',
+                    'EXCEPTION_FREEZE.txt','EXPLORATORY_RESULTS.json')},
+                'research/replication_first/fallen_angel_audit/INDEX_ACCESS.txt',
                 *{'research/replication_first/inside_routine_audit/' + name for name in (
                     'ISSUER_MAP_AUDIT.txt','PAIR_COVERAGE.txt','MATCH_AUDIT.txt',
                     'identifier_quality.json','event_quality.json','market_quality.json')}}

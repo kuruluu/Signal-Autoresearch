@@ -1,0 +1,17 @@
+Ellul, Jotikasthira and Lundblad (2011), Regulatory pressure and fire
+sales in the corporate bond market.
+https://www.sciencedirect.com/science/article/pii/S0304405X11000857
+https://warwick.ac.uk/fac/soc/wbs/subjects/finance/events/seminars/regulatory_pressure_christian_lundblad.pdf
+
+Study tests forced sales and subsequent price recovery of downgraded
+corporate bonds under insurer regulatory constraints. Native replication
+requires individual rating migration dates, holdings/sales and bond
+trades with a stable security identifier. First verify the published
+timing and test whether a bounded archive can recover these inputs.
+
+A separate transfer could evaluate a fallen-angel fund versus broad
+high-yield credit after a predeclared increase in measured downgrade
+pressure. Need to control duration, rating and sector exposures and
+verify historical index inclusion dates. A static fund return spread
+cannot identify the paper's forced-selling mechanism. No market
+observations or strategy outcomes acquired.

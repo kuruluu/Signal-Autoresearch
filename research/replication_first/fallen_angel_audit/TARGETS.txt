@@ -1,0 +1,18 @@
+Published article uses NAIC insurer transaction and year-end position
+data and studies cumulative abnormal returns from 20 weeks before to
+35 weeks after a downgrade. Constraint groups distinguish selling
+pressure severity. Native test needs stable bond identifiers and
+rating-event dates plus insurer-level sales and constraints; TRACE
+prices alone cannot reconstruct the groups. FINRA documents enhanced
+historical TRACE, but entitlement and rating history remain unverified.
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X11000857
+https://www.finra.org/sites/default/files/TRACE_Enhanced_Historical_Data.pdf
+
+A pre-2024 SEC Form N-PORT does identify actual ANGL historical
+holdings, establishing a possible portfolio-constituent audit route.
+An N-PORT filing date and report date are different. New positions
+are not necessarily new fallen angels, and point-in-time rating
+downgrade timestamps must be independently verified.
+https://www.sec.gov/Archives/edgar/data/1137360/000175272422219691/NPORT_VEAH_99682127_0722.htm
+Search returned later filing links incidentally; those were not opened.
+No observed market returns calculated.

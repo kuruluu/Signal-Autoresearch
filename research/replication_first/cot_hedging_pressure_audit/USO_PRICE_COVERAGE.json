@@ -1,0 +1,40 @@
+{
+  "expected_sessions": 2768,
+  "actions": {
+    "reverse_splits": [
+      {
+        "ex_date": "2020-04-29",
+        "id": "d4a7f79e-e77b-4731-a3b6-184615fe35ab",
+        "new_cusip": "91232N207",
+        "new_rate": 1,
+        "old_cusip": "91232N108",
+        "old_rate": 8,
+        "payable_date": "2020-04-29",
+        "process_date": "2020-04-29",
+        "record_date": "2020-04-29",
+        "symbol": "USO"
+      }
+    ]
+  },
+  "actions_paginated": false,
+  "feeds": {
+    "sip": {
+      "rows": 2012,
+      "unique_dates": 2012,
+      "first": "2016-01-04",
+      "last": "2023-12-29",
+      "missing_sessions": 756,
+      "extra_sessions": 0,
+      "paginated": false
+    },
+    "iex": {
+      "rows": 865,
+      "unique_dates": 865,
+      "first": "2020-04-21",
+      "last": "2023-12-29",
+      "missing_sessions": 1903,
+      "extra_sessions": 0,
+      "paginated": false
+    }
+  }
+}
