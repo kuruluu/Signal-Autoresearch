@@ -1,0 +1,31 @@
+{
+  "sessions": 2012,
+  "first": "2016-01-04",
+  "last": "2023-12-29",
+  "early_closes": 15,
+  "symbols": {
+    "SPY": {
+      "bars": 2012,
+      "missing": [],
+      "actions": {
+        "cash_dividends": 29
+      }
+    },
+    "GLD": {
+      "bars": 2012,
+      "missing": [],
+      "actions": {}
+    }
+  },
+  "SPY_action_ex_date_year_counts": {
+    "2016": 3,
+    "2017": 4,
+    "2018": 3,
+    "2019": 4,
+    "2020": 4,
+    "2021": 4,
+    "2022": 4,
+    "2023": 3
+  },
+  "SPY_distinct_action_dates": 29
+}

@@ -1,0 +1,7 @@
+Cycle 622 — SPY cash distribution ledger and frozen inputs
+
+Alpaca's 29 distribution records have rates and ex-dates but no payable dates. Reconciled the 29 rates against independently listed exact amounts within 0.00051 USD (vendor rounding) and used the listed payable dates. Added the three missing ex-date/rate/payment rows from the same dated series. State Street's issuer announcement for the Australian CDI separately corroborates the identical December 2023 USD rate, not the U.S. payment schedule (the CDI pays on a different date). The U.S. January 31, 2024 payment after a 2023 ex-date is used only to keep the receivable outstanding at the December evaluation cutoff. No 2024 prices or market observations were obtained for scoring.
+https://dividendhistory.org/payout/SPY/
+https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-02771131-2A1504156
+
+Verified one distribution in every 2016–2023 quarter and matched all 2,012 exchange dates to both ETF price series. Freeze combined input hash in INPUT_QUALITY.json. No conditional return or portfolio scores calculated in this cycle.

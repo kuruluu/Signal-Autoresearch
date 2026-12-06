@@ -1,0 +1,7 @@
+Cycle 620 — bounded GLD and SPY panel
+
+Alpaca historical consolidated daily data returned both ETF symbols for every one of the 2,012 exchange sessions January 2016 through December 2023. Fifteen sessions closed early; close-vs-next-open alignment must use the actual session calendar. Bar coverage was audited without calculating returns. Corporate-action query gave zero GLD actions and 29 distinct SPY distributions. Relative to the quarterly SPY schedule, missing ex dates are likely 2016-03-18, 2018-06-15 and 2023-12-15. Confirm exact rates and payable dates independently before an actual cash ledger. An adjusted-open diagnostic can be run only after checking whether the vendor independently adjusts those dates.
+https://www.ssga.com/us/en/institutional/etfs/state-street-spdr-sp-500-etf-trust-spy
+https://www.ssga.com/us/en/institutional/resources/documents/etf-dividend-distributions
+
+Separate descriptive same-day total-return tail beta, delayed GLD forecasting, and realistically funded portfolio comparison. A daily trade-day price timestamp is a session label. Open-to-open return measurement after a known prior close prevents including event-day protection in a dynamic strategy. SPY-to-GLD switching requires a common cash or settlement rule across all controls; static sleeve and timed cash controls help distinguish gold benefit from equity exposure reduction. No return relationships computed.

@@ -1,0 +1,10 @@
+{
+  "sessions": 2012,
+  "dividends": 32,
+  "supplemental_ex_dates": [
+    "2016-03-18",
+    "2018-06-15",
+    "2023-12-15"
+  ],
+  "input_sha256": "51e69af51d7edd74de092078220e806c07e602db13355ea9ed4cb3d6bf37d122"
+}

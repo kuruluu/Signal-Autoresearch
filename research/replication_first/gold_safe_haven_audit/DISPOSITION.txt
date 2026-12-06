@@ -1,0 +1,7 @@
+Cycle 624 — gold shock study independently verified and closed
+
+Exact output replay reproduced the frozen result. A separate scalar reconstruction matched all 21 shock dates using the preceding 504 returns and linear threshold, confirmed 19 funded entries and two T+2 settlement exclusions, and independently reproduced stressed ending equity to 1e-8, including the December 2023 distribution receivable after cutoff.
+
+Pooled forward 15-session GLD premium -0.67 percentage points (95% interval -2.13 to +0.67); subperiod premiums +0.61 points in 2018–2020 and -3.87 in 2021–2023. Stressed timed gold CAGR 9.17% and drawdown 27.18%. Static gold 10.41% and 26.62%; cash 9.30% and 26.84%; unhedged SPY 11.29% and 32.54%. This six-year diagnostic cannot establish a robust ranking for static portfolio controls. Reject the tested timing rule without retuning or sending orders. The original international spot-and-index panel remains unreplicated.
+
+Run python -m researchlab.gld_shock_capture to obtain currently available bounded inputs and python -m researchlab.gld_shock_score to replay the frozen observations. Data revisions can change the captured digest. Raw data are excluded from Git.

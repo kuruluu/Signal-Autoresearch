@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 616
-Verified issuer entitlement ratios and six SIP opens, froze reinvested spin-off valuation and UTX whole-date exclusion before scoring.
-Evidence: short_volume_audit/ENTITLEMENT_AUDIT.txt
-Next: Run registered FINRA low-vs-high and low-vs-universe contrasts with digest and coverage verification.
+CYCLE 622
+Reconciled all 32 SPY quarterly distributions including three missing broker rows and froze complete 2016–2023 ETF inputs.
+Evidence: gold_safe_haven_audit/DIVIDEND_AUDIT.txt, gold_safe_haven_audit/INPUT_QUALITY.json
+Next: Implement and score registered shock event and  sleeve comparisons.
 
-CYCLE 617
-Scored 960 matched formations. Low-minus-high +24.2 bp, 95% interval -72.6 to +119.1 bp; the early subperiod low-minus-universe was negative. Coverage passed, advancement failed.
-Evidence: short_volume_audit/RESULTS.json
-Next: Verify independent calculation and assess near-miss decision in the next methodology review.
+CYCLE 623
+Scored 21 gold shock events and funded sleeve comparison. Pooled delayed GLD premium -0.67%, CI -2.13% to +0.67%. Timed portfolio underperformed static gold and cash under stress; advance false.
+Evidence: gold_safe_haven_audit/RESULTS.json
+Next: Verify timing, dividend receivable and two settlement exclusions, then review and decide disposition.
 
-CYCLE 618
-Exact block replay and independently computed rational rankings and spreads agree across 960 formations. Verified wide uncertainty and early long-only underperformance.
-Evidence: short_volume_audit/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Document reopening criteria and publish coherent FINRA audit without raw inputs.
+CYCLE 624
+Verified exact replay and independently reconstructed 21 shock dates, 19 entries, two settlement skips and stressed terminal equity including the December receivable.
+Evidence: gold_safe_haven_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Close fixed timing signal and publish audit; move to a distinct hypothesis.

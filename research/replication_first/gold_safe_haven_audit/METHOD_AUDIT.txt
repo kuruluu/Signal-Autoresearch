@@ -1,0 +1,11 @@
+Cycle 619 — Baur and Lucey (2010), Is Gold a Hedge or a Safe Haven?
+https://doi.org/10.1111/j.1540-6288.2010.00244.x
+https://opus.lib.uts.edu.au/handle/10453/14038
+
+The crypto-carry candidate is already in the ledger (cycles 525 onward). This gold branch is distinct from the prior gold real-rate and GLD intraday analyses. The paper uses 1995-11-30 through 2005-11-30, local-market MSCI equity and sovereign total-return indices and U.S. closing spot gold translated into local currencies. The immediate safe-haven coefficient and Figure 2's shock-day-inclusive mean path are different from a tradable hedge entered after the stock close. Figure 2 reports a positive U.S. gold move at the 5% stock shock, followed by fading. The regression's U.S. 2.5% and 1% lagged results provide a separate prospective claim. Keep thresholds and paths distinct.
+https://sttc.brictly.com/file/fd98f6f479561ce1.pdf
+
+Modern U.S. ETF transfer: SPY and GLD synchronous daily prices, prior-only shock thresholds, de-cluster repeated shock dates for independent event measurement. For any execution strategy enter no earlier than the next regular session open. Compare an event-triggered gold allocation against static gold, matched cash timing and unhedged equities under the same costs. A stock decline followed by rebound can make cash or gold timing look weak even when contemporaneous gold protection is real. Gold expense is embedded in GLD share performance. Evaluate diversification against the drawdown tiers, with distinct association and execution criteria before scoring.
+https://www.spdrgoldshares.com/usa/gld/
+
+Do not download an unbounded issuer archive that includes sealed dates. Audit bounded Alpaca coverage and exact paper window/threshold details first. No return paths or outcomes scored.

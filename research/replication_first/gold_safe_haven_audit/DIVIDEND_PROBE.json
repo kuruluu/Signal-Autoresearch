@@ -1,0 +1,14 @@
+{
+  "2016-03-18": {
+    "adjustment_present": false,
+    "implied_distribution": 0.0027
+  },
+  "2018-06-15": {
+    "adjustment_present": false,
+    "implied_distribution": 0.0082
+  },
+  "2023-12-15": {
+    "adjustment_present": true,
+    "implied_distribution": 1.9054
+  }
+}
