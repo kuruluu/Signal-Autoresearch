@@ -1,0 +1,14 @@
+Cycle 674 — executable listed-product transfer and clock audit
+
+VIXY tracks a long short-term futures index that rolls first- and second-month contracts daily to maintain roughly one month to expiry. This matches the exposure direction and approximate maturity of the native one-month branch. Its weights, fees, tracking and execution prices differ. SVXY is unsuitable as one homogeneous series across this window: its SEC filing confirms an objective change from -1x to -0.5x effective at close February 27, 2018.
+https://www.proshares.com/our-etfs/strategic/vixy
+https://www.sec.gov/Archives/edgar/data/1415311/000119312518059052/d503117dex991.htm
+
+The bounded Alpaca SIP date-only probe found all 878 exchange sessions for each fund from January 2016 through June 28, 2019, the author curve endpoint. It flagged VIXY reverse splits on July 25, 2016 and July 17, 2017, and two SVXY splits. Verify issuer terms and split adjustment arithmetic before scoring. No ETF return estimates were read. An ETF bridge using the full 2016–2019 window is post-original-sample; a January 2018–June 2019 subset is strictly after journal publication but has fewer than 380 exchange sessions before exclusions. Do not count component signals or assets as independent observations.
+
+Cboe documents VIX regular dissemination through 16:15 ET during this interval. Johnson used end-of-day option quotes. Any listed product trade based on the dated close should begin on the next U.S. session, and a next-open-to-subsequent-open holding maintains a one-session horizon. It changes the placement of overnight exposure versus the original return definition. Independently audit opening prints or quotes and fees before an executable claim.
+https://datashop.cboe.com/faqs
+
+Direct futures route: Cboe publishes per-contract historical prices. Tick data exists for an execution-clock study subject to access. The mini contract began August 2020, after the author's curve series ends. The full-size contract multiplier is $1,000 per point. Margin, execution clock, and attainable sizing still require verification for $10,000. Do not splice a futures settlement mark into the ETF execution test or equate current clock rules to the historical settlement regime.
+https://www.cboe.com/markets/us/futures/market-statistics/historical-data/futures/
+https://cdn.cboe.com/resources/release_notes/2020/Update-Cboe-Mini-VIX-Futures-Product-Launch-.pdf

@@ -1,0 +1,10 @@
+Cycle 670 — Johnson (2017), Risk Premia and the VIX Term Structure
+
+https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/abs/risk-premia-and-the-vix-term-structure/56572D1F060448571BD8F597C732D9C3
+https://www.travislakejohnson.com/data.html
+
+The paper studies whether the second principal component of an option-implied VIX maturity curve predicts returns on variance-sensitive assets. The daily futures branch offers a directly relevant test of next-day excess returns. This differs from the prior SPY variance-premium forecast in both predictor and target. No matching prior paper title or author-data domain was located in the current research ledger and text.
+
+The author's term-structure and principal-component CSVs each have 5,912 unique dates from January 1996 to June 2019. The futures return file has 3,465 unique dates from March 2004 to December 2017. Date and format metadata were checked, without reading numeric returns or predictors into a test. Verify the exact published cutoff, futures roll construction, alignment, and table specification next. Full-sample standardized components are suitable for a historical reproduction only after confirming vintage compatibility. A modern test would need a training-only or frozen preperiod transformation and a signal clock compatible with the order window.
+
+Daily observations support a higher-frequency test than the previous candidates, but volatility regimes and serial dependence reduce effective sample size. Assess disjoint time blocks and benchmark against the unconditional short-variance premium. Futures or listed-product transfer requires separately verified dated fills, fees, contract sizing or fund mechanics, and realistic tail exposure at $10,000. No outcomes scored.

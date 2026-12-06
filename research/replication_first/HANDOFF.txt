@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 667
-Validated archived DivSeason legs and date bounds, reconstructed a 33.24 bp/month historical spread, and found a modern near miss at 8.50 bp/month with missing 2023 rows.
-Evidence: dividend_month_audit/RESULTS.json, dividend_month_audit/ERRATA.txt, dividend_month_audit/INTERPRETATION.txt
-Next: Audit the archived endpoint and check whether same-vintage DivSeason can recover the twelve missing months before the retest decision.
+CYCLE 676
+Froze all 878 valid VIXY quote endpoints, reconciled both split ratios with issuer and broker data, and verified historical author file digests after recovering from broker throttling.
+Evidence: vix_slope_audit/INPUT_QUALITY.json
+Next: Run the registered independent futures persistence and execution-clock VIXY forecast comparisons against their mean baselines.
 
-CYCLE 668
-Confirmed August links truncate DivSeason at 2022 and October original-cuts archives recover all 12 missing months. Registered overlap-verified coverage correction without scoring October outcomes.
-Evidence: dividend_month_audit/VINTAGE_COVERAGE.json, dividend_month_audit/INPUT_RECOVERY.txt
-Next: Verify two-vintage overlap and rerun the registered test on full coverage, then perform the three-cycle review.
+CYCLE 677
+The frozen futures forecast improved MSE by 0.09% with interval crossing zero; the VIXY transfer worsened MSE 0.97% across 755 forecasts and failed both splits.
+Evidence: vix_slope_audit/TRANSFER_RESULTS.json, vix_slope_audit/TRANSFER_FINDINGS.txt
+Next: Verify quote/label alignment independently and diagnose timing versus target sensitivity before cycle 678 methodology review.
 
-CYCLE 669
-Verified exactly 12 new months and the original digest, but archived return overlap failed the registered identity gate. Stopped before rescoring.
-Evidence: dividend_month_audit/DISPOSITION.txt, dividend_month_audit/INPUT_RECOVERY.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: After review, pursue a distinct candidate. Revisit only with verified lineage or a separately justified constituent reconstruction.
+CYCLE 678
+Independent SVD, split-boundary and scalar forecast replay reproduced all 755 forecasts and the negative VIXY loss difference. Closed the transfer failure.
+Evidence: vix_slope_audit/VERIFICATION.json, vix_slope_audit/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: After review, select a distinct candidate. Keep VIX curve evidence as historical only without a validated trading edge.

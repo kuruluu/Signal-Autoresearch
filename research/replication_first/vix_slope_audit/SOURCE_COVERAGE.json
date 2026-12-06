@@ -1,0 +1,208 @@
+{
+  "vixts.csv": {
+    "first": "1996-01-04",
+    "last": "2019-06-28",
+    "rows": 5912,
+    "metadata": [
+      [
+        "This file contains the VIX term structure as used in the paper 'Risk Premia and the VIX Term Structure' by Travis Johnson",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "VIX_K^2 gives the K-month VIX",
+        " a measure of the model-free implied volatility for the next K months",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "The units are annualized variances; take the square root and multiply by 100 to match the typical VIX quotes. ",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Date",
+        "VIX_1^2",
+        "VIX_2^2",
+        "VIX_3^2",
+        "VIX_6^2",
+        "VIX_9^2",
+        "VIX_12^2"
+      ]
+    ]
+  },
+  "vixts_pcs.csv": {
+    "first": "1996-01-04",
+    "last": "2019-06-28",
+    "rows": 5912,
+    "metadata": [
+      [
+        "This file contains the principal components of the VIX term structure from 'Risk Premia and the VIX Term Structure' by Travis Johnson",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "The principal components are standardized to have mean zero and standard deviation one",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "The dates are in YYYYMMDD format",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4",
+        "PC5",
+        "PC6"
+      ],
+      [
+        "VIX_1^2",
+        "0.51968",
+        " -0.56870",
+        " -0.55366",
+        " 0.16303",
+        " 0.03370",
+        " -0.26881"
+      ],
+      [
+        "VIX_2^2",
+        "0.47462",
+        " -0.24053",
+        " 0.24564",
+        " -0.26279",
+        " 0.03584",
+        " 0.76563"
+      ],
+      [
+        "VIX_3^2",
+        "0.43583",
+        " -0.01249",
+        " 0.60790",
+        " -0.32293",
+        " -0.00583",
+        " -0.57969"
+      ],
+      [
+        "VIX_6^2",
+        "0.36150",
+        " 0.29878",
+        " 0.15584",
+        " 0.65321",
+        " -0.56929",
+        " 0.07062"
+      ],
+      [
+        "VIX_9^2",
+        "0.31765",
+        " 0.44323",
+        " -0.02943",
+        " 0.30580",
+        " 0.77965",
+        " 0.02023"
+      ],
+      [
+        "VIX_12^2",
+        "0.28832",
+        " 0.57693",
+        " -0.48829",
+        " -0.52905",
+        " -0.25611",
+        " -0.01042"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4",
+        "PC5",
+        "PC6",
+        ""
+      ]
+    ]
+  },
+  "vixfut_ret.csv": {
+    "first": "2004-03-29",
+    "last": "2017-12-29",
+    "rows": 3465,
+    "metadata": [
+      [
+        "This file contains the VIX futures returns used in the paper 'Risk Premia and the VIX Term Structure' by Travis Johnson"
+      ],
+      [
+        "The dates are in YYYYMMDD format"
+      ],
+      [
+        "r_K^{VIX fut.} gives the daily return of a constant-maturity VIX futures strategy with target maturity K months"
+      ],
+      [
+        "Returns are in percent"
+      ],
+      [
+        "Date",
+        "r_1^{VIX fut.}",
+        "r_2^{VIX fut.}",
+        "r_3^{VIX fut.}",
+        "r_4^{VIX fut.}",
+        "r_5^{VIX fut.}",
+        "r_6^{VIX fut.}"
+      ]
+    ]
+  }
+}

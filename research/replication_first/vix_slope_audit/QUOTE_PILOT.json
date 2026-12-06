@@ -1,0 +1,38 @@
+{
+  "2016-01-04": {
+    "quotes": 670,
+    "valid": 590,
+    "two_sided": true,
+    "first_valid_timestamp": "2016-01-04T14:31:00.004Z"
+  },
+  "2016-07-25": {
+    "quotes": 432,
+    "valid": 381,
+    "two_sided": true,
+    "first_valid_timestamp": "2016-07-25T13:31:00.005Z"
+  },
+  "2017-07-17": {
+    "quotes": 119,
+    "valid": 119,
+    "two_sided": true,
+    "first_valid_timestamp": "2017-07-17T13:31:00.001Z"
+  },
+  "2018-02-06": {
+    "quotes": 297,
+    "valid": 290,
+    "two_sided": true,
+    "first_valid_timestamp": "2018-02-06T14:31:00.519076Z"
+  },
+  "2018-02-28": {
+    "quotes": 205,
+    "valid": 205,
+    "two_sided": true,
+    "first_valid_timestamp": "2018-02-28T14:31:00.003804Z"
+  },
+  "2019-06-28": {
+    "quotes": 60,
+    "valid": 60,
+    "two_sided": true,
+    "first_valid_timestamp": "2019-06-28T13:31:00.005836754Z"
+  }
+}

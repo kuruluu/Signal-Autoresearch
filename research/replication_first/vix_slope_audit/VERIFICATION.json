@@ -1,0 +1,8 @@
+{
+  "verified_quotes": 878,
+  "forecast_count": 755,
+  "first_exit": "2016-06-29",
+  "last_exit": "2019-06-28",
+  "independent_mse_improvement_bp2": -1647.9871045926209,
+  "absolute_replay_difference_bp2": 4.547473508864641e-13
+}

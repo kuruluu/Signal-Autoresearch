@@ -1,0 +1,22 @@
+{
+  "input_sha256": "cec617cb38f05edb6b10e6ac465d7e8bcdc67be06f52fb469c98c558583a0d36",
+  "source_sha256": {
+    "vixts.csv": "1e8cf2ccd99c4f4b9af7eb8f6f4168da7ebc27042e6f330113d3661e2c8afaf3",
+    "vixfut_ret.csv": "1dd567929dd04ef7f890fb83a29bb7fed2c91a0bd316042f8e2e9e21d457bbbc"
+  },
+  "sessions": 878,
+  "quote_days": 878,
+  "missing_quote_days": [],
+  "curve_rows": 5912,
+  "futures_rows": 3465,
+  "splits": {
+    "2016-07-25": {
+      "issuer_ratio": 5,
+      "vendor_ratio": 5.000000000000001
+    },
+    "2017-07-17": {
+      "issuer_ratio": 4,
+      "vendor_ratio": 4.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Cycle 677 — registered forecast comparisons
+
+N01 used 1,007 daily returns from 2014–2017. The frozen PC2-only model reduced MSE versus the frozen historical mean by 0.090%, but the paired interval included zero and 2016–2017 worsened. The conditional slope was -63.44 bp with HAC interval [-150.17, +23.29] bp. This is inconclusive later persistence on the author's mark series.
+
+M01 used 755 complete expanding forecasts from 2016–June 2019. PC2 worsened MSE by 0.973% versus the expanding mean; paired improvement interval [-3216.08, -398.76] bp squared. Improvement was negative in both predefined slices. The conditional slope was +0.17 bp with HAC interval [-120.76, +121.10] bp. The transfer failed its registered forecast gate despite complete input quotes. These were midpoint estimates before trading costs, and no position rule or account simulation was advanced.

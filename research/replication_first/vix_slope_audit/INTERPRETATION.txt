@@ -1,0 +1,7 @@
+Cycle 673 — historical Table 4B reconstruction meets the registered tolerances
+
+Across 2,375 dated returns, the six-PC conditional slope was -26.60 bp per historical curve standard deviation, with 95% HAC interval [-42.07, -11.13] bp, versus the published -30.94 bp. Slope-only adjusted R-squared was 0.643% versus 0.63% published. The shorter fixed cutoff produced a nearly identical slope of -26.61 bp. The archived data and recovered count-implied cutoff support direction and approximate magnitude under the declared inference method. Exact source vintage remains unconfirmed.
+
+Slope-only leave-one-out R-squared was +0.515% against a deleted mean baseline. Six-PC leave-one-out R-squared was -0.008%. Direct deleted refits agreed with the analytic residuals on the first, middle, and last observations. This comparison uses both past and future observations and cannot establish prospective forecasting performance.
+
+No account return, realized execution edge or funded strategy has been established. Assess a disjoint test with a prior-only transformation, validated volatility instrument exposure and fill times before any economic claim.
