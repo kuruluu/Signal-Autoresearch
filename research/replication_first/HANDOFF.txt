@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 622
-Reconciled all 32 SPY quarterly distributions including three missing broker rows and froze complete 2016–2023 ETF inputs.
-Evidence: gold_safe_haven_audit/DIVIDEND_AUDIT.txt, gold_safe_haven_audit/INPUT_QUALITY.json
-Next: Implement and score registered shock event and  sleeve comparisons.
+CYCLE 631
+Captured and froze 94 of 96 modern monthly predictors and all 2012 opening marks; retained March 2020 via source-confirmed eight halt intervals and invalidated two early months.
+Evidence: variance_premium_audit/MODERN_INPUT_QUALITY.json
+Next: Score fixed expanding models with literal training-maturity cutoff and paired error inference.
 
-CYCLE 623
-Scored 21 gold shock events and funded sleeve comparison. Pooled delayed GLD premium -0.67%, CI -2.13% to +0.67%. Timed portfolio underperformed static gold and cash under stress; advance false.
-Evidence: gold_safe_haven_audit/RESULTS.json
-Next: Verify timing, dividend receivable and two settlement exclusions, then review and decide disposition.
+CYCLE 632
+Scored 51 matured quarterly forecasts. Premium MSE 18.78 versus 8.45 implied-only and 8.27 mean; all 51 fitted slopes negative. Both registered forecast horizons fail.
+Evidence: variance_premium_audit/MODERN_RESULTS.json
+Next: Independently verify training alignment and identify error concentration without retuning, then review disposition.
 
-CYCLE 624
-Verified exact replay and independently reconstructed 21 shock dates, 19 entries, two settlement skips and stressed terminal equity including the December receivable.
-Evidence: gold_safe_haven_audit/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Close fixed timing signal and publish audit; move to a distinct hypothesis.
+CYCLE 633
+Modern replay and independent expanding scalar regressions agree; every training exit matured by signal day. Verified extreme March 2020 extrapolation and concentrated error without excluding observations.
+Evidence: variance_premium_audit/MODERN_VERIFICATION.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Close and publish the historical and modern variance-premium wave after review.

@@ -1,0 +1,7 @@
+Cycle 626 — historical variance series validation
+
+The Federal Reserve browsable research table yielded 228 consecutive months, January 1990 through December 2008. Direct local HTML download returned HTTP 403, and the complete source table was recovered through the web reader. The 216 published-period observations reproduce all three Table 1 means at printed precision: IV minus RV 18.30, IV 33.23, RV 14.93. The spread equals IV minus RV to floating-point precision. This strongly corroborates the final-paper period's variance inputs.
+https://www.federalreserve.gov/econresdata/researchdata/feds200711_1.html
+https://public.econ.duke.edu/~boller/Published_Papers/rfs_09.pdf
+
+The paper identifies forward log S&P 500 excess return and a St. Louis Fed three-month T-bill rate. The Fed research table contains no equity return or risk-free column. Confirm a bounded S&P close series and TB3MS convention; compare mean excess return to the paper's 6.44% annual figure. If the exact return series or risk-free convention does not match, label it a historical outcome proxy and report differences. Do not try alternate definitions after looking at the predictor regression. No outcome examined.

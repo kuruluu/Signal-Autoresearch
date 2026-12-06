@@ -1,0 +1,7 @@
+Cycle 633 — variance-premium disposition
+
+Historical outcome reconstruction: quarterly adjusted R² 6.86%, versus 6.82% published and 2.72% for IV alone. Slope +0.03938, 95% block interval +0.01592 to +0.05351. Annualized price-based excess return 4.23% versus published 6.44%; outcome-series proxy remains explicit. Exact replay and an independent scalar slope agreed.
+
+Modern forecast: 51 quarterly forecasts; premium model MSE 18.78, IV-only 8.45, expanding mean 8.27. Premium slopes negative in all quarterly fits. Quarterly premium model slightly beat IV alone in 2021–2023 but lost to the mean. Secondary one-month result also failed. Independent scalar expanding regressions reproduced errors and timing, and all training returns matured by their signal dates. Largest three error contributions (March, May and February 2020) exceed 100% of the net loss versus the mean because the remainder offsets a small amount. March 2020 realized a predictor value below the then-matured training range. This is a diagnosis of extrapolation, not grounds to remove crisis observations or retune this test.
+
+Close the frozen modern transfer. Consider a separately registered extrapolation control only with independent additional data and an economic reason; preserve both failures of the modern forecast and the historical result. No paper orders or ranking admissions. Raw inputs remain local.

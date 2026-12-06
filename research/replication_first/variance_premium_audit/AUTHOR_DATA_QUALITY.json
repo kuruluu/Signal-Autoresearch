@@ -1,0 +1,21 @@
+{
+  "source": "https://www.federalreserve.gov/econresdata/researchdata/feds200711_1.html",
+  "column_order": [
+    "IV_minus_RV",
+    "IV",
+    "RV"
+  ],
+  "source_rows": 228,
+  "published_period_rows": 216,
+  "published_period_means": [
+    18.30102129629628,
+    33.22895277777777,
+    14.927931481481474
+  ],
+  "paper_table_1": [
+    18.3,
+    33.23,
+    14.93
+  ],
+  "max_iv_minus_rv_rounding_delta": 1.4210854715202004e-14
+}

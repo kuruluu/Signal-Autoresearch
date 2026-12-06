@@ -1,0 +1,46 @@
+{
+  "historical_slope_verified": true,
+  "vix_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2016-01-01&coed=2023-12-31",
+  "month_end_dates": 96,
+  "vix_month_end_usable": 96,
+  "vix_source_sha256": "0aacf73faa2775e528dec2cb3ef4dff76ae92ba5cad4693701712d429279875d",
+  "spy_probes": [
+    {
+      "month": "2016-01",
+      "expected_regular_bars": 1482,
+      "matched": 1482,
+      "missing": 0
+    },
+    {
+      "month": "2019-12",
+      "expected_regular_bars": 1602,
+      "matched": 1602,
+      "missing": 0
+    },
+    {
+      "month": "2020-03",
+      "expected_regular_bars": 1716,
+      "matched": 1708,
+      "missing": 8,
+      "bounded_full_day_recheck": {
+        "missing": 8,
+        "missing_by_date": {
+          "2020-03-09": 2,
+          "2020-03-12": 2,
+          "2020-03-16": 2,
+          "2020-03-18": 2
+        }
+      }
+    },
+    {
+      "month": "2023-11",
+      "expected_regular_bars": 1602,
+      "matched": 1590,
+      "missing": 12,
+      "bounded_full_day_recheck": {
+        "missing": 0,
+        "missing_by_date": {}
+      }
+    }
+  ]
+}

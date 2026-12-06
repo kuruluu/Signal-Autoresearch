@@ -1,0 +1,11 @@
+Cycle 625 — Bollerslev, Tauchen and Zhou (2009), Expected Stock Returns and Variance Risk Premia
+https://doi.org/10.1093/rfs/hhp008
+https://public.econ.duke.edu/~boller/Published_Papers/rfs_09.pdf
+
+Published Table 2 uses monthly formations January 1990–December 2007. The quarterly forward S&P 500 excess-return prediction has adjusted R² 6.82% and overlap-robust t-statistic 2.86; monthly adjusted R² is just over 1%. Positive IV-minus-RV predicts higher equity excess returns. IV is squared month-end new-method VIX; RV uses intraday five-minute index returns plus overnight moves. Volatility-level and risk-premium effects must be separated with a VIX-only baseline, in addition to the prior historical mean. The 1990–2005 working-paper headline is a different vintage and should not be used as the final-paper benchmark.
+
+The Federal Reserve research supplement publishes bounded monthly IV-RV, IV and RV from January 1990 through December 2008, with no return column. Audit its overlap with published final-paper summary statistics before labeling exact replication; match index and risk-free series definitions separately.
+https://www.federalreserve.gov/econresdata/researchdata/feds200711_1.html
+
+Modern transfer is feasible in principle using date-filtered FRED VIX closes and existing consolidated SPY minute bars with overnight jumps. SPY realized variance is a proxy for native SPX. Learn any predictive regression only on outcomes fully observed by the forecast date. Avoid obtaining unbounded Cboe current CSV with sealed dates. Confirm the VIX closing clock versus the ETF close before registering entry at next open. No stock returns retrieved or scores computed.
+https://www.cboe.com/tradable_products/vix/vix_historical_data

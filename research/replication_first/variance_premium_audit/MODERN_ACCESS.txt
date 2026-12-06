@@ -1,0 +1,11 @@
+Cycle 629 — historical verification and modern input coverage
+
+Exact historical replay and independent scalar covariance/divisor reproduced the quarterly slope to 1e-15. The close-based excess-return mean differs from the paper, so preserve the historical proxy label despite similar fit.
+
+Bounded FRED VIXCLS file covers all 96 Alpaca calendar month ends 2016–2023. Verify the research signal uses the post-close observation and model outcomes begin at an eligible later open.
+https://fred.stlouisfed.org/series/VIXCLS
+
+SIP five-minute pilot matched every expected regular bar in Jan 2016, Dec 2019 and, on rechecking with local-day endpoints and pagination, Nov 2023. Initial November query missed 12 bars because fixed -05:00 was used for its daylight-time opening boundary. March 2020 has exactly two missing intervals on each of the four exchange circuit breaker days, and no other missing intervals in the pilot. A registered parser should handle verified halt timestamps without excluding crisis months, treat other gaps independently, and check per-session observation coverage. Working Group documents the market-wide halts.
+https://www.nyse.com/publicdocs/nyse/markets/nyse/Report_of_the_Market-Wide_Circuit_Breaker_Working_Group.pdf
+
+The final-paper contribution is the variance spread against implied variance alone. The feasible modern proxy has only 96 monthly predictor observations, so prospective training and overlap imply a limited effective test sample. No modern outcome regressions were run.

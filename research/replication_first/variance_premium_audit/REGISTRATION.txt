@@ -1,0 +1,10 @@
+Cycle 627 — VRP-US-H01 historical outcome reconstruction, locked before joining
+
+Historical predictor is the recovered Fed author IV-minus-RV, in monthly squared percentage units, through December 2007. Outcome uses month-end S&P 500 price index closes from a bounded provider request and FRED TB3MS (monthly average secondary-market three-month bank-discount yield). This is a historical return proxy: the price-return dividend treatment, exact bill convention, and source vintage of the authors' return observations are unverified. Use the following fixed reconstruction rather than selecting definitions by fit.
+
+For formation month t, use the S&P index last tradable close in each month. Compute forward h-month (h = 1 and 3) log price return minus h/12 times the formation-month TB3MS yield in decimals. Express per-month target in percent using 100/h. Keep only targets ending by December 2007; require all 216 monthly input rows and precisely 215 and 213 horizon pairs. Regress target on IV-minus-RV with intercept, report adjusted R-squared, slope, and uncertainty via circular joint month blocks of 12 months, 10000 replicates, seed 627; this interval is not the authors' Hodrick statistic. Report historical annualized mean excess return using the same monthly convention against the paper's 6.44%. Treat the three-month regression as primary and the one-month endpoint as descriptive. Compare a squared-IV-only in-sample fit on the same rows. No trading claim from historical or in-sample fit.
+https://fred.stlouisfed.org/series/TB3MS
+https://public.econ.duke.edu/~boller/Published_Papers/rfs_09.pdf
+
+Modern prospective branch to register separately once bounded minute coverage is verified. VIX spot dissemination can extend to 16:15 ET, later than the equity regular close; use next-session opening or later and verify the dated historical dissemination convention. Neither a FRED observation date nor monthly aggregation establishes contemporaneous release.
+https://cdn.cboe.com/resources/regulation/rule_filings/pending/2024/24-018-Options-on-VX-Futures.pdf

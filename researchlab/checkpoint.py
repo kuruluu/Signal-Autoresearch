@@ -17,6 +17,10 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                     'EARLY_USO_COVERAGE.json','VINTAGE_PROBE.txt','EXPLORATORY_REGISTRATION.txt',
                     'EXCEPTION_FREEZE.txt','EXPLORATORY_RESULTS.json')},
                 'research/replication_first/fallen_angel_audit/INDEX_ACCESS.txt',
+                *{'research/replication_first/variance_premium_audit/' + name for name in (
+                    'AUTHOR_DATA_QUALITY.json','MODERN_ACCESS.txt','MODERN_COVERAGE.json',
+                    'MODERN_REGISTRATION.txt','MODERN_INPUT_QUALITY.json','MODERN_RESULTS.json',
+                    'MODERN_VERIFICATION.json')},
                 *{'research/replication_first/gold_safe_haven_audit/' + name for name in (
                     'DATA_COVERAGE.json','DIVIDEND_PROBE.json','DIVIDEND_LEDGER.json',
                     'DIVIDEND_AUDIT.txt','INPUT_QUALITY.json')},

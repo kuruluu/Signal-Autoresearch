@@ -1,0 +1,11 @@
+{
+  "verified_forecasts": 51,
+  "maximum_latest_exit_vs_signal": "Every training exit occurred on or before its forecast signal date",
+  "top_three_excess_loss_months": [
+    "2020-03",
+    "2020-05",
+    "2020-02"
+  ],
+  "top_three_share_of_net_excess_loss": 1.0071894872664642,
+  "march_2020_premium_outside_matured_training_range": true
+}
