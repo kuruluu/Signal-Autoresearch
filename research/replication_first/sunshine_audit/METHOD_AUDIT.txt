@@ -1,0 +1,9 @@
+Cycle 604 — Hirshleifer and Shumway (2003), Good Day Sunshine: Stock Returns and the Weather
+https://doi.org/10.1111/1540-6261.00556
+https://www.tylergshumway.org/Hirshleifer-GoodDaySunshine-2003.pdf
+
+Treasury auction effect was already tested in cycles 460–465, so select this distinct hypothesis with directly timestamped weather inputs. Original study uses 26 markets in 1982–1997 and 06:00–16:00 local total sky cover, not just pre-open observations. Authors report costs largely eliminate their trading gains. A modern New York mechanism test must separate the original full-day association from an executable pre-open signal, and must adjust for seasonal cloud patterns using past data only in the signal. Need original market and station definitions before any native replication. No market returns retrieved or scored.
+
+NOAA Integrated Surface Database metadata confirms hourly cloud fields. The annual CSV-looking endpoint returned an HTML page with HTTP 200, but the NOAA raw 2023 LaGuardia gzip returned HTTP 200 application/gzip and 903173 bytes. A bounded Jan 3–4, 2023 NOAA API request returned HTTP 200 text/csv. Verify total-sky-cover field semantics, missingness and timestamp availability before registering a test. Do not substitute cloud-layer code for total cover without testing the encoding.
+https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+https://www.ncei.noaa.gov/pub/data/noaa/2023/725030-14732-2023.gz

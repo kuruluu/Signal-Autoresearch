@@ -1,0 +1,10 @@
+Cycle 597 — DellaVigna and Pollet (2009), Investor Inattention and Friday Earnings Announcements
+https://doi.org/10.1111/j.1540-6261.2009.01447.x
+
+Published results report 15% smaller immediate response and 70% larger delayed response for Friday earnings, with 8% lower near-announcement volume. Figure 2 says most differential drift appears after the first ten trading sessions, becoming more apparent around session 30. Study immediate response and multiweek drift separately; do not presume a weekend-only effect.
+https://repec.udesa.edu.ar/pub/Finanzas/Journals/Journal%20of%20Finance/64/2/5.pdf
+
+Native analysis needs historical CRSP, I/B/E/S detail forecasts and actuals plus announcement timing corroboration. The published surprise uses analyst forecasts from the prior 30 days and stock price five trading days before the release. SEC Item 2.02 requires the announcement date and text as an exhibit; acceptance timestamp alone does not identify the first public release or earnings surprise.
+https://www.sec.gov/files/rules/final/33-8400.pdf
+
+First audit a bounded set of pre-2024 EX-99 releases for original announcement date and intraday timing. Check a historical point-in-time issuer roster. If analyst data are unavailable, a seasonal earnings proxy needs independent registration as a modern test; never describe it as the paper's consensus surprise. Measure sample coverage and weekday imbalance before scoring.

@@ -1,0 +1,9 @@
+Cycle 605 — LaGuardia total sky cover coverage
+
+NOAA GF1 begins with the total coverage code; the valid okta scale is 00–08. Obscuration and missing values are separate codes. ISD-Lite endpoints unexpectedly returned HTML rather than gzip in the sampled years. NOAA full ISD gzip worked in all sampled years.
+https://www.ncei.noaa.gov/nerms/api/document/5b2ced2e766e4f7091d66ab228a58813/download
+https://www.ncei.noaa.gov/pub/data/noaa/2023/725030-14732-2023.gz
+
+Parse the UTC observation minute and convert to America/New_York. Count distinct local 06, 07 and 08 clock hours with any valid GF1 code, ignoring duplicates. This is preliminary code availability, before validating quality codes and excluding exchange holidays. At least two distinct valid hours appeared on 260/260 weekdays in 1995 and 257/261 in 1997. The sampled 2015–2023 years had only 99–129 such days annually. Therefore a direct modern test using available GF1 alone would incur serious selection risk, while an original-era New York audit may be feasible.
+
+Next compare modern native total coverage with explicitly labeled METAR cloud-layer coding and station availability before deciding whether a separate proxy can support a modern test. Keep the original full-day association and prospective pre-open signal separate. No return observations used.

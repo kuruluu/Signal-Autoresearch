@@ -1,0 +1,37 @@
+[
+  {
+    "year": 1995,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite/1995/725030-14732-1995.gz",
+    "error": "Not a gzipped file (b'<!')"
+  },
+  {
+    "year": 1997,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite/1997/725030-14732-1997.gz",
+    "error": "Not a gzipped file (b'<!')"
+  },
+  {
+    "year": 2015,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite/2015/725030-14732-2015.gz",
+    "error": "Not a gzipped file (b'<!')"
+  },
+  {
+    "year": 2016,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite/2016/725030-14732-2016.gz",
+    "error": "Not a gzipped file (b'<!')"
+  },
+  {
+    "year": 2019,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite/2019/725030-14732-2019.gz",
+    "error": "Not a gzipped file (b'<!')"
+  },
+  {
+    "year": 2020,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite/2020/725030-14732-2020.gz",
+    "error": "Not a gzipped file (b'<!')"
+  },
+  {
+    "year": 2023,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-lite/2023/725030-14732-2023.gz",
+    "error": "Not a gzipped file (b'<!')"
+  }
+]

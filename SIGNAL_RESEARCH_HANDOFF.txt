@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 594
-Froze documented CFTC delays and correction decisions, confirmed stable WTI identifier through rename, and locked calendar-gap treatment before scoring.
-Evidence: cot_hedging_pressure_audit/EXCEPTION_FREEZE.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Implement and run the bounded registered exploratory effect test; retain primary deferral.
+CYCLE 608
+Captured dated NOAA and equity inputs with reproducible digests; cloud present for 3907/4046 historical and 1981/1997 modern full sessions before seasonal baseline checks. No effects scored.
+Evidence: sunshine_audit/INPUT_QUALITY.json
+Next: Score frozen historical and modern claims with subperiod coverage checks and fixed portfolio costs.
 
-CYCLE 595
-Exploratory USO test passed coverage and failed stability: 14-day high-minus-low +42.4 bp pooled, 95% interval -52.4 to +140.3 bp; 2020–2023 negative at both lags. Offline replay reproduced exact results.
-Evidence: cot_hedging_pressure_audit/EXPLORATORY_RESULTS.json
-Next: Document disposition and publish coherent audit wave without raw inputs; retain primary vintage deferral.
+CYCLE 609
+Scored registered sunshine protocols. Historical slope changed sign by subperiod; modern slopes were opposite the hypothesis and pooled base/stress CAGRs were -4.27%/-9.69%. Advance=False.
+Evidence: sunshine_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Verify the frozen replay, write disposition, and publish with the Friday earnings audit in the next wave.
 
-CYCLE 596
-Closed the exploratory WTI transfer as unstable, documented the primary deferrals and verified exact local replay with restricted inputs excluded from publication.
-Evidence: cot_hedging_pressure_audit/DISPOSITION.txt
-Next: Open the next distinct paper with reproducible inputs and perform the cycle 597 methodology review.
+CYCLE 610
+Verified exact sunshine replay and independently checked seasonal classification and cash ledger; closed the signal without retuning.
+Evidence: sunshine_audit/DISPOSITION.txt
+Next: Select next hypothesis with public point-in-time signal and realistic post-cost mechanism.

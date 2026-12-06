@@ -1,0 +1,13 @@
+Cycle 602 — adjudication of all Friday filing candidates
+
+A. O. Smith accession 0000091142-23-000096 is a follow-up after technical audio issues in the October 26 conference call. The original earnings release was Thursday October 26 (accession 0000091142-23-000093). Exclude the October 27 follow-up as a new quarterly earnings event.
+https://www.sec.gov/Archives/edgar/data/91142/000009114223000096/aos-20231027.htm
+https://www.sec.gov/Archives/edgar/data/91142/000009114223000093/a9302023exhibit991.htm
+
+AbbVie accession 0001551152-23-000040 corresponds to the Friday October 27 quarterly release. The issuer's prior advisory specifies premarket and the SEC accession directory is consistent with premarket EDGAR availability. The July 27 Thursday advisory also specifies premarket. This yields one corroborated Friday event with an identified same-issuer comparison session in the initial 15-name pilot, before separately auditing non-Friday filing rows for misdated events. The endpoint's acceptance field is UTC where the filing archive displays Eastern; preserve offset rather than parsing the shell-rendered clock as local.
+https://news.abbvie.com/2023-10-04-AbbVie-to-Host-Third-Quarter-2023-Earnings-Conference-Call
+https://news.abbvie.com/2023-10-27-AbbVie-Reports-Third-Quarter-2023-Financial-Results
+https://news.abbvie.com/2023-07-06-AbbVie-to-Host-Second-Quarter-2023-Earnings-Conference-Call
+https://www.sec.gov/Archives/edgar/data/1551152/000155115223000040
+
+Do not draw effect conclusions from this pilot. A true event table needs a canonical release per issuer/fiscal period and follow-up exclusion. No returns examined.

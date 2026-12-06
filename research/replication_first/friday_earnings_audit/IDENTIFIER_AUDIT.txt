@@ -1,0 +1,10 @@
+Cycle 599 — historical roster identifier audit
+
+The SEC-rendered Form N-PORT for accession 0001752724-23-046862 contains structured issuer name, LEI, instrument description, CUSIP and ISIN. Verified Apple (037833100) and Activision Blizzard (00507V109) as examples. The contemporary schedule explicitly lists both. The Activision row demonstrates why a present-day ticker roster would omit historical securities. These are identifier spot checks, not a parsed universe.
+https://www.sec.gov/Archives/edgar/data/884394/000175272423046862/xslFormNPORT-P_X01/primary_doc.xml
+https://www.sec.gov/Archives/edgar/data/884394/000175272423046862/NPORT_J905_27092374_1222.htm
+
+Direct local requests to the raw and rendered filing both returned HTTP 403. The SEC web reader rendered the filing. An official fallback is its 2023 Q1 bulk N-PORT dataset, listed at 458.19 MB. Limit extraction to this accession; no need for later archives. Roster construction still requires a point-in-time issuer and share-class crosswalk rather than assuming CUSIPs are CIKs or current ticker matches are historical.
+https://www.sec.gov/data-research/sec-markets-data/form-n-port-data-sets
+
+Same-issuer weekday overlap remains unmeasured. No announcement returns were retrieved or scored. Next recover the dated roster in structured form, join bounded Item 2.02 metadata, and count potential Friday/non-Friday within-issuer overlap before labor-intensive session corroboration.

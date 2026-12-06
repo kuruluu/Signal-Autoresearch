@@ -1,0 +1,10 @@
+Cycle 603 — disposition and reopening criteria
+
+Defer native replication until CRSP and historical I/B/E/S detail and actuals are available. The LSEG historical and point-in-time products are candidate sources; access has not been established. An earnings calendar summary or news article is not an archived analyst-level forecast history.
+https://www.lseg.com/en/data-catalogue/company-data/ibes-estimates/actuals
+https://www.lseg.com/content/dam/data-analytics/en_us/documents/brochures/data-for-quant-research-brochure.pdf
+
+The bounded Alpaca historical news probe succeeded but returned zero articles for all three known issuer-event days (AOS Oct 26, ABBV Oct 27 and Jul 27, 2023). This cannot establish endpoint-wide coverage. Even an article creation timestamp would require corroboration as the time the earnings first became public.
+https://docs.alpaca.markets/us/docs/historical-api
+
+Defer modern transfer until a broader historical issuer roster and reproducible release-time source allow a prespecified feasibility threshold. Before scoring require at least 30 independently corroborated Friday original releases across 20 or more unique dates and 20 or more issuers, each with at least one Mon–Thu original release in the same market session bucket. Report coverage by year and issuer. This is a screening floor, not a power guarantee; determine power from cluster design and prespecified economically meaningful effect before registration. Canonicalize one original announcement per issuer/fiscal period and track follow-up rate. Avoid expanding by hand-picked Friday firms. No signal results or return observations were produced.

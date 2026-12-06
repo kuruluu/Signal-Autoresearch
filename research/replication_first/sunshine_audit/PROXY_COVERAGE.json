@@ -1,0 +1,44 @@
+{
+  "weather": [
+    {
+      "year": 2016,
+      "weekdays": 261,
+      "days_two_ga_hours": 260,
+      "paired_rows": 338,
+      "exact": 338,
+      "within_one": 338
+    },
+    {
+      "year": 2019,
+      "weekdays": 261,
+      "days_two_ga_hours": 258,
+      "paired_rows": 297,
+      "exact": 297,
+      "within_one": 297
+    },
+    {
+      "year": 2020,
+      "weekdays": 262,
+      "days_two_ga_hours": 262,
+      "paired_rows": 268,
+      "exact": 267,
+      "within_one": 267
+    },
+    {
+      "year": 2023,
+      "weekdays": 260,
+      "days_two_ga_hours": 258,
+      "paired_rows": 297,
+      "exact": 296,
+      "within_one": 296
+    }
+  ],
+  "historical_prices": {
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=378691200&period2=883612800&interval=1d",
+    "rows": 4046,
+    "first": "1982-01-04",
+    "last": "1997-12-31",
+    "nonnull_close": 4046,
+    "note": "S&P 500 price index proxy, not matched original market-return series."
+  }
+}

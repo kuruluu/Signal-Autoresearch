@@ -1,0 +1,14 @@
+Cycle 598 — public announcement and cohort feasibility
+
+Citi's June 21 advisory schedules its Friday July 14, 2023 results at approximately 08:00 ET. The dated SEC exhibit verifies the announcement date and contents, while the advisory provides the intended market session. The exact first dissemination minute remains unverified.
+https://www.citigroup.com/global/news/press-release/2023/citi-second-quarter-2023-earnings-review
+https://www.sec.gov/Archives/edgar/data/831001/000110465923081050/c-20230714xex99d1.htm
+
+Microsoft's July 11 advisory schedules its Tuesday July 25, 2023 results after market close. EDGAR shows the same-day Item 2.02 filing accepted at 16:02:47 and the dated exhibit corroborates the release date. This supports an after-close classification, with the exact first public minute unverified.
+https://news.microsoft.com/source/2023/07/11/microsoft-announces-quarterly-earnings-release-date-56/
+https://www.sec.gov/Archives/edgar/data/789019/0000950170-23-034400-index.htm
+
+Verified a SPDR S&P 500 ETF Trust public holdings form for the December 31, 2022 portfolio, filed February 28, 2023. Its filing date is the conservative public availability boundary for a fixed cohort after that date. Retain all archived eligible equities including later delistings. Resolve historical issuer and share-class identifiers; avoid using current holdings retroactively.
+https://www.sec.gov/Archives/edgar/data/884394/000175272423046862/0001752724-23-046862-index.htm
+
+These are a deliberately selected Friday/Tues sample for source validation only. They do not establish cohort-wide timing coverage or a market effect. Individual firms can schedule a fixed weekday repeatedly, so any Friday comparison needs issuer variation and common support across matched release sessions. No 2024 earnings observations or stock returns used. Next measure roster breadth and same-issuer overlap rather than selecting more showcase issuers.

@@ -1,0 +1,26 @@
+[
+  {
+    "day": "2023-10-26",
+    "symbol": "AOS",
+    "count": 0,
+    "matching_headlines": 0,
+    "earliest_matching_created_at": null,
+    "more_pages": false
+  },
+  {
+    "day": "2023-10-27",
+    "symbol": "ABBV",
+    "count": 0,
+    "matching_headlines": 0,
+    "earliest_matching_created_at": null,
+    "more_pages": false
+  },
+  {
+    "day": "2023-07-27",
+    "symbol": "ABBV",
+    "count": 0,
+    "matching_headlines": 0,
+    "earliest_matching_created_at": null,
+    "more_pages": false
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "window": [
+    "2023-03-01",
+    "2023-12-31"
+  ],
+  "issuers": [
+    {
+      "issuer": "3M",
+      "cik": "0000066740",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "A. O. Smith",
+      "cik": "0000091142",
+      "status": "ok",
+      "friday": 1,
+      "monThu": 3
+    },
+    {
+      "issuer": "Abbott Laboratories",
+      "cik": "0000001800",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "AbbVie",
+      "cik": "0001551152",
+      "status": "ok",
+      "friday": 1,
+      "monThu": 5
+    },
+    {
+      "issuer": "Accenture",
+      "cik": "0001467373",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 4
+    },
+    {
+      "issuer": "Activision Blizzard",
+      "cik": "0000718877",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 2
+    },
+    {
+      "issuer": "Adobe",
+      "cik": "0000796343",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 4
+    },
+    {
+      "issuer": "Advance Auto Parts",
+      "cik": "0001158449",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "Advanced Micro Devices",
+      "cik": "0000002488",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "AES",
+      "cik": "0000874761",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "Aflac",
+      "cik": "0000004977",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "Agilent Technologies",
+      "cik": "0001090872",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "Air Products and Chemicals",
+      "cik": "0000002969",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "Akamai Technologies",
+      "cik": "0001086222",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    },
+    {
+      "issuer": "Alaska Air Group",
+      "cik": "0000766421",
+      "status": "ok",
+      "friday": 0,
+      "monThu": 3
+    }
+  ],
+  "events": 50,
+  "dualWeekdayIssuers": 2,
+  "source": "SEC submissions API; filing-day screen only"
+}

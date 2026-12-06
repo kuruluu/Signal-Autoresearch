@@ -1,0 +1,6 @@
+Cycle 606 — modern cloud proxy and original-era equity return availability
+
+LaGuardia GA1–GA6 report individual sky layers. The maximum valid layer code 00–08 is a proposed modern proxy, not the NOAA definition of total sky cover. The preliminary probe retains coded rows with quality characters 0/1/4/5/9 pending final treatment and needs a deterministic choice among multiple reports per hour. Across the four sampled years it finds at least two covered hours on 1,038 of 1,044 weekdays. On 1,198 of 1,200 rows with both fields, it exactly agrees with valid GF1 total coverage. Joint availability may be selective and the two disagreements should be inspected before freezing the proxy.
+https://www.ncei.noaa.gov/nerms/api/document/5b2ced2e766e4f7091d66ab228a58813/download
+
+A bounded provider probe gave 4,046 non-null S&P 500 price-index closes from January 4, 1982 through December 31, 1997. Only range and completeness were assessed. This is a U.S. market proxy, whose return definition and station must be checked against the publication before any original-era association test. Registered modern pre-open and historical full-day analyses should serve distinct purposes. No return relationships computed.

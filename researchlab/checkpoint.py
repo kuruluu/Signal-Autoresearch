@@ -17,6 +17,12 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                     'EARLY_USO_COVERAGE.json','VINTAGE_PROBE.txt','EXPLORATORY_REGISTRATION.txt',
                     'EXCEPTION_FREEZE.txt','EXPLORATORY_RESULTS.json')},
                 'research/replication_first/fallen_angel_audit/INDEX_ACCESS.txt',
+                *{'research/replication_first/sunshine_audit/' + name for name in (
+                    'QUALITY_PROBE.json','RAW_COVERAGE.json','PROXY_COVERAGE.json',
+                    'PROXY_AUDIT.txt','INPUT_QUALITY.json')},
+                *{'research/replication_first/friday_earnings_audit/' + name for name in (
+                    'IDENTIFIER_AUDIT.txt','ROSTER_ACCESS.txt','PILOT_ROSTER.txt',
+                    'PILOT_COVERAGE.json','FRIDAY_VALIDATION.txt','NEWS_COVERAGE.json')},
                 *{'research/replication_first/inside_routine_audit/' + name for name in (
                     'ISSUER_MAP_AUDIT.txt','PAIR_COVERAGE.txt','MATCH_AUDIT.txt',
                     'identifier_quality.json','event_quality.json','market_quality.json')}}

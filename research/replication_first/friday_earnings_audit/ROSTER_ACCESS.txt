@@ -1,0 +1,10 @@
+Cycle 600 — structured roster acquisition routes
+
+The official 2023 Q1 N-PORT ZIP URL returned HTTP 403 to a bounded local range probe; no archive body or dataset was downloaded.
+https://www.sec.gov/files/dera/data/form-n-port-data-sets/2023q1_nport.zip
+
+The dated ETF Layers view links to the same February 28, 2023 SEC filing and reports 504 identified stock classes for the December 2022 snapshot. Its public historical view exposes only the five largest names, so its count is a cross-check and not a substitute for a complete roster. No later holdings rows or returns were used.
+https://etflayers.com/en/funds/spy/?as_of=2022-12-31
+
+The SEC-rendered holdings exhibit remains available through the web reader. An authorized retrieval route to the complete dated artifact is preferable. If unavailable, select a smaller predefined cohort directly from a contiguous section of the original dated exhibit and treat it as a metadata feasibility audit only. Preserve issuer/non-issuer records and count both weekday classes before collecting returns.
+https://www.sec.gov/Archives/edgar/data/884394/000175272423046862/NPORT_J905_27092374_1222.htm

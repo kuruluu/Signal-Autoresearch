@@ -1,0 +1,18 @@
+Pilot roster frozen before metadata collection. First 15 common-stock entries in the 2022-12-31 SPY schedule, filed 2023-02-28. Filing date window 2023-03-01 through 2023-12-31 only. Item 2.02 in original Form 8-K. Friday and Mon–Thu filing-day counts are screening proxies. A filing date or acceptance session is not an independently verified announcement timestamp. Do not score returns.
+CIK,issuer
+66740,3M
+91142,A. O. Smith
+1800,Abbott Laboratories
+1551152,AbbVie
+1467373,Accenture
+718877,Activision Blizzard
+796343,Adobe
+1158449,Advance Auto Parts
+2488,Advanced Micro Devices
+874761,AES
+4977,Aflac
+1090872,Agilent Technologies
+2969,Air Products and Chemicals
+1086222,Akamai Technologies
+766421,Alaska Air Group
+https://www.sec.gov/Archives/edgar/data/884394/000175272423046862/NPORT_J905_27092374_1222.htm
