@@ -17,6 +17,12 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                     'EARLY_USO_COVERAGE.json','VINTAGE_PROBE.txt','EXPLORATORY_REGISTRATION.txt',
                     'EXCEPTION_FREEZE.txt','EXPLORATORY_RESULTS.json')},
                 'research/replication_first/fallen_angel_audit/INDEX_ACCESS.txt',
+                *{'research/replication_first/activist_13d_audit/' + name for name in (
+                    'ROSTER.txt','METADATA_QUALITY.json','SUBJECT_QUALITY.json','SUBJECT_AUDIT.txt',
+                    'IDENTIFIER_AUDIT.txt','HISTORICAL_PRICE_COVERAGE.json','PRICE_ACCESS.txt',
+                    'MAPPING_QUALITY.json','MAPPING_AUDIT.txt','PRICE_INPUT_QUALITY.json',
+                    'PRICE_INPUT_AUDIT.txt','ACTION_QUALITY.json','ENTITLEMENT_QUALITY.json',
+                    'ENTITLEMENT_AUDIT.txt','EVENT_MANIFEST.json')},
                 *{'research/replication_first/leveraged_rebalance_audit/' + name for name in (
                     'ARCHIVE_PROBE.json','ARCHIVE_QUALITY.json','SPLIT_QUALITY.json',
                     'SHARE_AUDIT.txt','INPUT_QUALITY.json','INPUT_AUDIT.txt')},

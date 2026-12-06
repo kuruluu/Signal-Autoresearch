@@ -1,0 +1,61 @@
+{
+  "input_sha256": "ed9ad362216f5ff7e8aa6f2685aebc498c832f4f8dc622aeca7c24795add6bb5",
+  "planned": 70,
+  "structural_exclusions": {
+    "0001193125-18-202609": "common class not separately trading"
+  },
+  "original_bar_endpoint_missing_counts": {
+    "pre": 4,
+    "classic_end": 1,
+    "exit20": 1
+  },
+  "missing_by_filing": {
+    "0000928464-16-000175": {
+      "symbol": "MFS",
+      "missing": [
+        "pre"
+      ],
+      "dates": 27,
+      "first": "2016-03-04",
+      "last": "2016-04-12"
+    },
+    "0000928464-17-000003": {
+      "symbol": "CNDT",
+      "missing": [
+        "pre"
+      ],
+      "dates": 26,
+      "first": "2017-01-03",
+      "last": "2017-02-08"
+    },
+    "0000928464-18-000148": {
+      "symbol": "EGN",
+      "missing": [
+        "classic_end",
+        "exit20"
+      ],
+      "dates": 27,
+      "first": "2018-10-23",
+      "last": "2018-11-29"
+    },
+    "0001011438-21-000191": {
+      "symbol": "CYXT",
+      "missing": [
+        "pre"
+      ],
+      "dates": 28,
+      "first": "2021-07-30",
+      "last": "2021-09-08"
+    },
+    "0000899140-21-000709": {
+      "symbol": "VTYX",
+      "missing": [
+        "pre"
+      ],
+      "dates": 32,
+      "first": "2021-10-21",
+      "last": "2021-12-06"
+    }
+  },
+  "known_successor_windows": 1
+}

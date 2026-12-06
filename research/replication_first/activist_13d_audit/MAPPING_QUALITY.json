@@ -1,0 +1,11 @@
+{
+  "filings": 71,
+  "unique_subjects": 69,
+  "statuses": {
+    "metadata_only": 40,
+    "provisional_alias": 18,
+    "dated_source": 13
+  },
+  "modern_metadata_overridden": 2,
+  "scope": "Candidate identities only. Dated_source requires separate action/window validation before return scoring."
+}

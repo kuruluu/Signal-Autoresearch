@@ -1,0 +1,12 @@
+Cycle 642 — Brav, Jiang, Partnoy and Thomas (2008), Hedge Fund Activism, Corporate Governance, and Firm Performance
+https://doi.org/10.1111/j.1540-6261.2008.01373.x
+
+The original 2001–2006 set includes hand-classified campaigns and activism announcements below a 5% stake as well as Schedule 13D filings. The reported 7–8% abnormal return concerns the full -20 to +20 announcement window, including pre-filing observations. This is not a forward trading return. A modern transfer should show pre-event, announcement and strictly after-acceptance performance separately. Round-trip costs and delisting proceeds matter for targets. Use a prespecified activist filer set, Item 4 verification and first-public-information checks rather than a blind all-13D screen.
+
+Verified a genuine initial Starboard Value LP filing, accession 0001193805-23-001408, with SEC acceptance at 07:30:40 on October 17, 2023. Use the accepted timestamp and identify the subject CIK and effective ticker, not the filer CIK or the date in the document filename. A report-date or ownership trigger predates public filing and must not drive execution.
+https://www.sec.gov/Archives/edgar/data/1517137/000119380523001408/0001193805-23-001408-index.htm
+
+SEC's 2023 adoption release documents the prior ten-day rule and the later five-business-day change. Keep retrospective sample through 2023; any prospective validation would need rule-regime awareness. Mixed-year search excerpts were excluded. No returns inspected or relationship scored.
+https://www.sec.gov/newsroom/press-releases/2023-219
+
+Next: verify filer-centric SEC metadata completeness across a predefined group, then audit Item 4 and delisting/mapping requirements before registration.

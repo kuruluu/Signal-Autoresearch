@@ -1,0 +1,11 @@
+{
+  "total": 71,
+  "mapped": 71,
+  "subject_ticker_labels": 43,
+  "timestamp_sessions": {
+    "after_close": 54,
+    "premarket": 12,
+    "regular": 5
+  },
+  "errors": {}
+}

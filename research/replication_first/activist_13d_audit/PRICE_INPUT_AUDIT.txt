@@ -1,0 +1,5 @@
+Cycle 649 — frozen original-symbol endpoint capture
+
+Seventy events have planned common-stock windows. The one structural exclusion is the June 2018 Far Point event because separate common stock had not yet begun trading. Four events miss the long pre-event mark (MFS, CNDT, CYXT, VTYX); do not exclude them from forward-only coverage for this reason. EGN is the only missing original 20-session forward endpoint; FANG successor marks were recovered for independently verified entitlement handling. All 70 entry, 1-session and 5-session endpoints are present. Exact historical price/class validation is still complete for only the dated-identity subset.
+
+Alpaca reports 19 cash dividends and one reverse split in the relevant filing windows. The known EGN stock merger was captured separately from issuer evidence. Vendor total-return adjustments and successor wealth need explicit field checks before score. The source quality artifact records endpoints, not returns. No return aggregates scored.

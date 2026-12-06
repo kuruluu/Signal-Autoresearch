@@ -1,0 +1,8 @@
+Cycle 647 — accession-level historical mapping queue
+
+Built a candidate security row for every one of 71 filings (69 distinct subject CIKs), independent of later price availability. Thirteen rows have dated source corroboration, eighteen are provisional historical aliases or common-class interpretations, and forty still rely on the SEC index label. Two indexed tickers had to be explicitly overridden (SYMC/GEN and DVMT/DELL). These counts describe evidence levels, not tradable coverage. Retain them in any outcome artifact and set a distinct coverage gate for source-confirmed results.
+
+Energen is a mandatory stock-merger case: issuer confirms 0.6442 FANG shares per EGN share, with cash in lieu for fractions. The announced consideration must be accounted for if a return window crosses the merger. Do not drop such cases silently or treat the final quote as permanent wealth.
+https://www.sec.gov/Archives/edgar/data/1539838/000119312518343869/d661873d8k.htm
+
+A public-filing timing diagnostic can be run across the fixed accession roster with a separately disclosed candidate-map sensitivity, but it cannot advance to execution without adequate verified mappings and cohort precision. Do not optimize candidate or activist roster based on return results. No forecast or strategy outcomes computed.

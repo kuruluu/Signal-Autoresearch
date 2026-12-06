@@ -1,0 +1,13 @@
+Cycle 645 — historical identifier and security-class audit
+
+Four dated checks demonstrate why SEC entity labels cannot serve as fill-ready historical symbols:
+- Symantec (CIK 849399) was SYMC at the August 16, 2018 Starboard event; SEC search currently labels it GEN. The issuer release also announces a specific board nomination, unlike the conditional Fortrea filing.
+https://www.sec.gov/Archives/edgar/data/849399/000119312518250220/d463481ddefa14a.htm
+- The October 15, 2018 Dell accession targets Class V common stock, while issuer metadata shows DELL. Require the historical Class V instrument and reject any join solely by the current parent ticker.
+https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001144204-18-053702/tv504763_sc13d.htm
+- The June 25, 2018 Far Point filing date predates the issuer's June 27 start of separately listed Class A stock and warrants. Read the filing class and select the first tradable date, or mark it outside a listed-common-share rule. Never substitute the IPO units for common equity.
+https://www.sec.gov/Archives/edgar/data/1735858/000119312518202495/d604156d8k.htm
+- Infoblox was BLOX and had a later tender/delisting. Its missing ticker label is not evidence the company was unlisted at the April 2016 filing.
+https://www.sec.gov/Archives/edgar/data/1223862/000119312516760990/d282059dex99a1l.htm
+
+A dated security master must map subject CIK and filing class to the precise historical instrument and delisting window. SEC acceptance does not distinguish sponsor filings from a campaign; assign a separate code to an explicit contemporaneous governance action, conditional engagement, and sponsored or capital-structure filings. No returns read. Build a documented neutral mapping queue by accession, without selecting by target survival or price availability, before any price joins.

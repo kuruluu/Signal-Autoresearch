@@ -1,0 +1,7 @@
+Cycle 643 — five-filer SEC metadata feasibility
+
+Identities confirmed against SEC submission records. Across 2016–2023 the frozen representative filer set yielded 71 unique initial Schedule 13D accessions: Starboard 37, Icahn 19, Pershing Square 4, Third Point 7 and Elliott Investment Management 4. Related entities can file independently and this is intentionally a filer-specific cohort. Three UTC acceptance calendar dates differ from filing-date labels; convert offsets to Eastern before event assignment. No outcome data retrieved.
+https://data.sec.gov/submissions/CIK0001517137.json
+
+Direct local filing index returned HTTP 403, but bounded SEC full-text metadata for the October 17, 2023 pilot accession returned both Fortrea (subject CIK 0001965040, ticker FTRE) and Starboard as filer. Join by full accession and verify source names and roles against independent SEC filing-index evidence before accepting all mapped subjects. The index response carries identity metadata but is not Item 4 contents or proof of first public disclosure.
+https://www.sec.gov/Archives/edgar/data/1517137/000119380523001408/0001193805-23-001408-index.htm

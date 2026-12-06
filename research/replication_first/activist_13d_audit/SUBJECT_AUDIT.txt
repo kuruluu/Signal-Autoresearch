@@ -1,0 +1,8 @@
+Cycle 644 — target identities and Item 4 feasibility
+
+Bounded SEC search metadata joined all 71 initial accessions to a distinct first-listed candidate subject. The Starboard Fortrea filing index independently confirms the subject/owner role ordering for the pilot. Metadata exposes ticker labels for 43 events only, and these labels still need event-time corroboration. Use filing-cover CUSIP/class and dated issuer disclosures for the other 28, rather than filling from current symbols. Eastern acceptance classifications: 54 after market close, 12 before open, and 5 during regular trading.
+
+The complete Fortrea form is viewable through SEC web reader. It identifies CUSIP 34965K107 and October 9, 2023 as ownership trigger, distinct from October 17 publication. Item 4 describes an undervaluation thesis and conditional future engagement, with no specific current plan beyond the filing's discussion. Code that separately from explicitly announced demands; prospective screening must not use later amendments.
+https://www.sec.gov/Archives/edgar/data/1517137/000119380523001408/sc13d06297346_10162023.htm
+
+No return inputs used. Next audit the smallest set of authoritative historical ticker and delisting routes that can cover the full fixed cohort and freeze a non-outcome classification plan.

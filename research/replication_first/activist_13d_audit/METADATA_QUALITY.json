@@ -1,0 +1,49 @@
+{
+  "window": [
+    "2016-01-01",
+    "2023-12-31"
+  ],
+  "unique_accessions": 71,
+  "filers": {
+    "1517137": {
+      "name": "Starboard Value LP",
+      "blocks": 1,
+      "initials": 37,
+      "earliest": "2016-02-03",
+      "latest": "2023-10-17",
+      "filing_accept_date_mismatches": 1
+    },
+    "921669": {
+      "name": "ICAHN CARL C",
+      "blocks": 1,
+      "initials": 19,
+      "earliest": "2016-03-11",
+      "latest": "2022-11-03",
+      "filing_accept_date_mismatches": 1
+    },
+    "1336528": {
+      "name": "Pershing Square Capital Management, L.P.",
+      "blocks": 1,
+      "initials": 4,
+      "earliest": "2016-09-06",
+      "latest": "2020-05-04",
+      "filing_accept_date_mismatches": 0
+    },
+    "1040273": {
+      "name": "Third Point LLC",
+      "blocks": 1,
+      "initials": 7,
+      "earliest": "2018-06-25",
+      "latest": "2022-12-08",
+      "filing_accept_date_mismatches": 0
+    },
+    "1791786": {
+      "name": "Elliott Investment Management L.P.",
+      "blocks": 1,
+      "initials": 4,
+      "earliest": "2020-08-10",
+      "latest": "2023-10-16",
+      "filing_accept_date_mismatches": 1
+    }
+  }
+}

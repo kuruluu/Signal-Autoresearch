@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 639
-Frozen 1865 complete five-fund daily sessions and all 1852 full-session SPY intraday endpoints without scoring.
-Evidence: leveraged_rebalance_audit/INPUT_QUALITY.json, leveraged_rebalance_audit/INPUT_AUDIT.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Complete required review then score both preregistered diagnostics with matched baselines.
+CYCLE 650
+Verified 19 price adjustment factors, resolved a window-edge dividend and EGN successor entitlement, and excluded ticker-identical predecessor HTZ prices from new-Hertz history.
+Evidence: activist_13d_audit/ENTITLEMENT_QUALITY.json, activist_13d_audit/ENTITLEMENT_AUDIT.txt
+Next: Score registered descriptive and forward contrasts, explicitly labeling unverified historical mappings and advancement failure if identity coverage is inadequate.
 
-CYCLE 640
-Same-date flows increased average absolute theoretical demand 5.32%, though both market tails showed damping. Across 1104 forecasts lagged size worsened MSE by 0.90% and failed stress friction and uncertainty gates.
-Evidence: leveraged_rebalance_audit/RESULTS.json
-Next: Independently verify formation timing, exact cost arithmetic and flow sign before disposition.
+CYCLE 651
+Initial 13D exploratory forward result -0.43% gross and -0.93% stressed vs SPY across 70 events. Dated-only subset plus 2.07% gross but 12 events, wide interval, and early sign reversal. Advance false.
+Evidence: activist_13d_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review then independently verify timing, successor handling and compare the dated mapping sensitivity without retuning.
 
-CYCLE 641
-Exact replay and independent scalar flow calculations and online least-squares accumulation agree for both flow timings and all 1104 forecasts. Verified proportional friction.
-Evidence: leveraged_rebalance_audit/RESULTS.json
-Next: Close and publish the study, then select another independently supported candidate.
+CYCLE 652
+Independent full 70-event reconstruction reproduced entry buffers, exact forward excess, Energen successor conversion and Hertz prehistory exclusion. Public archived filing manifest reproduces exact window plan.
+Evidence: activist_13d_audit/RESULTS.json, activist_13d_audit/EVENT_MANIFEST.json
+Next: Publish verified wave and move to another distinct hypothesis.

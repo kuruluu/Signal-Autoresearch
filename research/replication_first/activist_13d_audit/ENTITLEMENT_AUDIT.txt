@@ -1,0 +1,11 @@
+Cycle 650 — forward entitlement and security boundary freeze
+
+Across 20 reported window corporate actions, the adjusted/raw ratio matches expected split or cash dividend factor for 19. The remaining CPB dividend falls at the first captured session, which no registered measurement crosses from before ex-date. Do not add broker cash dividends again to adjusted target bars.
+
+For Energen use raw EGN entry and pre-event prices and 0.6442 times raw FANG marks from November 30 onward, the first session following completion on November 29. Confirmed all needed successor endpoints and no ordinary cash/split/spin actions for EGN through completion or FANG through the registered exit. The result represents fractional successor wealth rather than executable liquidation of fractional shares.
+https://www.sec.gov/Archives/edgar/data/1539838/000119312518343869/d661873d8k.htm
+
+The July 2016 HTZ reuse is a different issue: New Hertz began regular-way trading under HTZ on July 1 and predecessor shares moved to HRI. Do not allow pre-July 1 prices joining to the new subject to form a history, even where a ticker-identical record is present. Forward entries are after July 1. Historical full-window denominator retains this gap.
+https://www.sec.gov/Archives/edgar/data/1364479/000110465916131328/a16-14543_1ex99d2.htm
+
+Use frozen SPY cash distributions for matched open and close total-return benchmarks. No portfolio or return comparison was scored while setting adjustments.

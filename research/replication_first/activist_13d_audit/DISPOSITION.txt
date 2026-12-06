@@ -1,0 +1,7 @@
+Cycle 652 — initial 13D timing disposition
+
+Exact replay reproduced all metrics. A separate scalar check independently validated the prior-open and 15-minute acceptance boundary for each event, the 20-session terminal mark, the SPY cash-distribution-adjusted opening wealth, the Energen successor conversion, and the pooled means. New Hertz pre-spin symbol reuse is excluded from the full-window return. The published EVENT_MANIFEST.json reconstructs the exact event window plan from SEC acceptance metadata and preserves provisional mapping labels.
+
+The broad screen gave +2.46% SPY-relative log return across 65 complete full announcement windows and -0.43% across 70 forward 20-session windows. Stressed forward excess -0.93%. Among 12 dated-identity cases, the forward mean +2.07% (95% -5.42% to +10.75%) masks a negative 2016–2019 subperiod and three recent events. The index labels and sample of named filers do not establish a comprehensive activist cohort or first public news. The registered identity and significance gates fail. Close without post hoc reclassification or strategy ranking. No orders placed.
+
+Use python -m researchlab.activist_price_capture with the committed event manifest and python -m researchlab.activist_timing_score to replay. Raw bars and third-party source payloads are excluded from Git.

@@ -1,0 +1,570 @@
+{
+  "0000813762-17-000048": {
+    "accepted_eastern": "2017-11-22T16:30:19-05:00",
+    "filing": "2017-11-22",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001349436",
+    "ticker_candidate": "SD"
+  },
+  "0000899140-20-000416": {
+    "accepted_eastern": "2020-09-04T17:15:47-04:00",
+    "filing": "2020-09-04",
+    "notes": "Choose common share rather than warrants.",
+    "status": "provisional_alias",
+    "subject_cik": "0001799983",
+    "ticker_candidate": "GB"
+  },
+  "0000899140-21-000570": {
+    "accepted_eastern": "2021-07-12T16:08:06-04:00",
+    "filing": "2021-07-12",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001583708",
+    "ticker_candidate": "S"
+  },
+  "0000899140-21-000709": {
+    "accepted_eastern": "2021-11-04T17:11:56-04:00",
+    "filing": "2021-11-04",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001851194",
+    "ticker_candidate": "VTYX"
+  },
+  "0000899140-22-000826": {
+    "accepted_eastern": "2022-12-08T16:06:42-05:00",
+    "filing": "2022-12-08",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000701985",
+    "ticker_candidate": "BBWI"
+  },
+  "0000902664-16-007849": {
+    "accepted_eastern": "2016-08-12T17:12:03-04:00",
+    "filing": "2016-08-12",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000094344",
+    "ticker_candidate": "STC"
+  },
+  "0000902664-20-002925": {
+    "accepted_eastern": "2020-08-10T08:30:24-04:00",
+    "filing": "2020-08-10",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001410098",
+    "ticker_candidate": "CRMD"
+  },
+  "0000902664-23-002132": {
+    "accepted_eastern": "2023-03-06T16:30:14-05:00",
+    "filing": "2023-03-06",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001046102",
+    "ticker_candidate": "RBA"
+  },
+  "0000902664-23-002314": {
+    "accepted_eastern": "2023-03-20T19:56:24-04:00",
+    "filing": "2023-03-21",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001829726",
+    "ticker_candidate": "TFPM"
+  },
+  "0000902664-23-002466": {
+    "accepted_eastern": "2023-04-05T08:30:25-04:00",
+    "filing": "2023-04-05",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001737706",
+    "ticker_candidate": "SDRL"
+  },
+  "0000902664-23-005125": {
+    "accepted_eastern": "2023-10-16T08:30:18-04:00",
+    "filing": "2023-10-16",
+    "notes": "Choose common share rather than warrants.",
+    "status": "provisional_alias",
+    "subject_cik": "0001800347",
+    "ticker_candidate": "ETWO"
+  },
+  "0000921895-16-004044": {
+    "accepted_eastern": "2016-04-07T17:28:51-04:00",
+    "filing": "2016-04-07",
+    "notes": null,
+    "status": "dated_source",
+    "subject_cik": "0001005201",
+    "ticker_candidate": "DEPO"
+  },
+  "0000921895-16-004219": {
+    "accepted_eastern": "2016-04-22T16:15:43-04:00",
+    "filing": "2016-04-22",
+    "notes": "Later tender/delisting; keep in denominator.",
+    "status": "dated_source",
+    "subject_cik": "0001223862",
+    "ticker_candidate": "BLOX"
+  },
+  "0000921895-16-006172": {
+    "accepted_eastern": "2016-11-14T17:39:06-05:00",
+    "filing": "2016-11-14",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001585364",
+    "ticker_candidate": "PRGO"
+  },
+  "0000921895-17-000446": {
+    "accepted_eastern": "2017-02-21T16:25:25-05:00",
+    "filing": "2017-02-21",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0000726513",
+    "ticker_candidate": "TRCO"
+  },
+  "0000921895-17-002384": {
+    "accepted_eastern": "2017-10-06T17:25:32-04:00",
+    "filing": "2017-10-06",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001385292",
+    "ticker_candidate": "TYPE"
+  },
+  "0000921895-17-002550": {
+    "accepted_eastern": "2017-11-06T17:27:00-05:00",
+    "filing": "2017-11-06",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001158172",
+    "ticker_candidate": "SCOR"
+  },
+  "0000921895-17-002731": {
+    "accepted_eastern": "2017-11-20T17:25:50-05:00",
+    "filing": "2017-11-20",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001356104",
+    "ticker_candidate": "MLNX"
+  },
+  "0000921895-17-002879": {
+    "accepted_eastern": "2017-12-18T17:27:04-05:00",
+    "filing": "2017-12-18",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001683606",
+    "ticker_candidate": "CARS"
+  },
+  "0000921895-18-001895": {
+    "accepted_eastern": "2018-06-08T17:18:13-04:00",
+    "filing": "2018-06-08",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001095291",
+    "ticker_candidate": "WEB"
+  },
+  "0000921895-18-002357": {
+    "accepted_eastern": "2018-08-15T19:30:31-04:00",
+    "filing": "2018-08-16",
+    "notes": "Historical SYMC, not GEN.",
+    "status": "dated_source",
+    "subject_cik": "0000849399",
+    "ticker_candidate": "SYMC"
+  },
+  "0000921895-18-003284": {
+    "accepted_eastern": "2018-12-12T19:14:29-05:00",
+    "filing": "2018-12-13",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0000019411",
+    "ticker_candidate": "MGLN"
+  },
+  "0000921895-19-000487": {
+    "accepted_eastern": "2019-02-14T17:10:08-05:00",
+    "filing": "2019-02-14",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000901491",
+    "ticker_candidate": "PZZA"
+  },
+  "0000921895-19-001746": {
+    "accepted_eastern": "2019-06-05T21:53:38-04:00",
+    "filing": "2019-06-06",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001644440",
+    "ticker_candidate": "GCP"
+  },
+  "0000921895-19-002363": {
+    "accepted_eastern": "2019-09-03T16:01:00-04:00",
+    "filing": "2019-09-03",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001372612",
+    "ticker_candidate": "BOX"
+  },
+  "0000921895-20-000096": {
+    "accepted_eastern": "2020-01-13T17:24:55-05:00",
+    "filing": "2020-01-13",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000856982",
+    "ticker_candidate": "MMSI"
+  },
+  "0000921895-20-000224": {
+    "accepted_eastern": "2020-02-03T15:40:20-05:00",
+    "filing": "2020-02-03",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001386278",
+    "ticker_candidate": "GDOT"
+  },
+  "0000921895-20-000442": {
+    "accepted_eastern": "2020-02-13T17:29:08-05:00",
+    "filing": "2020-02-13",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000893949",
+    "ticker_candidate": "MD"
+  },
+  "0000921895-20-000941": {
+    "accepted_eastern": "2020-03-30T17:16:16-04:00",
+    "filing": "2020-03-30",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001169561",
+    "ticker_candidate": "CVLT"
+  },
+  "0000921895-20-002646": {
+    "accepted_eastern": "2020-10-19T17:30:14-04:00",
+    "filing": "2020-10-19",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000935036",
+    "ticker_candidate": "ACIW"
+  },
+  "0000921895-20-003136": {
+    "accepted_eastern": "2020-11-30T17:21:21-05:00",
+    "filing": "2020-11-30",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000868857",
+    "ticker_candidate": "ACM"
+  },
+  "0000921895-21-000813": {
+    "accepted_eastern": "2021-03-22T16:01:24-04:00",
+    "filing": "2021-03-22",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001333493",
+    "ticker_candidate": "EHTH"
+  },
+  "0000921895-21-002333": {
+    "accepted_eastern": "2021-09-27T17:25:35-04:00",
+    "filing": "2021-09-27",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001307954",
+    "ticker_candidate": "HUN"
+  },
+  "0000921895-22-002658": {
+    "accepted_eastern": "2022-09-16T17:25:08-04:00",
+    "filing": "2022-09-16",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001576789",
+    "ticker_candidate": "WIX"
+  },
+  "0000921895-22-002925": {
+    "accepted_eastern": "2022-11-08T17:16:03-05:00",
+    "filing": "2022-11-08",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000934549",
+    "ticker_candidate": "ACTG"
+  },
+  "0000928464-16-000175": {
+    "accepted_eastern": "2016-03-11T16:15:25-05:00",
+    "filing": "2016-03-11",
+    "notes": "Recent spin-off; insufficient pre-event window.",
+    "status": "dated_source",
+    "subject_cik": "0001650962",
+    "ticker_candidate": "MFS"
+  },
+  "0000928464-16-000205": {
+    "accepted_eastern": "2016-07-11T08:30:39-04:00",
+    "filing": "2016-07-11",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001657853",
+    "ticker_candidate": "HTZ"
+  },
+  "0000928464-17-000003": {
+    "accepted_eastern": "2017-01-09T16:45:21-05:00",
+    "filing": "2017-01-09",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001677703",
+    "ticker_candidate": "CNDT"
+  },
+  "0000928464-18-000018": {
+    "accepted_eastern": "2018-03-16T16:10:14-04:00",
+    "filing": "2018-03-16",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000814453",
+    "ticker_candidate": "NWL"
+  },
+  "0000928464-18-000057": {
+    "accepted_eastern": "2018-05-17T16:15:59-04:00",
+    "filing": "2018-05-17",
+    "notes": "Going-private context; verify event classification and hold endpoint.",
+    "status": "dated_source",
+    "subject_cik": "0001365555",
+    "ticker_candidate": "AFSI"
+  },
+  "0000928464-18-000144": {
+    "accepted_eastern": "2018-10-01T16:34:11-04:00",
+    "filing": "2018-10-01",
+    "notes": null,
+    "status": "dated_source",
+    "subject_cik": "0001024725",
+    "ticker_candidate": "TEN"
+  },
+  "0000928464-18-000148": {
+    "accepted_eastern": "2018-11-19T17:08:43-05:00",
+    "filing": "2018-11-19",
+    "notes": "Stock merger during forward horizon; value FANG entitlement.",
+    "status": "dated_source",
+    "subject_cik": "0000277595",
+    "ticker_candidate": "EGN"
+  },
+  "0000928464-19-000017": {
+    "accepted_eastern": "2019-02-19T12:44:04-05:00",
+    "filing": "2019-02-19",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0000858339",
+    "ticker_candidate": "CZR"
+  },
+  "0000928464-19-000056": {
+    "accepted_eastern": "2019-08-01T16:38:30-04:00",
+    "filing": "2019-08-01",
+    "notes": null,
+    "status": "dated_source",
+    "subject_cik": "0001535379",
+    "ticker_candidate": "CLDR"
+  },
+  "0000928464-20-000010": {
+    "accepted_eastern": "2020-03-12T12:42:32-04:00",
+    "filing": "2020-03-12",
+    "notes": "Choose common share rather than warrants.",
+    "status": "provisional_alias",
+    "subject_cik": "0000797468",
+    "ticker_candidate": "OXY"
+  },
+  "0000928464-20-000017": {
+    "accepted_eastern": "2020-03-19T17:03:52-04:00",
+    "filing": "2020-03-19",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001694426",
+    "ticker_candidate": "DK"
+  },
+  "0000928464-20-000019": {
+    "accepted_eastern": "2020-04-03T17:06:32-04:00",
+    "filing": "2020-04-03",
+    "notes": null,
+    "status": "dated_source",
+    "subject_cik": "0001024725",
+    "ticker_candidate": "TEN"
+  },
+  "0000928464-20-000021": {
+    "accepted_eastern": "2020-04-15T17:01:12-04:00",
+    "filing": "2020-04-15",
+    "notes": null,
+    "status": "dated_source",
+    "subject_cik": "0001535379",
+    "ticker_candidate": "CLDR"
+  },
+  "0000928464-21-000036": {
+    "accepted_eastern": "2021-02-11T17:01:26-05:00",
+    "filing": "2021-02-11",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000885590",
+    "ticker_candidate": "BHC"
+  },
+  "0001011438-21-000191": {
+    "accepted_eastern": "2021-08-09T17:29:48-04:00",
+    "filing": "2021-08-09",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001794905",
+    "ticker_candidate": "CYXT"
+  },
+  "0001140361-18-016919": {
+    "accepted_eastern": "2018-04-04T06:01:59-04:00",
+    "filing": "2018-04-04",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001647509",
+    "ticker_candidate": "FCE.A"
+  },
+  "0001144204-18-053702": {
+    "accepted_eastern": "2018-10-12T19:59:04-04:00",
+    "filing": "2018-10-15",
+    "notes": "Class V, not current DELL.",
+    "status": "dated_source",
+    "subject_cik": "0001571996",
+    "ticker_candidate": "DVMT"
+  },
+  "0001193125-16-702094": {
+    "accepted_eastern": "2016-09-06T17:04:03-04:00",
+    "filing": "2016-09-06",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001058090",
+    "ticker_candidate": "CMG"
+  },
+  "0001193125-17-249959": {
+    "accepted_eastern": "2017-08-07T16:44:06-04:00",
+    "filing": "2017-08-07",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000008670",
+    "ticker_candidate": "ADP"
+  },
+  "0001193125-18-202609": {
+    "accepted_eastern": "2018-06-25T17:02:59-04:00",
+    "filing": "2018-06-25",
+    "notes": "Units and shares separated after filing; check accession class and economic eligibility.",
+    "status": "dated_source",
+    "subject_cik": "0001735858",
+    "ticker_candidate": "FPAC"
+  },
+  "0001193125-18-244115": {
+    "accepted_eastern": "2018-08-09T14:39:05-04:00",
+    "filing": "2018-08-09",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000016732",
+    "ticker_candidate": "CPB"
+  },
+  "0001193125-19-306193": {
+    "accepted_eastern": "2019-12-04T16:13:03-05:00",
+    "filing": "2019-12-04",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001498828",
+    "ticker_candidate": "HHC"
+  },
+  "0001193125-20-132495": {
+    "accepted_eastern": "2020-05-04T16:54:09-04:00",
+    "filing": "2020-05-04",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001618756",
+    "ticker_candidate": "QSR"
+  },
+  "0001193125-22-070054": {
+    "accepted_eastern": "2022-03-09T08:58:52-05:00",
+    "filing": "2022-03-09",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001800682",
+    "ticker_candidate": "CANO"
+  },
+  "0001193125-22-167306": {
+    "accepted_eastern": "2022-06-03T16:05:55-04:00",
+    "filing": "2022-06-03",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001692115",
+    "ticker_candidate": "SWX"
+  },
+  "0001193805-17-000763": {
+    "accepted_eastern": "2017-05-10T21:31:38-04:00",
+    "filing": "2017-05-11",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0000799729",
+    "ticker_candidate": "PRXL"
+  },
+  "0001193805-21-001797": {
+    "accepted_eastern": "2021-12-27T08:30:24-05:00",
+    "filing": "2021-12-27",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001609711",
+    "ticker_candidate": "GDDY"
+  },
+  "0001193805-22-000401": {
+    "accepted_eastern": "2022-02-28T16:00:35-05:00",
+    "filing": "2022-02-28",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001102993",
+    "ticker_candidate": "LPSN"
+  },
+  "0001193805-22-001434": {
+    "accepted_eastern": "2022-10-20T09:00:35-04:00",
+    "filing": "2022-10-20",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001674101",
+    "ticker_candidate": "VRT"
+  },
+  "0001193805-23-000094": {
+    "accepted_eastern": "2023-02-06T17:16:04-05:00",
+    "filing": "2023-02-06",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000084748",
+    "ticker_candidate": "ROG"
+  },
+  "0001193805-23-000930": {
+    "accepted_eastern": "2023-06-30T08:30:39-04:00",
+    "filing": "2023-06-30",
+    "notes": "Choose US common listing rather than notes/OTC line.",
+    "status": "provisional_alias",
+    "subject_cik": "0001174169",
+    "ticker_candidate": "AQN"
+  },
+  "0001193805-23-001197": {
+    "accepted_eastern": "2023-08-18T08:00:30-04:00",
+    "filing": "2023-08-18",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001546417",
+    "ticker_candidate": "BLMN"
+  },
+  "0001193805-23-001408": {
+    "accepted_eastern": "2023-10-17T07:30:40-04:00",
+    "filing": "2023-10-17",
+    "notes": null,
+    "status": "dated_source",
+    "subject_cik": "0001965040",
+    "ticker_candidate": "FTRE"
+  },
+  "0001415889-16-004597": {
+    "accepted_eastern": "2016-02-02T21:39:28-05:00",
+    "filing": "2016-02-03",
+    "notes": null,
+    "status": "provisional_alias",
+    "subject_cik": "0001058057",
+    "ticker_candidate": "MRVL"
+  },
+  "0001539497-22-000021": {
+    "accepted_eastern": "2022-01-07T07:14:11-05:00",
+    "filing": "2022-01-07",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0000026780",
+    "ticker_candidate": "DAN"
+  },
+  "0001539497-22-001725": {
+    "accepted_eastern": "2022-11-03T12:00:19-04:00",
+    "filing": "2022-11-03",
+    "notes": null,
+    "status": "metadata_only",
+    "subject_cik": "0001219601",
+    "ticker_candidate": "CCK"
+  }
+}

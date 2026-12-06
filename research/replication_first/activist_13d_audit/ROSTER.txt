@@ -1,0 +1,7 @@
+Metadata feasibility cohort frozen before collection, associated with known activist managers:
+1517137 Starboard Value LP
+921669 Carl C. Icahn
+1336528 Pershing Square Capital Management LP
+1040273 Third Point LLC
+1791786 Elliott Investment Management LP
+This is a fixed illustrative roster, not every activist or all related filers. Include only initial SC 13D, filing and acceptance dates within 2016–2023, and deduplicate accession numbers across filer aliases. Preserve any mismatched or unavailable identity explicitly. Fetch no stock prices.

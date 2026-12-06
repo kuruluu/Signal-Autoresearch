@@ -1,0 +1,66 @@
+[
+  {
+    "symbol": "DEPO",
+    "filing": "2016-04-07",
+    "expected": 42,
+    "covered": 42,
+    "first": "2016-03-09",
+    "last": "2016-05-06"
+  },
+  {
+    "symbol": "BLOX",
+    "filing": "2016-04-22",
+    "expected": 42,
+    "covered": 42,
+    "first": "2016-03-24",
+    "last": "2016-05-23"
+  },
+  {
+    "symbol": "SYMC",
+    "filing": "2018-08-16",
+    "expected": 42,
+    "covered": 42,
+    "first": "2018-07-18",
+    "last": "2018-09-14"
+  },
+  {
+    "symbol": "MFS",
+    "filing": "2016-03-11",
+    "expected": 42,
+    "covered": 27,
+    "first": "2016-03-04",
+    "last": "2016-04-12"
+  },
+  {
+    "symbol": "TEN",
+    "filing": "2018-10-01",
+    "expected": 42,
+    "covered": 42,
+    "first": "2018-08-31",
+    "last": "2018-10-30"
+  },
+  {
+    "symbol": "CLDR",
+    "filing": "2019-08-01",
+    "expected": 42,
+    "covered": 42,
+    "first": "2019-07-03",
+    "last": "2019-08-30"
+  },
+  {
+    "symbol": "DVMT",
+    "filing": "2018-10-15",
+    "expected": 42,
+    "covered": 42,
+    "first": "2018-09-14",
+    "last": "2018-11-12"
+  },
+  {
+    "symbol": "FTRE",
+    "filing": "2023-10-17",
+    "expected": 42,
+    "covered": 42,
+    "first": "2023-09-19",
+    "last": "2023-11-15"
+  }
+]

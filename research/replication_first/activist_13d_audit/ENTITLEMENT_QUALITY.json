@@ -1,0 +1,192 @@
+{
+  "actions": [
+    {
+      "accession": "0000899140-22-000826",
+      "symbol": "BBWI",
+      "day": "2022-11-17",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0062439,
+      "expected_factor": 1.0064247
+    },
+    {
+      "accession": "0000902664-16-007849",
+      "symbol": "STC",
+      "day": "2016-09-13",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0066294,
+      "expected_factor": 1.0066313
+    },
+    {
+      "accession": "0000902664-23-002132",
+      "symbol": "RBA",
+      "day": "2023-02-09",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0043581,
+      "expected_factor": 1.0043276
+    },
+    {
+      "accession": "0000902664-23-002132",
+      "symbol": "RBA",
+      "day": "2023-03-21",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0207937,
+      "expected_factor": 1.0208857
+    },
+    {
+      "accession": "0000902664-23-002314",
+      "symbol": "TFPM",
+      "day": "2023-03-02",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0035459,
+      "expected_factor": 1.0036337
+    },
+    {
+      "accession": "0000921895-16-006172",
+      "symbol": "PRGO",
+      "day": "2016-11-22",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0015532,
+      "expected_factor": 1.0016262
+    },
+    {
+      "accession": "0000921895-17-000446",
+      "symbol": "TRCO",
+      "day": "2017-03-09",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0063646,
+      "expected_factor": 1.0063971
+    },
+    {
+      "accession": "0000921895-17-002384",
+      "symbol": "TYPE",
+      "day": "2017-09-29",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0057256,
+      "expected_factor": 1.0059514
+    },
+    {
+      "accession": "0000921895-18-002357",
+      "symbol": "SYMC",
+      "day": "2018-08-17",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0042088,
+      "expected_factor": 1.003879
+    },
+    {
+      "accession": "0000921895-19-000487",
+      "symbol": "PZZA",
+      "day": "2019-02-08",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0050411,
+      "expected_factor": 1.0051766
+    },
+    {
+      "accession": "0000921895-21-002333",
+      "symbol": "HUN",
+      "day": "2021-09-14",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0067006,
+      "expected_factor": 1.0068826
+    },
+    {
+      "accession": "0000928464-16-000205",
+      "symbol": "HTZ",
+      "day": "2016-07-01",
+      "kind": "reverse_splits",
+      "state": "verified factor",
+      "observed_factor": 0.0666667,
+      "expected_factor": 0.0666667
+    },
+    {
+      "accession": "0000928464-18-000018",
+      "symbol": "NWL",
+      "day": "2018-02-27",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0085246,
+      "expected_factor": 1.0083364
+    },
+    {
+      "accession": "0000928464-20-000010",
+      "symbol": "OXY",
+      "day": "2020-03-09",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0300312,
+      "expected_factor": 1.030303
+    },
+    {
+      "accession": "0000928464-20-000017",
+      "symbol": "DK",
+      "day": "2020-03-09",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0179827,
+      "expected_factor": 1.0180969
+    },
+    {
+      "accession": "0001193125-18-244115",
+      "symbol": "CPB",
+      "day": "2018-07-12",
+      "kind": "cash_dividends",
+      "state": "ex-date at first open; no interval crosses from prior ownership"
+    },
+    {
+      "accession": "0001193125-22-167306",
+      "symbol": "SWX",
+      "day": "2022-05-13",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0067155,
+      "expected_factor": 1.006773
+    },
+    {
+      "accession": "0001193805-23-000930",
+      "symbol": "AQN",
+      "day": "2023-06-29",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0113759,
+      "expected_factor": 1.0113052
+    },
+    {
+      "accession": "0001193805-23-001197",
+      "symbol": "BLMN",
+      "day": "2023-08-11",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0094809,
+      "expected_factor": 1.0093349
+    },
+    {
+      "accession": "0001539497-22-001725",
+      "symbol": "CCK",
+      "day": "2022-11-09",
+      "kind": "cash_dividends",
+      "state": "verified factor",
+      "observed_factor": 1.0029248,
+      "expected_factor": 1.0028664
+    }
+  ],
+  "egnoverride": {
+    "accession": "0000928464-18-000148",
+    "ratio": 0.6442,
+    "successor": "FANG",
+    "crossover": "2018-11-30",
+    "ready": true,
+    "EGN_ordinary_actions": {},
+    "FANG_ordinary_actions": {}
+  },
+  "htz_valid_from": "2016-07-01"
+}

@@ -1,0 +1,13 @@
+Cycle 646 — historically effective security and price-source feasibility
+
+Eight original-symbol probes used consolidated Alpaca bars with automatic symbol mapping disabled and enumerated date coverage only. Seven provided all 42 requested event-window sessions including DEPO, BLOX, SYMC, TEN, CLDR and DVMT. MFS begins March 4, 2016 shortly after its spin-off, leaving 27 of 42 pre/post window dates; its absent early dates reflect insufficient listing history rather than silent ticker substitution. A strictly forward test can still have a complete post-filing window. Keep historical full-window and forward denominators separate.
+https://www.sec.gov/Archives/edgar/data/61986/000119312516498383/d150652dex991.htm
+https://www.sec.gov/Archives/edgar/data/1005201/000155837017000959/depo-20161231x10k.htm
+https://www.sec.gov/Archives/edgar/data/1223862/000119312516760990/d282059dex99a1l.htm
+https://www.sec.gov/Archives/edgar/data/849399/000119312518250220/d463481ddefa14a.htm
+https://www.sec.gov/Archives/edgar/data/1571996/000157199617000004/delltechnologiesfy1710k.htm
+https://www.sec.gov/Archives/edgar/data/1024725/000102472520000004/ten-20191231x10k.htm
+https://www.sec.gov/Archives/edgar/data/1535379/000162828019003670/fy-19cldr10k.htm
+https://www.sec.gov/Archives/edgar/data/1517137/000119380523001408/0001193805-23-001408-index.htm
+
+These are purposefully selected source probes. No price comparison or return was computed. Next use the event cohort independently of price survival, freeze mapping exceptions and classification labels, and avoid using this eight-event subset as the outcome cohort.
