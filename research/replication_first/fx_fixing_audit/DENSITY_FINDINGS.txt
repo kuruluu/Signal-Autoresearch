@@ -1,0 +1,7 @@
+Cycle 685 — modern EUR/USD coverage and review timing
+
+The monthly timestamp-only audit covered 24 requested HistData archives. Eleven months of 2022 passed parsing and all 239 weekday London fixes in those months had a subsequent tick within five seconds. Eleven months of 2023 passed. March–July 2023 contained only one entirely empty weekday, but only 56 of 109 weekdays had a tick within either five or thirty seconds after the fix. Exit coverage also fell. This points to intraday gaps or clock-specific missingness rather than a simple set of missing calendar days; it does not establish which prices moved on absent quotes. October 2022 and October 2023 failed timestamp format/date/order validation and need diagnosis before declaring those months unavailable.
+
+Do not quietly remove sparse months and label the result a 2022–2023 execution test. Prefer an independent 2023 source with auditable timestamp precision, or explicitly report an incomplete later holdout and preserve the predetermined period and endpoint. Next check October timestamp rejection and compare representative 2023 gap dates with another vendor before registration. No returns or spreads computed.
+
+The 684 review boundary was missed before starting the timestamp scan. The review was recorded before evaluating scan results. The next scoring or persistent capture entry point must call the existing review preflight.

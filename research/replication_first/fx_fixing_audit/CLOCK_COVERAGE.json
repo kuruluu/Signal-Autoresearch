@@ -1,0 +1,114 @@
+{
+  "2019-11": {
+    "fix": {
+      "targets": 21,
+      "prior_5s": 21,
+      "next_5s": 21,
+      "vendor_hours": [
+        "11"
+      ]
+    },
+    "close": {
+      "targets": 21,
+      "prior_5s": 20,
+      "next_5s": 16,
+      "vendor_hours": [
+        "16",
+        "17"
+      ]
+    },
+    "early_exit": {
+      "targets": 21,
+      "prior_5s": 16,
+      "next_5s": 18,
+      "vendor_hours": [
+        "15",
+        "16"
+      ]
+    }
+  },
+  "2022-03": {
+    "fix": {
+      "targets": 23,
+      "prior_5s": 23,
+      "next_5s": 23,
+      "vendor_hours": [
+        "10",
+        "11"
+      ]
+    },
+    "close": {
+      "targets": 23,
+      "prior_5s": 22,
+      "next_5s": 19,
+      "vendor_hours": [
+        "16",
+        "17"
+      ]
+    },
+    "early_exit": {
+      "targets": 23,
+      "prior_5s": 20,
+      "next_5s": 23,
+      "vendor_hours": [
+        "15",
+        "16"
+      ]
+    }
+  },
+  "2023-03": {
+    "fix": {
+      "targets": 23,
+      "prior_5s": 12,
+      "next_5s": 11,
+      "vendor_hours": [
+        "10",
+        "11"
+      ]
+    },
+    "close": {
+      "targets": 23,
+      "prior_5s": 14,
+      "next_5s": 7,
+      "vendor_hours": [
+        "16",
+        "17"
+      ]
+    },
+    "early_exit": {
+      "targets": 23,
+      "prior_5s": 9,
+      "next_5s": 14,
+      "vendor_hours": [
+        "15",
+        "16"
+      ]
+    }
+  },
+  "2023-06": {
+    "fix": {
+      "targets": 22,
+      "prior_5s": 10,
+      "next_5s": 10,
+      "vendor_hours": [
+        "10"
+      ]
+    },
+    "close": {
+      "targets": 22,
+      "prior_5s": 10,
+      "next_5s": 10,
+      "vendor_hours": [
+        "16"
+      ]
+    },
+    "early_exit": {
+      "targets": 22,
+      "prior_5s": 9,
+      "next_5s": 10,
+      "vendor_hours": [
+        "15"
+      ]
+    }
+  }
+}

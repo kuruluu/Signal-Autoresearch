@@ -1,0 +1,5 @@
+Cycle 690 — verification and closure
+
+An independent date-aware replay checked every frozen endpoint against its London or New York clock, converted vendor timestamps with fixed UTC−05:00, and recalculated midpoint and stressed returns directly. The three annual means agreed within 1.03e-13 bp and all effective counts matched. This verifies arithmetic and the captured endpoint deadlines, not the vendor's timestamp completeness or available market depth.
+
+Missing quote hours are a material limitation in 2023. They are not the sole cause of failure: 2022 execution coverage was 97.7%, yet its spread-inclusive +0.29 bp mean was imprecise and the stressed mean was -3.71 bp. The legacy vendor check did not reproduce the direction over its one-year slice, and the later nominal positive midpoint did not survive the registered promotion requirements. No retest or clock change on this sample. Revisit the mechanism only if independently sourced time-stamped quotes and a separate prespecified design can materially improve coverage, or exact native data becomes available.

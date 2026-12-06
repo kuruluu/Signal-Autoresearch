@@ -1,0 +1,44 @@
+{
+  "total_operations": 379,
+  "nominal_operations": 295,
+  "nominal_dates": 287,
+  "maturity_proxy_operations": 18,
+  "maturity_proxy_dates": 18,
+  "maturity_proxy_by_quarter": {
+    "2021Q2": 4,
+    "2021Q4": 5,
+    "2021Q3": 5,
+    "2022Q1": 4
+  },
+  "timely_update_proxy": 18,
+  "minutes_after_close_min": 1.0666666666666667,
+  "minutes_after_close_max": 2.6333333333333333,
+  "match_first": "2021-05-21",
+  "match_last": "2022-03-03",
+  "two_sector_proxy": {
+    "IEI_4.5_to_7": {
+      "n": 40,
+      "distinct_dates": 40,
+      "first": "2020-06-23",
+      "last": "2022-02-15",
+      "by_year": {
+        "2021": 24,
+        "2022": 3,
+        "2020": 13
+      },
+      "after_close_within_15_minutes": 32
+    },
+    "IEF_7_to_10": {
+      "n": 18,
+      "distinct_dates": 18,
+      "first": "2021-05-21",
+      "last": "2022-03-03",
+      "by_year": {
+        "2021": 14,
+        "2022": 4
+      },
+      "after_close_within_15_minutes": 18
+    }
+  },
+  "two_sector_unique_dates": 58
+}

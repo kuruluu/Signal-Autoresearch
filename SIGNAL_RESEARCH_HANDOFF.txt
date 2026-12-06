@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 676
-Froze all 878 valid VIXY quote endpoints, reconciled both split ratios with issuer and broker data, and verified historical author file digests after recovering from broker throttling.
-Evidence: vix_slope_audit/INPUT_QUALITY.json
-Next: Run the registered independent futures persistence and execution-clock VIXY forecast comparisons against their mean baselines.
+CYCLE 688
+Froze all 36 bounded monthly endpoint archives, preserving weekday gaps: 248/261, 254/260, 175/260 mechanism marks and 249/261, 254/260, 155/260 executable quote pairs.
+Evidence: fx_fixing_audit/INPUT_QUALITY.json
+Next: Run the registered midpoint and bid/ask diagnostics, keeping 2023 coverage failure in the gate.
 
-CYCLE 677
-The frozen futures forecast improved MSE by 0.09% with interval crossing zero; the VIXY transfer worsened MSE 0.97% across 755 forecasts and failed both splits.
-Evidence: vix_slope_audit/TRANSFER_RESULTS.json, vix_slope_audit/TRANSFER_FINDINGS.txt
-Next: Verify quote/label alignment independently and diagnose timing versus target sensitivity before cycle 678 methodology review.
+CYCLE 689
+The 2019 vendor proxy averaged -0.49 bp; later pooled midpoint +1.05 bp was imprecise and stressed execution -3.64 bp. The 2023 coverage gates also failed.
+Evidence: fx_fixing_audit/RESULTS.json, fx_fixing_audit/INTERPRETATION.txt
+Next: Independently verify boundary and P&L arithmetic, diagnose coverage versus weak economics, then perform the scheduled review.
 
-CYCLE 678
-Independent SVD, split-boundary and scalar forecast replay reproduced all 755 forecasts and the negative VIXY loss difference. Closed the transfer failure.
-Evidence: vix_slope_audit/VERIFICATION.json, vix_slope_audit/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: After review, select a distinct candidate. Keep VIX curve evidence as historical only without a validated trading edge.
+CYCLE 690
+Independent timezone and P&L replay matched the annual FX results. Nearly complete 2022 coverage still left cost-stressed returns negative; closed the strategy attempt.
+Evidence: fx_fixing_audit/VERIFICATION.json, fx_fixing_audit/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: After review, select the next distinct candidate and avoid outcome-driven FX clock changes.

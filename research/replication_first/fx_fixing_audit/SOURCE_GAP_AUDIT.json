@@ -1,0 +1,18 @@
+{
+  "october_weekday_parse": {
+    "2022": {
+      "weekdays": 21,
+      "ticks": 4662789
+    },
+    "2023": {
+      "weekdays": 22,
+      "ticks": 2146776
+    }
+  },
+  "late_fix_quote_days": 52,
+  "hour_aligned_gaps": 52,
+  "independent_source_results": {
+    "FXCM": "HTTP 403 over bounded weekly files",
+    "Dukascopy": "Timeout on bounded hour-file requests"
+  }
+}

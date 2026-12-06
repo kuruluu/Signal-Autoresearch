@@ -1,17 +1,9 @@
-HistData generic ASCII tick download for EUR/USD July 2023 succeeded
-using the provider's month-specific web form. Verified expected CSV
-member, four columns and first timestamp in July 2023. Provider
-documents timestamp, bid, ask, volume, and fixed UTC-05 standard
-time year-round. Verify order, coverage and volume semantics before
-use. Quote depth and broker execution entitlement are not established.
-https://www.histdata.com/f-a-q/data-files-detailed-specification/
-https://www.histdata.com/download-free-forex-data/?/ascii/tick-data-quotes/eurusd/2023/7
+Cycle 686 — hour-aligned gaps and recoverable October weekends
 
-IBKR publishes a tier-one minimum of USD 2 each order for spot
-currencies. For USD 10000 notional the two minimums are about 4 bp
-round trip before spreads. This is an illustrative commission
-scenario on third-party historical quotes, not broker-specific
-execution. Verify order-size eligibility separately before calling
-an account replay executable.
-https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php
-No return outcomes scored.
+Both failed October archives contained exactly one backward timestamp, on Sunday October 30, 2022 and Sunday October 29, 2023, near 19:00 vendor time. Each is a European clock-transition Sunday. That coincidence does not establish a timezone correction for the rest of either file. The registered candidate is a weekday trade, so exclude weekends explicitly before checking weekday order. This recovers 21 and 22 October weekdays without sorting or changing quote timestamps. Recheck endpoint coverage on those weekdays before the final score.
+
+Of the March–July 2023 weekdays, 52 had a next same-day quote more than 30 seconds after the London fix. Every such gap ended within five seconds of a whole-hour offset from the intended endpoint. One further weekday had no same-day follow-on price. These are consistent with missing hourly blocks, and a longer entry latency would change the holding window. Avoid shifting the early or late session to manufacture coverage.
+
+Independent data access preflight: FXCM documents weekly indicative tick files, but the bounded 2022 and 2023 requests returned HTTP 403. Dukascopy bounded requests timed out on the tested hostnames. Neither provided an independent check of HistData's quote gaps. Keep 2022 and 2023 visible as separate coverage strata for any fixed diagnostic, and require explicit availability gates for both before advancing. No returns or spreads scored.
+https://github.com/fxcm/MarketData/blob/master/TickData/README.md
+https://www.dukascopy.com/api/data/get/historical-data-export

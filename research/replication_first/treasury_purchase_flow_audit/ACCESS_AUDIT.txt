@@ -1,0 +1,13 @@
+Cycle 680 — operation records recovered, native price panel unresolved
+
+The New York Fed Treasury results API with explicit March 25–October 29, 2009 bounds returned 92 result records across 88 dates. There were 57 nominal coupon purchases, 32 agency debt purchases and 3 TIPS purchases. The nominal count agrees with the paper's description. The API includes CUSIP details, accepted par and award pricing fields. The general quarterly transaction download starts in 2010, so it is not the relevant 2009 source.
+https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=2009-03-25&endDate=2009-10-29
+https://www.federalreserve.gov/pubs/feds/2012/201244/
+
+The native study uses an unbalanced 204-CUSIP panel from March 17 to October 30, 2009. Recovering awarded trades does not supply end-of-day prices and accrued returns on the full outstanding eligible and ineligible security universe. A CRSP Treasury or equivalent dated issue-level panel is still unverified. Weekly SOMA holdings and daily fitted constant-maturity yields cannot substitute for that price panel in a native test.
+
+For July 15–August 12, 2021, the result API returned 20 dates (16 nominal coupon buys and 4 TIPS). The official schedule and results agree on the operation window in the July 15 and July 16 checks. Scheduled eligible maturity endpoints differ from the range shown in the results feed on those dates. Result lastUpdated values were after the scheduled close. Use the advance schedule for eligibility, timing and planned amounts, and result records only to reconcile realized operations. The API's releaseTime field is an operation-window field and does not reliably certify when the multi-day schedule was published. Historical archive revisions and the New York Fed's display of EST in July require independent clock reconciliation before intraday scoring.
+https://www.newyorkfed.org/medialibrary/media/markets/treasury-securities-schedule-past/HTPC_0715_0812_2021.pdf
+https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=2021-07-15&endDate=2021-08-12
+
+No returns scored. Next establish a consistent schedule publication/revision window and test a narrow maturity-matched same-session design for adequate effective event count.

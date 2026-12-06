@@ -1,99 +1,85 @@
-"""Score the preregistered EUR/USD post-London quote comparison."""
+"""Score the registered EUR/USD post-L mechanism and bid/ask diagnostic."""
+from hashlib import sha256
 import json
-import math
-import argparse
-from collections import Counter, defaultdict
 
 import numpy as np
+import pandas as pd
 
-from researchlab.fx_fixing_capture import DIRECTORY, MONTHS, calendar
-
-
-def account(rows, bps, years=4):
-    equity = 10000.0
-    curve, returns = [equity], []
-    for entry, exit in rows:
-        ask = entry[2] * (1 + bps / 10000)
-        bid = exit[1] * (1 - bps / 10000)
-        units = math.floor((min(10000, equity) - 2) / ask)
-        previous = equity
-        if units > 0:
-            equity += units * (bid - ask) - 4
-        returns.append(math.log(equity / previous))
-        curve.append(equity)
-    marks = np.asarray(curve)
-    return np.asarray(returns), dict(
-        terminal_usd=equity,
-        cagr=(equity / 10000) ** (1 / years) - 1,
-        closed_drawdown=float(np.max(1 - marks / np.maximum.accumulate(marks))),
-    )
+from researchlab.fx_fixing_capture import BASE, OUT, YEARS, windows
+from researchlab.research_review import read_records, require_review_complete
 
 
-def load(months=MONTHS):
-    quotes, coverage = [], Counter()
-    for month in months:
-        path = DIRECTORY / "fx_raw_monthly" / f"{month}.json"
-        records = json.loads(path.read_text())["records"]
-        windows = calendar(month)
-        if records.keys() != windows.keys():
-            raise ValueError(f"Inconsistent calendar: {month}")
-        for day, rows in sorted(records.items()):
-            coverage[day[:4], "expected"] += 1
-            if len(rows) != 4:
-                raise ValueError(f"Invalid row count: {day}")
-            for quote, (start, end) in zip(rows, windows[day]):
-                if quote and not (start <= quote[0] < end and 0 < quote[1] <= quote[2]):
-                    raise ValueError(f"Invalid quote: {day}")
-            if all(rows):
-                coverage[day[:4], "paired"] += 1
-                quotes.append((day, rows))
-    audit = {year: {k:coverage[year,k] for k in ("expected","paired")}
-             for year in sorted({month[:4] for month in months})}
-    return quotes, audit
+def returns(payload):
+    rows = {}
+    for month,data in payload.items():
+        index = pd.period_range(month,month,freq="M")[0]
+        expected = pd.bdate_range(index.start_time,index.end_time).strftime("%Y-%m-%d")
+        if sorted(data["days"]) != list(expected):
+            raise ValueError("Nominal weekdays differ from registered calendar")
+        for day,marks in data["days"].items():
+            allowed = windows(day)
+            row = {}
+            for label,(timestamp,bid,ask) in marks.items():
+                lower, upper, _ = allowed[label]
+                if not lower <= timestamp <= upper or not 0 < bid <= ask:
+                    raise ValueError("Frozen quote violates registered endpoint")
+            if {"mid_entry","mid_exit"} <= marks.keys():
+                first = sum(marks["mid_entry"][1:])
+                final = sum(marks["mid_exit"][1:])
+                row["mid_bp"] = 10000*np.log(final/first)
+            if {"buy","sell"} <= marks.keys():
+                gross = marks["sell"][1]/marks["buy"][2]
+                row["spread_bp"] = 10000*(gross-1)
+                for bp in (1,2):
+                    cost = bp/10000
+                    row[f"stress_{bp}_bp"] = 10000*(gross*(1-cost)/(1+cost)-1)
+            rows[day] = row
+    return pd.DataFrame.from_dict(rows,orient="index").sort_index().reindex(sorted(rows))
 
 
-def score(quotes, audit, months=MONTHS):
-    if (any(row["paired"] < 200 for row in audit.values())
-            or len(quotes) / sum(row["expected"] for row in audit.values()) < 0.85):
-        raise ValueError(f"Insufficient quote coverage: {audit}")
-    midpoint = np.array([[0.5 * (q[1] + q[2]) for q in rows] for _, rows in quotes])
-    control_gross = np.log(midpoint[:,1] / midpoint[:,0])
-    candidate_gross = np.log(midpoint[:,3] / midpoint[:,2])
-    origin_month = defaultdict(list)
-    for i, (day, _) in enumerate(quotes):
-        origin_month[day[:6]].append(i)
-    n = len(months)
-    starts = np.random.default_rng(564).integers(n, size=(5000,(n+2)//3))
-    indices = ((starts[..., None] + np.arange(3)) % n).reshape(5000,-1)[:,:n]
-    counts = np.asarray([len(origin_month[m]) for m in months])
+def stats(parts):
+    rng = np.random.default_rng(687)
+    sums = np.zeros(20000)
+    counts = np.zeros(20000,dtype=int)
+    for values in parts:
+        n = len(values)
+        start = rng.integers(n,size=(20000,(n+9)//10))
+        index = ((start[...,None]+np.arange(10)) % n).reshape(20000,-1)[:,:n]
+        draws = values[index]
+        sums += np.nansum(draws,axis=1)
+        counts += np.isfinite(draws).sum(axis=1)
+    pooled = np.concatenate(parts)
+    usable = np.isfinite(pooled)
+    if not usable.any():
+        return dict(n=0,nominal=len(pooled),coverage=0.,mean_bp=None,ci95_bp=None)
+    means = sums[counts>0]/counts[counts>0]
+    return dict(n=int(usable.sum()),nominal=len(pooled),coverage=float(usable.mean()),
+                mean_bp=float(np.nanmean(pooled)),ci95_bp=np.quantile(means,[.025,.975]).tolist())
 
-    def interval(returns):
-        month_sums = np.asarray([returns[origin_month[m]].sum() for m in months])
-        draws = month_sums[indices].sum(axis=1) / counts[indices].sum(axis=1)
-        return np.quantile(draws * 10000,[0.025,0.975]).tolist()
 
-    result = dict(coverage=audit, midpoint_candidate_bp=float(candidate_gross.mean()*10000),
-                  midpoint_excess_bp=float((candidate_gross-control_gross).mean()*10000))
-    for label, bps in (("base",0.5),("stress",2.0)):
-        c, candidate = account(((r[2],r[3]) for _,r in quotes), bps, len(audit))
-        b, control = account(((r[0],r[1]) for _,r in quotes), bps, len(audit))
-        result[label] = dict(candidate=candidate, control=control,
-                             candidate_daily_bp=float(c.mean()*10000),
-                             paired_daily_bp=float((c-b).mean()*10000),
-                             candidate_interval_bp=interval(c), paired_interval_bp=interval(c-b))
-    stress=result["stress"]
-    result["advance"]=(stress["candidate_interval_bp"][0]>0
-                       and stress["paired_interval_bp"][0]>0 and stress["candidate"]["cagr"]>0)
-    return result
+def main():
+    require_review_complete(BASE, read_records(BASE/"cycles.jsonl"))
+    raw = (OUT/"endpoint_raw_inputs.json").read_bytes()
+    quality = json.loads((OUT/"INPUT_QUALITY.json").read_text())
+    if sha256(raw).hexdigest() != quality["input_sha256"]:
+        raise ValueError("Frozen endpoint input digest mismatch")
+    payload = json.loads(raw)
+    if set(payload) != {f"{y}-{m:02}" for y in YEARS for m in range(1,13)}:
+        raise ValueError("Wrong registered set of source months")
+    frame = returns(payload)
+    by_year = {str(year):frame.loc[f"{year}-01-01":f"{year}-12-31"] for year in YEARS}
+    yearly = {y:{k:stats([part[k].to_numpy()]) for k in frame} for y,part in by_year.items()}
+    pooled = {k:stats([by_year[y][k].to_numpy() for y in ("2022","2023")]) for k in frame}
+    covered = all(yearly[y][key]["coverage"]>=.8 for y in ("2022","2023")
+                  for key in ("mid_bp","spread_bp"))
+    h = yearly["2019"]["mid_bp"]
+    output = dict(input_sha256=quality["input_sha256"],yearly=yearly,m01_pooled=pooled,
+                  historical_direction=h["coverage"]>=.8 and h["ci95_bp"][0]>0,
+                  modern_coverage_pass=covered,advance=covered
+                  and all(pooled[k]["ci95_bp"][0]>0 for k in ("mid_bp","stress_2_bp"))
+                  and all(yearly[y]["stress_2_bp"]["mean_bp"]>0 for y in ("2022","2023")))
+    (OUT/"RESULTS.json").write_text(json.dumps(output,indent=2,allow_nan=False)+"\n")
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--amended", action="store_true")
-    args = parser.parse_args()
-    months = MONTHS[:36] if args.amended else MONTHS
-    result=json.dumps(score(*load(months), months=months),indent=2)+"\n"
-    output = DIRECTORY / "amended" if args.amended else DIRECTORY
-    output.mkdir(exist_ok=True)
-    (output/"RESULTS.json").write_text(result,encoding="utf-8")
-    print(result,end="")
+    main()

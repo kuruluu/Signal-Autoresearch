@@ -1,0 +1,57 @@
+{
+  "native": {
+    "first": "2009-03-25",
+    "last": "2009-10-29",
+    "events": 92,
+    "distinct_dates": 88,
+    "status": {
+      "Results": 92
+    },
+    "direction": {
+      "P": 92
+    },
+    "types": {
+      "Outright Coupon Purchase": 57,
+      "Outright Agency Debt Purchase": 32,
+      "Outright TIPS Purchase": 3
+    },
+    "detail_rows": 2269,
+    "detail_fields": [
+      "cusip",
+      "inclusionIndicator",
+      "leastFavoriteAccptPrice",
+      "parAmountAccepted",
+      "percentAllottedleastFavoriteAccptPrice",
+      "securityDescription",
+      "weightedAvgAccptPrice"
+    ],
+    "source": "https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=2009-03-25&endDate=2009-10-29"
+  },
+  "schedule_pilot": {
+    "first": "2021-07-15",
+    "last": "2021-08-12",
+    "events": 20,
+    "distinct_dates": 20,
+    "status": {
+      "Results": 20
+    },
+    "direction": {
+      "P": 20
+    },
+    "types": {
+      "Outright TIPS Purchase": 4,
+      "Outright Coupon Purchase": 16
+    },
+    "detail_rows": 847,
+    "detail_fields": [
+      "cusip",
+      "inclusionIndicator",
+      "leastFavoriteAccptPrice",
+      "parAmountAccepted",
+      "percentAllottedleastFavoriteAccptPrice",
+      "securityDescription",
+      "weightedAvgAccptPrice"
+    ],
+    "source": "https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=2021-07-15&endDate=2021-08-12"
+  }
+}

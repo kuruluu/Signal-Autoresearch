@@ -1,0 +1,17 @@
+{
+  "2019": {
+    "mechanism_days": 248,
+    "execution_days": 249,
+    "max_abs_mean_replay_error_bp": 8.354428260304303e-14
+  },
+  "2022": {
+    "mechanism_days": 254,
+    "execution_days": 254,
+    "max_abs_mean_replay_error_bp": 6.128431095930864e-14
+  },
+  "2023": {
+    "mechanism_days": 175,
+    "execution_days": 155,
+    "max_abs_mean_replay_error_bp": 1.0236256287043943e-13
+  }
+}

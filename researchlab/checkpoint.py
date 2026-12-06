@@ -16,6 +16,12 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                     'SOURCE_COVERAGE.json','ALIGNMENT_AUDIT.txt','FUND_COVERAGE.json',
                     'QUOTE_PILOT.json','TRANSFER_REGISTRATION.txt','INPUT_QUALITY.json',
                     'TRANSFER_RESULTS.json','TRANSFER_FINDINGS.txt','VERIFICATION.json')},
+                *{'research/replication_first/treasury_purchase_flow_audit/' + name for name in (
+                    'OPERATION_COVERAGE.json','SCHEDULE_COVERAGE.json','SCHEDULE_AUDIT.txt',
+                    'DISCLOSURE_COVERAGE.json')},
+                *{'research/replication_first/fx_fixing_audit/' + name for name in (
+                    'TICK_PILOT.json','CLOCK_AUDIT.txt','CLOCK_COVERAGE.json','DENSITY_FINDINGS.txt',
+                    'SOURCE_GAP_AUDIT.json','INPUT_QUALITY.json','VERIFICATION.json')},
                 'research/replication_first/macro_release_audit/RELEASE_DATES.txt',
                 'research/replication_first/muni_cef_january_audit/roster_screen.json',
                 'research/replication_first/muni_cef_january_audit/ACTION_AUDIT.txt',

@@ -1,0 +1,12 @@
+Cycle 679 — D’Amico and King (2013), local Treasury supply and purchase-day flow
+
+Published article: https://www.sciencedirect.com/science/article/pii/S0304405X12002425
+Accessible author version: https://www.federalreserve.gov/pubs/feds/2012/201244/
+
+This paper is distinct from Treasury auction issuance recovery. It examines purchase pressure in a security-level panel of the Federal Reserve's 2009 $300 billion Treasury program. The short-horizon result is about 3.5 bp lower yields in purchased maturity sectors on operation days, concentrated in eligible securities below 15 years. The persistent stock effect is a different estimand and is outside the first audit. Native reproduction needs dated eligible CUSIPs, amounts and specific Treasury prices, plus the paper's security and maturity controls. A forward signal can use planned sector and maximum amount known before the order; realized awards and prices cannot be assumed known before execution.
+
+Verified that the New York Fed publishes historical schedules with dated operation windows, maturities and maximum amounts, and describes its twice-monthly communication regime. A distinct transfer can test same-session relative price moves around scheduled purchases in maturity-matched Treasury instruments. Restrict archive retrieval to dated 2020–2022 schedules and verify release and revisions before signal formation. Use date-level dependence, because several maturity operations may occur on the same trading day. Check regime concentration and sufficient operation days separately from ticker count. The scheduled flow mechanism may be dormant outside purchase programs; that matters for the deployment opportunity set.
+https://www.newyorkfed.org/markets/treasury-reinvestments-purchases-faq/archive/treasury-reinvestments-purchases-faq-200916
+https://www.newyorkfed.org/medialibrary/media/markets/treasury-securities-schedule-past/HTPC_0728_0813_2020.pdf
+
+No matching paper, SOMA purchase study or local supply study was found in the queue and cycle ledger searches. No Treasury returns scored. Next audit the 2009 native data route and verify whether the later archive can distinguish original schedules, corrections and actual results.
