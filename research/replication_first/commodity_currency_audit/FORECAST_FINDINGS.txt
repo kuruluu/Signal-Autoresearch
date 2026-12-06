@@ -1,0 +1,7 @@
+Cycle 659 — registered commodity-currency forecasts
+
+H01: Across 83 historical quarterly forecasts, adding AUD/NZD appreciation reduced mean squared error by 23.2% versus the autoregression and 23.1% versus the expanding historical mean. The reductions versus autoregression were 20.5% and 27.8% in the two fixed periods. The pooled circular-block interval for paired MSE improvement excluded zero versus the autoregression. This is evidence for the effect on the revised historical IMF non-fuel index proxy under the registered lag assumption. The original setup and as-released data were outside this reproduction.
+
+M01: Across 49 modern monthly basket forecasts, adding currencies increased MSE by 1.4% versus autoregression and 5.7% versus the historical mean. The paired interval against autoregression crossed zero. The early split improved 2.0% versus autoregression and the late split worsened 3.8%. The stressed long/cash increment versus autoregression averaged +11.9 bp per evaluation month, with +53.3 bp early and -6.4 bp late. The forecast and split gates failed. The result does not qualify for strategy ranking or paper execution.
+
+The comparison changes instrument, target horizon and release-clock treatment together. The contrast cannot attribute the difference to any single change. Retain the registered failure and diagnose whether an independently registered matched-horizon comparison could separate target substitution from horizon effects.

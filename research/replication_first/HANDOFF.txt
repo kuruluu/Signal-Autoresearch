@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 650
-Verified 19 price adjustment factors, resolved a window-edge dividend and EGN successor entitlement, and excluded ticker-identical predecessor HTZ prices from new-Hertz history.
-Evidence: activist_13d_audit/ENTITLEMENT_QUALITY.json, activist_13d_audit/ENTITLEMENT_AUDIT.txt
-Next: Score registered descriptive and forward contrasts, explicitly labeling unverified historical mappings and advancement failure if identity coverage is inadequate.
+CYCLE 658
+Reconciled DBB with issuer records, confirmed the duplicate 2018 adjustment affected the vendor series, and froze a digest-linked three-event correction before scoring.
+Evidence: commodity_currency_audit/DBB_ISSUER_AUDIT.txt, commodity_currency_audit/DBB_RECONCILIATION.json
+Next: Apply the frozen DBB correction and score the registered historical and modern forecasts.
 
-CYCLE 651
-Initial 13D exploratory forward result -0.43% gross and -0.93% stressed vs SPY across 70 events. Dated-only subset plus 2.07% gross but 12 events, wide interval, and early sign reversal. Advance false.
-Evidence: activist_13d_audit/RESULTS.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review then independently verify timing, successor handling and compare the dated mapping sensitivity without retuning.
+CYCLE 659
+Registered commodity-currency forecasts: quarterly revised index proxy cut MSE 23.2% versus AR, while modern monthly basket worsened MSE 1.4% versus AR and failed advancement.
+Evidence: commodity_currency_audit/FORECAST_RESULTS.json, commodity_currency_audit/FORECAST_FINDINGS.txt
+Next: Diagnose horizon versus target transfer and check score stability before the three-cycle review.
 
-CYCLE 652
-Independent full 70-event reconstruction reproduced entry buffers, exact forward excess, Energen successor conversion and Hertz prehistory exclusion. Public archived filing manifest reproduces exact window plan.
-Evidence: activist_13d_audit/RESULTS.json, activist_13d_audit/EVENT_MANIFEST.json
-Next: Publish verified wave and move to another distinct hypothesis.
+CYCLE 660
+Audited the transfer failure: historical proxy retained strength in the modern input era and the uncorrected ETF series also failed. Same-window quarterly ETF training is infeasible at the registered minimum.
+Evidence: commodity_currency_audit/DISPOSITION.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Queue a distinct candidate after the mandatory review; reopen the transfer only with earlier action-audited inputs.

@@ -1,0 +1,89 @@
+{
+  "input_sha256": "6221cd91165ab449d953c47c890d632fcf2bdd874d6bd506a72a8838a9c7e866",
+  "modern_daily_rates": 1745,
+  "imf_months": 384,
+  "fund_sessions": 1760,
+  "dividends": {
+    "DBA": {
+      "2018-12-24": {
+        "reported_rate": 0.17994,
+        "factor_relative_error": 0.00011720176093521495,
+        "verified": true
+      },
+      "2018-12-26": {
+        "reported_rate": 0.17994,
+        "factor_relative_error": 0.00034080836171501705,
+        "verified": true
+      },
+      "2019-12-23": {
+        "reported_rate": 0.25717,
+        "factor_relative_error": 5.200507337477234e-05,
+        "verified": true
+      },
+      "2022-12-19": {
+        "reported_rate": 0.09643,
+        "factor_relative_error": 0.00032689374682270955,
+        "verified": true
+      },
+      "2023-12-18": {
+        "reported_rate": 0.96045,
+        "factor_relative_error": 5.333903143101004e-05,
+        "verified": true
+      }
+    },
+    "DBB": {
+      "2018-12-24": {
+        "reported_rate": 0.24376,
+        "factor_relative_error": 0.0006406024127527665,
+        "verified": false
+      },
+      "2018-12-26": {
+        "reported_rate": 0.24376,
+        "factor_relative_error": 8.837353452673113e-05,
+        "verified": true
+      },
+      "2019-12-23": {
+        "reported_rate": 0.2725,
+        "factor_relative_error": 0.0006012088477367339,
+        "verified": false
+      },
+      "2022-12-19": {
+        "reported_rate": 0.18371,
+        "factor_relative_error": 2.9902447404195343e-05,
+        "verified": true
+      },
+      "2023-12-18": {
+        "reported_rate": 1.31965,
+        "factor_relative_error": 0.0003318346024898666,
+        "verified": true
+      }
+    },
+    "DBP": {
+      "2017-12-18": {
+        "reported_rate": 0.04534,
+        "factor_relative_error": 6.694935990192441e-05,
+        "verified": true
+      },
+      "2018-12-24": {
+        "reported_rate": 0.44954,
+        "factor_relative_error": 0.00012993978188657884,
+        "verified": true
+      },
+      "2019-12-23": {
+        "reported_rate": 0.5253,
+        "factor_relative_error": 6.224543550348294e-05,
+        "verified": true
+      },
+      "2022-12-19": {
+        "reported_rate": 0.21759,
+        "factor_relative_error": 7.169977733090249e-06,
+        "verified": true
+      },
+      "2023-12-18": {
+        "reported_rate": 2.23426,
+        "factor_relative_error": 2.357492588256349e-05,
+        "verified": true
+      }
+    }
+  }
+}

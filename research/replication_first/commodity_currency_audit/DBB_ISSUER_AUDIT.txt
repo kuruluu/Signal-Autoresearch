@@ -1,0 +1,10 @@
+Cycle 658 — DBB distribution reconciliation before forecast scoring
+
+The fund's 2019 Form 10-K confirms one cash payment of $0.24376 in 2018 (record December 26) and one of $0.27250 in 2019 (record December 24).
+https://www.sec.gov/Archives/edgar/data/1367306/000156459020007551/dbb-10k_20191231.htm
+The issuer's 2019 qualified notice confirms the December 23 ex-date.
+https://www.invesco.com/us-rest/contentdetail?contentId=62d5f1ec872fe610VgnVCM1000006e36b50aRCRD&dnsName=us#page=1
+The 2018 ex-date is December 24 according to the broker action and the historical distribution table below. December 26 is the record date per the 10-K.
+https://www.wisesheets.io/DBB/dividend-history
+
+Re-fetched bounded historical bars and verified every adjusted DBB open matched the frozen input. The adjusted/raw close factor jumps on both 2018 dates, so the duplicate affects the series. Remove that jump and replace the two true ex-date jumps with 1/(1-cash/prior raw close). For each event, multiply frozen opens on or after that date by intended_jump/vendor_jump. This preserves other dates' relative moves and yields the corrected adjusted series up to an arbitrary normalization. Retain the original input and apply the separate digest-linked event correction during scoring. Keep the registered signal, targets, dates and promotion criteria.

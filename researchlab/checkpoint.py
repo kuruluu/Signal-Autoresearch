@@ -7,6 +7,9 @@ ROOT=Path(__file__).resolve().parents[1]
 ROOT_FILES={'.gitignore','README.md','SIGNAL_RESEARCH_HANDOFF.txt','SIGNAL_SIMILARITIES.txt',
             'config.json','pyproject.toml','research.ps1','run.ps1'}
 RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/protocol.json',
+                *{'research/replication_first/commodity_currency_audit/' + name for name in (
+                    'DBB_ISSUER_AUDIT.txt','DBB_RECONCILIATION.json','INPUT_QUALITY.json',
+                    'INPUT_AUDIT.txt','FORECAST_RESULTS.json','FORECAST_FINDINGS.txt')},
                 'research/replication_first/macro_release_audit/RELEASE_DATES.txt',
                 'research/replication_first/muni_cef_january_audit/roster_screen.json',
                 'research/replication_first/muni_cef_january_audit/ACTION_AUDIT.txt',

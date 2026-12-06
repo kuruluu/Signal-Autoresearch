@@ -1,0 +1,12 @@
+Cycle 653 — Chen, Rogoff and Rossi (2010), Can Exchange Rates Forecast Commodity Prices?
+https://doi.org/10.1162/qjec.2010.125.3.1145
+https://rogoff.scholars.harvard.edu/publications/can-exchange-rates-forecast-commodity-prices
+
+Primary direction is currency returns implying future broad commodity moves. The reverse prediction is reported as weaker. Require a prior-only forecast against a simple benchmark and compare external economic commodity prices separately from executable ETF returns, which additionally contain carry, collateral and fees. Do not select individual currencies based on this period's outcomes.
+
+Rogoff lists a 2014 update plus supplemental Matlab code. The code index distinguishes original 2009-version code and corrected 2014 code; verify correction and which outcomes were robust before selecting historical targets. Harvard PDF direct local HTTP 403 and web reader displays labels but no code attachment links. Check alternate author-hosted sources. FRED lists bounded daily AUD, CAD, NZD and ZAR series; quote directions differ and observed noon quotes are not necessarily published same day through FRED. Any live timing assumption requires independently timestamped FX source or conservative lag. Choose commodity index/proxy by correspondence to paper before scoring.
+https://rogoff.scholars.harvard.edu/sites/g/files/omnuum5901/files/rogoff/files/crr2014a.pdf
+https://fred.stlouisfed.org/series/DEXUSAL
+https://fred.stlouisfed.org/series/DEXCAUS
+
+No market outcomes retrieved or scored. Next: retrieve original and corrected data/code if accessible and document a bounded modern commodity price series and input timing.

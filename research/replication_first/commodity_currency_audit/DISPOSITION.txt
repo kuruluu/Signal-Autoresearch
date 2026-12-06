@@ -1,0 +1,7 @@
+Cycle 660 — commodity currency disposition
+
+Post-result diagnostics: The revised-index forecast reduced MSE against AR by 29.6% across 27 quarterly observations from 2017Q1–2023Q3. The historical and modern results differ even during the modern input era, but this is not a matched comparison of dates, instruments, and horizons. On the original vendor-adjusted basket, AR+FX increased MSE versus AR by 1.28%, versus 1.36% after the registered input audit correction. The correction did not drive the failure.
+
+Reaggregating the same 2017–2023 basket permits at most 27 fully bounded quarterly holdings, before warm-up. A quarterly fit requiring 30 matured ETF labels cannot be evaluated on that source window. A meaningful matched-horizon study would need earlier consistent action-audited fund prices and a prespecified exchange-rate clock, with timestamped commodity vintages for any point-in-time proxy claim. Reusing the modern window would still be exploratory because the monthly outcomes have been scored. A same-clock target and horizon comparison could diagnose transfer, with independent validation required for advancement.
+
+Keep H01 as a positive historical proxy finding. Close the registered M01 strategy attempt and retain the failure. No retest now: the modern result failed both baseline requirements and the late split, and the input sensitivity did not point to an incompetent test. Revisit the mechanism if earlier validated inputs make the comparison feasible. Proceed to a distinct research candidate.

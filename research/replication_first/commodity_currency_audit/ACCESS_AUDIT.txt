@@ -1,0 +1,12 @@
+Cycle 654 — corrected evidence and bounded source coverage
+
+The authors' 2014 update uses quarterly data through 2013Q3. It reports stronger forecast results for AUD and NZD, weaker CAD and ZAR, and improved point estimates from equal-weight forecast combinations without clear statistical significance. The preferred aggregate commodity target is the IMF non-fuel index, not an all-commodity futures fund. This source supports preselecting AUD and NZD before inspecting modern outcomes. It also documents that not all prior robustness results could be updated.
+https://rogoff.scholars.harvard.edu/sites/g/files/omnuum5901/files/rogoff/files/crr2014a.pdf
+https://fred.stlouisfed.org/series/PNFUELINDEXM
+
+Verified bounded IMF non-fuel current-vintage observations covering all 384 months 1992–2023. Individual FRED daily AUD/USD and NZD/USD each cover all 128 calendar quarters in the same range. The grouped query failed validation and no grouped data were retained. IMF monthly averages have publication and revision lag; a forecast vintage claim requires a separately verified historical release source or an explicit labeled lag/revised-data diagnostic.
+https://fred.stlouisfed.org/series/DEXUSAL
+https://fred.stlouisfed.org/series/DEXUSNZ
+
+Bank of Canada Valet returned 1,745 complete daily AUD/CAD, NZD/CAD and USD/CAD observations in all 84 months 2017–2023. Compute USD per AUD or NZD by dividing each CAD conversion rate by USD/CAD. The Bank says daily indicative rates publish by 16:30 ET, making next-session execution plausible once an ETF outcome/cost protocol is locked. These are averaged daily rates and not the original paper's end-of-period market quotes. No lead-lag relationships scored.
+https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/
