@@ -1,0 +1,10 @@
+{
+  "months": 47,
+  "long_months": 40,
+  "same_open_labels_excluded": 47,
+  "paired_mse_improvement": 0.00012342266586253103,
+  "stress_vs_cash_bp": 49.990899551870434,
+  "stress_vs_repeated_long_bp": 15.63719456004368,
+  "gross_vs_long_bp": 8.235376389358198,
+  "repeated_cost_contribution_to_relative_bp": 7.401818170685482
+}

@@ -1,0 +1,19 @@
+{
+  "verified_january_levels": {
+    "2022": 2285.0,
+    "2023": 1250.0
+  },
+  "expected_same_day_current": {
+    "2022": 2285,
+    "2023": 1250
+  },
+  "expected_previous_year_last": {
+    "2022": 2217,
+    "2023": 1515
+  },
+  "spy_dates": 2012,
+  "expected_sessions": 2012,
+  "action_counts": {
+    "cash_dividends": 29
+  }
+}

@@ -1,0 +1,7 @@
+Cycle 701 — later BDI timing transfer, positive estimates without advancement
+
+The 2016–2019 proxy produced a slope of -0.0019 with HAC interval [-0.0163,+0.0125], on 45 months. This is a post-paper timing proxy and does not adjudicate the original month-end historical regression.
+
+Across 47 expanding forecasts in 2020–November 2023, adding BDI reduced pooled mean squared error by 4.62% versus the expanding mean. The paired 95% interval crossed zero. The 2020–2021 split worsened error by 0.30%, while the 2022–2023 split improved it by 10.71%. The pooled descriptive slope was +0.0417 (HAC interval +0.0177 to +0.0657), which does not substitute for the forward forecast comparisons.
+
+At 25 bp per side, the one-month timing rule averaged +49.99 bp versus the cash proxy and +15.64 bp versus always-long using identical monthly transaction accounting, with both pooled intervals including zero. The stressed advantage versus always-long was -33.66 bp early and +67.08 bp late. The test failed pooled precision and split consistency. This is a near miss by point estimates and is not a validated strategy or an account simulation. Keep the pre-scoring strict label maturity and investigate any genuine calculation or timing defect before considering a retest.

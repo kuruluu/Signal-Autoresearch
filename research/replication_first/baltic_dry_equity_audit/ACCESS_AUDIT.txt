@@ -1,0 +1,9 @@
+Cycle 698 — original U.S. column and an official bounded BDI proxy
+
+October 2010 manuscript Table 1 U.S. column: slope 0.029, Hodrick p=0.017, Newey–West p=0.001, adjusted R-squared 3.7%, N=305. Predictor is log(BDI[t]/BDI[t-3]); target is next-month log U.S. equity excess return in USD. Select this column because SPY supplies a directly related low-turnover vehicle. Use the dated manuscript as historical comparison and audit differences from the January 2011 version before describing the result as exact.
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1747345
+
+Åland Statistics and Research (ÅSUB) matrix SJ102 provides the first business day's BDI value for each month. Its API was queried with explicit codes only for 2011–2023. The response contains 156 unique finite positive monthly values, with no 2024–2025 values returned. Audit digest is stored separately; no stock outcomes were joined. The publication date of the current compiled table is later than sample dates. It provides observed first-day levels but does not on its own establish actual timestamps or vintages of each Baltic release.
+https://pxweb.asub.ax/PXWeb/pxweb/en/Statistik/Statistik__TUTRSJ__SJ__Konjunkturstatistik%20f%C3%B6r%20sj%C3%B6farten/SJ102.px/
+
+The first-business-day observation differs from a month-end BDI predictor and does not cover the original sample. Do not call an ÅSUB-based test a native reproduction. Verify whether its source calendar is the Baltic business calendar and check a handful of historical release dates against independent records. If a later timing transfer is registered, use a conservative session delay after the first-day level and preserve the March 2018 methodology break plus its three-month lookback transition. Evaluate dated action-aware SPY and cash returns. No forecast results computed.

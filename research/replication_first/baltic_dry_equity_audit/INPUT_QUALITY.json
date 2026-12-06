@@ -1,0 +1,9 @@
+{
+  "input_sha256": "2bd0d92f26764ed8dfb206f00d9dcbf40a4b0a76b4985fb839b2363d1f2221b6",
+  "spy_source_sha256": "51e69af51d7edd74de092078220e806c07e602db13355ea9ed4cb3d6bf37d122",
+  "rates_sha256": "1f649eb83ce589f48f6835d619b1f45a4bc9a11f0a64497ce3c86de173e500bd",
+  "spy_sessions": 2012,
+  "cash_rates": 2022,
+  "bdi_months": 156,
+  "dividend_events": 32
+}

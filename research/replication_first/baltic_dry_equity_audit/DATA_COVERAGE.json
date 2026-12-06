@@ -1,0 +1,10 @@
+{
+  "namespace": "\u00c5SUB SJ102",
+  "first_year": 2011,
+  "last_year": 2023,
+  "observations": 156,
+  "numeric_nonmissing": 156,
+  "response_sha256": "d6a16d8e63e0b969c54e1efbc1170c3d1f808bd390a56ce477cbfe8379ff0b4d",
+  "sampling": "first business day of each month per table footnote",
+  "url": "https://pxweb.asub.ax/PXWeb/api/v1/en/Statistik/TUTRSJ/SJ/Konjunkturstatistik%20f%C3%B6r%20sj%C3%B6farten/SJ102.px"
+}

@@ -1,0 +1,11 @@
+Cycle 697 — Bakshi, Panayotov and Skoulakis, Baltic Dry Index return predictability
+
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1787757
+
+The dated working paper studies Baltic Dry Index growth as a monthly predictor for stock and commodity returns. Its 1985–2010 sample and three-month log BDI change offer a lower-turnover candidate than recent intraday tests. Select one published equity column, horizon and benchmark after verifying the corresponding table and exact vintage. A prospective transfer should form the signal from the last confirmed Baltic publication of each month, then trade a matching broad equity vehicle only after the signal is available.
+
+The Baltic Exchange documents historical data since 1985 through its market-data service. It also documents a March 1, 2018 composition break: new 40/30/30 weights and removal of Handysize. A forecast design must explicitly retain and report that regime distinction. License access and historical month-end series are unverified. A bounded Stooq probe around the break returned HTTP errors and did not establish a substitute series. Do not use a current unbounded file or infer index methodology from a chart.
+https://www.balticexchange.com/en/data-services/market-information0/dry-services.html
+https://www.balticexchange.com/en/data-services/Circulars/market-announcements-/category-a/2018/circular-04-18---baltic-exchange-applies-changes-to-bdi.html
+
+The similar-author P191 study uses option-implied forward variance and has a different predictor. Queue, ledger and research-audit searches did not identify this BDI paper under title, identifier or mechanism, and the proposed artifact directory was unused. No return outcomes read.
