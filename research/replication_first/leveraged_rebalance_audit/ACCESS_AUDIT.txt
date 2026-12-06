@@ -1,0 +1,10 @@
+Cycle 635 — published economic magnitude and issuer data route
+
+Final paper covers U.S. leveraged and inverse equity ETFs in 2006–2014 and reports economically insignificant effects once flow and standard risk controls are included. The paper's illustration converts its estimated contribution to a 0.009% (0.9 bp) late-day move. This is modest relative to turnover frictions and places a high bar on using a coarse proxy.
+https://www.sciencedirect.com/science/article/pii/S1386418117302604
+
+Official per-fund NAV History links resolve to CSV endpoints. HEAD verified CSV response metadata for both funds; no response body was fetched from current files. No supported pre-2024 date filter verified. Internet Archive availability query requested December 30, 2023, returning an SPXU snapshot dated July 2011 and a UPRO snapshot dated June 2025. Neither body was downloaded. The unbounded issuer files and sealed-era archive are excluded.
+https://accounts.profunds.com/etfdata/ByFund/UPRO-historical_nav.csv
+https://accounts.profunds.com/etfdata/ByFund/SPXU-historical_nav.csv
+
+A search result excerpted later-year provider metadata; that excerpt was excluded from evidence. Historical SEC reports remain suitable for sparse NAV/AUM cross-checks but lack daily creation/redemption observations. Next audit a bounded legacy paired archive only if discovery can establish contemporary date provenance; otherwise defer rather than retest ordinary same-day momentum under a new label. No market outcomes scored.

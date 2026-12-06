@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 631
-Captured and froze 94 of 96 modern monthly predictors and all 2012 opening marks; retained March 2020 via source-confirmed eight halt intervals and invalidated two early months.
-Evidence: variance_premium_audit/MODERN_INPUT_QUALITY.json
-Next: Score fixed expanding models with literal training-maturity cutoff and paired error inference.
+CYCLE 639
+Frozen 1865 complete five-fund daily sessions and all 1852 full-session SPY intraday endpoints without scoring.
+Evidence: leveraged_rebalance_audit/INPUT_QUALITY.json, leveraged_rebalance_audit/INPUT_AUDIT.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Complete required review then score both preregistered diagnostics with matched baselines.
 
-CYCLE 632
-Scored 51 matured quarterly forecasts. Premium MSE 18.78 versus 8.45 implied-only and 8.27 mean; all 51 fitted slopes negative. Both registered forecast horizons fail.
-Evidence: variance_premium_audit/MODERN_RESULTS.json
-Next: Independently verify training alignment and identify error concentration without retuning, then review disposition.
+CYCLE 640
+Same-date flows increased average absolute theoretical demand 5.32%, though both market tails showed damping. Across 1104 forecasts lagged size worsened MSE by 0.90% and failed stress friction and uncertainty gates.
+Evidence: leveraged_rebalance_audit/RESULTS.json
+Next: Independently verify formation timing, exact cost arithmetic and flow sign before disposition.
 
-CYCLE 633
-Modern replay and independent expanding scalar regressions agree; every training exit matured by signal day. Verified extreme March 2020 extrapolation and concentrated error without excluding observations.
-Evidence: variance_premium_audit/MODERN_VERIFICATION.json
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Close and publish the historical and modern variance-premium wave after review.
+CYCLE 641
+Exact replay and independent scalar flow calculations and online least-squares accumulation agree for both flow timings and all 1104 forecasts. Verified proportional friction.
+Evidence: leveraged_rebalance_audit/RESULTS.json
+Next: Close and publish the study, then select another independently supported candidate.

@@ -1,0 +1,9 @@
+{
+  "input_sha256": "b107129c4006fc1bb6791ef15ce5ca26f7b61d982c0ff0ef5e569444875085f7",
+  "archive_rows_sha256": "28d0eb2847da538f480b4470a9c67175dd9db6a57ec6a15533857f06d8b7f394",
+  "sessions": 1865,
+  "joint_issuer_sessions": 1865,
+  "full_sessions": 1852,
+  "exact_endpoint_sessions": 1852,
+  "missing_mark_dates": []
+}

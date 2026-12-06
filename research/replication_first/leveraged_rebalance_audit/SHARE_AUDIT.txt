@@ -1,0 +1,10 @@
+Cycle 637 — shares units, split treatment and flow clock
+
+For each of the five funds, the archived 2016–May 2023 panel has 1,865 dates. NAV times shares (thousands) times 1,000 reconstructs AUM within a maximum relative difference of 0.00000220. At all nine Alpaca-reported split dates, observed NAV and shares ratios remained near one rather than reflecting the announced ratios. Sponsor announcements corroborate the January 2021 and January 2022 events. The panel is consistent with already restated split units; applying the split factors again would create false flows.
+https://www.proshares.com/press-releases/proshares-announces-etf-share-splits-10621
+https://www.proshares.com/press-releases/proshares-announces-etf-share-splits-122021
+
+SDS has a separate large June 10, 2022 change with AUM and shares falling together while NAV rises. Preserve it and flag as an unusually large flow to audit; these patterns differ from a reciprocal split. No market outcome association was measured.
+
+The paper's Eq. (6) defines rebalancing demand as A*m*((m-1)*r+f), contrasting A*m*(m-1)*r without flow. Its Bloomberg shares reported before trading on date t are differenced forward. The issuer archive has close NAV and accounting-consistent AUM but does not specify when the shares field was effective or published. Use same-date changes as descriptive primary convention with one-session forward difference as a labeling sensitivity fixed before analysis. Lagged AUM can be a separate forecasting proxy with conservative availability buffer and explicit market-return baseline.
+https://www.federalreserve.gov/econresdata/feds/2014/files/2014106pap.pdf

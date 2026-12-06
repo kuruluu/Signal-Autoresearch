@@ -1,0 +1,9 @@
+Cycle 634 — Ivanov and Lenkey, leveraged and inverse ETF rebalancing
+https://www.federalreserve.gov/econres/feds/are-concerns-about-leveraged-etfs-overblown.htm
+https://www.sciencedirect.com/science/article/abs/pii/S1386418117302604
+
+The working paper uses benchmark returns and daily changes in split-adjusted shares outstanding across U.S. equity LETFs. It finds that capital flows tend to damp the rebalancing implied by leverage and returns, with small late-day price effects after controls. Verify published sample and equations separately. Key timing: the paper infers creation/redemption flow for day t from the change between shares reported before trading on t and t+1. That realized same-day flow can explain demand ex post, but is not a known t predictor. Mechanical demand computed using prior public NAV/size and an observed intraday market move can be a distinct candidate if it adds beyond that market move and survives costs. With fixed size and leverage, mechanical demand is proportional to the market return and has no separate identifying variation.
+
+Candidate data: ProShares publishes historical NAV downloads and UPRO targets +3x daily S&P 500. Need to verify daily split-adjusted shares, daily leverage targets, scope dates and publication timing, including the inverse side. SEC N-PORT can verify dated roster or size snapshots but cannot substitute for daily creations. Do not retrieve unbounded archives containing sealed dates. No holdings-price outcomes scored.
+https://prod.proshares.com/resources/data-downloads
+https://www.proshares.com/our-etfs/leveraged-and-inverse/upro

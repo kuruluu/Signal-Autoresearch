@@ -1,0 +1,66 @@
+{
+  "url": "https://web.archive.org/web/20230602093928id_/https://accounts.profunds.com/etfdata/historical_nav.csv",
+  "archive_date": "2023-06-02",
+  "sha256": "2e0353a45f0d657e83d3934a06f7097ce4ba3a0bc3d3f6740a37c8c9be2f3a84",
+  "source_size": 40067582,
+  "fields": [
+    "Date",
+    "ProShares Name",
+    "Ticker",
+    "NAV",
+    "Prior NAV",
+    "NAV Change (%)",
+    "NAV Change ($)",
+    "Shares Outstanding (000)",
+    "Assets Under Management"
+  ],
+  "counts": {
+    "SH": 4272,
+    "SSO": 4268,
+    "UPRO": 3510,
+    "SPXU": 3510,
+    "SDS": 4253
+  },
+  "date_coverage": {
+    "SDS": {
+      "first": "2006-07-11",
+      "last": "2023-06-01",
+      "unique": 4253,
+      "duplicates": 0,
+      "nonempty_shares": 4253,
+      "nonempty_aum": 4253
+    },
+    "SH": {
+      "first": "2006-06-13",
+      "last": "2023-06-01",
+      "unique": 4272,
+      "duplicates": 0,
+      "nonempty_shares": 4272,
+      "nonempty_aum": 4272
+    },
+    "SPXU": {
+      "first": "2009-06-23",
+      "last": "2023-06-01",
+      "unique": 3510,
+      "duplicates": 0,
+      "nonempty_shares": 3510,
+      "nonempty_aum": 3510
+    },
+    "SSO": {
+      "first": "2006-06-19",
+      "last": "2023-06-01",
+      "unique": 4268,
+      "duplicates": 0,
+      "nonempty_shares": 4268,
+      "nonempty_aum": 4268
+    },
+    "UPRO": {
+      "first": "2009-06-23",
+      "last": "2023-06-01",
+      "unique": 3510,
+      "duplicates": 0,
+      "nonempty_shares": 3510,
+      "nonempty_aum": 3510
+    }
+  }
+}

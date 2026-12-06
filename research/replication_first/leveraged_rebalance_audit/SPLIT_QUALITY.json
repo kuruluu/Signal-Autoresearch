@@ -1,0 +1,176 @@
+{
+  "archive": {
+    "SDS": {
+      "records": 1865,
+      "first": "2016-01-04",
+      "last": "2023-05-31",
+      "median_identity_error": 4.899690793092049e-07,
+      "max_identity_error": 1.2372728408482914e-06,
+      "share_jumps": [
+        {
+          "date": "2022-06-10",
+          "shares_ratio": 0.63166250850533,
+          "nav_ratio": 1.0581020608569,
+          "aum_ratio": 0.6683633878721431
+        }
+      ]
+    },
+    "SH": {
+      "records": 1865,
+      "first": "2016-01-04",
+      "last": "2023-05-31",
+      "median_identity_error": 4.672579168030211e-08,
+      "max_identity_error": 9.754711460807641e-08,
+      "share_jumps": []
+    },
+    "SPXU": {
+      "records": 1865,
+      "first": "2016-01-04",
+      "last": "2023-05-31",
+      "median_identity_error": 5.694226983266049e-07,
+      "max_identity_error": 2.1940825271071773e-06,
+      "share_jumps": []
+    },
+    "SSO": {
+      "records": 1865,
+      "first": "2016-01-04",
+      "last": "2023-05-31",
+      "median_identity_error": 0.0,
+      "max_identity_error": 2.220446049250313e-16,
+      "share_jumps": []
+    },
+    "UPRO": {
+      "records": 1865,
+      "first": "2016-01-04",
+      "last": "2023-05-31",
+      "median_identity_error": 0.0,
+      "max_identity_error": 2.220446049250313e-16,
+      "share_jumps": []
+    }
+  },
+  "broker_splits": {
+    "forward_splits": [
+      {
+        "symbol": "SSO",
+        "ex_date": "2020-08-18",
+        "old_rate": 1,
+        "new_rate": 2
+      },
+      {
+        "symbol": "SSO",
+        "ex_date": "2022-01-13",
+        "old_rate": 1,
+        "new_rate": 2
+      },
+      {
+        "symbol": "UPRO",
+        "ex_date": "2018-05-24",
+        "old_rate": 1,
+        "new_rate": 3
+      },
+      {
+        "symbol": "UPRO",
+        "ex_date": "2022-01-13",
+        "old_rate": 1,
+        "new_rate": 2
+      }
+    ],
+    "reverse_splits": [
+      {
+        "symbol": "SDS",
+        "ex_date": "2017-07-17",
+        "old_rate": 4,
+        "new_rate": 1
+      },
+      {
+        "symbol": "SDS",
+        "ex_date": "2022-01-13",
+        "old_rate": 5,
+        "new_rate": 1
+      },
+      {
+        "symbol": "SH",
+        "ex_date": "2016-06-24",
+        "old_rate": 2,
+        "new_rate": 1
+      },
+      {
+        "symbol": "SPXU",
+        "ex_date": "2018-05-24",
+        "old_rate": 4,
+        "new_rate": 1
+      },
+      {
+        "symbol": "SPXU",
+        "ex_date": "2021-01-21",
+        "old_rate": 5,
+        "new_rate": 1
+      }
+    ]
+  },
+  "split_neighborhoods": [
+    {
+      "symbol": "SSO",
+      "date": "2020-08-18",
+      "reported_split": 2.0,
+      "archive_share_ratio": 1.0,
+      "archive_nav_ratio": 1.0047928241515496
+    },
+    {
+      "symbol": "SSO",
+      "date": "2022-01-13",
+      "reported_split": 2.0,
+      "archive_share_ratio": 1.003541076487252,
+      "archive_nav_ratio": 0.9717118855684179
+    },
+    {
+      "symbol": "UPRO",
+      "date": "2018-05-24",
+      "reported_split": 3.0,
+      "archive_share_ratio": 1.0048780487804878,
+      "archive_nav_ratio": 0.9935173567544959
+    },
+    {
+      "symbol": "UPRO",
+      "date": "2022-01-13",
+      "reported_split": 2.0,
+      "archive_share_ratio": 1.001984126984127,
+      "archive_nav_ratio": 0.9574535305842957
+    },
+    {
+      "symbol": "SDS",
+      "date": "2017-07-17",
+      "reported_split": 0.25,
+      "archive_share_ratio": 1.0148997711022665,
+      "archive_nav_ratio": 1.0
+    },
+    {
+      "symbol": "SDS",
+      "date": "2022-01-13",
+      "reported_split": 0.2,
+      "archive_share_ratio": 1.0,
+      "archive_nav_ratio": 1.0282819543101163
+    },
+    {
+      "symbol": "SH",
+      "date": "2016-06-24",
+      "reported_split": 0.5,
+      "archive_share_ratio": 0.9818086408955746,
+      "archive_nav_ratio": 1.0362208713272543
+    },
+    {
+      "symbol": "SPXU",
+      "date": "2018-05-24",
+      "reported_split": 0.25,
+      "archive_share_ratio": 0.9957270252831913,
+      "archive_nav_ratio": 1.0060422960725077
+    },
+    {
+      "symbol": "SPXU",
+      "date": "2021-01-21",
+      "reported_split": 0.2,
+      "archive_share_ratio": 1.0,
+      "archive_nav_ratio": 0.9988691824594361
+    }
+  ]
+}

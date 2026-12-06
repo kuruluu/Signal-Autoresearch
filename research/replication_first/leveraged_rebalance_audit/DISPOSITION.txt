@@ -1,0 +1,9 @@
+Cycle 641 — leveraged ETF diagnostics independently verified and closed
+
+Exact replay and a separate computation of aggregate dollar flow impact agreed for both timing labels. Online accumulation of least-squares moments reproduced the pooled forecast error and stressed incremental return over 1,104 sessions. Date t-2 assets and trailing 20 completed session liquidity are used before entry.
+
+With same-date share changes, modeled absolute dollar demand grew 5.32% on average relative to the no-flow construction; sensitivity with next-date share changes also grew (9.83%). The primary proxy shows 3.59% and 5.83% smaller demand on bottom and top return deciles respectively. These are theoretical demand quantities for five funds and do not reveal actual trades, causal price impact, or a full replication of the original fund universe.
+
+Lagged fund size worsened pooled out-of-sample MSE by 0.90%. The paired improvement interval included zero and stressed net return differential averaged about -0.55 bp per evaluated session. Close the registered forecast. Do not retune on these outcomes. A different venue or materially better daily availability and observed swap/futures flows would motivate a separate test. No strategy admission or orders.
+
+Replay using python -m researchlab.leveraged_rebalance_capture followed by python -m researchlab.leveraged_rebalance_score. The first command recovers the verified June 2023 sponsor file if absent. Raw inputs and archived NAV rows are excluded from Git.

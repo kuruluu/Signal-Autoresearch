@@ -1,0 +1,27 @@
+[
+  {
+    "source": "http://accounts.profunds.com/etfdata/historical_nav.csv",
+    "capture": "20230602093928",
+    "status": "200"
+  },
+  {
+    "source": "https://accounts.profunds.com/etfdata/historical_nav.csv",
+    "capture": "20230602093928",
+    "status": "200"
+  },
+  {
+    "source": "https://www.proshares.com/funds/historical_nav.csv",
+    "capture": null,
+    "status": null
+  },
+  {
+    "source": "https://www.proshares.com/funds/upro.html",
+    "capture": "20211121203402",
+    "status": "200"
+  },
+  {
+    "source": "https://www.proshares.com/funds/spxu.html",
+    "capture": "20211126181133",
+    "status": "200"
+  }
+]

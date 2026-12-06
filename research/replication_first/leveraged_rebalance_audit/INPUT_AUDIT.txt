@@ -1,0 +1,5 @@
+Cycle 639 — bounded endpoint capture
+
+Joined complete S&P 500 daily price-index closes, consolidated SPY daily prices and trade volume, five fixed leveraged ETF issuer histories, and exchange calendar. All 1,865 sessions through May 31, 2023 are in each daily panel. The 1,852 full sessions all have exact local five-minute 15:30 close, 15:35 open and 15:55 open marks. The 13 early-close sessions remain eligible for descriptive fund flow analysis only. Timezone conversion uses America/New_York throughout. Archive extraction and combined input digests are in INPUT_QUALITY.json.
+
+The 15:30 bar close is the last trade in that bar, while the 15:35 open is the first trade in the next one. This proximity does not establish data dissemination, model latency or attainable execution. Scores will remain diagnostic even if fixed cost thresholds pass. No relationship or trade result calculated in this cycle.
