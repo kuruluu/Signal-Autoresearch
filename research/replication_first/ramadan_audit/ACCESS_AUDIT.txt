@@ -1,0 +1,15 @@
+Cycle 662 — history, fund identity and signal clock
+
+Author manuscript Table 1 roster: Bahrain, Egypt, Indonesia, Jordan, Kuwait, Malaysia, Morocco, Oman, Pakistan, Qatar, Saudi Arabia, Tunisia, Turkey, United Arab Emirates. Table 2 compares cumulative daily USD returns to a 200-trading-day constant mean and to a market model. It reports the (0,20) and (0,21) windows as well as shorter/longer windows. Full native reproduction requires original daily index histories and matching event construction.
+https://efmaefm.org/0efmameetings/efma%20annual%20meetings/2011-Braga/papers/0347.pdf
+
+MSCI Malaysia public graph endpoint code 105768 with USD daily price variant STRD: bounded January 1989 query returned a stated 1997-01-01 calculation floor; bounded January 1997 query did not yield JSON. This route has not demonstrated access to the original 1989–2007 histories. Datastream remains an unverified route.
+https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph
+
+Alpaca SIP bounded 2008–2023 metadata-only probe returned 2012 daily timestamps from 2016-01-04 to 2023-12-29 for each of EWM, TUR, EIDO, EGPT, KWT, PAK, QAT, KSA and UAE. Thus earlier fund inception does not extend this feed's verified span. KWT coverage predates the current fund's September 2020 inception. Do not join by ticker across that date; verify fund-level identifiers and independently reconcile any historical vehicle before using it. No return values were examined.
+https://www.ishares.com/us/literature/brochure/ishares-product-list-en-us.pdf
+https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=312763&seoSlug=ishares-msci-kuwait-etf
+
+Saudi Arabia's official notice confirmed March 23, 2023 on March 21 local time. Indonesia confirmed the same start on March 22 local time. A country/date-only record cannot establish a common release clock. If using actual proclamations, trade at an open after the release was known or, if only a dated release is proven, use the first U.S. session after its local announcement date. The early pilot confirms source existence, not archive completeness. For a predictable rule, a dated advance calendar gives a distinct proxy and still needs a prespecified boundary treatment.
+https://www.uqn.gov.sa/details?p=21602
+https://sulteng.kemenag.go.id/berita/7255/22-03-2023-pemerintah-tetapkan-ramadan-jatuh-23-maret-2023-

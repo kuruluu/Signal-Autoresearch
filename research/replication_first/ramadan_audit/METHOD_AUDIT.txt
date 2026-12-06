@@ -1,0 +1,10 @@
+Cycle 661 — Białkowski, Etebari and Wisniewski (2012), Fast Profits
+
+Publisher: https://www.sciencedirect.com/science/article/abs/pii/S0378426611002688
+Author manuscript: https://efmaefm.org/0efmameetings/efma%20annual%20meetings/2011-Braga/papers/0347.pdf
+
+The study measures a positive equity return differential during Ramadan in 14 predominantly Muslim countries, 1989–2007. The accessible manuscript reports 129 country-events, uses daily USD MSCI country index returns from Datastream and requires at least 200 prior observations for an event study benchmark. The economic exposure is roughly one lunar month. Confirm the final sample and estimand before committing a native reproduction. The native data dependency is dated MSCI country histories with matching return definitions, local sessions and country-specific Ramadan dates. Access to these histories has not been verified.
+
+An executable transfer could keep the lunar-month exposure in post-publication country funds, conditional on historical SIP coverage, issuer action data and usable spreads. Audit candidate funds against the paper's roster and use country-specific dates knowable at each order. Assess USD/global-market attribution with a matched benchmark. Treat Ramadan years as shared event clusters across countries. A 2016–2023 window provides at most eight such clusters regardless of ticker count, and cannot by itself support a well-powered independent validation. Check pre-2016 coverage and historical native data before registering a modern strategy. No prices or test outcomes were requested for this screening.
+
+Queue and cycle searches found no earlier entry under the title, Ramadan, or the lead author's surname. The originally considered Treasury auction paper was already covered and was skipped.

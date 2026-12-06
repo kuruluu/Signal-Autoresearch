@@ -1,0 +1,12 @@
+Cycle 664 — Hartzmark and Solomon (2013), The Dividend Month Premium
+
+Paper: https://doi.org/10.1016/j.jfineco.2013.02.015
+Author version: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1930620
+Published replication project: https://www.openassetpricing.com/code/
+Predictor dictionary (DivSeason): https://www.federalreserve.gov/econres/feds/files/data-dictionary-feds-2021037.pdf
+
+The published positive effect is monthly stock return predictability from expected dividend timing. The same firm's usual dividend-paying months versus its off-cycle months are one relevant contrast. The signal must be formed from past dividends only, and returns must include distributions. Extract the exact formation lag, regular cash distribution codes, price filter, holding month and weighting from the paper and versioned DivSeason implementation before registration.
+
+The public replication project's archived pre-2024 portfolio files could test whether the documented monthly spread survives after the paper's original sample, conditional on verifying the release endpoint and exact portfolio construction. Such aggregate returns cannot verify constituent execution or turnover. Check local or bounded vintage files first; do not open the current returns release. A separate modern transfer would require a dated eligible equity universe including inactive names, dividend classification and split reconciliation, and a long-only comparator using the same universe and exposure. Dependence is at least monthly, so a 2017–2023 span offers at most 84 time clusters before warmup, rather than treating thousands of stock-months as independent. Check realized usable months without viewing returns before fixing precision criteria.
+
+No direct earlier entry found by title, DOI or DivSeason identifier in the current ledger/registration text. Ruan and Ma's disjoint ETF ex-day study was screened and set aside in favor of a documented directional monthly effect.

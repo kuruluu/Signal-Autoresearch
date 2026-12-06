@@ -1,0 +1,7 @@
+Cycle 667 — gross spread, positive historical reconstruction and modern near miss
+
+H01: 1,019 usable months, February 1927 through December 2011. Expected-dividend stocks beat off-cycle stocks by 33.24 bp/month, block-bootstrap 95% interval 27.69 to 39.11 bp. Conventional t=14.58. This reconstructs the historical directional effect in the independently implemented archive.
+
+M01: 132 usable months, January 2012 through December 2022. The registered window extends through December 2023 and retains the 12 missing months. Gross spread averaged 8.50 bp/month, block-bootstrap interval -0.0146 to +16.80 bp. It averaged +11.50 bp early and +4.90 bp late. The pooled lower bound missed the promotion threshold. Treat as a near miss and investigate the source coverage discrepancy under the original registration. The published vintage is described as ending in 2023 but the original-cuts DivSeason rows received here end in 2022. Do not replace a source according to return estimates.
+
+Leg arithmetic matched the reported LS to CSV precision. These are gross returns and underlying membership, turnover and executable prices remain untested. No allocation or paper orders.

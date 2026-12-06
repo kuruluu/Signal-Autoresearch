@@ -10,6 +10,8 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                 *{'research/replication_first/commodity_currency_audit/' + name for name in (
                     'DBB_ISSUER_AUDIT.txt','DBB_RECONCILIATION.json','INPUT_QUALITY.json',
                     'INPUT_AUDIT.txt','FORECAST_RESULTS.json','FORECAST_FINDINGS.txt')},
+                'research/replication_first/dividend_month_audit/VINTAGE_COVERAGE.json',
+                'research/replication_first/ramadan_audit/FUND_COVERAGE.json',
                 'research/replication_first/macro_release_audit/RELEASE_DATES.txt',
                 'research/replication_first/muni_cef_january_audit/roster_screen.json',
                 'research/replication_first/muni_cef_january_audit/ACTION_AUDIT.txt',

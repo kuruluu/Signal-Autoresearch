@@ -1,0 +1,17 @@
+{
+  "aug_wide": {
+    "overall_end": "2022-12-30",
+    "target_end": "2022-12-30",
+    "target_months": 1151
+  },
+  "oct_wide": {
+    "overall_end": "2023-12-29",
+    "target_end": "2023-12-29",
+    "target_months": 1163
+  },
+  "oct_full": {
+    "overall_end": "2023-12-29",
+    "target_end": "2023-12-29",
+    "target_months": 1163
+  }
+}

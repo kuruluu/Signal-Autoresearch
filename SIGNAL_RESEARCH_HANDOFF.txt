@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 658
-Reconciled DBB with issuer records, confirmed the duplicate 2018 adjustment affected the vendor series, and froze a digest-linked three-event correction before scoring.
-Evidence: commodity_currency_audit/DBB_ISSUER_AUDIT.txt, commodity_currency_audit/DBB_RECONCILIATION.json
-Next: Apply the frozen DBB correction and score the registered historical and modern forecasts.
+CYCLE 667
+Validated archived DivSeason legs and date bounds, reconstructed a 33.24 bp/month historical spread, and found a modern near miss at 8.50 bp/month with missing 2023 rows.
+Evidence: dividend_month_audit/RESULTS.json, dividend_month_audit/ERRATA.txt, dividend_month_audit/INTERPRETATION.txt
+Next: Audit the archived endpoint and check whether same-vintage DivSeason can recover the twelve missing months before the retest decision.
 
-CYCLE 659
-Registered commodity-currency forecasts: quarterly revised index proxy cut MSE 23.2% versus AR, while modern monthly basket worsened MSE 1.4% versus AR and failed advancement.
-Evidence: commodity_currency_audit/FORECAST_RESULTS.json, commodity_currency_audit/FORECAST_FINDINGS.txt
-Next: Diagnose horizon versus target transfer and check score stability before the three-cycle review.
+CYCLE 668
+Confirmed August links truncate DivSeason at 2022 and October original-cuts archives recover all 12 missing months. Registered overlap-verified coverage correction without scoring October outcomes.
+Evidence: dividend_month_audit/VINTAGE_COVERAGE.json, dividend_month_audit/INPUT_RECOVERY.txt
+Next: Verify two-vintage overlap and rerun the registered test on full coverage, then perform the three-cycle review.
 
-CYCLE 660
-Audited the transfer failure: historical proxy retained strength in the modern input era and the uncorrected ETF series also failed. Same-window quarterly ETF training is infeasible at the registered minimum.
-Evidence: commodity_currency_audit/DISPOSITION.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Queue a distinct candidate after the mandatory review; reopen the transfer only with earlier action-audited inputs.
+CYCLE 669
+Verified exactly 12 new months and the original digest, but archived return overlap failed the registered identity gate. Stopped before rescoring.
+Evidence: dividend_month_audit/DISPOSITION.txt, dividend_month_audit/INPUT_RECOVERY.txt
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: After review, pursue a distinct candidate. Revisit only with verified lineage or a separately justified constituent reconstruction.

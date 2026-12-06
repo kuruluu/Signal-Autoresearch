@@ -1,0 +1,5 @@
+Cycle 669 — coverage-only retest stopped at vintage reconciliation
+
+The original attachment digest matched the recorded SHA-256. Both vintage frames passed registered date, uniqueness and LS leg arithmetic validation. The October archive added exactly January–December 2023 to the original month index. Overlapping long, off-cycle and LS returns failed identity at the frozen tolerance of 1e-8 percentage points. The code stopped before computing or publishing a revised score. Treat October as a revised vintage for this series regardless of the release-note description. The audit establishes disagreement, not its magnitude or direction.
+
+The original result remains a historical directional reproduction and modern gross near miss. The registered recovery was conditional on overlap identity and cannot be used to advance the candidate. Reopen with publisher-verified lineage or a separately registered, fully independent constituent reconstruction using point-in-time distributions and a dated universe. Do not stitch the two archives or interpret the near miss as an execution result. No sealed data or orders were used.

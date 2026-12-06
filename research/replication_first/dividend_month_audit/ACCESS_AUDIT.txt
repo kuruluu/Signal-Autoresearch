@@ -1,0 +1,10 @@
+Cycle 665 — pinned DivSeason code and bounded portfolio release
+
+Open Source Asset Pricing documents that its August 2024 vintage ends in December 2023 and links it to code tag v1.4.0 (release commit f9b4823). The full original-cuts portfolio CSV download endpoint returned HTTP 200 and the expected attachment filename on a HEAD request. The individual file folder did not expose DivSeason.csv in the metadata probe. The full archive is a feasible source, provided the parser verifies the date bounds and retains only DivSeason rows. No return values were read in this cycle.
+https://www.openassetpricing.com/august-2024-data-release/
+https://github.com/OpenSourceAP/CrossSection/releases/tag/v1.4.0
+https://drive.usercontent.google.com/download?id=1JvBy6oELvd6lR-GsUyAyI6NhUxTLVNAB&export=download
+
+The pinned implementation uses cash distributions selected by the first two CRSP distribution-code digits 12, dated by ex-date. It excludes monthly and frequency codes 6 or above, carries forward frequency and uses a past 12-month dividend history for the comparison group. On the formation panel, quarterly or unknown frequency uses payment lags 2/5/8/11 months, semiannual uses 5/11 and annual uses 11. These are the actual implementation lags; verify the portfolio engine's formation-to-return month alignment before translating lag numbers into a trading clock. The documentation identifies an equal-weight monthly long-short portfolio with an absolute price filter above $5, original sample 1927–2011, and Table 2B portfolios 1 and 2. Treat the public series as a third-party reconstruction. Any price or return conditioning in a later broker transfer requires separate registration.
+https://github.com/OpenSourceAP/CrossSection/blob/v1.4.0/Signals/Code/Predictors/DivSeason.do
+https://github.com/OpenSourceAP/CrossSection/blob/v1.4.0/SignalDoc.csv

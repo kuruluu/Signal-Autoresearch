@@ -1,0 +1,3 @@
+Cycle 667 — categorical portfolio label schema
+
+The archived CSV was downloaded under the registered date bound. Validation stopped before calculating results because the parser expected portfolio labels 00/01. The pinned R code assigns one-based ordinal IDs to sorted signal support values and formats them with two digits. Raw DivSeason values 0/1 therefore map to archive portfolios 01/02, respectively. LS remains the registered primary spread, computed as 02 minus 01. The corrected validation still requires unique monthly rows and exact spread reconciliation. No outcome estimates were viewed before the correction.
