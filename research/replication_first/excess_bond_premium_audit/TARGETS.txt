@@ -1,0 +1,16 @@
+AEA published article reports forward economic activity predictability
+and adverse activity and asset-price effects of an orthogonal EBP
+shock. A regression on freely published EBP levels is a different task
+from the native construction and structural shock identification.
+The Fed 2016 update separately uses EBP to estimate recession risk
+over the next 12 months; keep this target separate from the AER tests.
+
+The AEA links openICPSR project 112536 V1, dated 2019, with separate
+data and programs folders. The project download terms endpoint was
+not accessible via the browser research tool; individual files have
+not yet been tried. The Fed mutable CSV is not a safe pre-2024 source
+without a dated snapshot or server-side filter. Do not fetch it whole.
+
+https://doi.org/10.3886/E112536V1
+https://www.federalreserve.gov/econres/notes/feds-notes/updating-the-recession-risk-and-the-excess-bond-premium-20161006.html
+No sealed observations acquired and no outcomes scored.

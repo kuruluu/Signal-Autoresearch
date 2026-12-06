@@ -1,0 +1,28 @@
+Pre-outcome historical EBP macro diagnostic
+
+Author working version evaluates manufacturing industrial production
+growth at 3- and 12-month horizons. Use 12-month growth as primary.
+This is a fixed-vintage mechanism test with revised macro data.
+https://mnb.hu/letoltes/gilchrist-20110420.pdf
+
+Use April 2016 Fed chart snapshot for monthly GZ and EBP. Join
+date-bounded FRED series IPMANSICS, FEDFUNDS, CPIAUCSL, GS10, TB3MS
+through March 2016. Check complete monthly dates and positivity for
+log transforms. Outcome is 100 times log manufacturing production
+change from t to t+12. Model uses only t-1 or earlier observations:
+trailing 12-month manufacturing log growth, GS10 minus TB3MS,
+FEDFUNDS minus trailing 12-month CPI inflation, and GZ spread.
+Augmented OLS adds EBP at the same t-1 observation month. Fit both on
+identical expanding rows whose outcomes ended by t-1. Require at least
+120 fitted origins. Evaluate January 1988 through March 2015 with no
+outcome beyond the snapshot boundary. This cutoff prevents training
+on future target rows, but series revisions remain a limitation.
+
+Report paired squared error improvement, slope signs, and percentile
+95% intervals from 5000 circular resamples in 12-month blocks, seed
+578. Advance only if the improvement lower bound is positive and
+the median EBP coefficient is negative. Advancement would motivate
+a separately registered credit-return forecast transfer once enough
+point-in-time publication history exists. No ETF returns, orders or
+sealed data. All five bounded FRED metadata probes covered 531 months
+from January 1972 to March 2016.

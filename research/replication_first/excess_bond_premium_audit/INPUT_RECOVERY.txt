@@ -1,0 +1,15 @@
+Recovered 519 consecutive GZ credit spread and EBP monthly rows
+from January 1973 through March 2016 from the chart table for the
+Fed April 8, 2016 note. Verified every month label and normalized
+the source's alternating month/year representations. The table is
+a single fixed snapshot publicly available on April 8, 2016.
+It does not recover the values published at earlier trade dates.
+
+https://www.federalreserve.gov/econresdata/notes/feds-notes/2016/recession-risk-and-the-excess-bond-premium-accessible-20160408.html
+
+Original AEA monthly CSV and three-month regression SAS files have
+public catalog metadata, but individual terms/download URLs remained
+inaccessible. The fixed Fed snapshot can support partial macro
+testing. A trading replay still needs post-April 2016 vintage data
+or a separately framed frozen-training/live-observable design.
+No returns scored. Extracted table remains local.

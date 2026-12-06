@@ -1,0 +1,14 @@
+Internet Archive availability and raw response date probes recovered
+three distinct strictly pre-2024 captures of the Federal Reserve CSV:
+2022-08-18 00:06:31 UTC through July 2022, 595 rows;
+2023-02-16 17:29:00 UTC through January 2023, 601 rows;
+2023-11-16 23:18:08 UTC through October 2023, 610 rows.
+Requests targeting January each year from 2017 through 2022 all
+returned the August 2022 capture. These sparse snapshots establish
+as-of availability only from their capture timestamps. Never assign
+their values backward to the dates of the original monthly releases.
+Next query available capture metadata for monthly breadth and audit
+revision magnitudes without seeing strategy outcomes.
+
+https://web.archive.org/web/20231116231808id_/https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv
+Only dates, series names, counts and archive metadata inspected.

@@ -1,0 +1,1 @@
+Fresh bounded FRED replay reproduced the aggregate result exactly. All 654 model fits used the expected feature rows and labels completed before their forecast origin. Historical vintage revision limitations still apply.

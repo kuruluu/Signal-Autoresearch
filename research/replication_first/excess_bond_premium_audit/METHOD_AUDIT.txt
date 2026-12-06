@@ -1,0 +1,15 @@
+Candidate: Gilchrist and Zakrajsek, Credit Spreads and Business Cycle
+Fluctuations (2012).
+https://www.aeaweb.org/articles?id=10.1257%2Faer.102.4.1692
+
+The paper decomposes corporate credit spreads into a component linked
+to expected default and an excess bond premium (EBP), and studies
+business-cycle predictability. First verify the paper's macro targets
+and availability of release-vintage EBP. A separate executable transfer
+would ask whether EBP adds information to a monthly liquid credit
+allocation beyond the raw spread, past credit returns and volatility.
+Use duration-matched benchmarks and information actually published
+before rebalance. Macroeconomic predictability alone does not imply
+profitable credit timing.
+
+No market observations acquired or scored.

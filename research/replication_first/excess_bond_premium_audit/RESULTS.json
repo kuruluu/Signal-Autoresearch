@@ -1,0 +1,19 @@
+{
+  "origins": 327,
+  "training_count_range": [
+    167,
+    493
+  ],
+  "mse": [
+    25.69413420804204,
+    25.30241628982072
+  ],
+  "improvement_pct": 1.5245421972565065,
+  "interval_pct": [
+    -21.28686704653225,
+    16.644614367115768
+  ],
+  "median_ebp_slope_per_bp": -0.02756113519307461,
+  "negative_slope_count": 327,
+  "advance": false
+}

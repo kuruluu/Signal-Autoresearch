@@ -12,17 +12,17 @@ No validated funded strategy as of cycle315; do not infer future leaderboard sta
 Publication: coherent waves to kuruluu/Signal-Autoresearch; exclude secrets/rawrestricteddata/thirdpartypapers.
 Next action: Select a distinct candidate with observable holdings and a feasible cost-aware test. Keep P07/P197 open for documented source reconciliation or a separately justified transfer.
 
-CYCLE 570
-Registered an outcome-blind 2020–2022 quote diagnostic with the same windows, costs and coverage gates; original 2023 failure preserved.
-Evidence: fx_fixing_audit/registration_addendum.json, fx_fixing_audit/ABORTED_INPUT_CHECK.txt
-Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Review and score the separate three-year diagnostic without changing strategy rules.
+CYCLE 578
+Verified bounded public macro inputs and registered a separate 12-month EBP growth forecast comparison before outcomes.
+Evidence: excess_bond_premium_audit/REGISTRATION.txt
+Next: Implement and score matured-label macro forecasts.
 
-CYCLE 571
-Scored 720 amended FX pairs. Gross candidate averaged 0.48 bp daily; base and stress CAGR were negative and paired intervals included zero.
-Evidence: fx_fixing_audit/amended/RESULTS.json
-Next: Verify account arithmetic and publish the FX research wave.
+CYCLE 579
+Scored 327 manufacturing forecasts. EBP slope negative in all fits, but 1.52 percent MSE improvement had an interval from -21.29 to +16.64 percent.
+Evidence: excess_bond_premium_audit/RESULTS.json
+Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: Verify forecast timing and publish historical diagnostic.
 
-CYCLE 572
-Independently reconciled stressed post-fix and control balances; failure preserved.
-Evidence: fx_fixing_audit/VERIFICATION.txt
-Next: Publish FX wave and move to another candidate.
+CYCLE 580
+Verified exact EBP score replay and audited all 654 model fits for training-label timing.
+Evidence: excess_bond_premium_audit/VERIFICATION.txt
+Next: Publish the macro diagnostic and continue to another candidate.
