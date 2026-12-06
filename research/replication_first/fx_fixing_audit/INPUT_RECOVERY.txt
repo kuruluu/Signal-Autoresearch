@@ -1,0 +1,17 @@
+HistData generic ASCII tick download for EUR/USD July 2023 succeeded
+using the provider's month-specific web form. Verified expected CSV
+member, four columns and first timestamp in July 2023. Provider
+documents timestamp, bid, ask, volume, and fixed UTC-05 standard
+time year-round. Verify order, coverage and volume semantics before
+use. Quote depth and broker execution entitlement are not established.
+https://www.histdata.com/f-a-q/data-files-detailed-specification/
+https://www.histdata.com/download-free-forex-data/?/ascii/tick-data-quotes/eurusd/2023/7
+
+IBKR publishes a tier-one minimum of USD 2 each order for spot
+currencies. For USD 10000 notional the two minimums are about 4 bp
+round trip before spreads. This is an illustrative commission
+scenario on third-party historical quotes, not broker-specific
+execution. Verify order-size eligibility separately before calling
+an account replay executable.
+https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php
+No return outcomes scored.

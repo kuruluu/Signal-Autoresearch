@@ -1,0 +1,15 @@
+Krohn, Mueller and Whelan, Foreign Exchange Fixings and Returns
+Around the Clock. Bank of Canada Staff Working Paper 2021-48.
+https://www.bankofcanada.ca/2021/10/staff-working-paper-2021-48/
+https://www.bankofcanada.ca/wp-content/uploads/2021/10/swp2021-48.pdf
+
+Paper reports USD appreciation before benchmark fixes and depreciation
+afterward using interdealer spot data. Start with London and EUR/USD;
+verify exact return windows and published net-cost evidence before
+registering. This candidate has a potential bounded broker-side bid/ask
+archive through Dukascopy, but access, provenance, side/depth semantics
+and customer commissions must be verified. Compare with matched non-fix
+windows and evaluate actual bid-to-ask and ask-to-bid returns at USD
+10,000 without assuming fills at published benchmark rates.
+https://wiki.dukascopy.com/en/development/data-export
+No market outcomes viewed or orders placed.

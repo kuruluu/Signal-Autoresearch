@@ -1,0 +1,38 @@
+Pre-outcome EUR/USD London-fix transfer registration
+
+Use only named HistData EURUSD generic ASCII tick months from January
+2020 to December 2023. Interpret source timestamps at fixed UTC-05
+and use IANA Europe/London and America/New_York for trading boundaries.
+Eligible dates are weekdays where London is five hours ahead of New
+York at the fix, excluding Dec 24–26, Dec 31 and Jan 1. Keep missing
+dates in coverage reporting. No benchmark-rate fills.
+
+Candidate buys EUR at first valid offer on or after 16:03 London time,
+then sells at first valid bid on or after 16:55 New York time, same
+date. Both windows are half-open 30 seconds from the target time.
+Control is an equal-duration long EUR window ending 15:57 London,
+using the same quote timing. Compare within day. It measures time-of-
+day performance against a fixed earlier window which can contain other
+fixings and news. Record missing crossings and require 85% paired
+coverage and at least 200 complete days in each calendar year.
+Use positive non-crossed displayed bid/ask. Do not treat volume as
+executable size. This is a quote-and-fee screen.
+
+Use one daily cash-funded trade intent capped at USD 10000 and no
+leverage. Trade integral EUR units up to that day's available cash
+after reserving USD 2 entry commission. Charge USD 2 each order;
+include 0.5 bp adverse slippage per side at base and 2 bp per side
+under stress, on top of observed quotes. Cash remains idle outside
+the trade. Simulate separately initialized candidate and control
+accounts, with zero cash interest and same close-out timing rules.
+Track closed-trade equity drawdown and annualized return, but no
+ranking without verified account, depth and intraday drawdown.
+Both sides close before New York rollover.
+
+Report midpoint paired differential and absolute candidate mean.
+For stressed net excess and absolute candidate log return, bootstrap
+5000 paired circular three-calendar-month blocks with seed 564,
+preserving within-month days and weighting sampled sums by counts.
+Advance only if both lower 95% bounds positive and stressed candidate
+CAGR positive. Separate quote access, venue limitations, commission
+scenario and execution assumptions. No sealed dates and no orders.

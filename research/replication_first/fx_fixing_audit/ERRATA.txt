@@ -1,0 +1,7 @@
+October 2020 raw file first ordering regression was on Sunday Oct 25
+from 19:59:56.508 to 19:00:00.147 in provider labels. Sundays were
+already ineligible. Revised parser still checks the month for every
+tick and monotonic order on every eligible date. No timing or price
+change for selected days. Resumed from the completed monthly cache.
+The observed Sunday anomaly warrants independent eligible-date clock
+checks rather than assuming all provider labels implement documentation.

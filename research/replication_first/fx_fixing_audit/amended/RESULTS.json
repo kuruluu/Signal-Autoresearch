@@ -1,0 +1,63 @@
+{
+  "coverage": {
+    "2020": {
+      "expected": 238,
+      "paired": 237
+    },
+    "2021": {
+      "expected": 243,
+      "paired": 241
+    },
+    "2022": {
+      "expected": 244,
+      "paired": 242
+    }
+  },
+  "midpoint_candidate_bp": 0.4812459237184049,
+  "midpoint_excess_bp": 0.7541500937421397,
+  "base": {
+    "candidate": {
+      "terminal_usd": 6573.876502983873,
+      "cagr": -0.13049146959460423,
+      "closed_drawdown": 0.3564628668315579
+    },
+    "control": {
+      "terminal_usd": 6339.032449456862,
+      "cagr": -0.1409713305950704,
+      "closed_drawdown": 0.36642589680044835
+    },
+    "candidate_daily_bp": -5.826130605579842,
+    "paired_daily_bp": 0.5052436539596356,
+    "candidate_interval_bp": [
+      -7.412667132988683,
+      -4.045380572739983
+    ],
+    "paired_interval_bp": [
+      -2.720635998956158,
+      4.040751366067768
+    ]
+  },
+  "stress": {
+    "candidate": {
+      "terminal_usd": 5026.7226799102,
+      "cagr": -0.20488799859107765,
+      "closed_drawdown": 0.49777958068898
+    },
+    "control": {
+      "terminal_usd": 4859.259381642253,
+      "cagr": -0.21381752140381172,
+      "closed_drawdown": 0.5140740618357746
+    },
+    "candidate_daily_bp": -9.553012165641976,
+    "paired_daily_bp": 0.47058585245331747,
+    "candidate_interval_bp": [
+      -11.164421074795905,
+      -7.799611053991107
+    ],
+    "paired_interval_bp": [
+      -2.746871762493403,
+      4.002910954509665
+    ]
+  },
+  "advance": false
+}

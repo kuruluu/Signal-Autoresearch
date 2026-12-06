@@ -1,0 +1,69 @@
+Coverage-only counts, ordered control entry, control exit, candidate entry, candidate exit. No prices or outcomes calculated.
+{
+  "202301": [
+    {
+      "original_valid": 22,
+      "original_any": 22,
+      "five_minute_valid": 22
+    },
+    {
+      "original_valid": 22,
+      "five_minute_valid": 22,
+      "original_any": 22
+    },
+    {
+      "original_valid": 22,
+      "five_minute_valid": 22,
+      "original_any": 22
+    },
+    {
+      "original_valid": 22,
+      "original_any": 22,
+      "five_minute_valid": 22
+    }
+  ],
+  "202305": [
+    {
+      "original_any": 23,
+      "five_minute_valid": 23,
+      "original_valid": 23
+    },
+    {
+      "five_minute_valid": 21,
+      "original_any": 10,
+      "original_valid": 10
+    },
+    {
+      "original_valid": 13,
+      "five_minute_valid": 13,
+      "original_any": 13
+    },
+    {
+      "original_any": 12,
+      "five_minute_valid": 12,
+      "original_valid": 12
+    }
+  ],
+  "202306": [
+    {
+      "original_any": 22,
+      "five_minute_valid": 22,
+      "original_valid": 22
+    },
+    {
+      "five_minute_valid": 20,
+      "original_valid": 10,
+      "original_any": 10
+    },
+    {
+      "five_minute_valid": 10,
+      "original_valid": 10,
+      "original_any": 10
+    },
+    {
+      "original_valid": 10,
+      "five_minute_valid": 10,
+      "original_any": 10
+    }
+  ]
+}

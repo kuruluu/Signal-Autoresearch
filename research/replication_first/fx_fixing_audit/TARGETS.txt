@@ -1,0 +1,16 @@
+Bank of Canada manuscript Section 3 defines ECB-to-London as
+08:15–11:00 ET and post-London as 11:00–17:00 ET, with the fix
+anchored at 16:00 London local time. Inspect both local clocks
+explicitly and handle DST mismatch; do not mechanically use 11:00
+ET every day. The broad dollar pre-fix pattern is not sufficient to
+infer a pre-London result in EUR/USD. The paper notes a stronger
+post-London appreciation across foreign currencies.
+
+Tried bounded EURUSD hourly Dukascopy tick files for July 2019 and
+July 2023 on the datafeed host, plus the main site path. Requests
+timed out, and no ticks were parsed. This is a transient access
+finding, not a verdict on archive availability. Next test a bounded
+alternative bid/ask source and identify the executable post-fix
+window without benchmark-price fills.
+
+https://www.bankofcanada.ca/wp-content/uploads/2021/10/swp2021-48.pdf

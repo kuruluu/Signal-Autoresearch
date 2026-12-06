@@ -1,0 +1,2 @@
+Synthetic clock checks passed across January and July. The March 2023 US/UK DST mismatch date was excluded. Monthly capture writes bounded quote selections only.
+The amended replay reproduced exactly. Independent decimal cash ledger reproduced both stressed terminal balances over 720 paired days to within USD 0.0000001. Provider clock was applied as documented but was not independently verified against a second market feed.

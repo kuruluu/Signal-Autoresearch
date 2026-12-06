@@ -1,0 +1,5 @@
+The synthetic flat-price trade loses USD 4 with zero spread and
+slippage, and loses more under adverse slippage. Both commissions
+are applied. Units are integer EUR, entry is capped to USD 10000
+and available equity, and benchmark follows the same cost rules.
+Coverage calculator requires all 48 month files before scoring.
