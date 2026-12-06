@@ -1,0 +1,12 @@
+Cycle 683 — Krohn, Mueller and Whelan, Foreign Exchange Fixings and Returns around the Clock
+
+Published paper: https://doi.org/10.1111/jofi.13306
+Working paper dated 2021: https://www.bankofcanada.ca/2021/10/staff-working-paper-2021-48/
+
+The paper studies intraday currency drift and reversal around Tokyo, ECB and London benchmark fixes. The published spot analysis uses January 1999–December 2019 Refinitiv data. EUR/USD direct quotes and the London interval are a plausible first mechanism test. The authors' publication uses midquote log returns, and underlying dealer or exchange data access for exact native reconstruction has not been verified. The 2021 working paper predates a possible 2022–2023 held-apart screen. This screen would be a single-pair vendor transfer rather than the original nine-currency evidence. Confirm exact windows and how the paper handles mismatched U.S./U.K. daylight-saving weeks before registration.
+
+Source preflight: the direct Dukascopy hourly feed timed out in the environment. HistData's dated Generic ASCII tick download for EUR/USD June 2023 succeeded and contained the expected four-column bid/ask format. The vendor specifies UTC-05:00 year round (fixed Eastern Standard Time), so London and New York clocks must be converted using separate time-zone rules. Pilot consumed archive and schema metadata only, with no return computation. HistData quote provenance, availability at both clock endpoints, spread, commission and financing remain to be audited before making an execution claim.
+https://www.histdata.com/download-free-forex-historical-data/?/ascii/tick-data-quotes/eurusd/2023/6
+https://www.histdata.com/f-a-q/data-files-detailed-specification/
+
+No matching paper was found in the research ledger or queue. The source can be requested in individual past months, avoiding sealed years. Hundreds of weekdays are theoretically available, but measure actual matched sessions and account for serial dependence before treating them as usable observations.

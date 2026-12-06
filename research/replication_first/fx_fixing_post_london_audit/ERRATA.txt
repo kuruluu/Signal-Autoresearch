@@ -1,0 +1,7 @@
+Research lineage correction after cycle 690
+
+The earlier cycles 561–572 already studied this paper. They used a 16:03 London entry, 16:55 New York exit, paired control window, and 2020–2023 HistData. The outcome-blind 2020–2022 amendment scored 720 pairs and had negative modeled CAGR. This follow-up shares the 2022–2023 source and market dates. Its exact-clock midpoint window, tighter quote deadlines, earlier 2019 diagnostic, and pre-rollover exit are different specifications, but their results are neither a new independent paper nor independent validation.
+
+The prior-use lookup missed the earlier cycle records and this work initially reused the earlier directory and two script names. The preceding checkpoint unintentionally replaced three older documents and two scripts with this follow-up's versions. The corrective commit restores all five byte-for-byte, leaves the earlier results and failures intact, and relocates this follow-up to dedicated paths with links corrected for cycles 683–690. No history was rewritten.
+
+Adaptation: search candidate title, author, mechanism and proposed artifact path against tracked research directories and prior cycle records before opening a candidate. Require explicit lineage assessment when market dates or source overlap. Do not promote either prior FX study. No clock tuning or further retest on these viewed dates.

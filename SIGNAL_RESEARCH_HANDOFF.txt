@@ -14,15 +14,15 @@ Next action: Select a distinct candidate with observable holdings and a feasible
 
 CYCLE 688
 Froze all 36 bounded monthly endpoint archives, preserving weekday gaps: 248/261, 254/260, 175/260 mechanism marks and 249/261, 254/260, 155/260 executable quote pairs.
-Evidence: fx_fixing_audit/INPUT_QUALITY.json
+Evidence: fx_fixing_post_london_audit/INPUT_QUALITY.json
 Next: Run the registered midpoint and bid/ask diagnostics, keeping 2023 coverage failure in the gate.
 
 CYCLE 689
 The 2019 vendor proxy averaged -0.49 bp; later pooled midpoint +1.05 bp was imprecise and stressed execution -3.64 bp. The 2023 coverage gates also failed.
-Evidence: fx_fixing_audit/RESULTS.json, fx_fixing_audit/INTERPRETATION.txt
+Evidence: fx_fixing_post_london_audit/RESULTS.json, fx_fixing_post_london_audit/INTERPRETATION.txt
 Next: Independently verify boundary and P&L arithmetic, diagnose coverage versus weak economics, then perform the scheduled review.
 
 CYCLE 690
 Independent timezone and P&L replay matched the annual FX results. Nearly complete 2022 coverage still left cost-stressed returns negative; closed the strategy attempt.
-Evidence: fx_fixing_audit/VERIFICATION.json, fx_fixing_audit/DISPOSITION.txt
+Evidence: fx_fixing_post_london_audit/VERIFICATION.json, fx_fixing_post_london_audit/DISPOSITION.txt
 Next: STOP new research; report, diagnose, adapt and record the required methodology review. Resume only if authorized. Planned next action: After review, select the next distinct candidate and avoid outcome-driven FX clock changes.
