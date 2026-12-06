@@ -1,0 +1,11 @@
+Cycle 691 — Wen, Bouri, Xu and Zhao (2022), Intraday return predictability in the cryptocurrency markets
+
+https://doi.org/10.1016/j.najef.2022.101733
+https://www.sciencedirect.com/science/article/pii/S1062940822000833
+
+The paper examines whether early hourly BTC returns predict later hourly returns within the same trade day. It reports both momentum and reversal, so the primary predictor/target pair and direction must be taken from a specific published specification before accessing return outcomes. The original Bitcoin sample is March 3, 2013–May 31, 2020. Audit the exact source construction and clock, including whether each hourly quote denotes the start or end of its interval. Bitcoin trades continuously, so U.S. weekday restrictions would change the estimand.
+
+Bitstamp BTC/USD official OHLC endpoint returned all 24 expected hourly starts on March 3, 2013, March 9, 2019, and June 10, 2023, and 60 one-minute starts in the bounded first hour of June 10, 2023. This demonstrates bounded point coverage on the chosen venue, not complete interval coverage or executable bids and offers. A post-publication 2023 interval permits a forward-day forecast or fixed paper-sign test using disjoint days. Historical taker costs, spot eligibility and conservative next-bar execution still need verification before economic interpretation. Do not use a signal bar's closing price as its first executable entry if the signal requires that close.
+https://www.bitstamp.net/api/
+
+Checked repository directory, full cycle ledger, paper queue and audit text for DOI 101733, title, authors and hourly Bitcoin variants. P119 uses weekly bitcoin momentum, the crypto carry candidate studies the futures basis, and the asymmetry candidate studies conditional volatility rather than hourly directional forecasts. No earlier matching test found. No returns scored.

@@ -19,6 +19,9 @@ RESEARCH_FILES={'research/README.md','research/observed_periods.json','research/
                 *{'research/replication_first/treasury_purchase_flow_audit/' + name for name in (
                     'OPERATION_COVERAGE.json','SCHEDULE_COVERAGE.json','SCHEDULE_AUDIT.txt',
                     'DISCLOSURE_COVERAGE.json')},
+                *{'research/replication_first/btc_hourly_predictability_audit/' + name for name in (
+                    'DATA_COVERAGE.json','ALIGNMENT_AUDIT.txt','INPUT_QUALITY.json',
+                    'BAR_ALIGNMENT_CHECK.json','VERIFICATION.json')},
                 *{f'research/replication_first/{directory}/' + name
                   for directory in ('fx_fixing_audit','fx_fixing_post_london_audit') for name in (
                     'TICK_PILOT.json','CLOCK_AUDIT.txt','CLOCK_COVERAGE.json','DENSITY_FINDINGS.txt',

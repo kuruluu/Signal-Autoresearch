@@ -1,0 +1,54 @@
+{
+  "2013-03-03/3600": {
+    "n": 24,
+    "start": 1362268800,
+    "end": 1362351600,
+    "fields": [
+      "close",
+      "high",
+      "low",
+      "open",
+      "timestamp",
+      "volume"
+    ]
+  },
+  "2019-03-09/3600": {
+    "n": 24,
+    "start": 1552089600,
+    "end": 1552172400,
+    "fields": [
+      "close",
+      "high",
+      "low",
+      "open",
+      "timestamp",
+      "volume"
+    ]
+  },
+  "2023-06-10/3600": {
+    "n": 24,
+    "start": 1686355200,
+    "end": 1686438000,
+    "fields": [
+      "close",
+      "high",
+      "low",
+      "open",
+      "timestamp",
+      "volume"
+    ]
+  },
+  "2023-06-10/60": {
+    "n": 60,
+    "start": 1686355200,
+    "end": 1686358740,
+    "fields": [
+      "close",
+      "high",
+      "low",
+      "open",
+      "timestamp",
+      "volume"
+    ]
+  }
+}

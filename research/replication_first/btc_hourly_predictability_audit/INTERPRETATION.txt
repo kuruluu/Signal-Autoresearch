@@ -1,0 +1,7 @@
+Cycle 695 — historical direction reproduced, 2023 strategy failed
+
+The historical regression used 2,638 of 2,647 days. The slope was +0.0796 (HAC 95% interval +0.0165 to +0.1427) versus the author-posted +0.13, and adjusted R-squared was 0.527% versus the reported 1.26%. This reproduces the selected direction in a same-venue archive while leaving source construction and magnitude differences visible. On the earliest pilot date, two five-minute bins had zero trading volume but their recorded closes equaled the corresponding traded-hour closes.
+
+The frozen forecast was evaluated on 365 2023 days. Its mean squared-error improvement versus the frozen historical mean was 1.10e-7 in squared-log-return units, with interval [-7.98e-8, +3.03e-7]. The interval includes zero. Of 351 matched execution days, 295 triggered a position. Average return before costs was +1.62 bp per matched day (interval -4.27 to +7.04). Symmetric break-even friction on active days was 0.96 bp per side. Both registered costs exceeded that level: modeled means were -48.67 bp per day at base and -82.03 bp at stress. The strategy beat always-long under friction partly by trading fewer days; cash still outperformed.
+
+No advancement, funded inference or orders. Results apply to the fixed published pair and date/venue construction.

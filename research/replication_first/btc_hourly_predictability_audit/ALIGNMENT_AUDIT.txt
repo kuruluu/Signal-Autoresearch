@@ -1,0 +1,14 @@
+Cycle 692 — fixed r8-to-r22 momentum contrast
+
+The author-posted 2022 manuscript describes Bitstamp trade prices distributed by BitcoinCharts at five-minute frequency. Hours are in GMT and indexed by ending boundaries, with p0 the midnight boundary. Use the Table 2 r8-to-r22 positive contrast: log return from 07:00 to 08:00 UTC predicts the log return from 21:00 to 22:00 UTC on the same date. The posted table reports slope +0.13, Newey–West t=3.60 and adjusted R-squared 1.26%. It is the stronger t-statistic of the two reported momentum pairs and is selected from the paper before looking at these outcomes. The manuscript's abstract matches the publisher's March 3, 2013–May 31, 2020 window, but descriptive prose elsewhere cites longer dates. Use the publisher's explicitly stated window and label the statistic comparison to the author-posted table. No exact original vintage verified.
+https://www.sciencedirect.com/science/article/pii/S1062940822000833
+https://www.researchgate.net/publication/361202793_Intraday_return_predictability_in_the_cryptocurrency_markets_momentum_reversal_or_both
+
+Overlap between source streams does not prove identical bar construction. For the paper-clock reconstruction, use the closes of Bitstamp hourly bars timestamped at 06:00, 07:00, 20:00 and 21:00 UTC, whose labels represent start times. Check positive volume and require the precise UTC grid; an API-supplied carried price in a no-trade bar is not valid evidence for this test. Cross-check a sample against terminal five-minute closes. For later order-clock testing, the predictor is already known at 08:00, well before the target starts. A delayed entry and an exit within the target hour can use first-trade prices of prespecified one-minute bars as execution proxies, with friction and no unsupported assumption of historical NBBO or order depth.
+https://www.bitstamp.net/api/
+
+Cost preflight: Bitstamp documents volume-tiered fees and a historical 2022 promotion capped at $1,000 rolling volume, below a single full-budget order here. Exact account and historical tier are not established. An economic diagnostic may preregister fixed taker-plus-slip scenarios, with a separate round-trip break-even figure, rather than treat an API example or zero-fee promotion as attainable. Alpaca currently documents an entry taker rate of 25 bp per side, a cost reference rather than Bitstamp execution evidence. Keep an unlevered long/cash rule for spot and a matched unconditional benchmark with the same timestamps.
+https://blog.bitstamp.net/post/bitstamps-summer-of-discovery-is-underway-with-0-trading-fee-for-all-coins/
+https://docs.alpaca.markets/us/docs/crypto-fees
+
+The branch is a daily forecast with one hourly holding window, not an overnight or multi-day momentum test. No returns scored.

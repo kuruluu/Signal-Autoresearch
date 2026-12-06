@@ -1,0 +1,12 @@
+{
+  "7": {
+    "hour_traded": true,
+    "terminal_five_minute_traded": false,
+    "close_equal": true
+  },
+  "20": {
+    "hour_traded": true,
+    "terminal_five_minute_traded": false,
+    "close_equal": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "historical_pairs": 2638,
+  "modern_forecasts": 365,
+  "execution_pairs": 351,
+  "active": 295,
+  "independent_slope": 0.07960849869080486,
+  "independent_mse_improvement": 1.1039072572561606e-07,
+  "independent_stress_mean_bp": -82.02733299820694
+}

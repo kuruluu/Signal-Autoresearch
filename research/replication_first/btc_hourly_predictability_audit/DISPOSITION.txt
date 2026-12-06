@@ -1,0 +1,5 @@
+Cycle 696 — replay and closure
+
+Independent UTC calendar iteration, scalar centered least squares (instead of the primary regression library), and direct fee arithmetic reproduced 2,638 historical and 365 modern forecast pairs, 351 matched minute execution proxies and 295 signaled positions. The historical slope, paired later forecast loss improvement and stressed net mean matched recorded outputs within the stated numerical checks.
+
+The 2023 forecast interval includes zero before friction. The active-day gross factor implies only 0.96 bp per side break-even, so the registered base and stress cases fail by a wide margin. Cost-aware outperformance of always-long is not sufficient because the strategy trades fewer days and cash outperforms. No evidence of a material timing, empty-candle or arithmetic defect in the selected pair. Close the hourly branch and preserve the positive historical directional finding. No retest on these dates, and no account or paper trading claim.
