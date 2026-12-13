@@ -1,0 +1,50 @@
+{
+  "development": {
+    "H0241.0": [
+      "beta",
+      "historical positive, industry-neutral vs industry-only, no executable attribution"
+    ],
+    "H0667.0": [
+      "dividend",
+      "positive historical, later uncertain, prior information only"
+    ],
+    "H0669.0": [
+      "dividend",
+      "invalid vintage splice, blocked"
+    ]
+  },
+  "evaluation": {
+    "H0597.0": [
+      "earnings",
+      "conditional surprise given Friday release"
+    ],
+    "H0601.0": [
+      "earnings",
+      "ambiguous filing dates, no first disclosure"
+    ],
+    "H0603.0": [
+      "earnings",
+      "coverage blocked"
+    ],
+    "H0692.0": [
+      "hour",
+      "r8 before r22 UTC"
+    ],
+    "H0695.0": [
+      "hour",
+      "historical positive, recent uncertain"
+    ],
+    "H0696.0": [
+      "hour",
+      "negative after costs"
+    ],
+    "H0701.0": [
+      "freight",
+      "ambiguous improvement"
+    ],
+    "H0702.0": [
+      "freight",
+      "comparator cost confound"
+    ]
+  }
+}

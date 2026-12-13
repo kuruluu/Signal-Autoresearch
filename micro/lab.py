@@ -14,7 +14,10 @@ import ctypes
 import time
 import urllib.request as http
 import msvcrt
+for variable in ("MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","NUMEXPR_NUM_THREADS"):
+    os.environ[variable]="1"
 import engine
+import pathway
 import catalog
 import extraction
 from thermal import Guard
@@ -163,6 +166,8 @@ def benchmark():
 def perform(row):
     key = row["id"]
     packet = json.loads(row["packet"])
+    if key.startswith("N."):
+        return pathway.run(db,key,packet,ask)
     if key.startswith("D."):
         return ask(key,"Design one distinct falsifiable micro-signal using this parent. Include timing, control and required data. No code. "+str(packet),
                    ["hypothesis","timing","control","data"])
@@ -181,11 +186,18 @@ def recover():
     with db:
         db.execute("update tasks set status=case when tries>=3 then 'failed' else 'queued' end,error='interrupted' where status='running'")
 
+def enabled():
+    return db.execute("select 1 from sqlite_master where name='stages'").fetchone() is not None
+
 def next_task():
+    if enabled():
+        candidate=pathway.choose(db)
+        if candidate:
+            return candidate
     # Keep registered priorities and retry order. Rank by evidence type only,
     # independent of the direction or size of any reported effect.
     return db.execute("""
-        SELECT * FROM tasks WHERE status='queued'
+        SELECT * FROM tasks WHERE status='queued' and id not like 'N.%'
         ORDER BY priority, tries, CASE
             WHEN id NOT LIKE 'H%' THEN 0
             WHEN json_extract(packet,'$.evidence') LIKE '%/results.json%'
@@ -193,7 +205,7 @@ def next_task():
             WHEN json_extract(packet,'$.evidence') LIKE '%/disposition.txt%'
               OR json_extract(packet,'$.evidence') LIKE '%/verification.json%' THEN 1
             ELSE 2 END, id LIMIT 1
-    """).fetchone()
+    """).fetchone() or db.execute("select * from tasks where status='queued' order by rowid limit 1").fetchone()
 
 def step(handler=perform, row=None):
     if row is None:
@@ -215,7 +227,10 @@ def step(handler=perform, row=None):
         raise
     with db:
         if handler is perform:
-            catalog.record(db,key,json.loads(row["packet"]),json.loads(result))
+            if not key.startswith("N."):
+                catalog.record(db,key,json.loads(row["packet"]),json.loads(result))
+            if enabled():
+                pathway.record(db,key,json.loads(row["packet"]),json.loads(result))
         db.execute("update tasks set status='done',finished=?,result=?,error=null where id=?",(time.time(),result,key))
     return True
 
@@ -231,6 +246,14 @@ def review_evidence(rows):
     lines = []
     for key, raw in rows:
         result = json.loads(raw)
+        if key.startswith("N."):
+            subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
+            if "horizons" in result:
+                subset.update(gain=result["horizons"]["5"]["gain"],stress=result["incremental_cagr"]["15"])
+            if "interpretation" in result:
+                subset["hypothesis"]=result["interpretation"]["mechanism"]
+            lines.append(key+" "+json.dumps(subset)[:310])
+            continue
         if not key.startswith("H") or "finding" not in result:
             lines.append(key+" "+raw[:420])
             continue
@@ -248,6 +271,9 @@ def review():
     if not n or n%3 or db.execute("select 1 from reviews where n=?",(n,)).fetchone():
         return
     rows = db.execute("select id,result from tasks where status='done' order by finished desc limit 3").fetchall()
+    if enabled():
+        put("activity","review "+str(n))
+        report()
     evidence = review_evidence(rows)
     note = ask("review","Review these exploratory notes for false positives, missed effects and data issues. Suggest one prospective repair or retain. Never change observed results. "+evidence,
                ["diagnosis","adaptation","retest"])
@@ -258,6 +284,8 @@ def review():
             db.execute("""update tasks set priority=4 where status='queued' and priority=5
                 and (packet like '%INTERPRETATION%' or packet like '%RESULTS.json%')""")
         db.execute("insert into reviews values(?,?)",(n,json.dumps(dict(tasks=[r[0] for r in rows],policy=policy,**note))))
+        if enabled():
+            pathway.follow(db,n,rows)
     report()
 
 def report():
@@ -296,7 +324,12 @@ def report():
     groups["METHODOLOGY_REVIEWS"] = [str(r[0])+" "+r[1] for r in db.execute("select * from reviews order by n")]
     groups["RESEARCH_PROGRESS"].insert(0,status)
     groups["DATA_REQUIREMENTS"].insert(0,engine.PROTOCOL["limitations"])
-    handoff = "Read MICRO_SIGNAL_RESEARCH_PLAN.md first. Historical extracts are unverified proposals. "+status
+    handoff = "Read MICRO_SIGNAL_RESEARCH_PLAN.md and MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt. Historical extracts are unverified proposals. "+status
+    if enabled():
+        handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(result,'$.horizons.5.gain') from experiments"))
+        handoff+="\nLatest reviews and evidence checks\n"+"\n".join(str(tuple(r)) for r in db.execute("select n,acceptance,coalesce(outcome,'pending') from checks order by n desc limit 2"))
+        handoff+="\nSee micro/IMPLEMENTATION.md and local TRIALS.json for protocols and results."
+        save("TRIALS.json",json.dumps([dict(r) for r in db.execute("select * from experiments")],indent=2))
     save("RESEARCH_HANDOFF.txt",handoff)
     save("PROPOSALS.txt","\n".join(r[0]+" "+r[1] for r in db.execute("select id,proposal from discoveries")))
     save("CODEX_HANDOFF.txt",handoff+"\n"+"\n".join(groups["METHODOLOGY_REVIEWS"][-2:]+groups["PROMISING_SIGNALS"][-2:]))
@@ -371,6 +404,25 @@ def wait_for_shutdown(server):
         except subprocess.TimeoutExpired:
             put("activity","waiting for model shutdown")
 
+def cpu_time(server):
+    values=(ctypes.c_ulonglong*4)()
+    if not ctypes.windll.kernel32.GetProcessTimes(ctypes.c_void_p(int(server._handle)),
+            *(ctypes.byref(values,8*i) for i in range(4))):
+        raise ctypes.WinError()
+    return time.process_time()+(values[2]+values[3])/1e7
+
+def measured(server,key,fn):
+    at=time.time()
+    cpu=cpu_time(server)
+    success=False
+    try:
+        fn()
+        success=True
+    finally:
+        with db:
+            db.execute("insert into usage_log values(?,?,?,?,?,?)",
+                       (at,key,time.time()-at,cpu_time(server)-cpu,guard.sample()[1],success))
+
 def worker():
     with (STATE/"worker.lock").open("a+b") as lock:
         lock.seek(0)
@@ -380,6 +432,7 @@ def worker():
         server = None
         try:
             selftest()
+            pathway.initialize(db)
             failures = 0
             while get("mode")!="stop":
                 if get("mode")=="pause":
@@ -408,9 +461,12 @@ def worker():
                         put("activity","benchmarking")
                         benchmark()
                         report()
-                    review()
-                    if not db.execute("select 1 from tasks where id like 'H%' and status in ('queued','running')").fetchone():
-                        register()
+                    if get("mode")!="run":
+                        continue
+                    measured(server,"review",review)
+                    if get("mode")!="run" or guard.event.is_set():
+                        continue
+                    register()
                     task = next_task()
                     if not task:
                         put("activity","idle, inspect failures or add registered work")
@@ -418,7 +474,8 @@ def worker():
                         time.sleep(60)
                         continue
                     put("activity","running "+task[0])
-                    step(row=task)
+                    report()
+                    measured(server,task[0],lambda:step(row=task))
                     failures = 0
                     report()
                 except Exception as exc:

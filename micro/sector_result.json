@@ -1,0 +1,173 @@
+{
+  "trial": "sector-1.f15136360079f02b",
+  "registration": {
+    "status": "data audit",
+    "kind": "high",
+    "sign": 1,
+    "formula": [
+      "ratio",
+      "close",
+      [
+        "max",
+        "close",
+        252
+      ]
+    ],
+    "formula_hash": "8618fd913e6524e6da82599205e0f68ca098a38fbf31429a3754b0ff8d95165e",
+    "family": "high",
+    "parents": [
+      "359",
+      "360",
+      "361",
+      "362",
+      "363",
+      "364",
+      "365",
+      "366",
+      "registration"
+    ],
+    "evidence": "d84f416667e78654d64060000b9c65a95a0cc4fd554d1dffd60bc27f6588f024",
+    "protocol": {
+      "version": "sector-transfer-1",
+      "seed": 31751,
+      "universe": "fixed retrospective XLB XLE XLF XLI XLK XLP XLU XLV XLY",
+      "eligibility": "all nine, 252 sessions, close >= $5, prior 20 mean dollar volume >= $1M, no missing prints. Block incomplete study",
+      "inputs": {
+        "close": "raw regular close",
+        "volume": "regular shares",
+        "dollar": "close x volume"
+      },
+      "release": "assume all daily inputs available at 20:00 ET session t, revisions unknown",
+      "entry": "t+1 raw open proxy",
+      "exit": "t+6 raw open proxy",
+      "target": "peer-relative arithmetic total return",
+      "role": "ranking",
+      "decision": "20:00 ET every fifth XNYS session starting first 2019 session",
+      "sample": "2017-18 warmup/development, 2019-23 reused exploratory, exclude incomplete delayed/20d labels",
+      "baseline": "126-session momentum, top three, alphabetic ties",
+      "alternatives": "top three retaining incumbents in top four, equal nine, continuous SPY, 90% SPY",
+      "costs": "0/5/15bp all-in per side, delayed 15bp t+2, no loans, no idle yield, T+2, whole shares",
+      "inference": "1/5/20 sessions, 2000 circular draws of 8 decisions, primary paired IC vs momentum. Bonferroni 9 expressions x 2 signs x 3 horizons. Secondary analyses descriptive",
+      "gate": "primary adjusted p<=.05, IC gain >=.02, positive halves and >=1pp stress excess CAGR vs momentum and basket as fill uncertainty cushion",
+      "limitations": "unknown historical availability, holdings overlap, halts and execution. Daily marks, no ranking or orders",
+      "data": [
+        "783d8b862ccf92aa24df856d881caba1c445e7dd55e006e77d5b2dcb7d9ce9ed",
+        "437140e7764a5cd2f9e92e63834f9c120e722cc6bfc5a8a47f896535c8157c1d",
+        "2bd0d92f26764ed8dfb206f00d9dcbf40a4b0a76b4985fb839b2363d1f2221b6"
+      ]
+    },
+    "extension": "Python source compiler. Five-session transfer, previously viewed and fixture-tested. Original monthly failure retained.",
+    "interpretation": {
+      "mechanism": "Price proximity may proxy persistent relative strength",
+      "alternative": "Momentum or sector beta",
+      "condition": "All eligible sessions",
+      "required": "Trailing regular closes",
+      "falsification": "No incremental paired rank gain over momentum"
+    }
+  },
+  "results": {
+    "status": "unsupported",
+    "first": "2019-01-02",
+    "last": "2023-11-28",
+    "dates": 248,
+    "independent": {
+      "primary_ic": -0.03337440271705261,
+      "paired_gain": -0.04231257476006336,
+      "dates": 248
+    },
+    "primary": {
+      "ic": -0.03337440271705262,
+      "bucket_means": [
+        0.003356184142688554,
+        0.0031585559956571153,
+        0.002346773875961041
+      ],
+      "top_loss_rate": 0.3951612903225806,
+      "blocks": 31,
+      "annual": {
+        "2019": -0.0002761332623018042,
+        "2020": -0.04484628237566629,
+        "2021": -0.03339528153775771,
+        "2022": -1.2578671520571128e-05,
+        "2023": -0.14202898550724638
+      },
+      "leave_one_peer": [
+        -0.0378822957133003,
+        -0.049800163738893816,
+        -0.03071176661875182,
+        -0.025734472717947664,
+        -0.040482169838067114,
+        -0.017130987907223255,
+        -0.03451516295374555,
+        -0.023274771630647707,
+        -0.03626194295540221
+      ],
+      "max_date_influence": 0.00621256570451998,
+      "gain": -0.042312574760063365,
+      "ci": [
+        -0.08339104116045132,
+        -0.002544360101410486
+      ],
+      "halves": [
+        -0.03960082415371265,
+        -0.04502432536641405
+      ],
+      "adjusted_p": 1.0
+    },
+    "ties": 33,
+    "secondary_ic": {
+      "1": -0.01269305533178026,
+      "20": -0.02801557183231904
+    },
+    "annualized": {
+      "candidate": {
+        "0": 0.08384974922168253,
+        "5": 0.07026453937396471,
+        "15": 0.04341176206601327,
+        "15late": 0.05353564007919065
+      },
+      "momentum": {
+        "0": 0.1370663497619602,
+        "5": 0.13046784356708807,
+        "15": 0.1151734801335762,
+        "15late": 0.1007544679605823
+      },
+      "basket": {
+        "0": 0.13745579689125687,
+        "5": 0.1364433977598689,
+        "15": 0.1344708228056919,
+        "15late": 0.13564175709374893
+      },
+      "band": {
+        "0": 0.0828507718383591,
+        "5": 0.07507951013655245,
+        "15": 0.05910921289196236,
+        "15late": 0.04984290092101151
+      }
+    },
+    "candidate_stress": {
+      "cagr": 0.04341176206601327,
+      "drawdown": 0.32377172410509425,
+      "turnover": 1542150.9599,
+      "fees": 2313.2264398499997,
+      "ending": 12325.765476149994,
+      "cash": 0.00892866389393711
+    },
+    "spy": {
+      "open_mark_cagr": 0.1457442551817696,
+      "drawdown": 0.31355776499553667
+    },
+    "matched": {
+      "open_mark_cagr": 0.1341532955232001,
+      "drawdown": 0.2901962049609832
+    },
+    "break_even_vs_momentum_bp": null,
+    "incremental_cagr": {
+      "0": -0.05321660054027766,
+      "5": -0.060203304193123364,
+      "15": -0.07176171806756293,
+      "15late": -0.047218827881391645
+    },
+    "hash": "8a6d6262d95be3b30a514eba8e91970e1f85e2a811ebc2e26b0432bd305a9011"
+  }
+}

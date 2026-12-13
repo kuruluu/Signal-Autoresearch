@@ -81,6 +81,9 @@ def run():
     target.row_factory = sqlite3.Row
     source.backup(target)
     lab.db = target
+    # This suite exercises the legacy reference queue in isolation. The new
+    # scheduler and its review follow-ups are exercised by verify_path.py.
+    target.execute("drop table if exists stages")
     check_extraction(target)
     with target:
         target.execute("delete from tasks")

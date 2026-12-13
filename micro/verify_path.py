@@ -1,0 +1,83 @@
+"""Offline acceptance. Never change the worker's database or start inference."""
+import json
+import sqlite3
+from unittest.mock import patch
+import lab
+import pathway
+import formula as f
+import numpy as np
+
+
+def controls():
+    rng=np.random.default_rng(321)
+    x=rng.lognormal(size=(340,9))
+    t=np.broadcast_to(np.arange(len(x))[:,None],x.shape)
+    def calc(tree,values=x,clock=t):
+        return f.compute(tree,{"close":values},{"close":clock})[0]
+    for bad in (["lag","close",-1],["mean","close",False],"../credentials","exec",["rank","open"]):
+        try:
+            calc(bad)
+        except ValueError:
+            continue
+        raise AssertionError(bad)
+    tree=f.expression("high")
+    for delta in (-1,1):
+        try:
+            calc(tree,clock=t+delta)
+        except ValueError:
+            continue
+        raise AssertionError("clock")
+    for a in (0,np.nan,np.inf):
+        y=x.copy()
+        y[8,0]=a
+        try:
+            calc(tree,y)
+        except ValueError:
+            continue
+        raise AssertionError("missing input")
+    y=x.copy()
+    y[300:]*=4
+    np.testing.assert_equal(calc(tree)[:300],calc(tree,y)[:300])
+    assert f.identity(tree)==f.identity(["neg",["ratio","price",["max","close",252]]])
+
+
+def mock(key,prompt,fields,choices):
+    return {k:{"kind":"abstain" if "George" in prompt else "high","direction":"+"}.get(k,"fixture") for k in fields}
+
+
+def run():
+    controls()
+    db=sqlite3.connect(":memory:")
+    db.row_factory=sqlite3.Row
+    lab.db.backup(db)
+    lab.db=db
+    with db:
+        for table in ("stages","checks","attempts","experiments"):
+            db.execute("drop table if exists "+table)
+        db.execute("delete from tasks where id like 'N.%'")
+    pathway.initialize(db)
+    row=lab.next_task()
+    assert json.loads(row["packet"])["source"]=="p06_sector_feasibility"
+    db.execute("update tasks set status='running',tries=1 where id=?",(row[0],))
+    lab.recover()
+    assert lab.next_task()["error"]=="interrupted"
+    with patch.object(lab,"ask",mock):
+        for _ in range(5):
+            assert lab.step()
+        print(tuple(db.execute("select status,json_extract(result,'$.horizons.5.ic') from experiments").fetchone()))
+        lab.step(row=db.execute("select * from tasks where id like 'N.%' and json_extract(packet,'$.source')='dividend_month_audit'").fetchone())
+        assert db.execute("select count(*) from attempts where json_extract(proposal,'$.reopen') like '%overlap%'").fetchone()[0]==1
+        pathway.initialize(db)
+        pathway.seed(db,"p06_audit")
+        lab.step(row=db.execute("select * from tasks where json_extract(packet,'$.source')='p06_audit' and id like 'N.%'").fetchone())
+        assert db.execute("select count(*) from experiments").fetchone()[0]==1
+        lab.step(row=db.execute("select * from tasks where id like 'N.%' and json_extract(packet,'$.stage')='diagnostics'").fetchone())
+        rows=db.execute("select id,result from tasks where status='done' order by finished desc limit 3").fetchall()
+        pathway.follow(db,99999,rows)
+        lab.step(row=db.execute("select * from tasks where id='N.check.99999'").fetchone())
+        assert db.execute("select outcome from checks where n=99999").fetchone()[0]
+        print(pathway.summary(db))
+
+
+if __name__=="__main__":
+    run()

@@ -1,0 +1,102 @@
+Implement the next phase of Signal Autoresearch
+
+Act as the research engineer and independent reviewer for this repository. Implement, run and verify the following changes. Use the existing project, local Nemotron worker and Python research tools. Start by reading MICRO_SIGNAL_RESEARCH_PLAN.md, micro/README.md, the current handoff, recent reviews and relevant code. Treat this prompt as the updated research direction. Preserve the original plan and keep a versioned implementation record referenced by the worker. Plan edits must respect the worker's digest check. Coordinate a graceful checkpoint before changing the active database or restarting services. Respect manual pause and stop instructions.
+
+Objective
+
+Discover small, complementary predictors in liquid US-listed common stocks and US-listed equity ETFs. Determine whether ranking securities against comparable peers, estimating risk, or improving trade timing adds reproducible value to a $10,000 portfolio. Use SPY as a broad-market benchmark and contextual feature. Keep the existing SPY forecasting experiment as a reference. Other instruments remain eligible for later research or contextual inputs. Treat the superiority of cross-sectional signals as a hypothesis.
+
+A micro-signal is a reproducible feature observable before the decision that contributes information about a specified outcome beyond a stated baseline, possibly only in a prespecified condition. Use “candidate” until that contribution is measured. A useful risk, liquidity or execution forecast may improve a portfolio without positive standalone trading returns. State which role each candidate serves and measure it against that role.
+
+First deliverable — prove the full research path
+
+1. Inspect the current schema, queues, extraction quality, active process, watchdog, resource limits and approved data. Verify whether the worker still waits for all history before testing, ignores candidate.* in proposal generation, stores proposals without scheduling experiments, or restricts scoring to engine.RULES. Fix each confirmed gap.
+2. Trace one genuine historical finding through source excerpt, mechanism, candidate formula, data availability, registration, computation, chronological evaluation, economic simulation, independent replay and disposition. Use stable linked IDs at every step. The formula must originate outside the eight existing SPY rules. Accept an honest failure. Require a second example where an unavailable input produces a specific blocked record and an explicit reopening condition.
+3. Use the dividend-seasonality study as a provenance test. Reconcile cycles 664–669 with original evidence. Distinguish its historical spread, incomplete later sample and executable constraints. Expected dividend month must be estimated solely from information known at formation. Never use subsequently realized distribution dates as forecasts. If blocked, preserve it and complete the empirical path on the first feasible historical candidate. Use synthetic fixtures to test code separately. Report real-data coverage explicitly.
+4. Start this work alongside historical extraction. Do not wait for the entire archive. Time-share a single local inference slot. Ensure checkpointed history continues advancing.
+
+Research workflow
+
+Keep source facts, interpretations, and newly proposed hypotheses separate. Group related excerpts by canonical paper, instrument, experiment and sample. Retrieve evidence across cycles, including failures, corrections, contradictory results and reopening criteria. Feed the extraction stage only the current source. For synthesis provide compact, cited facts from the group. Never present earlier generated prose as primary evidence. A missing predictor name in a single excerpt must not discard the study.
+
+Ask Nemotron to identify the proposed mechanism, alternative explanation, expected direction, horizon, relevant market condition, falsification test and inputs. Generate zero to three materially different candidates per mechanism. Permit “insufficient evidence.” Reward distinct mechanisms over cosmetic parameter variants. Deduplicate equivalent formulas, sign flips, overlapping lookbacks, aliases and shared research samples. Keep all attempts in the trial ledger.
+
+For each proposal require a schema containing parent evidence IDs, hypothesis, target, universe, timestamp and release lag of every input, formula, expected sign, decision clock, earliest entry, exit, comparison rule, known limitations, required data, family ID and status. Label new interpretations and transfer tests explicitly. Keep original replication results intact.
+
+Build a constrained expression interpreter in Python. Use a validated JSON expression tree with allowlisted inputs and operators for lags, rolling sums, means, standard deviations, ranks, differences, ratios, peer demeaning, clipping and prespecified interactions. Enforce units, valid domains, missing-value rules, finite outputs, bounded depth, warm-up and trailing-only windows. Compute and check availability timestamps recursively. Disallow arbitrary code, eval, shell, SQL, file paths, network requests and credential access from model output. Record the canonical formula hash, data digest, implementation version and experiment seed.
+
+Every valid proposal should automatically enqueue the next appropriate action. Support data audit, blocked, registered, testing, verification, inconclusive, unsupported, promising, confirmed and retired states. Make transitions atomic, idempotent and recoverable. Implement explicit dependencies and bounded retries. Fairly schedule historical extraction, candidate development, scoring and independent review. Use waiting time to prevent starvation. Prioritize feasibility, information gain and novelty independently of favorable returns. Idle when useful work is exhausted.
+
+Primary research design
+
+Build two separate point-in-time panels. One contains liquid US common stocks. The other contains comparable unleveraged US equity sector and industry ETFs. Keep broad index funds as benchmarks. Handle leveraged, inverse, international, single-stock and structurally distinct funds in separate future studies. Record historical listing, delisting, identifier changes, classification, halts and corporate actions. Test whether market, sector or overlapping fund exposure explains apparent diversification.
+
+Before scoring, freeze the eligibility rule, price floor, lagged liquidity measure, minimum usable history, minimum peer count, missingness limits, trading calendar and position constraints. Use data coverage and execution feasibility to choose these values. Record every exclusion. Never use today's membership as an unbiased historical universe. If historical membership or delisting outcomes cannot be reconstructed, label the sample exploratory and maintain a prospective eligibility log.
+
+Audit existing free Alpaca access by endpoint, feed and date. Distinguish IEX, delayed consolidated data, live consolidated data and official auction prices. Confirm actual access without printing secrets. Record timezone, publication lag, corrections, historical symbol mapping and feed changes. Check that historical feature inputs can be reproduced at decision time. A single-venue volume observation cannot establish market-wide turnover or a consolidated executable price. Where possible compare the same permitted dates across feeds. Reopen blocked studies when new authorized data passes coverage checks.
+
+Start with one primary five-session forecast for each panel. After regular session t closes and all required inputs have arrived, predict total return from the first feasible entry on session t+1 through the equivalent execution time on session t+6. Use one fixed execution convention and account for holidays, early closes, stale quotes and processing delays. Prespecify how to handle missing entry and exit prices. Record open-price proxies as exploratory. Use one- and twenty-session horizons as registered secondary tests. Match individual paper horizons when testing a different mechanism.
+
+For stocks predict relative returns within contemporaneous industry or sector peers, alongside an unadjusted diagnostic. For ETFs compare with an appropriate eligible ETF basket and SPY. Measure absolute direction separately. Use the same eligible dates, execution clocks and missing-data rules across comparisons. Cross-sectional ranks can help select holdings even when the market declines. Evaluate absolute losses and cash exposure separately.
+
+First candidate families
+
+1. Residual reversal and liquidity. Construct a lagged peer-relative return surprise. Test whether reversal improves after conditioning on trailing volatility or turnover, controlling for each component alone. Distinguish shares outstanding from volume. If turnover is unavailable, register relative dollar volume as a separate proxy.
+2. Momentum and risk. Compare medium-horizon relative strength with a prespecified recent-period skip against simple momentum, volatility alone and their interaction. Check whether the contribution survives sector and market exposure controls.
+3. Pre-closure pressure. Compare similar selloffs before ordinary overnight breaks, weekends and holiday closures. Separate the reopening gap from subsequent returns. A signal built using the final close cannot capture that same close as an entry. A pre-close variant requires timestamped intraday data, feasible order cutoffs and later quotes. Control for expiry and index-rebalance dates. Preserve the existing Thursday-to-Friday proxy as a separate test.
+4. Dividend seasonality and investor attention. Use expected distributions or verifiable release timestamps, point-in-time earnings expectations and contemporaneous announcement congestion. Preserve missing-input cases. Filing dates alone cannot identify first disclosure.
+5. ETF-specific effects. Study relative sector performance, index rebalancing and temporary price pressure. Require dated index changes for event tests and contemporaneously available NAV or holdings for premium, discount or constituent-flow claims. Avoid counting several funds tracking the same index as independent evidence.
+
+Use one primary mechanism per initial experiment. Start with the cleanest inputs. Register a minimum worthwhile incremental effect before outcomes and state its economic rationale. Avoid automatic parameter grids and unrestricted feature combinations.
+
+Evidence and validation
+
+For return ranking use the time series of per-date Spearman correlations between feature and forward peer-relative return, net performance of an implementable selection rule and incremental improvement over a fixed baseline. Inspect rank buckets, direction, decay and concentration. Report peer counts and ties. For small ETF panels use feasible groups or continuous ranks. For mean forecasts use paired loss improvement, for event probabilities use Brier score and calibration, for risk use variance or downside forecast loss, and for execution use realized cost forecast error. Never apply one return screen to all roles.
+
+Split chronologically by decision date across all securities. Fit imputation, learned scaling, weighting, sign choices, feature selection and hyperparameters inside training windows. Only use matured labels. Purge overlapping label windows and define any embargo. Compute same-date peer ranks only from information available then. Preserve cross-asset dependence by resampling whole dates in time blocks. Account for overlapping holdings and serial correlation. Report uncertainty, effective observations, regime dependence and sensitivity to influential dates or issuers.
+
+Calibrate the complete pipeline with null simulations and planted weak effects, including correlated predictors, conditional-only effects, stale inputs, missingness and transaction costs. Measure false promotions, power, sign recovery and leakage. Test invariance to changes in future data. Maintain trial counts across all formulas, horizons, signs, universes, benchmarks, combinations and revisions. Prespecify a family-level multiple-testing correction and use a selection-aware bootstrap or equivalent for searched ensembles. Record economically small and underpowered results separately. Preserve exploratory near misses. Authorize a retest on viewed dates only for a documented defect or explicitly exploratory extension. Apply repairs to favorable and unfavorable results alike.
+
+Start ensembles with equal-weight standardized ranks and a regularized linear model. Compare with a simple baseline, the strongest component chosen inside training, and a model with each family removed. Measure marginal forecast and net portfolio contributions, correlation, common exposures, tail dependence and stability across folds. Use nested chronological selection. Require evidence of incremental value from interactions over their separate inputs. An additive pair regression alone cannot establish conditional usefulness. Confirm frozen candidates prospectively on genuinely unseen permitted observations.
+
+Portfolio translation
+
+Simulate a $10,000 account with a long-only, unleveraged first implementation. Use a funded holdings ledger, constrained position count and weights, attainable share sizes, idle cash, overlap accounting and cash settlement. If testing daily five-session cohorts, allocate the same capital across cohorts, net orders at the portfolio level and prevent repeated use of capital. Measure turnover after netting. Include a preregistered entry versus retention band to test whether lower turnover preserves value.
+
+Compare against continuously held SPY, a feasible peer benchmark and a simple exposure-matched strategy with exposure chosen prospectively. Account for spreads, fees, commissions, price impact, slippage, financing, borrow and margin where relevant, dividends on appropriate dates, delisting proceeds and realistic fills. Stress costs and entry delays. Report gross and net results, break-even costs, drawdowns and limitations of daily marks. Maintain separate 50%, 30% and 20% maximum-drawdown rankings by robust net CAGR. Require independent confirmation and execution feasibility before admission. Maintain one aggregate $10,000 paper budget. Never place live orders. Keep order submission outside model control.
+
+Quality control and autonomy
+
+Build an independently reviewed reference set spanning positive, negative, blocked, invalid, conditional and ambiguous findings. Include genuine candidates described without explicit predictor names. Separate development examples from a locked evaluation set. Measure factual accuracy, unsupported claims, missed candidates, correct timing and direction, executable formula validity, duplicates and abstentions. Compare the old and new systems on identical examples. Do not use model self-grading as the sole acceptance criterion. Retain unmatched cases for review.
+
+Every three completed research tasks, stop new experiments, report, diagnose, adapt and resume if authorized. Distinguish administrative excerpts from empirical experiments in reporting. Convert supported review recommendations to linked work items, with acceptance tests and evidence. Require independent review before changing statistical gates or expanding permissions. Never let a recommendation silently alter an experiment already scored.
+
+Use Nemotron for routine reading, synthesis, proposals and critique. Use Python for numerical work, data checks, scheduling, duplicate detection, audit and reproducibility. Use Codex for independent methodology review, new operators and unusual failures. Keep local execution self-contained without automatic Codex or paid API calls. Retain one inference slot, four threads for generation and batching, bounded numerical-library concurrency, the 4,096-token context budget, thermal guard, fail-closed sensor logic, cooldowns and the 15-minute watchdog. Use compact evidence packets. Never cache earlier answers as facts. Respect manual stops and prevent overlapping workers.
+
+Never access sealed 2024–2025 market observations, including through warm-ups, adjusted series or broad downloads. Never transmit secrets, restricted data or account information to models or GitHub. Preserve the original experiments, failures, data-access history, trial ledger and archived extraction versions. Publish meaningful reviewed waves to kuruluu/Signal-Autoresearch, excluding raw datasets, local databases, credentials, weights and machine-specific logs.
+
+Acceptance and reporting
+
+Demonstrate a new candidate reaching a registered test without manually adding a predictor to engine.RULES. Show the source, formula, timing, controls, statistical result, cost-adjusted portfolio contribution and disposition. Verify a blocked case, a null case, a planted effect, a leakage attempt, duplicate detection, interrupted-task recovery and an automatic review that creates a useful follow-up. Show that a second run reproduces results without duplicating trials. If authorized market inputs are insufficient, name the exact missing fields and continue independent work.
+
+Report separate funnel counts for source records, mechanisms, distinct candidates, executable formulas, blocked studies, completed tests, independently confirmed effects and portfolio contributors. Track validated work per CPU-hour, cost of retries, elapsed time, memory and temperatures. A faster pipeline must preserve extraction quality, statistical integrity and CPU limits. Keep the dashboard and CODEX_HANDOFF.txt current. Continue autonomous research within the user's active authorization until paused or stopped.
+
+Research starting points
+
+Use these as design evidence. Check each paper's original population, horizon and implementation before transferring its findings.
+
+Gu, Kelly and Xiu — Empirical Asset Pricing via Machine Learning
+https://www.nber.org/papers/w25398
+Dai, Medhat, Novy-Marx and Rizova — Reversals and the Returns to Liquidity Provision
+https://www.nber.org/papers/w30917
+Novy-Marx — Backtesting Strategies Based on Multiple Signals
+https://www.nber.org/papers/w21329
+Harvey, Liu and Zhu — … and the Cross-Section of Expected Returns
+https://www.nber.org/papers/w20592
+Novy-Marx and Velikov — A Taxonomy of Anomalies and their Trading Costs
+https://www.nber.org/papers/w20721
+Ben-David, Franzoni and Moussawi — Do ETFs Increase Volatility?
+https://www.nber.org/papers/w20071
+Alpaca — Market Data FAQ and data plans
+https://docs.alpaca.markets/us/docs/market-data-faq
+https://docs.alpaca.markets/us/v1.1/docs/about-market-data-api

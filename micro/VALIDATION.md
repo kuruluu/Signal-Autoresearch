@@ -1,0 +1,42 @@
+# Sector pathway validation, 2026-12-13
+
+## Evidence lineage
+
+Cycles 359–366 record a retrospective transfer of price proximity to nine sector funds. The earlier monthly transfer failed its economic threshold. The five-session extension uses the formula in the [original registration](../research/replication_first/p06_sector_feasibility/REGISTRATION.txt). It was first run in an isolated integration fixture. All later replays use viewed observations.
+
+Nemotron's first synthesis N.sector-1.b599241730b280 recognized the rule but abstained and copied an adjustment audit into its falsification field. Preserve that abstention. The independent Python source compiler reads the original numerator, maximum window and ranking direction. Its child R1 proposes a distinct five-session extension and links trial sector-1.f15136360079f02b. This is not a free-form model discovery.
+
+Across 248 common decision dates from 2019-01-02 through 2023-11-28, mean rank IC was −0.03337. The paired difference vs 126-session momentum was −0.04231 with descriptive block interval [−0.08339, −0.00254]. Both halves were negative. There were 33 dates with ties. Average five-session gross returns rose from 0.235% for the highest group to 0.336% for the lowest. Reversing the sign after inspection would be a new search.
+
+| Annualized growth | No cost | 5 bp | 15 bp | 15 bp delayed |
+| --- | ---: | ---: | ---: | ---: |
+| Top three | 8.38% | 7.03% | 4.34% | 5.35% |
+| Retention band | 8.29% | 7.51% | 5.91% | 4.98% |
+| Momentum | 13.71% | 13.05% | 11.52% | 10.08% |
+| Equal basket | 13.75% | 13.64% | 13.45% | 13.56% |
+
+The stress account lost 32.38% peak to trough on daily marks. No positive break-even cost versus momentum appeared across the tested costs. SPY held with a 5 bp assumption earned 14.57% on open marks. The 90% allocation is a fixed exposure sensitivity. Neither SPY series is matched to realized invested weights. A lagged daily print, T+2 cash release assumption and possible price revisions limit interpretation. The simulated costs include all trading frictions in a single allowance. The study does not establish real fill quality.
+
+Run micro/reproduce.py with local authorized inputs to check [the saved result](sector_result.json). It compares all result fields by digest, the scalar rank and entitlement calculation against the vectorized calculation, and the stress ledger before liquidation against the existing P06 replay. Repeating an experiment does not provide independent market confirmation.
+
+The running worker completed H0698.0 between proposal and audit. The registered trial and full result digest matched the offline replay. Its verification step returned unsupported. Review 33 mentioned an October column from the unrelated shipping study. That recommendation does not apply to ETF prices. No statistical change was made.
+
+The secondary attribution used the last 170 decisions after a 78-decision burn-in. Adding proximity to a ridge model with momentum, risk and relative dollar volume increased mean rank IC from 0.0261 to 0.0475, while annualized growth at 15 bp fell from 13.69% to 12.15%. This viewed-sample discrepancy demonstrates why forecast contribution and implementation costs require separate checks. The regression can change the sign on proximity. It cannot rescue the prespecified positive standalone hypothesis.
+
+## Dividend provenance
+
+Cycles 664–669 document a prior-information timing audit and an archived portfolio reconstruction. The historical 1927–2011 difference was 33.24 bp monthly. The 132 months in 2012–2022 averaged 8.50 bp with an interval spanning zero. A second vintage supplied twelve 2023 months but failed the frozen overlap identity tolerance. No splice or rescore. See the [interpretation](../research/replication_first/dividend_month_audit/INTERPRETATION.txt) and [disposition](../research/replication_first/dividend_month_audit/DISPOSITION.txt). Reopen only with verified overlapping vintage or a newly registered constituent reconstruction. Estimate the expected month solely from prior distribution history available by formation. Realized ex-dates may determine earned cash only.
+
+## Synthetic and extraction checks
+
+The calibration script uses seeds 0–39 in each scenario, nine assets and 246 decisions with correlated nuisance predictors. Column two measures positive mean IC. The next two measure passing the statistical gate and additionally passing the stress portfolio gate.
+
+| Simulation | Correct positive direction | Statistical | Joint |
+| --- | ---: | ---: | ---: |
+| Null | 14/40 positive | 0/40 | 0/40 |
+| Weak | 40/40 | 0/40 | 0/40 |
+| Conditional | 40/40 | 40/40 | 40/40 |
+
+Forty draws give coarse resolution. Weak effects require more evidence. Do not loosen gates, discard the weak cases or interpret the conditional power as a realistic hit rate. These fixtures use simplified opening paths and do not exercise inference or corporate-action ingestion. Tests separately reject future and stale clocks, invalid units and missing inputs, and check forward invariance, interruption recovery and registration deduplication.
+
+Reference set SHA-256 880c9e58b87df0ab84fde931c516b131508b4a2d35fc7d6b67a0895037bceb06 identifies a reviewed regression set, not a blind holdout. On eight identical archived evaluation excerpts the original feature names covered eight study topics with five repeated strings. The later standalone names covered one. Grouped source retrieval covered eight with three additional momentum tags for BTC. Duplicate strings do not alone prove duplicate claims. This small comparison measures topic recovery only. Full factual grading, independent blind validation and prospective confirmation remain open.
