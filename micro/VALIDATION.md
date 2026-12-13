@@ -1,5 +1,17 @@
 # Sector pathway validation, 2026-12-13
 
+## Dated stock cohort
+
+The [December 2022 coverage audit](STOCK_COVERAGE_V1.md) recovered a dated secondary list of 503 security classes in 11 sectors. The [aggregate results](stock_coverage_result.json) cover 438 sessions through September 2023. Of 220,314 expected symbol-days, 331 lacked a bar and 141 had zero volume. The remaining 219,842 had positive open, close and volume. All 503 histories remain in the cohort. Six were incomplete.
+
+Two implementations agreed on the daily eligibility sets and exclusion counts for 187 formation sessions. The future-price checks found three unusable entry observations and eighteen unusable exit observations among 90,360 eligible symbol-decisions with mature clocks. These gaps affect four symbols. They include dated zero-volume bars. Never treat a carried price as a fill. No selection by full-period survival was applied.
+
+Historical mapping versus alternate literal ticker requests agreed on open, close and volume for 830 overlapping observations across eleven transitions. One when-issued transition had no overlap. A recycled symbol also appears in the action records. Matching vendor queries cannot verify issuer identity independently. Action counts describe distinct records returned by the endpoint, including events involving a roster company as acquirer. Do not mechanically apply every record to its shareholders.
+
+From the root, use micro/stock_source.py to acquire the registered batches, micro/stock_coverage.py --fetch-literal to freeze formation sets and micro/check_stock.py --fetch-literal to compare alternate symbols. Omit the flag on repeat checks. Use a checkpointed worker and authorized credentials for acquisition. Both checks run offline from the cache. No raw inputs, identifiers from the API or per-security eligibility logs are published.
+
+This supports a fixed-cohort exploratory study. It does not clear the full stock eligibility gate. Delisting proceeds, class-level identifiers, historical reclassifications, unresolved corporate actions and tradability at each gap still require review. No stock returns or performance were scored in this audit.
+
 ## Evidence lineage
 
 Cycles 359–366 record a retrospective transfer of price proximity to nine sector funds. The earlier monthly transfer failed its economic threshold. The five-session extension uses the formula in the [original registration](../research/replication_first/p06_sector_feasibility/REGISTRATION.txt). It was first run in an isolated integration fixture. All later replays use viewed observations.

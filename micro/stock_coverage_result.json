@@ -1,0 +1,59 @@
+{
+  "version": "fixed-cohort-1",
+  "source": "2f8dc5efbfae2019b098e82a27451f56bc235846",
+  "roster_sha": "deeca477070fa5b1b83414a55c80d06991535cfd2b5f9304936da924b11c8332",
+  "input_digest": "4cee764e34d1ee62837fa37f3cd27df578b1b2f3719b31717cedfd9162af1d9f",
+  "symbols": 503,
+  "sectors": 11,
+  "start": "2022-01-03",
+  "end": "2023-09-29",
+  "sessions": 438,
+  "rows": 219983,
+  "complete": 497,
+  "empty": 0,
+  "partial": 6,
+  "action_counts": {
+    "cash_dividends": 2791,
+    "name_changes": 13,
+    "stock_mergers": 22,
+    "cash_mergers": 10,
+    "forward_splits": 14,
+    "spin_offs": 5,
+    "stock_and_cash_mergers": 5,
+    "stock_dividends": 1
+  },
+  "name_change_symbols": 12,
+  "literal_checks": 16,
+  "literal_differences": 8,
+  "formation_sessions": 187,
+  "min_daily": 498,
+  "max_daily": 502,
+  "first_daily": 501,
+  "last_daily": 498,
+  "excluded": {
+    "history": 161,
+    "small_peer_group": 0,
+    "price": 164,
+    "absent_or_invalid": 388
+  },
+  "eligible_with_mature_clocks": 90360,
+  "gaps": {
+    "exit": 18,
+    "entry": 3
+  },
+  "affected": 4,
+  "status": "exploratory static cohort, no scoring",
+  "reopen": "Verify issuer mappings, exits, sector changes, corporate action completeness and missing tradability before outcomes",
+  "alias_digest": "28a8a371aec3fa5ab9b3a9219942e83ac9969c8de93f4bded27e9fd9150b2978",
+  "alias_symbols": 12,
+  "preformation_symbol_collision_records": 1,
+  "alias_complete": 11,
+  "zero_volume": 141,
+  "no_bar": 331,
+  "alias_totals": {
+    "expected": 830,
+    "matched": 830,
+    "different": 0,
+    "missing": 0
+  }
+}
