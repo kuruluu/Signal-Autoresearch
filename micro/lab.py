@@ -250,6 +250,9 @@ def review_evidence(rows):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
             if "horizons" in result:
                 subset.update(gain=result["horizons"]["5"]["gain"],stress=result["incremental_cagr"]["15"])
+            if "statistics" in result and "total" in result["statistics"]:
+                subset.update(qlike_gain=result["statistics"]["total"]["gain"],
+                              forecast=result["forecast_screen"],portfolio=result["portfolio_screen"])
             if "interpretation" in result:
                 subset["hypothesis"]=result["interpretation"]["mechanism"]
             lines.append(key+" "+json.dumps(subset)[:310])
@@ -326,7 +329,10 @@ def report():
     groups["DATA_REQUIREMENTS"].insert(0,engine.PROTOCOL["limitations"])
     handoff = "Read MICRO_SIGNAL_RESEARCH_PLAN.md and MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt. Historical extracts are unverified proposals. "+status
     if enabled():
-        handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(result,'$.horizons.5.gain') from experiments"))
+        handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(registration,'$.role'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
+        audit=pathway.proposal_audit.report(db)
+        save("SOURCE_AUDIT.json",json.dumps(audit,indent=2))
+        handoff+="\nSource quarantine (retain numerical results only): "+str([k for k,v in audit.items() if v["issues"]])
         handoff+="\nLatest reviews and evidence checks\n"+"\n".join(str(tuple(r)) for r in db.execute("select n,acceptance,coalesce(outcome,'pending') from checks order by n desc limit 2"))
         handoff+="\nSee micro/IMPLEMENTATION.md and local TRIALS.json for protocols and results."
         save("TRIALS.json",json.dumps([dict(r) for r in db.execute("select * from experiments")],indent=2))

@@ -25,4 +25,6 @@ Transfer version 1 uses approved evidence groups and a restricted grammar. The m
 
 ## Limits
 
+The risk branch is a separate deterministic research registration. Run micro/check_risk.py with the worker checkpointed to exercise the synthetic controls, queue and verification on a disposable database. Inspect micro/proposal_audit.py for retrospective minimum-field checks on generic model proposals. The dashboard lists quarantined attempts. New generic responses with missing inputs, conditions, cited cycles or measurable rejection criteria stay unscored. Structural acceptance alone cannot demonstrate factual correctness.
+
 Eligibility is retrospective. No point-in-time broad stock roster is approved. The archived 15-issuer SEC pilot was restricted to metadata. Keep it out of return tests. The membership screener requires confirmed mapping, delistings, actions and classifications. Keep any protected inputs local. Future confirmation needs independently dated data and realistic quotes. No confirmed entries exist in the 50%, 30% or 20% rankings. All books simulate separate alternatives on the same $10,000 budget. No orders are sent.

@@ -10,6 +10,7 @@ import reference
 import evidence
 import dispatch
 import transfer
+import proposal_audit
 
 PROMPT="MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt"
 VERSION="sector-1"
@@ -45,6 +46,16 @@ def initialize(db,include_designs=True):
             explicit(db,key,json.loads(raw))
         seed(db,"p147_audit")
         if include_designs:
+            import risk
+            registration=risk.register()
+            trial=registration["id"]
+            task="N."+trial
+            if not db.execute("select 1 from experiments where id=?",(trial,)).fetchone():
+                db.execute("insert into experiments values(?,?,?,?,null)",
+                    (trial,registration["formula_hash"],json.dumps(registration),"data audit"))
+                db.execute("insert into attempts values(?,?,?,?)",
+                    (task,registration["evidence"],json.dumps(registration),trial))
+                add(db,task,None,"audit","crypto_asymmetry_audit",dict(trial=trial))
             for name in transfer.STUDIES:
                 packet=transfer.prepare(db,name)
                 if packet:
@@ -56,6 +67,8 @@ def initialize(db,include_designs=True):
 
 
 def auxiliary(db,parent,source,trial):
+    if trial.startswith("risk."):
+        return
     add(db,parent+".D1",parent,"diagnostics",source,dict(trial=trial,
         protocol="exploratory attribution 1, fixed ridge 25 and standardized ranks, 78 burn-in, 26 forward, purge one decision. No promotions"))
 
@@ -125,6 +138,7 @@ def run(db,key,p,ask):
         menu=["high","skip"] if source=="p06_sector_feasibility" else list(MENU)
         prompt=("Propose ONE new exploratory five-session US sector ETF ranking transfer from these historical facts. "
             "Choose kind and direction (+ means buy highest raw score). Use abstain if unrelated, blocked for missing inputs. "
+            "Identify a plausible confound, condition (all dates allowed), measurable falsifier and daily price inputs. "
             "Do not claim original study tested this transfer. Cite a supplied cycle in mechanism. "
             +str({k:MENU[k] for k in menu})+"\n"+compact(p["facts"]))
         choices=dict(kind=menu+["abstain","blocked"],direction=["+","-"])
@@ -134,8 +148,9 @@ def run(db,key,p,ask):
             return dict(status="blocked",reopen=reply["required"],interpretation=reply)
         if kind=="abstain":
             return dict(status="retired",interpretation=reply)
-        if any(len(v)>45 and v in prompt for v in (reply["alternative"],reply["condition"],reply["falsification"])):
-            return dict(status="inconclusive",interpretation=reply,needs_review="Copied explanation")
+        reasons=proposal_audit.issues(reply,p["facts"])
+        if reasons:
+            return dict(status="inconclusive",interpretation=reply,needs_review=reasons)
         tree=formula.canonical(formula.expression(kind))
         return dict(status="data audit",interpretation=reply,kind=kind,sign=1 if reply["direction"]=="+" else -1,
                     formula=tree,formula_hash=formula.digest(tree),family=kind,
@@ -171,6 +186,18 @@ def run(db,key,p,ask):
                 checked.append(task)
         return dict(needs_review=checked,retrieve=sorted(set(recover)),acceptance=p["acceptance"])
     reg=json.loads(db.execute("select registration from experiments where id=?",(p["trial"],)).fetchone()[0])
+    if reg.get("role")=="risk":
+        import risk
+        if reg!=risk.register() or stage not in ("score","verify"):
+            raise ValueError("risk registration drift")
+        result=risk.run()
+        if stage=="score":
+            return result
+        prior=json.loads(db.execute("select result from tasks where id=?",(p["parent"],)).fetchone()[0])
+        if prior!=result:
+            raise ValueError("risk replay mismatch")
+        return dict(status="promising" if result["forecast_screen"] and result["portfolio_screen"] else "inconclusive",
+                    trial=reg["id"],replay=formula.digest(result),gain=result["statistics"]["total"]["gain"])
     if stage=="diagnostics":
         import diagnostics
         return diagnostics.attribute(reg)
@@ -222,7 +249,7 @@ def record(db,key,p,r):
         add(db,key+".T",key,"score",source,dict(trial=trial))
     if stage=="score":
         add(db,key+".V",key,"verify",source,dict(trial=trial))
-    if stage=="verify":
+    if stage=="verify" and not trial.startswith("risk."):
         auxiliary(db,key,source,trial)
     status="verification" if stage=="score" else r["status"]
     db.execute("update experiments set status=?,result=case when ?='score' then ? else result end where id=?",

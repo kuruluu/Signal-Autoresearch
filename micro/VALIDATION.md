@@ -42,6 +42,23 @@ The skipped-period variant beat momentum by 0.43 percentage points at stress cos
 
 ## Synthetic and extraction checks
 
+### Downside shock risk forecast
+
+The worker completed the [registered five-session risk test](RISK_V1.md), scalar calculation and exact replay. The [result](risk_result.json) matched the isolated workflow. On 248 reused dates, giving losses three times the weight of gains worsened mean QLIKE by 0.02513. Both halves deteriorated. Removing the common daily sector move increased the deterioration to 0.02842. This result concerns the fixed weighting rule, not all asymmetric volatility models.
+
+| Lowest-risk portfolio, 15 bp | Annualized growth | Annualized volatility | Maximum drawdown |
+| --- | ---: | ---: | ---: |
+| Symmetric | 9.75% | 16.87% | 28.28% |
+| Downside weighted | 7.00% | 16.86% | 31.02% |
+| Downside weighted with retention | 9.15% | 17.22% | 31.11% |
+| Equal sector basket | 13.45% | 20.14% | 36.22% |
+
+Under one extra session of delay the downside rule earned 7.88% vs 9.27% symmetric, with slightly higher volatility. Neither risk contribution screen passed. Zero of 100 synthetic symmetric fixtures and all 100 strong downside-dependent fixtures cleared the forecast gate. The fixtures generate future variance directly from their designated predictor. This tests implementation and sensitivity under a favorable data-generating process, not realistic power.
+
+### Source audit exception
+
+Trial sector-1.e563d27fe9574a99 selected the skipped-strength by volatility interaction. The original model response omitted condition, required inputs, a falsification rule and a parent citation. The numerical result is preserved as a search attempt only. Its paired IC gain was 0.0275 with descriptive interval [−0.0248, 0.0785], and stressed net CAGR trailed momentum by 0.055 percentage points. No inference about the original low-beta study follows. The proposal audit quarantines the record without deleting the trial or its observations.
+
 ### Selection across ensemble variants
 
 The [registered comparison](SELECTION_V1.md) covered 112 related contrasts on the same 170 forward decisions. All earlier ensemble results reproduced. Momentum was the strongest training-selected component in each of seven joint-model folds. The six-feature ridge increased average IC from 0.0052 to 0.0338 but reduced stressed annual growth from 11.00% to 4.51%. Equal ranks earned 3.03% and the funded basket earned 13.37%. Removing price proximity improved ridge growth to 7.41%. No variant qualifies.

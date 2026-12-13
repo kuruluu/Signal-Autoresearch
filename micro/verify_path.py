@@ -6,6 +6,7 @@ import lab
 import pathway
 import formula as f
 import transfer
+import proposal_audit
 import numpy as np
 
 
@@ -43,11 +44,19 @@ def controls():
 
 
 def mock(key,prompt,fields,choices):
-    return {k:{"kind":"abstain" if "George" in prompt else "high","direction":"+"}.get(k,"fixture") for k in fields}
+    return dict(kind="abstain" if key.endswith(f.digest("p06_sector_feasibility")[:14]) else "high",direction="+",
+                mechanism="Cycle 358 price anchoring",alternative="sector exposure",
+                condition="all eligible dates",falsification="no positive incremental IC",required="daily closes")
 
 
 def run():
     controls()
+    reply=mock("","",[],{})
+    assert not proposal_audit.issues(reply,{"358":"Source text"})
+    for field in ("condition","falsification","required","mechanism","alternative"):
+        assert proposal_audit.issues(dict(reply,**{field:"none"}),{"358":"Source text"})
+    assert proposal_audit.issues(reply,{"359":"Wrong cycle"})
+    assert proposal_audit.issues(dict(reply,kind="pressure"),{"358":"Source text"})
     db=sqlite3.connect(":memory:")
     db.row_factory=sqlite3.Row
     lab.db.backup(db)
@@ -90,6 +99,7 @@ def run():
         pathway.seed(db,"p06_audit")
         lab.step(row=db.execute("select * from tasks where json_extract(packet,'$.source')='p06_audit' and id like 'N.%'").fetchone())
         assert db.execute("select count(*) from experiments").fetchone()[0]==1
+        assert db.execute("select count(*) from attempts where trial is not null").fetchone()[0]==2
         lab.step(row=db.execute("select * from tasks where id like 'N.%' and json_extract(packet,'$.stage')='diagnostics'").fetchone())
         rows=db.execute("select id,result from tasks where status='done' order by finished desc limit 3").fetchall()
         pathway.follow(db,99999,rows)
