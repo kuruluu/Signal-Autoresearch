@@ -10,7 +10,7 @@ $scriptPath = Join-Path $PSScriptRoot 'lab.py'
 & $runtime $scriptPath $Action $Query
 if ($LASTEXITCODE -ne 0) {exit $LASTEXITCODE}
 if ($Action -in 'start','resume') {
-    $running = Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like "*$scriptPath*worker*" }
+    $running = Get-CimInstance Win32_Process -Filter "Name='python.exe' OR Name='pythonw.exe'" | Where-Object { $_.CommandLine -like "*$scriptPath*worker*" }
     if (!$running) {
         Start-Process -WindowStyle Hidden -FilePath $runtime -ArgumentList @('-u',('"' + $scriptPath + '"'),'worker') -RedirectStandardOutput "$PSScriptRoot\state\worker.log" -RedirectStandardError "$PSScriptRoot\state\worker.err"
     }

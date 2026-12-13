@@ -321,6 +321,13 @@ def wait_for_model(server):
     server.terminate()
     raise TimeoutError("Model startup")
 
+def wait_for_shutdown(server):
+    while server.poll() is None:
+        try:
+            server.wait(timeout=10)
+        except subprocess.TimeoutExpired:
+            put("activity","waiting for model shutdown")
+
 def worker():
     with (STATE/"worker.lock").open("a+b") as lock:
         lock.seek(0)
@@ -375,14 +382,14 @@ def worker():
                     if guard.event.is_set():
                         guard.close()
                         if server is not None:
-                            server.wait(timeout=10)
+                            wait_for_shutdown(server)
                         server = None
                         put("activity","cooldown "+guard.reason)
                         report()
                         continue
                     if get("activity")=="benchmarking" and server is not None:
                         server.terminate()
-                        server.wait(timeout=10)
+                        wait_for_shutdown(server)
                     failures += 1
                     put("activity","retry "+type(exc).__name__)
                     report()
