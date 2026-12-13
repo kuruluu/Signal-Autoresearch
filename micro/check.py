@@ -7,8 +7,33 @@ from unittest.mock import patch
 
 import numpy as np
 import lab
+import thermal
+import time
+from unittest.mock import Mock
+
+def check_temperature():
+    with tempfile.TemporaryDirectory() as folder:
+        guard = thermal.Guard(Path(folder))
+        path = Path(folder)/"cpu.json"
+        assert not guard.ready()
+        for peak, margin, age in [(75,30,0),(55,15,0),(50,40,9)]:
+            path.write_text(json.dumps(dict(timestamp=time.time()-age, hottest=peak, package=50, margin=margin)))
+            server = Mock()
+            server.poll.return_value = None
+            guard.watch(server)
+            assert guard.event.wait(2)
+            guard.close()
+            server.terminate.assert_called_once()
+            assert guard.marker.exists()
+        path.write_text(json.dumps(dict(timestamp=time.time(), hottest=55, package=50, margin=35)))
+        with patch.object(thermal.time,"monotonic",side_effect=[1,120,121]):
+            assert not guard.ready()
+            assert not guard.ready()
+            assert guard.ready()
+        print("Overheat, low thermal margin, missing/stale readings and cooldown passed")
 
 def run():
+    check_temperature()
     lab.selftest()
     source = lab.db
     target = sqlite3.connect(":memory:")

@@ -16,11 +16,13 @@ import urllib.request as http
 import msvcrt
 import engine
 import catalog
+from thermal import Guard
 
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
 STATE = ROOT/"micro/state"
 STATE.mkdir(exist_ok=True)
+guard = Guard(STATE)
 PLAN = Path("MICRO_SIGNAL_RESEARCH_PLAN.md")
 HISTORY = Path("research/replication_first")
 MODEL = Path("D:/NemotronResearch")
@@ -183,6 +185,9 @@ def step(handler=perform):
         result = json.dumps(handler(row),allow_nan=False)
     except Exception as exc:
         with db:
+            if guard.event.is_set():
+                db.execute("update tasks set status='queued',tries=tries-1,error='cooldown' where id=?",(key,))
+                raise
             db.execute("update tasks set status=case when tries>=3 then 'failed' else 'queued' end,error=? where id=?",
                        (type(exc).__name__,key))
         raise
@@ -225,6 +230,8 @@ def report():
     ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(memory))
     status = f"{get('activity')} | requested {get('mode','stopped')} | {counts}\nLocal calls, successful, seconds, output tokens {stats}. Cloud calls 0. Estimated requests displaced {stats[1] or 0}."
     status += f"\nFree RAM {memory[2]/2**30:.1f} GiB · CPU inference · 1 slot · context {get('context','pending')} · benchmark {get('benchmark','pending')}"
+    condition, peak, margin = guard.sample()
+    status += f"\nCPU {condition}, peak {peak} C, thermal margin {margin} C, 4 threads"
     groups = collections.defaultdict(list)
     for row in db.execute("select * from tasks order by id"):
         key = row["id"]
@@ -286,10 +293,19 @@ def selftest():
 def serve():
     command = [str(MODEL/"runtime/llama-server.exe"),"-m",str(next(MODEL.glob("*00001*.gguf"))),
         "--offline","--host","127.0.0.1","--port","18972","-c","4096","-np","1",
-        "-t","10","-b","128","--no-repack","--cache-ram","0","--reasoning","off","--no-webui"]
+        "-t","4","-tb","4","-b","128","--no-repack","--cache-ram","0","--reasoning","off","--no-webui"]
     with (STATE/"server.log").open("ab") as log:
         server = subprocess.Popen(command,stdout=log,stderr=log,creationflags=subprocess.CREATE_NO_WINDOW,
             env={k:v for k,v in os.environ.items() if k.upper() in ("SYSTEMROOT","PATH","TEMP","TMP","WINDIR","USERPROFILE")})
+    guard.watch(server)
+    try:
+        return wait_for_model(server)
+    except BaseException:
+        if server.poll() is None:
+            server.terminate()
+        raise
+
+def wait_for_model(server):
     for _ in range(300):
         if server.poll() is not None:
             raise RuntimeError("Local server exited. Inspect server.log")
@@ -326,14 +342,22 @@ def worker():
                     put("activity","waiting for verified weights")
                     time.sleep(10)
                     continue
-                if server is None or server.poll() is not None:
-                    put("activity","loading local model")
-                    report()
-                    server = serve()
-                    put("activity","benchmarking")
-                    benchmark()
-                    report()
                 try:
+                    if server is None or server.poll() is not None:
+                        guard.close()
+                        if not guard.ready():
+                            activity = "waiting for cool CPU and fresh readings: "+guard.sample()[0]
+                            if get("activity") != activity:
+                                put("activity",activity)
+                                report()
+                            time.sleep(2)
+                            continue
+                        put("activity","loading local model")
+                        report()
+                        server = serve()
+                        put("activity","benchmarking")
+                        benchmark()
+                        report()
                     review()
                     if not db.execute("select 1 from tasks where id like 'H%' and status in ('queued','running')").fetchone():
                         register()
@@ -348,6 +372,17 @@ def worker():
                     failures = 0
                     report()
                 except Exception as exc:
+                    if guard.event.is_set():
+                        guard.close()
+                        if server is not None:
+                            server.wait(timeout=10)
+                        server = None
+                        put("activity","cooldown "+guard.reason)
+                        report()
+                        continue
+                    if get("activity")=="benchmarking" and server is not None:
+                        server.terminate()
+                        server.wait(timeout=10)
                     failures += 1
                     put("activity","retry "+type(exc).__name__)
                     report()
@@ -355,6 +390,7 @@ def worker():
                         raise
                     time.sleep(5)
         finally:
+            guard.close()
             if server and server.poll() is None:
                 server.terminate()
             put("pid","")

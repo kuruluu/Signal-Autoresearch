@@ -1,5 +1,10 @@
-param([ValidateSet('init','test','start','pause','resume','status','stop','search')][string]$Action='status',[string]$Query)
+param([ValidateSet('init','test','start','pause','resume','status','stop','search','sensor')][string]$Action='status',[string]$Query)
 $ErrorActionPreference='Stop'
+if ($Action -eq 'sensor') {
+    $sensorPath = Join-Path $PSScriptRoot 'temperature.ps1'
+    Start-Process -FilePath "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe" -WindowStyle Hidden -Verb RunAs -ArgumentList @('-NoProfile','-ExecutionPolicy','Bypass','-File',('"' + $sensorPath + '"'))
+    return
+}
 $runtime = "$env:USERPROFILE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe"
 $scriptPath = Join-Path $PSScriptRoot 'lab.py'
 & $runtime $scriptPath $Action $Query
