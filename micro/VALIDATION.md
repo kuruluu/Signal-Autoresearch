@@ -42,6 +42,23 @@ The skipped-period variant beat momentum by 0.43 percentage points at stress cos
 
 ## Synthetic and extraction checks
 
+### Selection across ensemble variants
+
+The [registered comparison](SELECTION_V1.md) covered 112 related contrasts on the same 170 forward decisions. All earlier ensemble results reproduced. Momentum was the strongest training-selected component in each of seven joint-model folds. The six-feature ridge increased average IC from 0.0052 to 0.0338 but reduced stressed annual growth from 11.00% to 4.51%. Equal ranks earned 3.03% and the funded basket earned 13.37%. Removing price proximity improved ridge growth to 7.41%. No variant qualifies.
+
+The first bootstrap rejected 10 of 100 null families and 92 of 1,000 on a second run at nominal 5%. Its [estimates and intervals](selection_results.json) are preserved for diagnosis only. The [prespecified repair](SELECTION_V2.md) compared synchronized block signs on the identical 112 contrasts. The smallest [adjusted p value](sign_results.json) was 0.5481. Neither positive ranking gain nor positive growth gain survived selection adjustment.
+
+| Calibration per 1,000 families of 12 | Null families flagged | Strong shifts detected | Weak shifts detected |
+| --- | ---: | ---: | ---: |
+| Shared shocks | 57 | 969 | 24 |
+| Shared shocks and lagged dependence | 54 | 821 | 19 |
+
+The repair passed these simulated controls only. It assumes sign symmetry and independent blocks. The simulation does not prove those assumptions for market paths or calibrate the entire discovery process. Low power prevents ruling out small effects. Keep all dates exploratory.
+
+For serial offline reproduction run micro/selection.py, micro/check_selection.py --extended and micro/block_sign.py with authorized local data and the worker checkpointed. The joint test is an offline review of the frozen wave. Later candidate searches require a new versioned family.
+
+### Individual designs
+
 The calibration script uses seeds 0–39 in each scenario, nine assets and 246 decisions with correlated nuisance predictors. Column two measures positive mean IC. The next two measure passing the statistical gate and additionally passing the stress portfolio gate.
 
 | Simulation | Correct positive direction | Statistical | Joint |

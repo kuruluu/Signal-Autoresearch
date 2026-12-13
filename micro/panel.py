@@ -79,7 +79,7 @@ def labels(o,div,t,h):
     return (o[i+h]+div[i+h]-div[i])/o[i]-1
 
 
-def portfolio(data,t,x,bps,band=False,delay=0,basket=False):
+def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None):
     p,days,o,c,events,*_=data
     plans={}
     keep=[]
@@ -127,6 +127,8 @@ def portfolio(data,t,x,bps,band=False,delay=0,basket=False):
     if p is not None and bps==15 and not delay and not band and not basket:
         _,check=p.replay(days[:end],o,c,events,plans,cost,True)
         np.testing.assert_allclose(curve[:-1],check,rtol=1e-10)
+    if marks is not None:
+        marks.extend(curve)
     return dict(cagr=float((curve[-1]/10000)**(252/(len(curve)-2))-1),
         drawdown=float((1-curve/np.maximum.accumulate(curve)).max()),turnover=turnover,
         fees=turnover*cost,ending=curve[-1],cash=float(np.mean(weights)))
