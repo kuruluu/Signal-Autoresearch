@@ -37,6 +37,17 @@ def check_temperature():
 
 def check_extraction(db):
     db.execute("delete from tasks")
+    lab.enqueue("H0001.0",4,{"evidence":["study/ACCESS_AUDIT.txt"]})
+    lab.enqueue("H0002.0",4,{"evidence":["study/RESULTS.json"]})
+    lab.enqueue("H0003.0",5,{"evidence":["other/RESULTS.json"]})
+    assert lab.next_task()["id"]=="H0002.0"
+    db.execute("update tasks set tries=1 where id='H0002.0'")
+    assert lab.next_task()["id"]=="H0001.0"
+    db.execute("delete from tasks")
+    # Preserve the inclusive 92% cutoff, including unequal lengths.
+    assert extraction.similar("a"*23, "a"*27)
+    assert not extraction.similar("a"*23, "a"*28)
+    assert not extraction.similar("a"*23, "b"*23)
     def copycat(key,prompt,fields,choices=None):
         assert "Earlier note" not in prompt and "Unrelated signal" not in prompt
         return dict(sentence="1",stage="data audit",feature="Unrelated signal",headline="Two issuers matched")

@@ -104,7 +104,10 @@ class NoRedirect(http.HTTPRedirectHandler):
     def redirect_request(self,*args):
         raise ValueError("Redirect denied")
 
+last_inference_end = None
+
 def ask(key,prompt,fields,choices=None):
+    global last_inference_end
     if re.search(r"(?i)\b(?:sk-[\w-]{18,}|AKIA[A-Z0-9]{16}|(?:secret|api[_-]?key|authorization)\s*[:=])",prompt):
         raise ValueError("Sensitive packet")
     schema = {"type":"object","properties":{f:{"type":"string","minLength":1,"maxLength":180} for f in fields},
@@ -121,6 +124,9 @@ def ask(key,prompt,fields,choices=None):
             raise ValueError("Evidence exceeds extraction context")
         if not choices and get("compact")==key:
             prompt = prompt[:max(450,len(prompt)//2)]
+        # Limit sustained CPU duty even when the common instruction prefix is cached.
+        if last_inference_end is not None:
+            time.sleep(max(0, 1.5 - (time.monotonic() - last_inference_end)))
         result = local("/v1/chat/completions",dict(messages=[dict(role="user",content=prompt)],
             temperature=0,max_tokens=512,chat_template_kwargs={"enable_thinking":False},
             response_format={"type":"json_schema","json_schema":{"name":"reply","strict":True,"schema":schema}}))
@@ -140,6 +146,7 @@ def ask(key,prompt,fields,choices=None):
             put("compact",key)
         raise
     finally:
+        last_inference_end = time.monotonic()
         with db:
             db.execute("insert into calls values(?,?,?,?,?)",(start,key,time.time()-start,tokens,success))
 
@@ -174,8 +181,23 @@ def recover():
     with db:
         db.execute("update tasks set status=case when tries>=3 then 'failed' else 'queued' end,error='interrupted' where status='running'")
 
-def step(handler=perform):
-    row = db.execute("select * from tasks where status='queued' order by priority,tries,id limit 1").fetchone()
+def next_task():
+    # Keep registered priorities and retry order. Rank by evidence type only,
+    # independent of the direction or size of any reported effect.
+    return db.execute("""
+        SELECT * FROM tasks WHERE status='queued'
+        ORDER BY priority, tries, CASE
+            WHEN id NOT LIKE 'H%' THEN 0
+            WHEN json_extract(packet,'$.evidence') LIKE '%/results.json%'
+              OR json_extract(packet,'$.evidence') LIKE '%/interpretation.txt%' THEN 0
+            WHEN json_extract(packet,'$.evidence') LIKE '%/disposition.txt%'
+              OR json_extract(packet,'$.evidence') LIKE '%/verification.json%' THEN 1
+            ELSE 2 END, id LIMIT 1
+    """).fetchone()
+
+def step(handler=perform, row=None):
+    if row is None:
+        row = next_task()
     if not row:
         return False
     key = row["id"]
@@ -313,7 +335,8 @@ def selftest():
 def serve():
     command = [str(MODEL/"runtime/llama-server.exe"),"-m",str(next(MODEL.glob("*00001*.gguf"))),
         "--offline","--host","127.0.0.1","--port","18972","-c","4096","-np","1",
-        "-t","4","-tb","4","-b","128","--no-repack","--cache-ram","0","--reasoning","off","--no-webui"]
+        "-t","4","-tb","4","-b","64","--cache-prompt","--checkpoint-min-step","0",
+        "--poll","0","--poll-batch","0","--no-repack","--cache-ram","0","--reasoning","off","--no-webui"]
     with (STATE/"server.log").open("ab") as log:
         server = subprocess.Popen(command,stdout=log,stderr=log,creationflags=subprocess.CREATE_NO_WINDOW,
             env={k:v for k,v in os.environ.items() if k.upper() in ("SYSTEMROOT","PATH","TEMP","TMP","WINDIR","USERPROFILE")})
@@ -388,14 +411,14 @@ def worker():
                     review()
                     if not db.execute("select 1 from tasks where id like 'H%' and status in ('queued','running')").fetchone():
                         register()
-                    task = db.execute("select id from tasks where status='queued' order by priority,tries,id limit 1").fetchone()
+                    task = next_task()
                     if not task:
                         put("activity","idle, inspect failures or add registered work")
                         report()
                         time.sleep(60)
                         continue
                     put("activity","running "+task[0])
-                    step()
+                    step(row=task)
                     failures = 0
                     report()
                 except Exception as exc:

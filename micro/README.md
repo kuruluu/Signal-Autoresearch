@@ -8,6 +8,19 @@ The Windows launcher uses the bundled Python interpreter with NumPy. For a fresh
 
 ## Scope
 
+### Throughput check, December 13, 2026
+
+Three sequential replays of cycles 601, 602 and 603 used an isolated in-memory queue with the same extraction prompts, schema and checks. Both configurations used four threads, one slot and live thermal monitoring. Windows process CPU time includes the model server and the Python test client. Average utilization divides CPU seconds by elapsed seconds and 24 logical processors. Model loading and startup checks are excluded.
+
+| Configuration | Elapsed seconds | CPU seconds | Average utilization | Evaluated prompt tokens |
+| --- | ---: | ---: | ---: | ---: |
+| Original 128-token batch | 204.83 | 812.30 | 16.52% | 357 |
+| 64-token batch, prefix checkpoints, polling off, 1.5-second spacing | 185.79 | 720.06 | 16.15% | 229 |
+
+All three complete output records matched exactly. The first request slowed from 79.7 to 86.8 seconds. The next two each reused 64 more tokens. This small sequential sample measures warm server extraction only. Longer records, retries, reviews and cold starts may behave differently.
+
+The queue prioritizes results and interpretations within each existing priority and retry tier, then verification and disposition records. All excerpts remain eligible. The duplicate comparison uses upper bounds before computing the exact similarity ratio. Testing 3,720 historical text pairs produced identical decisions, including 748 positive comparisons, and reduced Python CPU time from 1.58 to 0.38 seconds.
+
 Run `powershell -NoProfile -ExecutionPolicy Bypass -File micro/run.ps1 audit` to compare every historical packet with its original cycle. The audit reports complete cycles separately from processed excerpts. CYCLE_FINDINGS.txt shows the original finding, the selected sentence and the model's headline (interpretation). Each model request sees only its own excerpt. Numeric tokens and overlapping terms are checked against the source. Repeated or unsupported headlines receive one isolated retry, then go to EXTRACTION_REVIEW.txt without creating a signal. A source match is a screening result. Human review is still needed to assess meaning, particularly direction, negation and scope.
 
 The migration on this workstation archived the original notes, reviews, links and signals in local v1 tables. The first three intermediate model tests are saved in v2_tasks. Current historical records use version 3. The audit excludes archived results.

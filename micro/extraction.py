@@ -1,4 +1,5 @@
 """Evidence-first historical extraction. Do not feed model notes back as evidence."""
+from difflib import SequenceMatcher
 import json
 import re
 
@@ -64,8 +65,14 @@ def extract(db, ask, key, packet):
 
 
 def similar(a,b):
-    from difflib import SequenceMatcher
-    return bool(a and b) and SequenceMatcher(None,normalize(a),normalize(b)).ratio() >= .92
+    if not a or not b:
+        return False
+    left, right = normalize(a), normalize(b)
+    # Even a perfect subsequence cannot score above this length bound.
+    if 2 * min(len(left),len(right)) < .92 * (len(left)+len(right)):
+        return False
+    match = SequenceMatcher(None,left,right)
+    return match.quick_ratio() >= .92 and match.ratio() >= .92
 
 
 def supported(note,text):
