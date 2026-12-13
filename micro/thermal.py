@@ -5,8 +5,10 @@ import threading
 import time
 
 
-def read(path, now):
+def read(path, now=None):
     data = json.loads(path.read_bytes())
+    if now is None:
+        now = time.time()
     values = [data[k] for k in ("package", "hottest", "margin", "timestamp")]
     if not all(type(x) in (int, float) and math.isfinite(x) for x in values):
         raise ValueError("Invalid telemetry")
@@ -34,11 +36,20 @@ class Guard:
         self.marker = folder/"cooldown"
 
     def sample(self):
-        try:
-            temp, margin = read(self.folder/"cpu.json", time.time())
-            return state(temp, margin), temp, margin
-        except (OSError, ValueError, TypeError, KeyError):
-            return "sensor unavailable", None, None
+        # Windows may briefly deny reads during atomic replacement. Retry only
+        # file access errors. Never accept stale, malformed or hot samples.
+        for attempt in range(4):
+            try:
+                temp, margin = read(self.folder/"cpu.json")
+                return state(temp, margin), temp, margin
+            except OSError as exc:
+                self.detail = type(exc).__name__
+                if attempt < 3:
+                    time.sleep(0.08)
+            except (ValueError, TypeError, KeyError) as exc:
+                self.detail = str(exc)
+                break
+        return "sensor unavailable", None, None
 
     def ready(self):
         condition, _, _ = self.sample()
@@ -62,6 +73,8 @@ class Guard:
                 condition, temp, margin = self.sample()
                 if condition not in ("cool","warm"):
                     self.reason = f"{condition} peak={temp} margin={margin}"
+                    if temp is None:
+                        self.reason += " " + self.detail
                     self.event.set()
                     server.terminate()
                     self.marker.write_text(self.reason)

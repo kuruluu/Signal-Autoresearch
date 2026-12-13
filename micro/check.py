@@ -26,6 +26,8 @@ def check_temperature():
             server.terminate.assert_called_once()
             assert guard.marker.exists()
         path.write_text(json.dumps(dict(timestamp=time.time(), hottest=55, package=50, margin=35)))
+        with patch.object(Path,"read_bytes",side_effect=[PermissionError(),path.read_bytes()]):
+            assert guard.sample() == ("cool",55,35)
         with patch.object(thermal.time,"monotonic",side_effect=[1,120,121]):
             assert not guard.ready()
             assert not guard.ready()
@@ -40,6 +42,16 @@ def run():
     target.row_factory = sqlite3.Row
     source.backup(target)
     lab.db = target
+    with target:
+        target.execute("delete from tasks")
+        lab.enqueue("interrupted",1,{})
+    lab.guard.event.set()
+    try:
+        lab.step(lambda row: (_ for _ in ()).throw(ConnectionResetError()))
+    except ConnectionResetError:
+        assert tuple(target.execute("select status,tries,error from tasks").fetchone()) == ("queued",0,"cooldown")
+    finally:
+        lab.guard.event.clear()
     with tempfile.TemporaryDirectory() as folder:
         lab.STATE = Path(folder)
         with target:

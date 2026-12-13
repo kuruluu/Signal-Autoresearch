@@ -187,9 +187,9 @@ def step(handler=perform):
         with db:
             if guard.event.is_set():
                 db.execute("update tasks set status='queued',tries=tries-1,error='cooldown' where id=?",(key,))
-                raise
-            db.execute("update tasks set status=case when tries>=3 then 'failed' else 'queued' end,error=? where id=?",
-                       (type(exc).__name__,key))
+            else:
+                db.execute("update tasks set status=case when tries>=3 then 'failed' else 'queued' end,error=? where id=?",
+                           (type(exc).__name__,key))
         raise
     with db:
         if handler is perform:
