@@ -1,0 +1,5 @@
+# Cash action reconciliation 1
+
+The initial stock reversal run used corporate actions returned for the 503 formation symbols. A separate query for all four successor symbols identified three 2023 cash entitlements not returned under the original tickers. Each has the same provider security identifier as the corresponding name-change record, including one entitlement dated before the ticker transition. This is an input defect, independent of measured signal performance.
+
+Preserve the first results. Before recomputing, freeze a correction to supplement cash dividends only for authenticated successor mappings with matching identifiers. Reject duplicated security-date entitlements. Apply to every horizon and both strides with no change to formation, outcomes, signs, missingness bounds or thresholds. Compare the independent ranking calculation and repeat exactly. The amended run supersedes the first on the same dates and contributes no independent replication. Other missing distributions, sector classifications and exit recoveries remain unverified.

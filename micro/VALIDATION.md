@@ -12,6 +12,23 @@ From the root, use micro/stock_source.py to acquire the registered batches, micr
 
 This supports a fixed-cohort exploratory study. It does not clear the full stock eligibility gate. Delisting proceeds, class-level identifiers, historical reclassifications, unresolved corporate actions and tradability at each gap still require review. No stock returns or performance were scored in this audit.
 
+## Stock reversal extension
+
+The subsequent [registered study](STOCK_REVERSAL_V1.md) tested a five-session loser rebound against 20-session strength within fixed sectors. The [initial result](stock_reversal_result.json) omitted three 2023 dividends reported under successor symbols. A [documented repair](STOCK_REVERSAL_REPAIR.md) matched the security identifiers and repeated all comparisons. Use the [corrected result](stock_reversal_repaired.json) for interpretation. Both runs represent one exploratory study. The original coverage audit and its static universe remain unchanged.
+
+| Horizon and stride in sessions | Decisions | Observed reversal IC | Observed gain over momentum | Gain bounds from unresolved outcomes |
+| --- | ---: | ---: | ---: | ---: |
+| 5 and 5, primary | 37 | −0.00368 | −0.00582 | −0.00972 to −0.00160 |
+| 1 and 5 | 37 | −0.00840 | 0.03485 | 0.03407 to 0.03601 |
+| 20 and 5 | 34 | −0.00850 | −0.01440 | −0.02956 to 0.00233 |
+| 5 and 1, overlapping | 181 | 0.00197 | 0.00331 | −0.00076 to 0.00749 |
+
+The primary comparison includes 18,406 observed outcomes and 17 unknowns, comprising 13 corporate action windows, one unusable entry and three unusable exits. No complete-case survival screen was applied. Conditioning on the supplied data, even the conservative upper bound missed the 0.02 gain floor. Time uncertainty is larger. The descriptive block envelope for the primary gain spans −0.0754 to 0.0597 with just nine complete four-decision blocks. The one-session contrast beat a negative comparator but its own IC was negative and it failed the stability screen. Do not switch the main horizon.
+
+For each group, write the rank correlation difference as a dot product of the difference of normalized forecast ranks and centered outcome ranks divided by the outcome rank norm. Each unknown pair contributes at most half the absolute difference in forecast weights to the numerator. The observed midrank norm bounds the denominator below because inserting names cannot shrink distances between observed ranks. The untied full norm bounds it above. The resulting bounds can be wider than the attainable range. They cover only identified missing labels, conditional on reported actions and valid observed prices.
+
+Run micro/check_reversal.py --fetch-successors with the authorized historical cache to acquire the four successor action histories. Subsequent runs are offline without the flag. The replay checks all 735 small tied and untied completions, independent pairwise sector ranks, future invariance, distribution timing and exact reproducibility. There is no portfolio test or ranking admission because unresolved cash flows and fills preclude a reliable ledger. This offline study is separate from worker funnel counts.
+
 ## Evidence lineage
 
 Cycles 359–366 record a retrospective transfer of price proximity to nine sector funds. The earlier monthly transfer failed its economic threshold. The five-session extension uses the formula in the [original registration](../research/replication_first/p06_sector_feasibility/REGISTRATION.txt). It was first run in an isolated integration fixture. All later replays use viewed observations.
