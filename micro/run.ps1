@@ -1,4 +1,4 @@
-param([ValidateSet('init','test','start','pause','resume','status','stop','search','sensor')][string]$Action='status',[string]$Query)
+param([ValidateSet('init','test','start','pause','resume','status','stop','search','sensor','audit')][string]$Action='status',[string]$Query)
 $ErrorActionPreference='Stop'
 if ($Action -eq 'sensor') {
     $sensorPath = Join-Path $PSScriptRoot 'temperature.ps1'

@@ -31,8 +31,8 @@ def record(db,key,packet,result):
         family = packet["source"]
         identifier = "candidate."+family+"."+re.sub("[^a-z0-9]","",feature.lower())[:90]
         db.execute("insert or ignore into signals values(?,?,?,?,?,?,?,?,?)",
-            (identifier,family,feature,"Proposed",result["mechanism"],"unverified historical extraction",
-             result["limitation"],str(packet["cycle"]),json.dumps(packet["evidence"])))
+            (identifier,family,feature,"Proposed",result["finding"],"unverified historical extraction",
+             result["interpretation"],str(packet["cycle"]),json.dumps(packet["evidence"])))
     elif key.startswith("D"):
         db.execute("insert or ignore into discoveries values(?,?,?)",(key,packet["parent"],json.dumps(result)))
         return

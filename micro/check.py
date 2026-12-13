@@ -8,6 +8,7 @@ from unittest.mock import patch
 import numpy as np
 import lab
 import thermal
+import extraction
 import time
 from unittest.mock import Mock
 
@@ -34,6 +35,33 @@ def check_temperature():
             assert guard.ready()
         print("Overheat, low thermal margin, missing/stale readings and cooldown passed")
 
+def check_extraction(db):
+    db.execute("delete from tasks")
+    def copycat(key,prompt,fields,choices=None):
+        assert "Earlier note" not in prompt and "Unrelated signal" not in prompt
+        return dict(sentence="1",stage="data audit",feature="Unrelated signal",headline="Two issuers matched")
+    for i,text in enumerate(["Only two issuers matched.", "No release dates were covered."]):
+        key = f"H{i}"
+        packet = dict(cycle=i,excerpt=text)
+        result = extraction.extract(db,copycat,key,packet)
+        assert result["feature"]=="none" and result["finding"]==text
+        assert bool(result["interpretation"]) == (i==0)
+        assert (result["quality"]=="needs review") == (i==1)
+        lab.enqueue(key,1,packet)
+        db.execute("update tasks set status='done',result=? where id=?",(json.dumps(result),key))
+    try:
+        extraction.extract(db,copycat,key,packet)
+    except ValueError as exc:
+        assert "Repeated source" in str(exc)
+    else:
+        raise AssertionError("Duplicate evidence accepted")
+    assert not extraction.supported("50 issuers matched","Only two issuers matched.")
+    assert extraction.similar("Two issuers matched","Two issuers matched.")
+    for row in db.execute("select record from history"):
+        text = json.loads(row[0])["findings"]
+        assert "".join(extraction.chunks(text))==text
+    print("Duplicate rejection, cross-cycle isolation and source reconstruction passed")
+
 def run():
     check_temperature()
     lab.selftest()
@@ -42,6 +70,7 @@ def run():
     target.row_factory = sqlite3.Row
     source.backup(target)
     lab.db = target
+    check_extraction(target)
     with target:
         target.execute("delete from tasks")
         lab.enqueue("interrupted",1,{})
