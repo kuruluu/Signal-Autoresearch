@@ -248,6 +248,8 @@ def review_evidence(rows):
         result = json.loads(raw)
         if key.startswith("N."):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
+            if key.startswith("N.reviewed.") and "metrics" in result:
+                subset.update(role=result["role"],metrics=result["metrics"])
             if "horizons" in result:
                 subset.update(gain=result["horizons"]["5"]["gain"],stress=result["incremental_cagr"]["15"])
             if "statistics" in result and "total" in result["statistics"]:
@@ -332,6 +334,13 @@ def report():
         handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(registration,'$.role'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
         audit=pathway.proposal_audit.report(db)
         save("SOURCE_AUDIT.json",json.dumps(audit,indent=2))
+        studies=pathway.reviewed.report(db)
+        save("REVIEWED_STUDIES.json",json.dumps(studies,indent=2))
+        handoff+="\nOffline studies (replays, not new trials)"
+        for item in studies:
+            outcome=item["outcome"] or {}
+            state="source drift" if item["source_drift"] else item["state"]
+            handoff+="\n"+item["study"]+" "+state+" "+str(outcome.get("metrics",{}))
         handoff+="\nSource quarantine (retain numerical results only): "+str([k for k,v in audit.items() if v["issues"]])
         handoff+="\nLatest reviews and evidence checks\n"+"\n".join(str(tuple(r)) for r in db.execute("select n,acceptance,coalesce(outcome,'pending') from checks order by n desc limit 2"))
         handoff+="\nSee micro/IMPLEMENTATION.md and local TRIALS.json for protocols and results."

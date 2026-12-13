@@ -1,5 +1,11 @@
 # Local micro-signal worker
 
+## Running independently
+
+The local worker and its watchdog operate independently of the Codex conversation goal. They need the PC awake, local runtime, model, working temperature sensor and authorized files. The worker calls the local Nemotron server for extraction, proposals and review. Python handles registrations, scheduling, numerical tests and replay. No paid inference or automatic publishing is part of this loop. When the queue is exhausted it idles. New operators, data integrations and changes to statistical gates require independent engineering review.
+
+The stock reversal, liquidity and selection audits have separate entries in micro/state/REVIEWED_STUDIES.json. These replays are not new discoveries. The local worker recomputes them from the pinned caches without downloading data. Original and corrected outcomes stay linked in each manifest. Check micro/state/CODEX_HANDOFF.txt for status. A missing local file blocks the replay. After restoring the pinned file, the next worker startup schedules one retry. A changed manifest requires independent review. Run micro/check_reviewed.py while stopped to test integration on an isolated snapshot.
+
 Read [the master plan](../MICRO_SIGNAL_RESEARCH_PLAN.md) on each handoff. The worker verifies the plan digest before each task. A plan change requires review and a new init. Use the separate micro/state workspace for local records. The original cycle log remains the authority for historical evidence.
 
 From the project root in PowerShell, use `powershell -NoProfile -ExecutionPolicy Bypass -File micro/run.ps1 status`. Replace status with start, pause, resume, stop, test or search "Baltic". Pause and stop finish the current request. Resume after a reboot with start. Open micro/state/dashboard.html for summaries. Inspect worker.err and server.log on failure. A single worker lock protects the queue. Three consecutive exceptions stop the worker. Review terminal errors before requeuing. Avoid running init concurrently with a worker.

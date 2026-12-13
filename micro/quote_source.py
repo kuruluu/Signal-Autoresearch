@@ -88,7 +88,7 @@ def snapshot(day,client=None):
     path=CACHE/(day+".json")
     if not path.exists():
         if client is None:
-            raise FileNotFoundError(day)
+            raise FileNotFoundError(2,"Missing registered quote",str(path))
         CACHE.mkdir(exist_ok=True,parents=True)
         rows=retrieve(client,args)
         block={}

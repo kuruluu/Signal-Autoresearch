@@ -73,7 +73,7 @@ def batch(symbols,kind,client=None):
     path=ROOT/(kind+"_"+digest(request)[:18]+".json")
     if not path.exists():
         if client is None:
-            raise FileNotFoundError(path.name)
+            raise FileNotFoundError(2,"Missing registered batch",str(path))
         result={}
         seen=set()
         while True:

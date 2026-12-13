@@ -11,6 +11,7 @@ import evidence
 import dispatch
 import transfer
 import proposal_audit
+import reviewed
 
 PROMPT="MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt"
 VERSION="sector-1"
@@ -40,6 +41,9 @@ def initialize(db,include_designs=True):
     """)
     dispatch.install(db)
     with db:
+        reviewed.init(db)
+        if include_designs:
+            reviewed.plan(db,add)
         for source in ["p06_sector_feasibility",*BLOCK]:
             seed(db,source)
         for key,raw in db.execute("select id,packet from tasks where status='done' and id like 'N.%' and json_extract(packet,'$.stage')='synthesis'"):
@@ -122,6 +126,8 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="reviewed":
+        return reviewed.run(p)
     if stage=="design":
         return transfer.propose(p,key,ask)
     if stage=="source_rule":
@@ -225,6 +231,9 @@ def record(db,key,p,r):
     if not key.startswith("N."):
         return
     stage=p["stage"]
+    if stage=="reviewed":
+        reviewed.record(db,key,p,r)
+        return
     if stage=="check":
         for item in r["retrieve"]:
             seed(db,item)
@@ -243,6 +252,7 @@ def record(db,key,p,r):
                 db.execute("insert into experiments values(?,?,?,?,null)",(trial,fingerprint,json.dumps(r),"data audit"))
                 add(db,key+".A",key,"audit",source,dict(trial=trial))
         db.execute("insert or ignore into attempts values(?,?,?,?)",(key,p["evidence"],json.dumps(r),trial))
+        reviewed.link(db)
         return
     trial=p["trial"]
     if stage=="audit" and r["status"]=="registered":
@@ -270,7 +280,7 @@ def choose(db):
     last=db.execute("select id from tasks where status='done' order by finished desc limit 1").fetchone()
     queue="""select t.* from tasks t join stages s using(id) where t.status='queued'
         order by case when s.stage in ('audit','score','verify','diagnostics') then 0
-                      when s.stage in ('source_rule','design') then 1
+                      when s.stage in ('source_rule','design','reviewed') then 1
                       else 2 end,
           s.added + case when s.stage='check' then -900 else 0 end,t.rowid limit 1"""
     if n and n%5==0 and last and last[0].startswith("N."):
