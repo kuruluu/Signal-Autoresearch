@@ -104,22 +104,25 @@ class NoRedirect(http.HTTPRedirectHandler):
 def ask(key,prompt,fields):
     if re.search(r"(?i)\b(?:sk-[\w-]{18,}|AKIA[A-Z0-9]{16}|(?:secret|api[_-]?key|authorization)\s*[:=])",prompt):
         raise ValueError("Sensitive packet")
-    schema = {"type":"object","properties":{f:{"type":"string"} for f in fields},
+    schema = {"type":"object","properties":{f:{"type":"string","minLength":1,"maxLength":180} for f in fields},
               "required":fields,"additionalProperties":False}
     start = time.time()
     tokens = success = 0
     try:
         limit = int(get("context","4096"))
         budget = min(2400,limit-800)
-        prompt = prompt.encode()[:budget].decode(errors="ignore")
+        prompt = "Use at most 15 words per field. Return only the requested JSON.\n"+prompt.encode()[:budget].decode(errors="ignore")
         if get("compact")==key:
             prompt = prompt[:max(450,len(prompt)//2)]
         result = local("/v1/chat/completions",dict(messages=[dict(role="user",content=prompt)],
-            temperature=0,max_tokens=240,chat_template_kwargs={"enable_thinking":False},
+            temperature=0,max_tokens=512,chat_template_kwargs={"enable_thinking":False},
             response_format={"type":"json_schema","json_schema":{"name":"reply","strict":True,"schema":schema}}))
         tokens = result["usage"]["completion_tokens"]
+        if result["choices"][0].get("finish_reason")=="length":
+            put("compact",key)
+            raise ValueError("Output incomplete")
         parsed = json.loads(result["choices"][0]["message"]["content"])
-        if set(parsed)!=set(fields) or not all(isinstance(v,str) and 0<len(v.strip())<=500 for v in parsed.values()):
+        if set(parsed)!=set(fields) or not all(isinstance(v,str) and 0<len(v.strip())<=180 for v in parsed.values()):
             raise ValueError("Invalid fields")
         success = 1
         return parsed
