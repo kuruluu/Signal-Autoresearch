@@ -1,5 +1,21 @@
 # Sector pathway validation, 2026-12-13
 
+## Quoted liquidity
+
+The [frozen liquidity study](LIQUIDITY_V1.md) used historical SIP quotes from nine sector ETFs immediately before 09:35 New York time. The bounded sampler retained the final update before the cutoff. It never substituted an earlier quote when the last was invalid. Of 909 sampled instrument-times, 905 had valid two-sided quotes and four were locked or crossed. Valid updates had median age 0.012 seconds and maximum age 1.925 seconds. Requiring nine valid names left 97 of 101 dates. The model used 12 observations for the initial median and 20 more for initial estimation. Evaluation covered 65 dates and 585 instrument-times. This is one market sample with common shocks.
+
+| Forecast | Mean absolute error in half-spread bp | Error in the most expensive quarter |
+| --- | ---: | ---: |
+| Trailing 12-sample median | 0.19417 | 0.30624 |
+| Median with volatility | 0.19521 | 0.30625 |
+| Median with volatility and relative dollar volume | 0.19606 | 0.30869 |
+
+The full model missed the minimum 0.05 bp improvement. Its errors increased against both controls in each chronological half. Leaving out any individual ETF from the loss comparison did not change the sign. These are errors in forecasting quoted costs. They are not realized order costs, nor grounds to reduce existing cost stresses. Fill depth, latency, price impact and quote validity during an actual order remain unresolved. Nothing was traded.
+
+The [saved result](liquidity_result.json) includes coverage, input hashes, annual errors, paired comparisons and synchronized sign sensitivities. The scalar normal-equation calculation agreed with the vector implementation. None of 100 null fixtures and all 100 deliberately strong volume-driven fixtures passed. Timing tests exercised daylight saving time, pagination, boundary exclusion, stale and invalid updates and future invariance. Synthetic success gives no guarantee of power for weak effects.
+
+For reproduction, run micro/quote_source.py once with authorized credentials, then micro/check_liquidity.py offline while the inference worker is checkpointed. The acquisition command uses the [historical quote API](https://docs.alpaca.markets/us/reference/stockquotesingle-1) and the multi-symbol route. Restricted last updates stay in ignored local storage. This independent study is outside the worker's queue counts.
+
 ## Dated stock cohort
 
 The [December 2022 coverage audit](STOCK_COVERAGE_V1.md) recovered a dated secondary list of 503 security classes in 11 sectors. The [aggregate results](stock_coverage_result.json) cover 438 sessions through September 2023. Of 220,314 expected symbol-days, 331 lacked a bar and 141 had zero volume. The remaining 219,842 had positive open, close and volume. All 503 histories remain in the cohort. Six were incomplete.
