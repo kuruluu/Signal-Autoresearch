@@ -22,8 +22,18 @@ try {
             margin = ($margin | Measure-Object Value -Minimum).Minimum
         }
         [IO.File]::WriteAllText("$output.new", ($sample | ConvertTo-Json -Compress))
-        if ([IO.File]::Exists($output)) { [IO.File]::Replace("$output.new",$output,"$output.bak") }
-        else { [IO.File]::Move("$output.new",$output) }
+        # A reader can briefly hold the file open without delete sharing.
+        # Preserve the sample timestamp and let the guard reject stale readings.
+        for ($attempt = 0; $attempt -lt 10; $attempt++) {
+            try {
+                if ([IO.File]::Exists($output)) { [IO.File]::Replace("$output.new",$output,"$output.bak") }
+                else { [IO.File]::Move("$output.new",$output) }
+                break
+            } catch [IO.IOException] {
+                if (($_.Exception.HResult -band 65535) -notin 32,33) { throw }
+                Start-Sleep -Milliseconds 80
+            }
+        }
         Start-Sleep -Seconds 2
     }
 } catch {

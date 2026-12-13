@@ -205,13 +205,29 @@ def register():
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
                     protocol=engine.PROTOCOL,digest=engine.DIGEST))
 
+def review_evidence(rows):
+    lines = []
+    for key, raw in rows:
+        result = json.loads(raw)
+        if not key.startswith("H") or "finding" not in result:
+            lines.append(key+" "+raw[:420])
+            continue
+        # The selected sentence is already contained in the original finding.
+        feature = result.get("feature","none")
+        label = result["stage"]
+        if feature != "none":
+            label += ", feature="+feature
+        note = result.get("interpretation") or "needs review"
+        lines.append(f"{key} [{label}] {result['finding']}\nHeadline: {note}")
+    return "\n".join(lines)
+
 def review():
     n = db.execute("select count(*) from tasks where status='done'").fetchone()[0]
     if not n or n%3 or db.execute("select 1 from reviews where n=?",(n,)).fetchone():
         return
     rows = db.execute("select id,result from tasks where status='done' order by finished desc limit 3").fetchall()
-    evidence = [r[0]+" "+r[1][:420] for r in rows]
-    note = ask("review","Review these exploratory notes for false positives, missed effects and data issues. Suggest one prospective repair or retain. Never change observed results. "+str(evidence),
+    evidence = review_evidence(rows)
+    note = ask("review","Review these exploratory notes for false positives, missed effects and data issues. Suggest one prospective repair or retain. Never change observed results. "+evidence,
                ["diagnosis","adaptation","retest"])
     weak = sum("none" == str(json.loads(r[1]).get("feature","")).strip().lower() for r in rows)
     policy = "Prioritize result-bearing evidence" if weak>=2 else "Retain registered criteria"
