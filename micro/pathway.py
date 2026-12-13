@@ -12,6 +12,8 @@ import dispatch
 import transfer
 import proposal_audit
 import reviewed
+import discovery
+import reassess
 
 PROMPT="MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt"
 VERSION="sector-1"
@@ -41,6 +43,9 @@ def initialize(db,include_designs=True):
     """)
     dispatch.install(db)
     with db:
+        reassess.init(db)
+        for trial,raw,diag in reassess.missing(db):
+            reassess.store(db,trial,discovery.etf(json.loads(raw),json.loads(diag)))
         reviewed.init(db)
         if include_designs:
             reviewed.plan(db,add)
@@ -141,12 +146,15 @@ def run(db,key,p,ask):
     if stage=="synthesis":
         if source in BLOCK:
             return dict(status="blocked",reopen=BLOCK[source])
-        menu=["high","skip"] if source=="p06_sector_feasibility" else list(MENU)
+        allowed=proposal_audit.compatible(p["facts"])
+        menu=list(allowed)
+        if not menu:
+            return dict(status="blocked",reopen="No matching operator in sector menu. Review source-specific design.")
         prompt=("Propose ONE new exploratory five-session US sector ETF ranking transfer from these historical facts. "
             "Choose kind and direction (+ means buy highest raw score). Use abstain if unrelated, blocked for missing inputs. "
             "Identify a plausible confound, condition (all dates allowed), measurable falsifier and daily price inputs. "
             "Do not claim original study tested this transfer. Cite a supplied cycle in mechanism. "
-            +str({k:MENU[k] for k in menu})+"\n"+compact(p["facts"]))
+            +str({k:(MENU[k],allowed[k][:3]) for k in menu})+"\n"+compact(p["facts"]))
         choices=dict(kind=menu+["abstain","blocked"],direction=["+","-"])
         reply=ask(key,prompt,["kind","direction","mechanism","alternative","condition","falsification","required"],choices)
         kind=reply["kind"]
@@ -155,6 +163,8 @@ def run(db,key,p,ask):
         if kind=="abstain":
             return dict(status="retired",interpretation=reply)
         reasons=proposal_audit.issues(reply,p["facts"])
+        if not set(allowed.get(kind,[])).intersection(re.findall(r"\b\d+\b",reply["mechanism"])):
+            reasons.append("cycle does not support operator")
         if reasons:
             return dict(status="inconclusive",interpretation=reply,needs_review=reasons)
         tree=formula.canonical(formula.expression(kind))
@@ -206,7 +216,8 @@ def run(db,key,p,ask):
                     trial=reg["id"],replay=formula.digest(result),gain=result["statistics"]["total"]["gain"])
     if stage=="diagnostics":
         import diagnostics
-        return diagnostics.attribute(reg)
+        result=diagnostics.attribute(reg)
+        return dict(result,discovery=discovery.etf(reg,result))
     if stage=="score":
         return panel.score(reg)
     original=json.loads(db.execute("select result from tasks where id=?",(p["parent"],)).fetchone()[0])
@@ -240,6 +251,7 @@ def record(db,key,p,r):
         db.execute("update checks set outcome=? where n=?",(json.dumps(r),p["n"]))
         return
     if stage=="diagnostics":
+        reassess.store(db,p["trial"],r["discovery"])
         return
     if stage in ("synthesis","source_rule","design"):
         if stage=="synthesis":
@@ -304,5 +316,5 @@ def summary(db):
         executable=db.execute("select count(*) from experiments where status not in ('blocked','data audit')").fetchone()[0],
         blocked=db.execute("select count(*) from tasks where id like 'N.%' and json_extract(result,'$.status')='blocked'").fetchone()[0],
         tests=verified,
-        confirmed=0,contributors=0,
+        **reassess.summary(db),
         retry_seconds=db.execute("select round(sum(seconds)) from calls where success=0").fetchone()[0])

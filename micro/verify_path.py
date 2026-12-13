@@ -80,7 +80,7 @@ def run():
             a,_,_=f.compute(r["formula"],arrays,dict.fromkeys(arrays,t))
             assert np.isfinite(a[-1]).all()
     with db:
-        for table in ("stages","checks","attempts","experiments"):
+        for table in ("stages","checks","attempts","experiments","screens_v2","forward_v2"):
             db.execute("drop table if exists "+table)
         db.execute("delete from tasks where id like 'N.%'")
     pathway.initialize(db,include_designs=False)

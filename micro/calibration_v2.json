@@ -1,0 +1,14 @@
+{
+  "null": {
+    "original40": 6,
+    "additional200": 48
+  },
+  "weak": {
+    "original40": 36,
+    "additional200": 192
+  },
+  "conditional": {
+    "original40": 40,
+    "additional200": 200
+  }
+}

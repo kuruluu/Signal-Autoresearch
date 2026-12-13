@@ -1,0 +1,121 @@
+{
+  "plan": "78dfb0c5cce6a4506a2d6d3c8b94a40d1354bf5135f7ca25c9598c107b3e4a11",
+  "primary_dates": 37,
+  "prior_exclusions": 590,
+  "source": "4cee764e34d1ee62837fa37f3cd27df578b1b2f3719b31717cedfd9162af1d9f",
+  "outcomes": {
+    "observed": 17865,
+    "corporate_action": 12,
+    "exit": 3,
+    "entry": 1
+  },
+  "studies": {
+    "P02_momentum": {
+      "available_ic": 0.024631345126410593,
+      "available_gain": 0.02192406997706017,
+      "paired_bounds": [
+        0.019230007455042254,
+        0.02476086314065873
+      ],
+      "residual_bounds": [
+        0.0189329715352019,
+        0.023802000685685644
+      ],
+      "lower_screen": {
+        "mean": 0.0189329715352019,
+        "halves": [
+          0.010098231602776751,
+          0.028258530352761768
+        ],
+        "blocks": 9,
+        "descriptive_se": 0.027221879926209183,
+        "watch": true
+      },
+      "leave_one_sector_lower": [
+        0.013220288682420924,
+        0.029463778836661562
+      ]
+    },
+    "P06_proximity": {
+      "available_ic": 0.014957924767943878,
+      "available_gain": 0.012250649618593453,
+      "paired_bounds": [
+        0.009680897082494236,
+        0.014636788309652055
+      ],
+      "residual_bounds": [
+        0.012157783941188483,
+        0.016851408113712107
+      ],
+      "lower_screen": {
+        "mean": 0.012157783941188485,
+        "halves": [
+          0.007852587124410894,
+          0.016702158358898156
+        ],
+        "blocks": 9,
+        "descriptive_se": 0.03793451232634031,
+        "watch": true
+      },
+      "leave_one_sector_lower": [
+        0.005878172891496422,
+        0.01950121976242772
+      ]
+    },
+    "P19_P172_low_beta": {
+      "available_ic": -0.02010299127996117,
+      "available_gain": -0.022810266429311592,
+      "paired_bounds": [
+        -0.02559318522918954,
+        -0.019903239981011484
+      ],
+      "residual_bounds": [
+        -0.018621758005417224,
+        -0.0141958050701003
+      ],
+      "lower_screen": {
+        "mean": -0.01862175800541722,
+        "halves": [
+          0.002085855288376658,
+          -0.04047979425997742
+        ],
+        "blocks": 9,
+        "descriptive_se": 0.042772151923966134,
+        "watch": false
+      },
+      "leave_one_sector_lower": [
+        -0.02658372907376707,
+        -0.013426033784858212
+      ]
+    },
+    "P28_low_volatility": {
+      "available_ic": -0.01642078952053549,
+      "available_gain": -0.01912806466988592,
+      "paired_bounds": [
+        -0.021607529401472026,
+        -0.01653547533737707
+      ],
+      "residual_bounds": [
+        -0.017963101243338185,
+        -0.014086694622805396
+      ],
+      "lower_screen": {
+        "mean": -0.017963101243338185,
+        "halves": [
+          -0.009926964968685786,
+          -0.026445689533249068
+        ],
+        "blocks": 9,
+        "descriptive_se": 0.04327974541150348,
+        "watch": false
+      },
+      "leave_one_sector_lower": [
+        -0.02469117577521341,
+        -0.012398505014252168
+      ]
+    }
+  },
+  "supplement": "34f754811c62d901524f8b032ad8c4358b8993fda5be91e4af8a76723c496447",
+  "additional_cash_actions": 3,
+  "correction": "successor cash actions 1"
+}

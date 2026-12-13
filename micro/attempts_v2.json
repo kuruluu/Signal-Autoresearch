@@ -1,0 +1,451 @@
+{
+  "N.sector-1.02057a8338a0b6": {
+    "source": "p105_liquid_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.0225b23d54214f": {
+    "source": "p73_causal_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.05254aa5ebcd06": {
+    "source": "p46_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.06375208b8f596": {
+    "source": "p45_timing_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.0b601e9f4fb056": {
+    "source": "p30_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.1784860e86cd56": {
+    "source": "p122_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.19a5f232fb6316": {
+    "source": "p121_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.1c158868ae253d": {
+    "source": "p53_calendar_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.1ec1d57ec46f9f": {
+    "source": "p74_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.1fd91804351626": {
+    "source": "p19_historical_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.2053065cf56c0f": {
+    "source": "p125_avoidance_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.20b9a99f509e74": {
+    "source": "p45_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.20e56a9d8a2f18": {
+    "source": "p28_transfer_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.24c4b266efb74c": {
+    "source": "p25_persistence_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.32b88fc5285570": {
+    "source": "p28_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.32f0dcd47e6668": {
+    "source": "p73_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.33ee048834ada6": {
+    "source": "p63_external_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.34ef9638894cd0": {
+    "source": "p25_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.371120e05c9973": {
+    "source": "p74_causal_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.374787a68ff878": {
+    "source": "p117_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.37b571c7ed66ff": {
+    "source": "p16_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.37f3bc924c8463": {
+    "source": "p46_etf_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.381106abbbaa4a": {
+    "source": "p79_transfer_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.38176509cf7759": {
+    "source": "p121_liquid_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.3faee093f4b27b": {
+    "source": "p45_strategy_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.4372040691a3c9": {
+    "source": "p125_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.452efa42e93815": {
+    "source": "p27_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.45e120dce9e6bc": {
+    "source": "preclosure",
+    "old": "blocked",
+    "route": "keep blocked",
+    "lexical_matches": {}
+  },
+  "N.sector-1.462d764c0271e0": {
+    "source": "p17_contemporary_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.4845f3feec7bb4": {
+    "source": "p120_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.4abf8693c409cd": {
+    "source": "p119_partial_001",
+    "old": "inconclusive",
+    "route": "manual source review",
+    "lexical_matches": {
+      "skip": [
+        "94"
+      ]
+    }
+  },
+  "N.sector-1.4ea11c88807d06": {
+    "source": "p118_strategy_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.528320cc448c37": {
+    "source": "p105_cost_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.5435e5b633a608": {
+    "source": "p07_baseline_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.5493e607002a2d": {
+    "source": "p49_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.5f053a0e5e1712": {
+    "source": "p28_convention_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.5f8368d643022c": {
+    "source": "research",
+    "old": "inconclusive",
+    "route": "manual source review",
+    "lexical_matches": {
+      "skip": [
+        "4"
+      ],
+      "reversal": [
+        "13"
+      ],
+      "strength": [
+        "4"
+      ]
+    }
+  },
+  "N.sector-1.620194351d4f62": {
+    "source": "p147_audit",
+    "old": "inconclusive",
+    "route": "manual source review",
+    "lexical_matches": {
+      "skip": [
+        "200"
+      ]
+    }
+  },
+  "N.sector-1.624a0b1c48f524": {
+    "source": "friday_earnings_audit",
+    "old": "blocked",
+    "route": "keep blocked",
+    "lexical_matches": {}
+  },
+  "N.sector-1.644730c2e0c5bb": {
+    "source": "p126_native_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.65ab3df5fa09a4": {
+    "source": "p82_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.69567dba7126bc": {
+    "source": "p172_audit",
+    "old": "data audit",
+    "route": "quarantine",
+    "lexical_matches": {}
+  },
+  "N.sector-1.7f529cdf54d1dc": {
+    "source": "p118_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.91349ce5c733dc": {
+    "source": "bz2007_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.9200fb4e59f205": {
+    "source": "p11_contemporary_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.959f52029185ef": {
+    "source": "fund_events",
+    "old": "blocked",
+    "route": "keep blocked",
+    "lexical_matches": {}
+  },
+  "N.sector-1.9832c5f6bb7d99": {
+    "source": "p18_external_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.a9fa05e763706d": {
+    "source": "p40_contemporary_002",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.ac1cdd5cca144e": {
+    "source": "p172_author_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.ac904d6dcea517": {
+    "source": "btc_hourly_predictability_audit",
+    "old": "inconclusive",
+    "route": "manual source review",
+    "lexical_matches": {
+      "skip": [
+        "692"
+      ]
+    }
+  },
+  "N.sector-1.afec530e47f7d8": {
+    "source": "p09_partial_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.b20ec5a5e0f9fa": {
+    "source": "stocks",
+    "old": "blocked",
+    "route": "keep blocked",
+    "lexical_matches": {}
+  },
+  "N.sector-1.b302ddbdc6a293": {
+    "source": "baltic_dry_equity_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.b370256094c9a8": {
+    "source": "p28_log_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.b599241730b280": {
+    "source": "p06_sector_feasibility",
+    "old": "retired",
+    "route": "preserve abstention",
+    "lexical_matches": {}
+  },
+  "N.sector-1.bea2117b4a816f": {
+    "source": "p07_optionality_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.c9898bb957714a": {
+    "source": "p04_liquid_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.d05c9b87bfe854": {
+    "source": "p09_original_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.d08df95c8f7006": {
+    "source": "p117_persistence_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.d12f42856e4fbc": {
+    "source": "bz2007_causal_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.d8af0cac5ca622": {
+    "source": "p02_audit",
+    "old": "inconclusive",
+    "route": "manual source review",
+    "lexical_matches": {
+      "skip": [
+        "130",
+        "131"
+      ]
+    }
+  },
+  "N.sector-1.d8f50a1adf6de1": {
+    "source": "p105_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.dbc3c95d0c1f9a": {
+    "source": "p123_liquid_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.e5fe9a2135df15": {
+    "source": "dividend_month_audit",
+    "old": "blocked",
+    "route": "keep blocked",
+    "lexical_matches": {}
+  },
+  "N.sector-1.efb1e0c8cd7d16": {
+    "source": "p02_liquid_001",
+    "old": "inconclusive",
+    "route": "manual source review",
+    "lexical_matches": {
+      "skip": [
+        "132"
+      ]
+    }
+  },
+  "N.sector-1.f6a798b23e49ee": {
+    "source": "p123_audit",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.f86afc572a65c7": {
+    "source": "p04_audit",
+    "old": "inconclusive",
+    "route": "manual source review",
+    "lexical_matches": {
+      "reversal": [
+        "118"
+      ]
+    }
+  },
+  "N.sector-1.fd9555bafc1ed2": {
+    "source": "p25_causal_001",
+    "old": "inconclusive",
+    "route": "no direct menu match",
+    "lexical_matches": {}
+  },
+  "N.sector-1.fdfb0df522b0ba": {
+    "source": "p124_partial_001",
+    "old": "data audit",
+    "route": "quarantine",
+    "lexical_matches": {}
+  }
+}

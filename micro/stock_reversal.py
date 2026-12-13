@@ -187,7 +187,7 @@ def reconcile(events,fetch=False):
     return augmented,h
 
 
-def run(repaired=False):
+def inputs(repaired=False):
     if src.digest((HERE/"STOCK_REVERSAL_V1.md").read_bytes().replace(b"\r\n",b"\n"))!=PROTOCOL:
         raise ValueError("plan drift")
     frozen=json.loads((HERE/"stock_coverage_result.json").read_text())
@@ -206,6 +206,11 @@ def run(repaired=False):
         extra=dict(supplement=h,additional_cash_actions=3,correction="successor cash actions 1")
     cash,structural=actions(sectors,events)
     data=days,bars,eligible,cash,structural
+    return data,frozen,extra
+
+
+def run(repaired=False):
+    data,frozen,extra=inputs(repaired)
     return dict(protocol=PROTOCOL,source=frozen["input_digest"],status="exploratory only",**extra,
                 rows="observed cases, lower bound, upper bound",columns="reversal IC, IC minus momentum",
                 tests={f"h{h}_step{stride}":evaluate(data,h,stride) for h,stride in ((5,5),(1,5),(20,5),(5,1))})

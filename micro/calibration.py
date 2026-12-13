@@ -11,7 +11,7 @@ import diagnostics
 import membership
 
 
-def simulate(mode,seed):
+def simulate(mode,seed,*,paths=False):
     rng=np.random.default_rng(seed)
     n=246
     t=np.arange(252,252+5*n,5)
@@ -35,6 +35,11 @@ def simulate(mode,seed):
     knots=np.vstack([np.full(9,50.),50*(1+y).cumprod(0)])
     o=knots[np.searchsorted(t+6,np.arange(len(c)),side="right")]
     y=panel.labels(o,np.zeros_like(c),t,5)
+    if paths:
+        controls=[base]
+        if mode=="conditional":
+            controls.extend([feature("reversal"),feature("risk")])
+        return x,y,controls
     score=panel.corr(x,y)
     diff=panel.interval(score-panel.corr(base,y))
     data=(None,[str(k) for k in range(len(c))],o,o,{},inputs,None,None)

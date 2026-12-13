@@ -333,6 +333,8 @@ def report():
     if enabled():
         handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(registration,'$.role'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
         audit=pathway.proposal_audit.report(db)
+        save("DISCOVERY_V2.json",json.dumps(pathway.reassess.reports(db),indent=2))
+        handoff+="\nSee micro/DETECTION_V2.md and DISCOVERY_V2.json. Watchlist entries are exploratory only."
         save("SOURCE_AUDIT.json",json.dumps(audit,indent=2))
         studies=pathway.reviewed.report(db)
         save("REVIEWED_STUDIES.json",json.dumps(studies,indent=2))
@@ -349,7 +351,7 @@ def report():
     save("PROPOSALS.txt","\n".join(r[0]+" "+r[1] for r in db.execute("select id,proposal from discoveries")))
     save("CODEX_HANDOFF.txt",handoff+"\n"+"\n".join(groups["METHODOLOGY_REVIEWS"][-2:]+groups["PROMISING_SIGNALS"][-2:]))
     page = '<meta charset=utf-8><meta http-equiv=refresh content=60><style>body{max-width:980px;margin:40px auto;font:16px system-ui;color:#183043}pre{white-space:pre-wrap;background:#edf5f5;padding:16px}</style><h1>Micro-signal research</h1>'
-    page += "<pre>"+html.escape(handoff)+"</pre><p>$10,000 · 50% / 30% / 20% drawdown rankings · No qualified entries</p>"
+    page += "<pre>"+html.escape(handoff)+"</pre><p>$10,000 · 50% / 30% / 20% drawdown limits</p>"
     page += "<pre>"+html.escape(str(dict(db.execute("select classification,count(*) from signals group by classification"))))+"</pre>"
     for name in "RESEARCH_PROGRESS CYCLE_FINDINGS EXTRACTION_REVIEW SIGNAL_CATALOGUE PROMISING_SIGNALS FAILED_HYPOTHESES SIGNAL_INTERACTIONS DATA_REQUIREMENTS METHODOLOGY_REVIEWS".split():
         save(name+".txt","\n".join(groups[name])+"\n")

@@ -7,8 +7,22 @@ import sqlite3
 EMPTY={"none","n/a","na","not available","unknown","unspecified","no","null","-"}
 
 
+def compatible(facts):
+    momentum=r"momentum|mom6m|intermediate.return|skip.month"
+    reversal=r"reversal|reversion|contrarian"
+    volatility=r"volatility|variance|realized risk"
+    patterns={"high":[r"52.week|252.day|prior high|high proximity|52w"],
+              "skip":[momentum],"reversal":[reversal],"strength":[momentum,volatility],
+              "pressure":[reversal,r"volume|order flow"],"liquidity":[reversal,volatility]}
+    matches={k:[n for n,v in facts.items() if n.isdigit() and all(re.search(p,v,re.I) for p in ps)]
+             for k,ps in patterns.items()}
+    return {k:v for k,v in matches.items() if v}
+
+
 def issues(reply,facts):
     reasons=[]
+    if reply.get("kind")=="pressure" and not any(re.search(r"volume|turnover|order flow",v,re.I) for v in facts.values()):
+        reasons.append("no volume mechanism in source")
     for field in ("mechanism","alternative","condition","falsification","required"):
         value=reply.get(field)
         if not isinstance(value,str) or not value.strip() or value.strip(" .").lower() in EMPTY:
