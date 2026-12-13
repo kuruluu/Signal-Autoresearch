@@ -9,6 +9,7 @@ import panel
 import reference
 import evidence
 import dispatch
+import transfer
 
 PROMPT="MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt"
 VERSION="sector-1"
@@ -26,7 +27,7 @@ MENU={"high":"close / trailing 252 close high","skip":"close[-21] / close[-126]"
       "liquidity":"centered ranks of five-session price ratio times volatility"}
 
 
-def initialize(db):
+def initialize(db,include_designs=True):
     if hashlib.sha256(Path(PROMPT).read_bytes().replace(b"\r\n",b"\n")).hexdigest()!="e99b20be37e8f261ef464780e3415bf27140dd563e73241eb7d7d7a270bf9f06":
         raise ValueError("implementation mandate changed")
     db.executescript("""
@@ -43,6 +44,11 @@ def initialize(db):
         for key,raw in db.execute("select id,packet from tasks where status='done' and id like 'N.%' and json_extract(packet,'$.stage')='synthesis'"):
             explicit(db,key,json.loads(raw))
         seed(db,"p147_audit")
+        if include_designs:
+            for name in transfer.STUDIES:
+                packet=transfer.prepare(db,name)
+                if packet:
+                    add(db,"N.transfer1."+name,None,"design",name,packet)
         for row in db.execute("select distinct json_extract(packet,'$.source') from tasks where id like 'H%' and status='done'"):
             seed(db,row[0])
         for row in db.execute("select id,source,packet from (select stages.id,stages.source,tasks.packet from stages join tasks using(id) where stages.stage='verify' and tasks.status='done')"):
@@ -103,6 +109,8 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="design":
+        return transfer.propose(p,key,ask)
     if stage=="source_rule":
         tree=formula.canonical(["ratio","close",["max","close",p["window"]]])
         return dict(status="data audit",kind="high",sign=1,formula=tree,formula_hash=formula.digest(tree),
@@ -157,7 +165,7 @@ def run(db,key,p,ask):
                     recover.append(json.loads(row[0])["source"])
             elif task.startswith("N.") and json.loads(row[1]).get("interpretation"):
                 source_text=" ".join(json.loads(row[0]).get("facts",{}).values())
-                if any(len(v)>45 and v in source_text for v in json.loads(row[1])["interpretation"].values()):
+                if any(isinstance(v,str) and len(v)>45 and v in source_text for v in json.loads(row[1])["interpretation"].values()):
                     checked.append(task)
             elif task.startswith("N.") and json.loads(row[1]).get("status")=="blocked":
                 checked.append(task)
@@ -197,7 +205,7 @@ def record(db,key,p,r):
         return
     if stage=="diagnostics":
         return
-    if stage in ("synthesis","source_rule"):
+    if stage in ("synthesis","source_rule","design"):
         if stage=="synthesis":
             explicit(db,key,p)
         trial=None
@@ -234,8 +242,10 @@ def choose(db):
     n=db.execute("select count(*) from tasks where status='done' and id like 'N.%'").fetchone()[0]
     last=db.execute("select id from tasks where status='done' order by finished desc limit 1").fetchone()
     queue="""select t.* from tasks t join stages s using(id) where t.status='queued'
-        order by s.added + case s.stage when 'source_rule' then -1200 when 'verify' then -900 when 'score' then -850
-        when 'audit' then -800 when 'check' then -480 when 'diagnostics' then -720 else 0 end,t.rowid limit 1"""
+        order by case when s.stage in ('audit','score','verify','diagnostics') then 0
+                      when s.stage in ('source_rule','design') then 1
+                      else 2 end,
+          s.added + case when s.stage='check' then -900 else 0 end,t.rowid limit 1"""
     if n and n%5==0 and last and last[0].startswith("N."):
         if n%20==0:
             other=db.execute("select * from tasks where status='queued' and (id like 'D.%' or id like 'S1.%') order by rowid limit 1").fetchone()

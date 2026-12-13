@@ -5,6 +5,7 @@ from unittest.mock import patch
 import lab
 import pathway
 import formula as f
+import transfer
 import numpy as np
 
 
@@ -51,11 +52,29 @@ def run():
     db.row_factory=sqlite3.Row
     lab.db.backup(db)
     lab.db=db
+    for name,variants in transfer.MODIFIERS.items():
+        packet=transfer.prepare(db,name)
+        assert packet
+        for modifier in [*variants,"abstain"]:
+            def fixture(key,prompt,fields,choices):
+                assert len(prompt.encode())<2100
+                return dict(modifier=modifier,alternative="sector beta",falsifier="unstable sign",
+                            mechanism="price pressure unwinds after temporary sales")
+            r=transfer.propose(packet,"fixture",fixture)
+            if modifier=="abstain":
+                assert r["status"]=="retired"
+                continue
+            assert (r["kind"],r["sign"])==variants[modifier]
+            x=np.random.default_rng(374).lognormal(size=(300,9))
+            t=np.broadcast_to(np.arange(len(x))[:,None],x.shape)
+            arrays=dict(close=x,volume=x+1,dollar=x*(x+1))
+            a,_,_=f.compute(r["formula"],arrays,dict.fromkeys(arrays,t))
+            assert np.isfinite(a[-1]).all()
     with db:
         for table in ("stages","checks","attempts","experiments"):
             db.execute("drop table if exists "+table)
         db.execute("delete from tasks where id like 'N.%'")
-    pathway.initialize(db)
+    pathway.initialize(db,include_designs=False)
     row=lab.next_task()
     assert json.loads(row["packet"])["source"]=="p06_sector_feasibility"
     db.execute("update tasks set status='running',tries=1 where id=?",(row[0],))
@@ -67,7 +86,7 @@ def run():
         print(tuple(db.execute("select status,json_extract(result,'$.horizons.5.ic') from experiments").fetchone()))
         lab.step(row=db.execute("select * from tasks where id like 'N.%' and json_extract(packet,'$.source')='dividend_month_audit'").fetchone())
         assert db.execute("select count(*) from attempts where json_extract(proposal,'$.reopen') like '%overlap%'").fetchone()[0]==1
-        pathway.initialize(db)
+        pathway.initialize(db,include_designs=False)
         pathway.seed(db,"p06_audit")
         lab.step(row=db.execute("select * from tasks where json_extract(packet,'$.source')='p06_audit' and id like 'N.%'").fetchone())
         assert db.execute("select count(*) from experiments").fetchone()[0]==1

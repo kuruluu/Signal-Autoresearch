@@ -14,6 +14,8 @@ Read tasks.packet for original facts, attempts for interpretations and experimen
 
 ## Design basis
 
+Transfer version 1 uses approved evidence groups and a restricted grammar. The model may abstain or choose the base predictor or a centered rank interaction. Python fixes sign, clocks and controls in advance. Volatility is available for both groups and relative dollar volume only for the selloff hypothesis. The selloff interaction multiplies the negative rank of relative strength by the centered modifier rank. This tests a slope change and cannot demonstrate a positive standalone reversal. Review interaction attribution against both component features before drawing conclusions. Formula duplicates from other studies share a trial. Registered chains and these two finite design tasks take precedence over generic synthesis, while the history lane keeps its scheduled turns.
+
 - [Dai et al.](https://www.nber.org/papers/w30917) distinguish volatility-related short-term reversals from persistent low-turnover effects in stocks. ETF relative dollar volume cannot identify share turnover.
 - [Gu, Kelly and Xiu](https://www.nber.org/papers/w25398) motivate nonlinear stock-return prediction. The small ETF pilot uses fixed interactions with component ablation. Its five-session outcome is a new transfer.
 - [Novy-Marx](https://www.nber.org/papers/w21329) and [Harvey, Liu and Zhu](https://www.nber.org/papers/w20592) motivate accounting for all searches. Only individual registered primary contrasts receive a family screen. No ensemble promotion is authorized.

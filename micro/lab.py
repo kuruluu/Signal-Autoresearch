@@ -275,7 +275,7 @@ def review():
         put("activity","review "+str(n))
         report()
     evidence = review_evidence(rows)
-    note = ask("review","Review these exploratory notes for false positives, missed effects and data issues. Suggest one prospective repair or retain. Never change observed results. "+evidence,
+    note = ask("review","Each ID is separate. Choose ONE ID and cite it. Diagnose only that task. Do not transfer facts across studies. Suggest a prospective check or retain. Never change results. "+evidence,
                ["diagnosis","adaptation","retest"])
     weak = sum("none" == str(json.loads(r[1]).get("feature","")).strip().lower() for r in rows)
     policy = "Prioritize result-bearing evidence" if weak>=2 else "Retain registered criteria"

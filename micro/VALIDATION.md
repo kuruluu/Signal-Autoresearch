@@ -27,6 +27,19 @@ The secondary attribution used the last 170 decisions after a 78-decision burn-i
 
 Cycles 664–669 document a prior-information timing audit and an archived portfolio reconstruction. The historical 1927–2011 difference was 33.24 bp monthly. The 132 months in 2012–2022 averaged 8.50 bp with an interval spanning zero. A second vintage supplied twelve 2023 months but failed the frozen overlap identity tolerance. No splice or rescore. See the [interpretation](../research/replication_first/dividend_month_audit/INTERPRETATION.txt) and [disposition](../research/replication_first/dividend_month_audit/DISPOSITION.txt). Reopen only with verified overlapping vintage or a newly registered constituent reconstruction. Estimate the expected month solely from prior distribution history available by formation. Realized ex-dates may determine earned cash only.
 
+## Nemotron transfer wave
+
+Two constrained model decisions progressed through registration, scoring, scalar verification, exact replay and ablation without manual queue edits. The worker selected no modifier in both cases. This is evidence that the implementation can dispatch distinct hypotheses. It does not establish that model reasoning is reliable. In particular, neither generated rationale is accepted as a factual claim about the paper.
+
+| Source and new test | Five-session IC | Change vs momentum, descriptive 95% interval | Net CAGR at 15 bp | Disposition |
+| --- | ---: | ---: | ---: | --- |
+| Cycles 325, 327–329, peer-relative five-session reversal | −0.0163 | −0.0253 [−0.0991, 0.0456] | −7.94% | Inconclusive, economically poor |
+| Cycle 200, strength from t−126 to t−21 | 0.0041 | −0.0048 [−0.0259, 0.0177] | 11.95% | Unsupported at the registered minimum |
+
+The SPY decline study failed its whole-share settlement replay. Its ETF extension ranks recent relative losers using only completed sessions. The second study motivates separating intermediate and recent performance. The transfer changes both horizon and universe. Original methods and constituent data remain unavailable for exact replication.
+
+The skipped-period variant beat momentum by 0.43 percentage points at stress costs, below the 1-point hurdle, and trailed the basket by 1.50 points. In the separate attribution window, the ridge specification with reversal earned 5.55% and with skipped momentum earned 6.09%, compared with 13.69% when either addition was omitted. These use overlapping samples, so count them as one market history. Neither merits promotion. The [aggregate manifest](transfer_results.json) is checked against the local ledger by micro/verified_trials.py.
+
 ## Synthetic and extraction checks
 
 The calibration script uses seeds 0–39 in each scenario, nine assets and 246 decisions with correlated nuisance predictors. Column two measures positive mean IC. The next two measure passing the statistical gate and additionally passing the stress portfolio gate.
