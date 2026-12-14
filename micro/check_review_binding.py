@@ -14,12 +14,18 @@ def run():
         def fixture(key,prompt,fields):
             assert len(prompt.encode())<=2300
             return {f:"retain" for f in fields}
-        note=b.review(rows,lab.review_evidence,fixture)
+        note=b.review(rows,lab.review_evidence,fixture,db)
         assert note["focus"] in parents and note["status"]=="advisory"
         db.execute("delete from reviews where n=?",(n,))
         db.execute("insert into reviews values(?,?)",(n,json.dumps(dict(tasks=parents,**note))))
         assert b.audit(db,n,parents)=="advisory"
         count+=1
+    contexts={}
+    for k,result in db.execute("select id,result from tasks where id like 'H%' and status='done'"):
+        sample=b.review([(k,result)],lab.review_evidence,fixture,db)
+        contexts[k]=sample["source_context"]
+    assert "causalityunverified" in " ".join(contexts["H0212.0"])
+    print("Context-bearing historical packets",sum(map(bool,contexts.values())),len(contexts))
     other=next(k for k in parents if k!=note["focus"])
     assert b.review(rows,lab.review_evidence,lambda *a:dict(diagnosis=other))["status"]=="quarantined"
     db.execute("update tasks set result='{}' where id=?",(note["focus"],))

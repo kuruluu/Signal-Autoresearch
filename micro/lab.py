@@ -292,7 +292,7 @@ def review():
     if enabled():
         put("activity","review "+str(n))
         report()
-    note = review_binding.review(rows,review_evidence,ask)
+    note = review_binding.review(rows,review_evidence,ask,db)
     weak = sum("none" == str(json.loads(r[1]).get("feature","")).strip().lower() for r in rows)
     policy = "Prioritize result-bearing evidence" if weak>=2 else "Retain registered criteria"
     with db:
@@ -346,7 +346,9 @@ def report():
     groups["DATA_REQUIREMENTS"].insert(0,engine.PROTOCOL["limitations"])
     handoff = "Read MICRO_SIGNAL_RESEARCH_PLAN.md and MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt. Historical extracts are unverified proposals. "+status
     if enabled():
-        handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(registration,'$.role'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
+        progress=pathway.summary(db)
+        handoff+="\n"+"\n".join(k.replace("_"," ")+ " "+json.dumps(v) for k,v in progress.items())
+        handoff+="\nSector and risk experiments (trial, disposition, role, gain)\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,coalesce(json_extract(registration,'$.role'),'ranking'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
         audit=pathway.proposal_audit.report(db)
         combined=db.execute("select status,result from tasks where id='N.common_spreads.1'").fetchone()
         if combined:

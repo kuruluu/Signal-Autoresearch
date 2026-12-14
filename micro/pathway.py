@@ -343,16 +343,16 @@ def choose(db):
 
 
 def summary(db):
+    import funnel
+    counts=funnel.summarize(db)
     elapsed,cpu,retries,peak=db.execute("select sum(elapsed),sum(cpu),sum(cpu*(1-succeeded)),max(temp) from usage_log").fetchone()
-    verified=db.execute("select count(*) from experiments where result is not null and status!='verification'").fetchone()[0]
+    verified=sum(counts["verified_trials"].get(k,0) for k in ("risk","sector"))
     return dict(seconds=round(elapsed or 0),cpu_seconds=round(cpu or 0),retry_cpu=round(retries or 0),peak_sample=peak,
-        verified_per_cpu_hour=round(verified*3600/cpu,3) if cpu else None,
+        verified_sector_risk_per_cpu_hour=round(verified*3600/cpu,3) if cpu else None,
         sources=db.execute("select count(*) from history").fetchone()[0],
-        extracted=db.execute("select count(*) from tasks where id like 'H%' and status='done'").fetchone()[0],
-        mechanisms=db.execute("select count(*) from attempts where json_extract(proposal,'$.interpretation') is not null").fetchone()[0],
-        candidates=db.execute("select count(*) from experiments").fetchone()[0],
-        executable=db.execute("select count(*) from experiments where status not in ('blocked','data audit')").fetchone()[0],
-        blocked=db.execute("select count(*) from tasks where id like 'N.%' and json_extract(result,'$.status')='blocked'").fetchone()[0],
-        tests=verified,
+        extracted_packets=db.execute("select count(*) from tasks where id like 'H%' and status='done'").fetchone()[0],
+        sector_risk_candidates=db.execute("select count(*) from experiments").fetchone()[0],
+        sector_risk_executable=db.execute("select count(*) from experiments where status not in ('blocked','data audit')").fetchone()[0],
+        **counts,
         **reassess.summary(db),
         retry_seconds=db.execute("select round(sum(seconds)) from calls where success=0").fetchone()[0])
