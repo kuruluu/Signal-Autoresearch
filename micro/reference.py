@@ -7,6 +7,12 @@ import panel
 def value(x,s,i):
     c=s["close"]
     r=lambda k:c[i]/c[i-k]
+    if x=="intermediate12":
+        return c[i-126]/c[i-252]
+    if x=="day_reversal":
+        return r(1)
+    if x=="defensive60":
+        return st.pstdev(c[j]/c[j-1] for j in range(i-59,i+1))
     if x=="high":
         return c[i]/max(c[i-251:i+1])
     if x=="skip":

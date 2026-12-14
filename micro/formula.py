@@ -131,6 +131,8 @@ def expression(kind):
     def cross(a,b):
         return ["interaction",["rank",a],["rank",b]]
     return {"high":["ratio","close",["max","close",252]],"skip":skip,
+              "intermediate12":["ratio",["lag","close",126],["lag","close",252]],
+              "day_reversal":relative(1),"defensive60":["std",relative(1),60],
             "momentum":relative(126),"reversal":["neg",surprise],"risk":risk,
             "volume":volume,"pressure":cross(surprise,volume),
             "liquidity":cross(surprise,risk),"strength":cross(skip,risk)}[kind]

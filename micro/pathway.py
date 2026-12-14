@@ -48,6 +48,8 @@ def initialize(db,include_designs=True):
             reassess.store(db,trial,discovery.etf(json.loads(raw),json.loads(diag)))
         reviewed.init(db)
         if include_designs:
+            import extensions
+            extensions.enqueue(db,add)
             reviewed.plan(db,add)
         for source in ["p06_sector_feasibility",*BLOCK]:
             seed(db,source)
@@ -136,6 +138,9 @@ def run(db,key,p,ask):
     if stage=="design":
         return transfer.propose(p,key,ask)
     if stage=="source_rule":
+        if "extension_kind" in p:
+            import extensions
+            return extensions.compile_rule(db,p)
         tree=formula.canonical(["ratio","close",["max","close",p["window"]]])
         return dict(status="data audit",kind="high",sign=1,formula=tree,formula_hash=formula.digest(tree),
             family="high",parents=list(p["facts"]),evidence=p["evidence"],protocol=panel.PROTOCOL,
