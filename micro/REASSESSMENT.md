@@ -31,6 +31,16 @@ Other dispositions
 
 ## Audit and operation
 
+### Forward scoring clarification for combinations
+
+No forward registrations existed when this clarification was implemented. Use one endpoint per trial. A combination IC lead requires the paired ridge endpoint, including when it also passed the residual screen. Residual-only leads keep the residual test described below. An economic-only referral has no directional IC endpoint here. Model-generated pilot formulas and quarantined sources remain excluded.
+
+For a combination, generate the fit with paired_ridge.train(registration) from the pinned sector development panel. Use 248 previously viewed decisions through 2023, five-session total-return labels centered by date, standardized midranks and penalty 25. This prospective model freezes both sets of coefficients for the whole forward window. It differs from the rolling historical diagnostic. The full design uses the columns in the fit, with the signed candidate last. The ablation refits without the last column on exactly the same dates. Pass fit to both spec and freeze. Freeze replays training before accepting a registration. The review digest binds the model, inputs, sign, endpoint and schedule.
+
+For this route only, pass a nine-by-four array of raw feature values in panel symbol order to log, with the frozen model digest and the dated input artifact SHA-256. The last column includes the registered direction. Both forecasts are computed and logged together before entry. Preserve the source files locally for independent timing, coverage and input verification. The ledger cannot authenticate external prices or the reviewer's identity. Never pull a warm-up overlapping the sealed period.
+
+Settlement replays both forecasts and compares full IC minus ablated IC against the same return ranks, without normalizing the difference. Each paired difference is between −2 and 2. The 160 dates, 20 blocks, 54 contrasts, 0.02 mean threshold, positive halves, independent review and funded portfolio gates remain unchanged. Include the ablated portfolio and the registered market control in the execution review. No automatic account actions or historical promotions.
+
 Run from project root with micro on the Python path, using the single-thread research environment. Run reassess.py to rebuild ETF and archive aggregates from local evidence, audit_attempts.py for the checkpoint inventory, discovery.calibrate() and stock_revisit.run() for the other JSON objects. Compare before replacing a checkpoint. check_detection.py uses an in-memory copy and artificial positive and negative controls. verify_path.py checks integration. Keep raw data and the database local.
 
 The screen referred 36/40 weak and 6/40 null simulations, then 192/200 weak and 48/200 null on separate seeds. Conditional referrals were 40/40 and 200/200. This measures exploratory sensitivity under planted scenarios, not expected profitability. The old gate compared against a strong baseline and asked a different question. Do not compare referral rates as confirmation rates.
