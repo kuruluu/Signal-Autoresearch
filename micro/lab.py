@@ -251,6 +251,8 @@ def review_evidence(rows):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
             if key.startswith("N.reviewed.") and "metrics" in result:
                 subset.update(role=result["role"],metrics=result["metrics"])
+            if key.endswith(".O1"):
+                subset.update(trial=result["trial"],stress_cagr={k:round(v,5) for k,v in result["metrics"].items()})
             if key.startswith("N.stock_pair.") and "metrics" in result:
                 m=result["metrics"]
                 subset.update(dates=m["dates"],overlap=m["rank_overlap"],complementary=m["complementary"],
@@ -344,6 +346,10 @@ def report():
     if enabled():
         handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(registration,'$.role'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
         audit=pathway.proposal_audit.report(db)
+        opening={trial:json.loads(raw) for trial,raw in db.execute(
+            "select json_extract(packet,'$.trial'),result from tasks where status='done' and id like 'N.%.O1'")}
+        save("PREOPEN.json",json.dumps(opening,indent=2))
+        handoff+="\nPre-open sizing sensitivity replays completed "+str(len(opening))+" (see PREOPEN.json, no promotions)"
         pair=db.execute("select status,result from tasks where id='N.stock_pair.1'").fetchone()
         if pair:
             handoff+="\nStock complementarity (exploratory only) "+pair[0]

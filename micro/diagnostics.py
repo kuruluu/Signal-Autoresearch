@@ -76,6 +76,10 @@ def ensemble(data,features,t):
 def attribute(reg):
     data=panel.panel()
     t=np.arange(next(i for i,d in enumerate(data[1]) if d>="2019"),len(data[1])-21,5)
+    return ensemble(data,features(reg,data,t),t)
+
+
+def features(reg,data,t):
     kind,sign=reg["kind"],reg["sign"]
     left,right={"strength":("skip","risk"),"pressure":("reversal","volume"),
                 "liquidity":("reversal","risk")}.get(kind,("risk","volume"))
@@ -85,4 +89,4 @@ def attribute(reg):
         tree=reg["formula"] if name==kind else f.expression(name)
         return f.compute(tree,data[5],clocks)[0][t]
     x={"momentum":col("momentum"),left:col(left),right:col(right),kind:sign*col(kind)}
-    return ensemble(data,x,t)
+    return x
