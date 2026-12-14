@@ -190,7 +190,9 @@ def run(db,key,p,ask):
             return dict(status="blocked",reopen="resolve eligibility without selecting on outcomes",audit=report)
         return dict(status="registered",audit=report)
     if stage=="check":
+        import review_binding
         parents=p["tasks"]
+        binding=review_binding.audit(db,p["n"],parents)
         checked=[]
         recover=[]
         for task in parents:
@@ -209,7 +211,9 @@ def run(db,key,p,ask):
                     checked.append(task)
             elif task.startswith("N.") and json.loads(row[1]).get("status")=="blocked":
                 checked.append(task)
-        return dict(needs_review=checked,retrieve=sorted(set(recover)),acceptance=p["acceptance"])
+        if binding=="quarantined":
+            checked.append("review."+str(p["n"]))
+        return dict(needs_review=checked,retrieve=sorted(set(recover)),acceptance=p["acceptance"],binding=binding)
     reg=json.loads(db.execute("select registration from experiments where id=?",(p["trial"],)).fetchone()[0])
     scoring=panel.score
     if reg.get("family")=="compose1":

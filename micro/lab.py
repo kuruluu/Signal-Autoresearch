@@ -20,6 +20,7 @@ import engine
 import pathway
 import catalog
 import extraction
+import review_binding
 from thermal import Guard
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -256,7 +257,11 @@ def review_evidence(rows):
                 subset.update(qlike_gain=result["statistics"]["total"]["gain"],
                               forecast=result["forecast_screen"],portfolio=result["portfolio_screen"])
             if "interpretation" in result:
-                subset["hypothesis"]=result["interpretation"]["mechanism"]
+                subset["hypothesis"]=result["interpretation"].get("mechanism","unavailable")
+            if "discovery" in result:
+                d=result["discovery"]
+                subset.update(kind=d["kind"],residual_ic=d["screen"]["mean"],leads=d["leads"],
+                              added_ic=d["incremental_ic"],added_stress_cagr=d["incremental_cagr"])
             lines.append(key+" "+json.dumps(subset)[:310])
             continue
         if not key.startswith("H") or "finding" not in result:
@@ -275,13 +280,11 @@ def review():
     n = db.execute("select count(*) from tasks where status='done'").fetchone()[0]
     if not n or n%3 or db.execute("select 1 from reviews where n=?",(n,)).fetchone():
         return
-    rows = db.execute("select id,result from tasks where status='done' order by finished desc limit 3").fetchall()
+    rows = db.execute("select id,result from tasks where status='done' order by finished desc,rowid desc limit 3").fetchall()
     if enabled():
         put("activity","review "+str(n))
         report()
-    evidence = review_evidence(rows)
-    note = ask("review","Each ID is separate. Choose ONE ID and cite it. Diagnose only that task. Do not transfer facts across studies. Suggest a prospective check or retain. Never change results. "+evidence,
-               ["diagnosis","adaptation","retest"])
+    note = review_binding.review(rows,review_evidence,ask)
     weak = sum("none" == str(json.loads(r[1]).get("feature","")).strip().lower() for r in rows)
     policy = "Prioritize result-bearing evidence" if weak>=2 else "Retain registered criteria"
     with db:
@@ -303,6 +306,10 @@ def report():
     status += f"\nFree RAM {memory[2]/2**30:.1f} GiB · CPU inference · 1 slot · context {get('context','pending')} · benchmark {get('benchmark','pending')}"
     condition, peak, margin = guard.sample()
     status += f"\nCPU {condition}, peak {peak} C, thermal margin {margin} C, 4 threads"
+    if str(get("activity")).startswith("waiting for cool CPU"):
+        target=120 if guard.marker.exists() else 30
+        elapsed=int(time.monotonic()-guard.cool_since) if guard.cool_since is not None else 0
+        status+=f"\n{time.strftime('%Y-%m-%d %H:%M:%S')} local | continuous cool time {elapsed}/{target}s | requires fresh samples, peak <=60 C and margin >=25 C"
     groups = collections.defaultdict(list)
     for row in db.execute("select * from tasks order by id"):
         key = row["id"]
@@ -451,6 +458,7 @@ def worker():
             selftest()
             pathway.initialize(db)
             failures = 0
+            last_wait_report=0
             while get("mode")!="stop":
                 if get("mode")=="pause":
                     put("activity","paused")
@@ -467,9 +475,10 @@ def worker():
                         guard.close()
                         if not guard.ready():
                             activity = "waiting for cool CPU and fresh readings: "+guard.sample()[0]
-                            if get("activity") != activity:
+                            if get("activity") != activity or time.monotonic()-last_wait_report>=60:
                                 put("activity",activity)
                                 report()
+                                last_wait_report=time.monotonic()
                             time.sleep(2)
                             continue
                         put("activity","loading local model")
