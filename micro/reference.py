@@ -40,7 +40,10 @@ def verify(reg,result):
         def col(name):
             return [value(name,s,i) for s in series]
         kind=reg["kind"]
-        if kind in ("pressure","liquidity","strength"):
+        if reg.get("family")=="compose1":
+            import composition
+            x=[composition.scalar(reg,s["close"],i) for s in series]
+        elif kind in ("pressure","liquidity","strength"):
             a=col("skip") if kind=="strength" else [-v for v in col("reversal")]
             b=col("volume" if kind=="pressure" else "risk")
             x=[u*v for u,v in zip(rank(a),rank(b))]

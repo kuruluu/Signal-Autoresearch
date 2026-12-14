@@ -14,6 +14,7 @@ import proposal_audit
 import reviewed
 import discovery
 import reassess
+import composition
 
 PROMPT="MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt"
 VERSION="sector-1"
@@ -50,6 +51,7 @@ def initialize(db,include_designs=True):
         if include_designs:
             import extensions
             extensions.enqueue(db,add)
+            composition.enqueue(db,add)
             reviewed.plan(db,add)
         for source in ["p06_sector_feasibility",*BLOCK]:
             seed(db,source)
@@ -136,6 +138,8 @@ def run(db,key,p,ask):
     if stage=="reviewed":
         return reviewed.run(p)
     if stage=="design":
+        if "bundle" in p:
+            return composition.propose(db,p,key,ask)
         return transfer.propose(p,key,ask)
     if stage=="source_rule":
         if "extension_kind" in p:
@@ -207,6 +211,10 @@ def run(db,key,p,ask):
                 checked.append(task)
         return dict(needs_review=checked,retrieve=sorted(set(recover)),acceptance=p["acceptance"])
     reg=json.loads(db.execute("select registration from experiments where id=?",(p["trial"],)).fetchone()[0])
+    scoring=panel.score
+    if reg.get("family")=="compose1":
+        composition.validate(db,reg)
+        scoring=composition.score
     if reg.get("role")=="risk":
         import risk
         if reg!=risk.register() or stage not in ("score","verify"):
@@ -224,10 +232,10 @@ def run(db,key,p,ask):
         result=diagnostics.attribute(reg)
         return dict(result,discovery=discovery.etf(reg,result))
     if stage=="score":
-        return panel.score(reg)
+        return scoring(reg)
     original=json.loads(db.execute("select result from tasks where id=?",(p["parent"],)).fetchone()[0])
     audit=reference.verify(reg,original)
-    if panel.score(reg)!=original:
+    if scoring(reg)!=original:
         raise ValueError("replay mismatch")
     return dict(status=original["status"],replay=audit,trial=p["trial"],stress=original["incremental_cagr"]["15"])
 

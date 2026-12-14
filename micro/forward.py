@@ -21,6 +21,7 @@ def spec(db,trial,opens):
     screen=reassess.reports(db)[trial]
     require(screen["leads"] and not screen["quarantine"] and screen["plan"]==ds.PLAN)
     raw=db.execute("select registration from experiments where id=?",(trial,)).fetchone()[0]
+    require(json.loads(raw).get("family")!="compose1")
     require(len(opens)==801 and all(type(t)==int and datetime.fromtimestamp(t,timezone.utc).year>=2026
             and datetime.fromtimestamp(t,timezone.utc).weekday()<5 for t in opens)
             and all(80000<b-a<7*86400 for a,b in zip(opens,opens[1:])))

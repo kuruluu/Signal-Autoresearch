@@ -82,6 +82,7 @@ def attribute(reg):
     c=data[3]
     clocks=dict.fromkeys(data[5],np.broadcast_to(np.arange(len(c))[:,None],c.shape))
     def col(name):
-        return f.compute(f.expression(name),data[5],clocks)[0][t]
+        tree=reg["formula"] if name==kind else f.expression(name)
+        return f.compute(tree,data[5],clocks)[0][t]
     x={"momentum":col("momentum"),left:col(left),right:col(right),kind:sign*col(kind)}
     return ensemble(data,x,t)
