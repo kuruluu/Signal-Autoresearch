@@ -30,7 +30,7 @@ def features(rows,days,i,market):
             -float(centered@ret/(centered@centered)),-float(ret.std())]
 
 
-def run():
+def run(observer=None):
     discovery.require_plan()
     data,frozen,extra=sr.inputs(True)
     days,bars,eligible,cash,structural=data
@@ -60,6 +60,8 @@ def run():
                 raise ValueError("peer count")
             base,*predictors=np.asarray(xs).T
             labels=np.array(ys,dtype=float)
+            if observer is not None:
+                observer(days[i],g,base.copy(),predictors[0].copy(),predictors[1].copy(),labels.copy())
             for name,x in zip(NAMES,predictors):
                 ordinary=sr.compare(x,base,labels)
                 w=discovery.residual(x,[base])
