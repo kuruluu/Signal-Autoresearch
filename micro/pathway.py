@@ -326,10 +326,15 @@ def follow(db,n,rows):
 
 
 def choose(db):
+    priority_trials=[k for k,v in reassess.reports(db).items() if v["leads"] and not v["quarantine"]]
     n=db.execute("select count(*) from tasks where status='done' and id like 'N.%'").fetchone()[0]
     last=db.execute("select id from tasks where status='done' order by finished desc limit 1").fetchone()
     queue="""select t.* from tasks t join stages s using(id) where t.status='queued'
-        order by case when s.stage in ('audit','score','verify','diagnostics') then 0
+        order by case when s.stage='stock_pair' then -3
+                      when s.stage='preopen' and json_extract(t.packet,'$.trial')
+                         in (select value from json_each(?)) then -2
+                      when s.stage='common_spreads' then -1
+                      when s.stage in ('audit','score','verify','diagnostics') then 0
                       when s.stage in ('source_rule','design','reviewed','stock_pair','preopen','common_spreads') then 1
                       else 2 end,
           s.added + case when s.stage='check' then -900 else 0 end,t.rowid limit 1"""
@@ -339,7 +344,7 @@ def choose(db):
             if other:
                 return other
         return None
-    return db.execute(queue).fetchone()
+    return db.execute(queue,(json.dumps(priority_trials),)).fetchone()
 
 
 def summary(db):

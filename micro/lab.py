@@ -21,6 +21,7 @@ import pathway
 import catalog
 import extraction
 import review_binding
+import eligibility
 from thermal import Guard
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -319,6 +320,8 @@ def report():
         elapsed=int(time.monotonic()-guard.cool_since) if guard.cool_since is not None else 0
         status+=f"\n{time.strftime('%Y-%m-%d %H:%M:%S')} local | continuous cool time {elapsed}/{target}s | requires fresh samples, peak <=60 C and margin >=25 C"
     groups = collections.defaultdict(list)
+    routing=eligibility.report(db) if enabled() else None
+    diagnostics={r["id"] for r in routing["rows"] if r["tier"]==eligibility.WATCH} if routing else set()
     for row in db.execute("select * from tasks order by id"):
         key = row["id"]
         line = key+" "+row["status"]+" "+(row["result"] or row["error"] or "")
@@ -334,7 +337,11 @@ def report():
             if key.startswith("S"):
                 m = json.loads(row["result"])["metrics"]
                 groups["SIGNAL_INTERACTIONS" if "+" in key else "RESEARCH_PROGRESS"].append(line)
-                if min(m["halves"])>0 and min(m.get("gain_over_each",{"solo":1}).values())>0:
+                if key in diagnostics:
+                    groups["SIGNAL_INTERACTIONS"].append("Marginal only. Original SPY screen missed. "+key)
+                elif min(m["halves"])>0 and min(m.get("gain_over_each",{"solo":1}).values())>0:
+                    if routing:
+                        continue
                     groups["PROMISING_SIGNALS"].append("Exploratory only "+line)
                 else:
                     groups["FAILED_HYPOTHESES"].append(line)
@@ -347,6 +354,15 @@ def report():
     handoff = "Read MICRO_SIGNAL_RESEARCH_PLAN.md and MICRO_SIGNAL_IMPLEMENTATION_PROMPT.txt. Historical extracts are unverified proposals. "+status
     if enabled():
         progress=pathway.summary(db)
+        leads=list(eligibility.lines(routing,eligibility.REPLICATE))
+        groups["PROMISING_SIGNALS"].extend("Replication only | "+line for line in leads)
+        groups["SIGNAL_CATALOGUE"].extend(groups["PROMISING_SIGNALS"])
+        handoff+="\nEligibility v3, exploratory only. See ELIGIBILITY.md and ELIGIBILITY.json.\n"+str(routing["counts"])
+        handoff+="\n"+"\n".join(leads)
+        for r in routing["rows"]:
+            if r["tier"]==eligibility.WATCH:
+                handoff+="\nDiagnostic only "+r["id"]+" "+str(r.get("marginal_only",r.get("stress_cagr_change")))
+        save("ELIGIBILITY.json",json.dumps(routing,indent=2,allow_nan=False))
         handoff+="\n"+"\n".join(k.replace("_"," ")+ " "+json.dumps(v) for k,v in progress.items())
         handoff+="\nSector and risk experiments (trial, disposition, role, gain)\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,coalesce(json_extract(registration,'$.role'),'ranking'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
         audit=pathway.proposal_audit.report(db)
