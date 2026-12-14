@@ -50,6 +50,10 @@ def initialize(db,include_designs=True):
             reassess.store(db,trial,discovery.etf(json.loads(raw),json.loads(diag)))
         reviewed.init(db)
         if include_designs:
+            import common_spreads
+            if common_spreads.ARCHIVE.is_file() and all((common_spreads.folder(k)/f).is_file()
+                    for k in common_spreads.ALL for f in ("registration.json","results.json")):
+                common_spreads.enqueue(db,add)
             import stock_pair
             stock_pair.enqueue(db,add)
             import extensions
@@ -141,6 +145,9 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="common_spreads":
+        import common_spreads
+        return common_spreads.run(p)
     if stage=="preopen":
         return preopen.run(db,p)
     if stage=="stock_pair":
@@ -270,7 +277,7 @@ def record(db,key,p,r):
     if not key.startswith("N."):
         return
     stage=p["stage"]
-    if stage in ("stock_pair","preopen"):
+    if stage in ("stock_pair","preopen","common_spreads"):
         return
     if stage=="reviewed":
         reviewed.record(db,key,p,r)
@@ -323,7 +330,7 @@ def choose(db):
     last=db.execute("select id from tasks where status='done' order by finished desc limit 1").fetchone()
     queue="""select t.* from tasks t join stages s using(id) where t.status='queued'
         order by case when s.stage in ('audit','score','verify','diagnostics') then 0
-                      when s.stage in ('source_rule','design','reviewed','stock_pair','preopen') then 1
+                      when s.stage in ('source_rule','design','reviewed','stock_pair','preopen','common_spreads') then 1
                       else 2 end,
           s.added + case when s.stage='check' then -900 else 0 end,t.rowid limit 1"""
     if n and n%5==0 and last and last[0].startswith("N."):

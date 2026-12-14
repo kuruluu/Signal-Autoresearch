@@ -251,6 +251,8 @@ def review_evidence(rows):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
             if key.startswith("N.reviewed.") and "metrics" in result:
                 subset.update(role=result["role"],metrics=result["metrics"])
+            if key=="N.common_spreads.1":
+                subset.update(gross_only=True,metrics=result["metrics"])
             if key.endswith(".O1"):
                 subset.update(trial=result["trial"],stress_cagr={k:round(v,5) for k,v in result["metrics"].items()})
             if key.startswith("N.stock_pair.") and "metrics" in result:
@@ -346,6 +348,12 @@ def report():
     if enabled():
         handoff+="\n"+str(pathway.summary(db))+"\n"+"\n".join(str(tuple(r)) for r in db.execute("select id,status,json_extract(registration,'$.role'),coalesce(json_extract(result,'$.horizons.5.gain'),json_extract(result,'$.statistics.total.gain')) from experiments"))
         audit=pathway.proposal_audit.report(db)
+        combined=db.execute("select status,result from tasks where id='N.common_spreads.1'").fetchone()
+        if combined:
+            handoff+="\nCommon-month gross spread audit (post-selection only) "+combined[0]
+            if combined[0]=="done":
+                handoff+=" "+str(json.loads(combined[1])["metrics"])
+                save("COMMON_SPREADS.json",json.dumps(json.loads(combined[1]),indent=2))
         opening={trial:json.loads(raw) for trial,raw in db.execute(
             "select json_extract(packet,'$.trial'),result from tasks where status='done' and id like 'N.%.O1'")}
         save("PREOPEN.json",json.dumps(opening,indent=2))
