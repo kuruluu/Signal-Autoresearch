@@ -38,9 +38,18 @@ def run():
     # Normalize scheduler rotation for the fixture only.
     db.execute("update tasks set status='queued' where id like 'N.%'")
     db.execute("update tasks set status='done',finished=1e12 where id='H0212.0'")
-    for key in ("N.stock_pair.1",high["next_task"],"N.common_spreads.1"):
-        assert pathway.choose(db)["id"]==key
+    pending={r["next_task"] for r in rows if "trial" in r and r["tier"] in (e.WATCH,e.REPLICATE)}
+    assert high["next_task"] in pending
+    assert pathway.choose(db)["id"]=="N.stock_pair.1"
+    db.execute("update tasks set status='done' where id='N.stock_pair.1'")
+    while pending:
+        key=pathway.choose(db)["id"]
+        assert key in pending
+        pending.remove(key)
         db.execute("update tasks set status='done' where id=?",(key,))
+    assert pathway.choose(db)["id"]=="N.common_spreads.1"
+    assert indexed["ETF day_reversal"]["portfolio_research"]=="withhold"
+    assert high["portfolio_research"]==indexed["ETF intermediate12"]["portfolio_research"]=="buffered ranks"
     print("Read-only retrospective routing, directional controls, source quarantine and queue priority passed")
 
 if __name__=="__main__":

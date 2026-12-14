@@ -98,7 +98,15 @@ def spy(db):
 def report(db):
     discovery.require_plan()
     rows=[*stocks(),*sector(db),*spy(db)]
+    snapshot=json.loads((HERE/"translation_result.json").read_bytes())
+    studies={v["trial"]:v for v in snapshot["studies"].values()}
     for row in rows:
+        if row.get("trial") in studies:
+            entry=studies[row["trial"]]
+            row["portfolio_research"]="buffered ranks" if entry["forward_review"] and row["tier"]==REPLICATE else "withhold"
+            row["buffered_stress_cagr"]=entry["full"]["buffered"]["15"]["cagr"]
+            row["matched_control_cagr"]=snapshot["control"]["buffered"]["15"]["cagr"]
+            row["matched_ic_gain"]=entry["ic_gain"]
         task=row.get("next_task")
         if task:
             state=db.execute("select status from tasks where id=?",(task,)).fetchone()
@@ -115,6 +123,8 @@ def lines(report,tier):
                 detail=f" | block SE {r['descriptive_se']:.4f}, worst sector omission {r['omission_min']:+.4f}"
             if "stress_cagr_change" in r:
                 detail=f" | incremental stress CAGR {100*r['stress_cagr_change']:+.2f} pp, worst ridge fold omission {r['min_ridge_gain_omitting_fold']:+.4f}"
+            if "portfolio_research" in r:
+                detail+=f" | matched ridge IC gain {r['matched_ic_gain']:+.5f} | {r['portfolio_research']} (research only), buffered stress CAGR {100*r['buffered_stress_cagr']:.2f}% vs {100*r['matched_control_cagr']:.2f}%"
             if r.get("next_task"):
                 detail+=" | follow-up "+r["follow_up"]
             yield r["id"]+" | "+r["metric"]+" "+format(r["gain"],"+.5f")+" vs "+r["baseline"]+" | "+str(r["dates"])+" dates"+detail
