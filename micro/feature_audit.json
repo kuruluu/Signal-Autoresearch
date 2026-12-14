@@ -1,0 +1,289 @@
+{
+  "counts": {
+    "exclude from predictor count": 9,
+    "recovered": 6,
+    "retained": 6,
+    "unadjudicated abstention": 220
+  },
+  "cutoff": 1797227279.5899436,
+  "reviews": {
+    "H0034.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "ce2f3e1ce4125dbaebda20c6fb4521a68ae31f239d9a1dfddcf7a43b12ac2e7c",
+      "result_sha256": "88b2a95ed4485f192a9da37818c8b3d9e4e6f012847999aede4a47110b9e33c2",
+      "route": "paper identifier"
+    },
+    "H0039.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "44d041e55e61488eae9189748119a8735b4f43f521f2b9ab864a7b0dd0fe8465",
+      "result_sha256": "cf4ea0cfb93a115e7b27eb06042e94f31d83bbe52067392be0c5a074bc8045cd",
+      "route": "archive identifier"
+    },
+    "H0045.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "296d0e018f79448b325ea9c35a74ae7496d9e0a8634a80989290665b77e3337e",
+      "result_sha256": "39cc3e2db9be12fd51e431b8b7db5758b0cc643902f17f26c481a2ac9fe762b2",
+      "route": "paper identifier"
+    },
+    "H0097.0": {
+      "cycles": [
+        97
+      ],
+      "disposition": "retained",
+      "excerpt_sha256": "3e0fea6a1071c73f4f6563ad7599d8ba607c3b32b674753362b346657d7518c6",
+      "offset": [
+        10,
+        25
+      ],
+      "phrase": "historical-beta",
+      "related_digests": [
+        "ae1ec756d16e35340f45636fbfceed1527a1790c4314256ec226398b4dd0e853"
+      ],
+      "result_sha256": "a0a5565a014cec57fc7c105324fe8ba7c40a28a4c7785c131463241a7a341b01",
+      "route": "imprecise"
+    },
+    "H0103.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "9c5ff0dbf15e76f1dc078782f534d38931bffbbfbdf3b115fe7e38e8bd074fc9",
+      "result_sha256": "4a1ad42f4ba0ba2a9625d5a433104ef82137f90ab35383a085bd5250b5c20008",
+      "route": "return convention diagnostic"
+    },
+    "H0131.0": {
+      "cycles": [
+        130,
+        131,
+        132
+      ],
+      "disposition": "recovered",
+      "excerpt_sha256": "7baa657c6dff3b0f5f5868175557918006fa54fdfd9d66fd3ba5545877b54c3f",
+      "offset": [
+        13,
+        18
+      ],
+      "phrase": "Mom6m",
+      "related_digests": [
+        "21bd9a71124bac5f382bbc251271541eec7094817b227ea9104792ba4e59dec7",
+        "940e938d97377ad7edd32d8c3e1c457bb590140870e7a9f302453414dea0c629",
+        "71096ea1120580ffe418222eeff64d9160a79c150039371531840462e2525714"
+      ],
+      "result_sha256": "d8472a03189be8e7fb0abf70b36b9e6ab8986812e7c124c26be9bd3d022313b5",
+      "route": "stock pair registered"
+    },
+    "H0134.0": {
+      "cycles": [
+        134,
+        135
+      ],
+      "disposition": "recovered",
+      "excerpt_sha256": "ce118876862c1964742689b458de5af306b0a932d10babbe7ed8cd053f0cce79",
+      "offset": [
+        12,
+        24
+      ],
+      "phrase": "asset-growth",
+      "related_digests": [
+        "4493ad7d57fb3b6d2af3065ac2743d6366f1ada0d923e1ef6ab22f83d9fb4a5f",
+        "200e9ebb247dc095e17275427d635419b3eb986ebb7545490eac8433d7034572"
+      ],
+      "result_sha256": "f37ac14c702819b4e8e66d423e918f924751bfe1d5371f972fe8f19955c70669",
+      "route": "need point-in-time fundamentals and investable returns"
+    },
+    "H0135.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "2ef1dc07c066fa9b6e0c7c065877e5fc33705c845ff9caeccabe356e799cfa5e",
+      "result_sha256": "fa304ab7aa8b57bf6dce362222246a5d837f748352f1d4335037deb55603372c",
+      "route": "paper identifier"
+    },
+    "H0137.0": {
+      "cycles": [
+        137
+      ],
+      "disposition": "recovered",
+      "excerpt_sha256": "cbba53fadefcca64d5a47d6f9b4ec6dcb29f3f4bb78ae57fe0db73666d15b2a7",
+      "offset": [
+        56,
+        64
+      ],
+      "phrase": "accruals",
+      "related_digests": [
+        "31712c6a6294da8d97ed5ec5dab9b51fedea23b9ff2b7e20900b3b1556d3b1c4"
+      ],
+      "result_sha256": "732ad071d86abd2ced74132f8f2494ce177e140aa870f9a7f6d2126fcc0dd86a",
+      "route": "failed persistence"
+    },
+    "H0138.0": {
+      "cycles": [
+        138,
+        139,
+        140
+      ],
+      "disposition": "recovered",
+      "excerpt_sha256": "01c20a5ae6fd3e9d9e988d2d1d0c50aad55c968539589827396d0751d51fcc47",
+      "offset": [
+        5,
+        24
+      ],
+      "phrase": "gross profitability",
+      "related_digests": [
+        "93f47ce6c08cb6376fb35976d3dd117ce8c8fc7285c151b953a2c0b2d1465d8f",
+        "f829de8c2e64140c7c02500c6087ef217292b402f2155dd3e57ee94d76b328aa",
+        "735b37efd595416c16c188d306437b4106ed5dd8ebd89d579a0d79228488e7ca"
+      ],
+      "result_sha256": "96bbcc11904202eac7cb8a1a1716d38e7721b39d65a385dc713a9430dae9ef4b",
+      "route": "need point-in-time fundamentals and investable returns"
+    },
+    "H0149.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "2eec090ad2c3f9c22dcb3c63a5b283cbea56b586f66e16d7322343970731a868",
+      "result_sha256": "15f094e5b3777ad64bfe445288f15e829438067728c47564116220182dd58e13",
+      "route": "calendar alignment procedure"
+    },
+    "H0156.0": {
+      "cycles": [
+        156
+      ],
+      "disposition": "retained",
+      "excerpt_sha256": "973a3acbb9b423990b768a14618bd2aab091f3b11d01ab93cce482122628f09c",
+      "offset": [
+        15,
+        21
+      ],
+      "phrase": "SPYROD",
+      "related_digests": [
+        "2867c026984f0d611a6008bf5e8ef9bb7d7b5eb64630b8f880d321df54606128"
+      ],
+      "result_sha256": "1c0451a2d5b60a253038684f07ea0a9416be6b95a335df4bab961ae5ee81ecfb",
+      "route": "paired forecast losses uncertain"
+    },
+    "H0188.0": {
+      "cycles": [
+        187,
+        188
+      ],
+      "disposition": "retained",
+      "excerpt_sha256": "1e3cc26c66168f3a8b354c375d6284b9ee2162b76d05339975f31fd2a6624917",
+      "offset": [
+        14,
+        21
+      ],
+      "phrase": "TECHPCR",
+      "related_digests": [
+        "88e660afec7f03c0883398e01b9ef0a81eade6b16331962c7df4bfead0115eb2",
+        "589f4fb69a8ca231f149eebde61dbf53849362ec06366ee8b546f5cbf5ecbbec"
+      ],
+      "result_sha256": "1298f494da87a655a68c9c2ed735f9cb0b8d72bbdffb4060e1c8478ce07de566",
+      "route": "historical reconstruction only"
+    },
+    "H0191.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "b920009effb32b3fcdcf4cfbc004381642ac8fe893dcb6819ab706077d3eed50",
+      "result_sha256": "b8bb96ba373cecf82fce267079ae941447abfc30d01531d465fa80c3637cedae",
+      "route": "model name"
+    },
+    "H0203.0": {
+      "cycles": [
+        203,
+        204
+      ],
+      "disposition": "recovered",
+      "excerpt_sha256": "0cc0e33e0accd3eff66128a42ee82853b478e2ccc5d5af9fe410504bc5227c71",
+      "offset": [
+        20,
+        36
+      ],
+      "phrase": "EarningsSurprise",
+      "related_digests": [
+        "d782f7f99ae63a5672c7c0247ada0c764af46ee910a75f90672f347a519a370a",
+        "d67a9a7904d11f3e896e9f1926b70ef1d811ee6c2a4a16d3e2523f73651d0b08"
+      ],
+      "result_sha256": "d6ea902952d199fa6fcf3acb495ea542100f8d1502517aea8930544b7fae4dbc",
+      "route": "liquid subset failed precision gate"
+    },
+    "H0206.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "7814562bd6fbe311a0abd921d1ef7aa9353eae10eb9cb9d10e65187a1e53c205",
+      "result_sha256": "35b7e59bf81d58e80f66d43db97ccb52faa656b1a62708d95da36290cbbf2ac9",
+      "route": "smoothing parameter"
+    },
+    "H0207.0": {
+      "cycles": [
+        207
+      ],
+      "disposition": "recovered",
+      "excerpt_sha256": "e14f7e17aadcaa69a0bd9be931dbcd81def1b4824b49a2b5fcaf0e94c92e9fe9",
+      "offset": [
+        31,
+        54
+      ],
+      "phrase": "operating profitability",
+      "related_digests": [
+        "a34bfb4c10944b0f4c2434548faab2206ff29753617f1991f97b81e22aefe38c"
+      ],
+      "result_sha256": "5a733c07d8ec6390192cb872af334fef97323e94b37154dd93ca1109d991e060",
+      "route": "input mismatch, no native test"
+    },
+    "H0212.0": {
+      "cycles": [
+        212
+      ],
+      "disposition": "retained",
+      "excerpt_sha256": "ccad4ab88be970dc7bc8a20e69a05d9549940f4e8c1675d6e5b8be94f411ad1e",
+      "offset": [
+        288,
+        306
+      ],
+      "phrase": "FailureProbability",
+      "related_digests": [
+        "bc6223a92e5e6433fe18afa4aa9cd93ef3790f50a1337b302ef9ec77ba20c139"
+      ],
+      "result_sha256": "0f429a945f7041e16edaba227b49c967ec196bc2bf680886b02b5607efc23d82",
+      "route": "metadata only, review construction"
+    },
+    "H0270.0": {
+      "cycles": [
+        269,
+        270,
+        271
+      ],
+      "disposition": "retained",
+      "excerpt_sha256": "aa78772f742ef974eccfad86e293e81928bb8d96e80cce671ba5bbde758e0cf8",
+      "offset": [
+        65,
+        69
+      ],
+      "phrase": "Skvw",
+      "related_digests": [
+        "662c4d5d4d8bdf7c47c90424c516b6bdd73aba7190028b08b3c350e618a23f97",
+        "63d6c7e06ef7c36cc1aaaae36d960d279025a12eeb1a67e32e0766a32a47b016",
+        "c2f803034ddaf9f04083c4bee8a35e45a5a20848c2b76f43348284ff3f36f364"
+      ],
+      "result_sha256": "e0f147276f75ea25b1781a3a7e1b9dc5140a09718e47b40b55bb2bd7df9514f4",
+      "route": "later forecast failed despite native effect"
+    },
+    "H0701.0": {
+      "cycles": [
+        701,
+        702
+      ],
+      "disposition": "retained",
+      "excerpt_sha256": "af45adb5571cc5b5c72f9f2a4d2c08f544c096d3a7e0069e501fedec705d5ba4",
+      "offset": [
+        0,
+        3
+      ],
+      "phrase": "BDI",
+      "related_digests": [
+        "7b1e1973f3b3190995154470183e58560807da55f9ba14976e7b3f46a89136b1",
+        "f1e99aec38003caff63ef026190a99a6225b6fc1f4dab67144ddee78f3da0d91"
+      ],
+      "result_sha256": "1bb32984e13b50bdf8f6154b16ce759137c337db5c193912aa7a7c1428a1137f",
+      "route": "unstable split, comparator cost sensitivity"
+    },
+    "H0702.0": {
+      "disposition": "exclude from predictor count",
+      "excerpt_sha256": "6a51746cc28e592c47776745d897c3429e46d7a9cf5738034f0bfb7e5693cb83",
+      "result_sha256": "f7f795481dc0b44778c7a9f1909a0ac6f205c8f0f769b3fe2bee5117f36452de",
+      "route": "comparator cost assumption"
+    }
+  }
+}
