@@ -16,7 +16,7 @@ def metrics(w,y):
     return np.array([fixed+op(w[~ok],0).sum()*width for op in (np.minimum,np.maximum)])
 
 
-def audit(data,year,check):
+def audit(data,year,check,observer=None):
     days,bars,eligible,cash,events=data
     if year==2022:
         dates=sorted(eligible)
@@ -49,6 +49,8 @@ def audit(data,year,check):
                 chosen=sorted(zip(value,names))[:len(names)//5]
                 assert {s for _,s in chosen}==set(np.asarray(names)[w>0])
             y=np.array([rp.sr.outcome(s,days[i+1],days[i+6],bars,cash,events)[0] for s in names],float)
+            if observer is not None:
+                observer(i,g,names,c,vol,y)
             unknown+=int((~np.isfinite(y)&((v+r)>0)).sum())
             groups.append([metrics(w,y) for w in (v,r,v-r)])
             overlap.append(float(np.minimum(v,r).sum()))

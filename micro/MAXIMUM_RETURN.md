@@ -41,3 +41,12 @@ so the difference cannot be attributed to delayed cash. Retire the return
 rule without inversion. Keep the forecast of future downside magnitude
 as a separate hypothesis. No observed probability or ranking benefit
 has been established.
+
+## Advisory quality check
+
+The asymmetry advisory predicted lower relative returns instead of
+absolute movement. Preserve it as off target. maximum_review.py reports
+lexical target mismatches. With --register it enqueues one clarification
+per flagged original. Two registrations created one task for asymmetry.
+The check requires manual interpretation and does not approve proposals,
+modify prior results or run automatically with the worker.
