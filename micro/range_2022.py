@@ -10,7 +10,7 @@ from range_robustness import stress
 tr=ac.tr
 
 
-def run(check):
+def run(check,observer=None):
     check()
     (days,bars,eligible,cash,events),audit=rp.load(check)
     assert audit==json.loads((tr.HERE/"range_2022_panel_result.json").read_bytes())
@@ -45,6 +45,8 @@ def run(check):
                 rates.append([alert.bound(aug-w,y) for w in (base,direct)])
             gain=ac.score(train,[c[:5] for c in cells],(("base","count"),))[0]
             rows.append((d,regimes[d],gain,np.mean(rates,axis=0)))
+        if observer is not None:
+            observer(days,bars,i,cells,len(train)>=12,regimes[d])
         history.append((d,days[i+6],cells))
     dates,high,a,rates=map(np.asarray,zip(*rows))
     n=len(dates)

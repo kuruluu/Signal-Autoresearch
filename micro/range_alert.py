@@ -31,7 +31,7 @@ def summary(rows,primary=False):
     return result
 
 
-def run(check,observer=None):
+def run(check,observer=None,*,named_observer=None,design=feature,adjusted_fit=None):
     check()
     assert bound(np.array([1.,-1.,0]),np.array([np.nan,.05,np.nan]))==[-1.,0.]
     assert flags(["Z","A","B","C","D"],np.ones(5)).tolist()==[0,1,0,0,0]
@@ -39,8 +39,8 @@ def run(check,observer=None):
     meta={}
     def audit(day,names,y):
         meta.setdefault(day,[]).append((names,y))
-    history=ac.ef.records(new,old[3],check,"development",feature,audit)
-    history+=ac.ef.records(full,None,check,"q4",feature,audit)
+    history=ac.ef.records(new,old[3],check,"development",design,audit)
+    history+=ac.ef.records(full,None,check,"q4",design,audit)
     groups=[[],[],[]]
     for i,(day,end,cells) in enumerate(history):
         if i%5==0:
@@ -50,12 +50,19 @@ def run(check,observer=None):
             continue
         rows=[(x[ok]/np.sqrt(len(p)),p/np.sqrt(len(p)))
               for _,_,g in train for x,_,_,p,ok in g]
-        coef=ac.model(np.vstack([x for x,_ in rows]),np.concatenate([y for _,y in rows]))
+        a,b=np.vstack([x for x,_ in rows]),np.concatenate([y for _,y in rows])
+        if adjusted_fit is None:
+            coef=ac.model(a,b)
+            columns=ac.COLUMNS
+        else:
+            columns,coef=adjusted_fit(a,b)
         result=[]
         for (x,_,_,_,ok),(names,y) in zip(cells,meta[day],strict=True):
             assert np.array_equal(ok,np.isfinite(y))
-            base,aug=[flags(names,x[:,ac.COLUMNS[k]]@coef[k]) for k in ("base","count")]
+            base,aug=[flags(names,x[:,columns[k]]@coef[k]) for k in ("base","count")]
             direct=flags(names,x[:,-1])
+            if named_observer is not None:
+                named_observer(day,tuple(names),y.copy(),base.copy(),direct.copy(),aug.copy())
             if observer is not None:
                 observer(day,len(result),y,base,direct,aug)
             all_names=np.full(len(y),1/len(y))
