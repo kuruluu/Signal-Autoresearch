@@ -249,6 +249,8 @@ def register():
         if enabled():
             import activity_queue
             activity_queue.refill(db,pathway.add)
+            import friday_queue
+            friday_queue.refill(db,pathway.add)
         for size in (1,2):
             for names in itertools.combinations(engine.RULES,size):
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
@@ -260,7 +262,7 @@ def review_evidence(rows):
         result = json.loads(raw)
         if key.startswith("N."):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
-            if key.startswith("N.reviewed.") and "metrics" in result:
+            if key.startswith(("N.reviewed.","N.friday1.")) and "metrics" in result:
                 subset.update(role=result["role"],metrics=result["metrics"])
             if key=="N.common_spreads.1":
                 subset.update(gross_only=True,metrics=result["metrics"])

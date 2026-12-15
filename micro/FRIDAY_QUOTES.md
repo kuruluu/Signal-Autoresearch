@@ -45,3 +45,44 @@ tests failed (adjusted p 1). No claim of significant deterioration.
 The daily activity effect does not support lower execution cost at these
 instants. Keep cost assumptions unchanged. Neither auctions nor realized
 fill quality were measured. Six advisory diagnostics queued separately.
+
+## Automatic follow-up registration
+
+After a matching D.friday1 advisory completes, the single worker may
+register one Python diagnostic per supported role. Model text is evidence
+only. Preserve the original request, advisory and code hashes. Report
+descriptive sensitivity only at both endpoints on previously viewed dates.
+Use same paired names and minimum six unless explicitly stated.
+
+* depth compares minimum displayed size changes on pairs where both
+  spreads equal one cent. Report quantity ratios, no share conversion.
+* missing bounds the full equal-name, equal-month saving when each
+  invalid half-spread lies in [0,10] bp. This assumption is illustrative.
+* ticks decomposes mean saving into price denominator and dollar width
+  changes holding prior width fixed first.
+* quarter compares the mean paired saving for March, June, September and
+  December with the remaining months, without a new significance claim.
+
+Retained snapshots lack full quote sequences and displaced holiday
+sessions. Record stability and holiday audits as unavailable, do not
+synthesize records. Replay calculations before requesting local critique.
+No automatic promotion, external requests or change in CPU limits.
+
+## Verification on cached evidence
+
+check_friday_queue.py used an isolated in-memory queue with fixture
+advisory text and actual pinned quotes. All six routes replayed, duplicate
+registration was suppressed and altered packets rejected. The worker
+will register production results only after each real advisory completes.
+Synthetic queue results are separate from worker progress.
+
+At 09:35, 28 months had at least six pairs with a one-cent spread both
+days. Displayed size declined 6.45% in that subset. At 15:55 the change
+was -0.46% across 56 months. The illustrative missing-quote bounds
+span -0.0844 to +0.0911 bp in the morning and -0.0257 to -0.0063 bp
+in the afternoon. The morning sign is sensitive to exclusions.
+Morning mean savings comprise -0.0035 bp denominator and -0.0488 bp
+width effects. Quarter-month morning savings averaged -0.1507 bp
+versus +0.0024 otherwise. The latter split is descriptive, with no
+calendar timing recommendation. No quote sequences or displaced holiday
+sessions were reconstructed.
