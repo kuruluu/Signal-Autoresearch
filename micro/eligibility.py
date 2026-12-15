@@ -9,6 +9,7 @@ import reassess
 
 HERE=Path(__file__).resolve().parent
 STOCK="d1bdb6ef9caae1c50a526afb389dda5f70c619906237180c2b66a19eaa6351b2"
+CASH_V2="3985b2ab2be241777c0d7261f7073e1f77341bf2bcdf0098abd74cfba0dc37de"
 REPLICATE="replication"
 WATCH="diagnostic"
 HOLD="insufficient"
@@ -23,8 +24,14 @@ def stocks():
     raw=(HERE/"stocks_v2.json").read_bytes().replace(b"\r\n",b"\n")
     if hashlib.sha256(raw).hexdigest()!=STOCK:
         raise ValueError("stock eligibility input changed")
-    data=json.loads(raw)
-    if data["plan"]!=discovery.PLAN:
+    original=json.loads(raw)
+    updated=(HERE/"stock_cash_v2_result.json").read_bytes().replace(b"\r\n",b"\n")
+    if hashlib.sha256(updated).hexdigest()!=CASH_V2:
+        raise ValueError("stock cash correction changed")
+    corrected=json.loads(updated)
+    data=corrected["ranks"]
+    if (data["source"]!=original["source"] or data["outcomes"]!=original["outcomes"]
+            or data["plan"]!=discovery.PLAN or data["prior_added"]!=85):
         raise ValueError("wrong stock plan")
     out=[]
     for name,r in data["studies"].items():
@@ -32,6 +39,9 @@ def stocks():
         if residual(s)!=s["watch"] or not math.isclose(s["mean"],r["residual_bounds"][0]):
             raise ValueError("inconsistent stock screen")
         out.append(dict(id=name,role="within-sector stock ranking",tier=REPLICATE if residual(s) else HOLD,
+            correction=data["correction"],original_gain=original["studies"][name]["lower_screen"]["mean"],
+            q4_lower=corrected["quarter"]["stats"][name]["bounds"][0],
+            q4_dates=corrected["quarter"]["dates"],
             metric="lower residual IC",gain=s["mean"],halves=s["halves"],dates=data["primary_dates"],
             baseline="20-session strength",descriptive_se=s["descriptive_se"],omission_min=min(r["leave_one_sector_lower"]),
             next_task="N.stock_pair.1" if residual(s) else None))
@@ -121,6 +131,8 @@ def lines(report,tier):
             detail=""
             if "descriptive_se" in r:
                 detail=f" | block SE {r['descriptive_se']:.4f}, worst sector omission {r['omission_min']:+.4f}"
+            if "q4_lower" in r:
+                detail+=f" | corrected dividends, Q4 sensitivity {r['q4_lower']:+.4f} ({r['q4_dates']} dates, provisional cash)"
             if "stress_cagr_change" in r:
                 detail=f" | incremental stress CAGR {100*r['stress_cagr_change']:+.2f} pp, worst ridge fold omission {r['min_ridge_gain_omitting_fold']:+.4f}"
             if "portfolio_research" in r:

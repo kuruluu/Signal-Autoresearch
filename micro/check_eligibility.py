@@ -16,6 +16,9 @@ def run():
     indexed={r["id"]:r for r in rows}
     assert len(rows)==len(indexed)
     assert indexed["P02_momentum"]["tier"]==indexed["P06_proximity"]["tier"]==e.REPLICATE
+    for name in ("P02_momentum","P06_proximity"):
+        row=indexed[name]
+        assert row["gain"]!=row["original_gain"] and row["q4_lower"]<0 and row["q4_dates"]==12
     assert indexed["P28_low_volatility"]["tier"]==e.HOLD
     assert indexed["ETF pressure"]["tier"]==indexed["ETF strength"]["tier"]=="quarantined"
     high=indexed["ETF high"]

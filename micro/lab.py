@@ -394,8 +394,11 @@ def report():
         if pair:
             handoff+="\nStock complementarity (exploratory only) "+pair[0]
             if pair[0]=="done":
-                result=json.loads(pair[1])
-                handoff+=" "+review_evidence([("N.stock_pair.1",pair[1])])
+                # eligibility.report verifies the frozen correction digest before this point.
+                correction=json.loads((STATE.parent/"stock_cash_v2_result.json").read_bytes())
+                result=correction["pair"]
+                handoff+=" corrected cash "+review_evidence([("N.stock_pair.1",json.dumps(result))])
+                handoff+="\nSee STOCK_CASH_V2.md for all corrected stock screens. Q4 pair complementary "+str(correction["quarter"]["complementary"])
                 save("STOCK_PAIR.json",json.dumps(result,indent=2))
         save("DISCOVERY_V2.json",json.dumps(pathway.reassess.reports(db),indent=2))
         handoff+="\nSee micro/DETECTION_V2.md and DISCOVERY_V2.json. Watchlist entries are exploratory only."
