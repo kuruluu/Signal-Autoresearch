@@ -3,6 +3,7 @@ import hashlib
 import json
 import sys
 from pathlib import Path
+import ledger
 import numpy as np
 import engine
 import formula as f
@@ -79,7 +80,8 @@ def labels(o,div,t,h):
     return (o[i+h]+div[i+h]-div[i])/o[i]-1
 
 
-def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None):
+@ledger.automatic
+def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None,label='panel'):
     p,days,o,c,events,*_=data
     plans={}
     keep=[]
@@ -99,7 +101,9 @@ def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None):
     turnover=0.
     weights=[]
     from bisect import bisect_right
+    h=ledger.book(data,f"{label}-{bps}bp-delay{delay}",cost)
     for i in range(min(plans),end+1):
+        if h: h.day(i)
         for j,pay,rate in events.get(days[i],()):
             when=bisect_right(days,pay)
             unsettled[when]=unsettled.get(when,0.)+rate*shares[j]
@@ -110,6 +114,7 @@ def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None):
             target=[0]*9
         for j in range(9):
             sold=max(0,shares[j]-target[j])
+            if h and sold: h.order(i,j,-sold,o[i,j])
             shares[j]-=sold
             amount=float(o[i,j])*sold
             turnover+=amount
@@ -118,6 +123,7 @@ def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None):
             unit=float(o[i,j])*(1+cost)
             bought=min(target[j]-shares[j],int(cash//unit))
             cash-=bought*unit
+            if h and bought: h.order(i,j,bought,o[i,j])
             shares[j]+=bought
             turnover+=bought*float(o[i,j])
         if cash<0 or min(shares)<0:
@@ -127,6 +133,7 @@ def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None):
     if p is not None and bps==15 and not delay and not band and not basket:
         _,check=p.replay(days[:end],o,c,events,plans,cost,True)
         np.testing.assert_allclose(curve[:-1],check,rtol=1e-10)
+    if h: h.finish(curve[-1])
     if marks is not None:
         marks.extend(curve)
     return dict(cagr=float((curve[-1]/10000)**(252/(len(curve)-2))-1),
@@ -134,6 +141,7 @@ def portfolio(data,t,x,bps,band=False,delay=0,basket=False,*,marks=None):
         fees=turnover*cost,ending=curve[-1],cash=float(np.mean(weights)))
 
 
+@ledger.automatic
 def spy_hold(data,t,weight):
     days,spy=data[1],data[-1]
     ds=days[t[0]+1:t[-1]+7]
@@ -141,6 +149,7 @@ def spy_hold(data,t,weight):
     n=int(10000*weight/(prices[0]*1.0005))
     curve=10000+n*(prices-prices[0]*1.0005+np.cumsum([0]+[spy["dividends"].get(d,0) for d in ds[1:]]))
     curve[-1]-=prices[-1]*n*.0005
+    ledger.spy(ds,prices,spy,n,.0005,curve[-1])
     return dict(open_mark_cagr=float((curve[-1]/10000)**(252/(len(ds)-1))-1),
                 drawdown=float((1-curve/np.maximum.accumulate(curve)).max()))
 
@@ -172,7 +181,7 @@ def score(reg):
             max_date_influence=float(np.max(abs(gain-gain.mean()))/(len(t)-1)),**interval(gain))
     books={}
     for name,a in [("candidate",x),("momentum",base),("basket",base),("band",x)]:
-        books[name]={str(b)+("late" if delay else ""):portfolio(data,t,a,b,name=="band",delay,name=="basket")
+        books[name]={str(b)+("late" if delay else ""):portfolio(data,t,a,b,name=="band",delay,name=="basket",label=name)
                      for b,delay in [(0,0),(5,0),(15,0),(15,1)]}
     edge={k:books["candidate"][k]["cagr"]-books["momentum"][k]["cagr"] for k in books["candidate"]}
     primary=results["5"]

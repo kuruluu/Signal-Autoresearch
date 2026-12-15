@@ -93,7 +93,7 @@ def books(data,t,a,b):
         out[name]={}
         for bp,delay in ((0,0),(5,0),(15,0),(15,1)):
             marks=[]
-            record=panel.portfolio(data,t,-x,bp,name=="retention",delay,name=="basket",marks=marks)
+            record=panel.portfolio(data,t,-x,bp,name=="retention",delay,name=="basket",marks=marks,label=name)
             # Fold final close-to-liquidation stub into the last holding day.
             equity=np.r_[marks[:-2],marks[-1]]
             record["volatility"]=float(np.std(np.diff(equity)/equity[:-1],ddof=1)*math.sqrt(252))

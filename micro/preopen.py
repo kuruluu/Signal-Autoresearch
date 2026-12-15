@@ -2,6 +2,7 @@
 from bisect import bisect_right
 import json
 import math
+import ledger
 import numpy as np
 import diagnostics
 import formula
@@ -29,7 +30,8 @@ def reserve(previous,held,target,cash):
         raise ValueError("unfunded reservation")
     return orders
 
-def replay(data,t,scores,basket=False,trace=None):
+@ledger.automatic
+def replay(data,t,scores,basket=False,trace=None,label='preopen'):
     _,days,opens,closes,events=data[:5]
     if scores.shape!=(len(t),9) or not np.isfinite(scores).all():
         raise ValueError("invalid ranks")
@@ -42,7 +44,9 @@ def replay(data,t,scores,basket=False,trace=None):
     turnover=0.
     requested=missed=0
     end=int(t[-1]+6)
+    h=ledger.book(data,label,COST)
     for i in range(min(plans),end+1):
+        if h: h.day(i)
         for j,pay,rate in events.get(days[i],()):
             release=bisect_right(days,pay)
             unsettled[release]=unsettled.get(release,0.)+float(rate*held[j])
@@ -63,22 +67,26 @@ def replay(data,t,scores,basket=False,trace=None):
             if qty>0:
                 requested+=qty
                 if px>=limit:
+                    if h: h.order(i,j,qty,px,limit,True)
                     missed+=qty
                     continue
                 cash-=qty*px*(1+COST)
             elif qty<0:
                 unsettled[i+2]=unsettled.get(i+2,0.)-qty*px*(1-COST)
             turnover+=abs(qty)*px
+            if h: h.order(i,j,qty,px,limit)
             held[j]+=qty
         if cash<0 or min(held)<0:
             raise ValueError("unfunded")
         equity.append(float(cash+sum(unsettled.values())+held@closes[i]))
+    if h: h.finish(equity[-1])
     if held.any():
         raise ValueError("terminal position")
     return dict(ending=equity[-1],cagr=(equity[-1]/10000)**(252/(len(equity)-2))-1,
                 drawdown=float(max(1-equity/np.maximum.accumulate(equity))),
                 fees=turnover*COST,turnover=turnover,requested=requested,missed=missed)
 
+@ledger.automatic
 def passive(data,t):
     days,spy=data[1],data[-1]
     ds=days[t[0]+1:t[-1]+7]
@@ -88,6 +96,7 @@ def passive(data,t):
     n=qty if prices[0]<limit else 0
     curve=10000+n*(prices-prices[0]*(1+COST)+np.cumsum([0]+[spy["dividends"].get(d,0) for d in ds[1:]]))
     curve[-1]-=n*prices[-1]*COST
+    ledger.spy(ds,prices,spy,n,COST,curve[-1],qty,limit)
     curve=np.r_[10000,curve]
     return dict(shares=n,missed=qty-n,ending=float(curve[-1]),fees=float(n*COST*(prices[0]+prices[-1])),
                 cagr=float((curve[-1]/10000)**(252/(len(ds)-1))-1),
@@ -113,12 +122,12 @@ def run(db,p):
     x=diagnostics.features(reg,data,t)
     kind=reg["kind"]
     scores,_=diagnostics.walk(x,panel.labels(data[2],data[6],t,5))
-    books={name:replay(data,t,x[key],name=="basket") for name,key in
+    books={name:replay(data,t,x[key],name=="basket",label=name) for name,key in
            (("candidate",kind),("momentum","momentum"),("basket","momentum"))}
     books["spy"]=passive(data,t)
     books["spy_late"]=passive(data,t[78:])
     for key in ("ridge","without_"+kind):
-        books[key]=replay(data,t[78:],scores[key])
+        books[key]=replay(data,t[78:],scores[key],label=key)
     metrics={}
     for key in ("momentum","basket","spy"):
         metrics["vs_"+key]=books["candidate"]["cagr"]-books[key]["cagr"]

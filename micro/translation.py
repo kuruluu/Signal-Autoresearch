@@ -3,6 +3,7 @@ import json
 import sqlite3
 from pathlib import Path
 from bisect import bisect_right
+import ledger
 import numpy as np
 import panel, diagnostics, preopen, formula, thermal
 
@@ -46,7 +47,8 @@ def research_target(kind,scores,previous_close,held,prior_nav,*,initial=False):
         raise ValueError("invalid account state")
     return targets(weights(row,"buffered",None),prev,shares,prior_nav,"buffered",initial)
 
-def simulate(data,t,scores,policy,bps,*,oracle_days=None,returns=None):
+@ledger.automatic
+def simulate(data,t,scores,policy,bps,*,oracle_days=None,returns=None,model='test'):
     _,days,o,c,events=data[:5]
     if len(scores)!=len(t) or not np.all(np.diff(t)==5) or bps not in (0,5,15):
         raise ValueError("decision schedule or cost")
@@ -68,7 +70,10 @@ def simulate(data,t,scores,policy,bps,*,oracle_days=None,returns=None):
     idle=[]
     dollars=turns=0.
     missed=0
+    name=f"{model}-{policy}-{bps}bp" if oracle_days is None else f"{model}-oracle{oracle_days}"
+    h=ledger.book(data,name,cost,0 if oracle_days==0 else 2)
     for i in range(start,end+1):
+        if h: h.day(i)
         for j,pay,rate in events.get(days[i],()):
             when=bisect_right(days,pay)
             unsettled[when]=unsettled.get(when,0.)+held[j]*rate
@@ -99,6 +104,7 @@ def simulate(data,t,scores,policy,bps,*,oracle_days=None,returns=None):
                 continue
             px=o[i,j]
             if oracle_days is None and qty>0 and px>=limit[j]:
+                if h: h.order(i,j,qty,px,limit[j],True)
                 missed+=qty
                 continue
             gross=abs(qty)*px
@@ -109,12 +115,14 @@ def simulate(data,t,scores,policy,bps,*,oracle_days=None,returns=None):
                     unsettled[i+2]=unsettled.get(i+2,0.)+gross*(1-cost)
             else:
                 cash-=gross*(1+cost)
+            if h: h.order(i,j,qty,px,limit[j] if oracle_days is None else '')
             held[j]+=qty
         if min(cash,available,held.min()) < -1e-8:
             raise ValueError("unfunded order")
         equity.append(float(cash+sum(unsettled.values())+held@c[i]))
         if i<end:
             idle.append((cash+sum(unsettled.values()))/equity[-1])
+    if h: h.finish(equity[-1])
     if held.any():
         raise ValueError("terminal holdings")
     if oracle_days is not None:
@@ -135,18 +143,18 @@ def ideal(x,y):
     return dict(ic=float(panel.corr(x,y).mean()),thirds_bp=(thirds.mean(0)*1e4).tolist(),
                 cagr=annual(np.prod(1+thirds[:,0]),5*len(y)))
 
-def compare(data,t,scores,check,paths):
+def compare(data,t,scores,check,paths,model):
     result={}
     for policy in POLICIES:
         result[policy]={}
         for b in (0,5,15):
             check()
-            result[policy][str(b)]=simulate(data,t,scores,policy,b,
+            result[policy][str(b)]=simulate(data,t,scores,policy,b,model=model,
                 returns=paths.setdefault(policy,[]) if b==15 else None)
     for d in (0,2):
         check()
-        result["oracle"+str(d)]=simulate(data,t,scores,"top3",0,oracle_days=d)
-    np.testing.assert_allclose(result["oracle2"],panel.portfolio(data,t,scores,0)["cagr"],atol=1e-10)
+        result["oracle"+str(d)]=simulate(data,t,scores,"top3",0,oracle_days=d,model=model)
+    np.testing.assert_allclose(result["oracle2"],panel.portfolio(data,t,scores,0,label=model+"-crosscheck")["cagr"],atol=1e-10)
     return result
 
 def interval(x,y):
@@ -198,7 +206,7 @@ def run(db,check):
                 books=report["control"]
             else:
                 paths={}
-                books=compare(data,test,x,check,paths)
+                books=compare(data,test,x,check,paths,'control' if label=='control' else kind)
                 books["ideal"]=ideal(x,y[78:])
                 if label=="control":
                     control_paths=paths
@@ -225,7 +233,7 @@ def run(db,check):
              gates=gates,forward_review=all(gates.values()),promotion=False)
     return report
 
-if __name__=="__main__":
+def idle_check():
     state=HERE/"state"
     db=sqlite3.connect((state/"lab.db").as_uri()+"?mode=ro",uri=True)
     guard=thermal.Guard(state)
@@ -234,7 +242,16 @@ if __name__=="__main__":
             db.execute("select value from settings where name='mode'").fetchone()[0]!="pause" or
             db.execute("select value from settings where name='activity'").fetchone()[0]!="paused"):
             raise RuntimeError("wait for guarded idle slot")
-    result=run(db,check)
+    return check
+
+
+if __name__=="__main__":
+    state=HERE/"state"
+    db=sqlite3.connect((state/"lab.db").as_uri()+"?mode=ro",uri=True)
+    check=idle_check()
+    with ledger.capture('translation'):
+        result=run(db,check)
+        check()
     check()
     (state/"TRANSLATION.json").write_text(json.dumps(result,indent=2,allow_nan=False))
     print(result["first"],result["last"],result["dates"])

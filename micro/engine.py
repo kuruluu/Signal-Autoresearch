@@ -2,6 +2,7 @@
 import hashlib
 import json
 from pathlib import Path
+import ledger
 import numpy as np
 
 SOURCE = Path("research/replication_first/baltic_dry_equity_audit/bdi_raw_inputs.json")
@@ -61,11 +62,15 @@ def forecast(x, y):
         means.extend([target.mean()]*len(pred))
     return np.array(predictions), np.array(means)
 
-def account(y, position):
+def account(y, position, name='proxy'):
     changes = np.abs(np.diff(np.r_[0., position]))
     factors = (1+position*y)*(1-0.0005*changes)
     factors[-1] *= 1-0.0005*position[-1]
     curve = 10000*np.r_[1., factors.cumprod()]
+    if ledger.active.get() is not None:
+        days=sorted(json.loads(SOURCE.read_bytes())['opens'])[565:]
+        if len(days)!=len(y)+1: raise ValueError('alignment')
+        ledger.exposure(name,days,position,y,curve)
     return dict(end=float(curve[-1]), cagr=float((curve[-1]/10000)**(252/len(y))-1),
                 drawdown=float(1-min(curve/np.maximum.accumulate(curve))))
 
@@ -85,8 +90,8 @@ def score(names):
     result = dict(n=n, blocks=n//20, improvement=float(gain.mean()/base.mean()),
         interval=np.quantile(draws,[.025,.975]).tolist(),
         halves=[float(g.sum()/v.sum()) for g,v in zip(np.array_split(gain,2),np.array_split(base,2))],
-        strategy=account(actual, exposure), held=account(actual,np.ones(n)),
-        matched=account(actual,np.full(n,exposure.mean())))
+        strategy=account(actual, exposure,'strategy'), held=account(actual,np.ones(n),'held'),
+        matched=account(actual,np.full(n,exposure.mean()),'matched'))
     if len(names)==2:
         result["correlation"] = float(np.corrcoef(x[504:].T)[0,1])
         result["gain_over_each"] = {}

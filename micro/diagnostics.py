@@ -61,7 +61,7 @@ def ensemble(data,features,t):
     books={}
     for name,a in dict(scores,baseline=base).items():
         ic=panel.corr(a,y)
-        books[name]=panel.portfolio(data,t,a,15)
+        books[name]=panel.portfolio(data,t,a,15,label=name)
         stats[name]=dict(ic=float(ic.mean()),folds=[float(ic[i:i+26].mean()) for i in range(0,len(ic),26)],
                          stress_cagr=books[name]["cagr"])
     for r in stats.values():

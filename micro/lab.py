@@ -16,6 +16,7 @@ import urllib.request as http
 import msvcrt
 for variable in ("MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","NUMEXPR_NUM_THREADS"):
     os.environ[variable]="1"
+import ledger
 import engine
 import pathway
 import catalog
@@ -179,7 +180,11 @@ def perform(row):
     if packet["protocol"] != engine.PROTOCOL or packet["digest"] != engine.DIGEST:
         raise ValueError("Registration mismatch")
     result = engine.score(names)
-    assert result == engine.score(names)
+    token=ledger.active.set(None)
+    try:
+        assert result == engine.score(names)
+    finally:
+        ledger.active.reset(token)
     note = ask(key,"Skeptic: identify one limitation and one falsification test. Reused SPY dates. No trading permissions. "+
                json.dumps([names,result]),["limitation","next_test"])
     return dict(metrics=result,**note)
@@ -218,7 +223,9 @@ def step(handler=perform, row=None):
     with db:
         db.execute("update tasks set status='running',tries=tries+1 where id=?",(key,))
     try:
-        result = json.dumps(handler(row),allow_nan=False)
+        from contextlib import nullcontext
+        with ledger.capture(key) if handler is perform else nullcontext():
+            result = json.dumps(handler(row),allow_nan=False)
     except Exception as exc:
         with db:
             if guard.event.is_set():
