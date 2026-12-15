@@ -1,0 +1,68 @@
+{
+  "dates": 37,
+  "groups": 11,
+  "source": "4cee764e34d1ee62837fa37f3cd27df578b1b2f3719b31717cedfd9162af1d9f",
+  "supplement": "34f754811c62d901524f8b032ad8c4358b8993fda5be91e4af8a76723c496447",
+  "additional_cash_actions": 3,
+  "correction": "successor cash actions 1",
+  "outcomes": {
+    "observed": 17865,
+    "corporate_action": 12,
+    "exit": 3,
+    "entry": 1
+  },
+  "studies": {
+    "attention": {
+      "bounds": [
+        0.01285952374310889,
+        0.016367004354051945
+      ],
+      "halves": [
+        0.01843895394218726,
+        0.00697012519963728
+      ],
+      "lower_ci": [
+        -0.003459248354210897,
+        0.029719172585318962
+      ],
+      "adjusted_p": 0.20275944811037794,
+      "weakest_omission": 0.010046907005649634,
+      "lead": false
+    },
+    "small_reversal": {
+      "bounds": [
+        0.0024195065096306056,
+        0.006699968752380501
+      ],
+      "halves": [
+        -0.0017074956945827477,
+        0.006775786614078034
+      ],
+      "lower_ci": [
+        -0.010779244780113634,
+        0.016224447362157633
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.0002877001720330854,
+      "lead": false
+    },
+    "large_continuation": {
+      "bounds": [
+        0.000905346838682138,
+        0.0055553132079582766
+      ],
+      "halves": [
+        0.009700581876777846,
+        -0.008378512368196665
+      ],
+      "lower_ci": [
+        -0.0145772134751606,
+        0.014756549241145623
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.004084379527949966,
+      "lead": false
+    }
+  },
+  "promotion": false
+}
