@@ -16,8 +16,8 @@ def estimate(x,y,t):
     return z,logvar,b
 
 
-def run(check,observer=None,diagnostic=None):
-    check()
+def build_records(phase=0):
+    assert phase in range(5)
     days,opens,div=sr.mh.inputs()
     with open("research/replication_first/p118_execution_inputs/SPY_1993_2023.csv") as f:
         rows=list(csv.DictReader(f))
@@ -28,12 +28,18 @@ def run(check,observer=None,diagnostic=None):
     def rms(v):
         return math.log(math.fsum(x*x for x in v)/len(v))
     records=[]
-    for i in range(63,len(days)-6,5):
+    for i in range(63+phase,len(days)-6,5):
         base=[rms(rc[i-k+1:i+1]) for k in (5,21,63)]
         base.append(math.prod(1+x for x in rc[i-20:i+1])-1)
         extra=[rms(ro[i-k+1:i+1]) for k in (5,21,63)]
         width=rms([math.log(float(r["high"])/float(r["low"])) for r in rows[i-4:i+1]])
         records.append((i,base+extra+[width],rms(ro[i+2:i+7])))
+    return days,records
+
+
+def run(check,observer=None,diagnostic=None):
+    check()
+    days,records=build_records()
     original=json.loads((tr.HERE/"spy_range_result.json").read_bytes())
     report={}
     y=np.array([r[2] for r in records])
