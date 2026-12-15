@@ -145,6 +145,9 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="activity2":
+        import activity_queue
+        return activity_queue.execute(db,key,p,ask)
     if stage=="common_spreads":
         import common_spreads
         return common_spreads.run(p)
@@ -277,7 +280,7 @@ def record(db,key,p,r):
     if not key.startswith("N."):
         return
     stage=p["stage"]
-    if stage in ("stock_pair","preopen","common_spreads"):
+    if stage in ("stock_pair","preopen","common_spreads","activity2"):
         return
     if stage=="reviewed":
         reviewed.record(db,key,p,r)

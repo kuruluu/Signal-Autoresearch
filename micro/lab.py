@@ -246,6 +246,9 @@ def step(handler=perform, row=None):
 def register():
     with db:
         catalog.propose(db,enqueue)
+        if enabled():
+            import activity_queue
+            activity_queue.refill(db,pathway.add)
         for size in (1,2):
             for names in itertools.combinations(engine.RULES,size):
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
@@ -267,6 +270,8 @@ def review_evidence(rows):
                 m=result["metrics"]
                 subset.update(dates=m["dates"],overlap=m["rank_overlap"],complementary=m["complementary"],
                     lower_ic={k:round(m[k]["bounds"][0],5) for k in ("momentum","proximity","vs_momentum","vs_proximity")})
+            if key.startswith("N.activity2."):
+                subset.update({k:result[k] for k in ("issues","gain","net_gap","operator","replication") if k in result})
             if "horizons" in result:
                 subset.update(gain=result["horizons"]["5"]["gain"],stress=result["incremental_cagr"]["15"])
             if "statistics" in result and "total" in result["statistics"]:
@@ -335,6 +340,8 @@ def report():
         if row["status"]=="failed":
             groups["FAILED_HYPOTHESES"].append("Technical failure "+line)
         if row["result"]:
+            if key.startswith("N.activity2."):
+                groups["RESEARCH_PROGRESS"].append(line)
             if key.startswith("H"):
                 groups["CYCLE_FINDINGS"].append(line)
                 if json.loads(row["result"]).get("quality")=="needs review":

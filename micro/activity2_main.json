@@ -1,0 +1,146 @@
+{
+  "N.activity2.burst.main": {
+    "status": "done",
+    "operator": "main",
+    "gain": {
+      "mean": 0.0013587343883139037,
+      "halves": [
+        0.002173654856005599,
+        0.0005438139206222096
+      ],
+      "ci": [
+        -0.0030004033789475517,
+        0.005752981006131987
+      ]
+    },
+    "adjusted_p": 1.0,
+    "net_gap": 0.0029268751806568183,
+    "idle_gap": -0.0009278153303772102,
+    "promotion": false,
+    "checked_books": 2,
+    "drawdowns": {
+      "control": 0.17312143606439656,
+      "trial": 0.16453906984865285
+    }
+  },
+  "N.activity2.relative_count.main": {
+    "status": "done",
+    "operator": "main",
+    "gain": {
+      "mean": 0.0020912107545049204,
+      "halves": [
+        0.008617123563198789,
+        -0.00443470205418895
+      ],
+      "ci": [
+        -0.007186893685959022,
+        0.011557508404509288
+      ]
+    },
+    "adjusted_p": 1.0,
+    "net_gap": -0.0019169895671979909,
+    "idle_gap": -0.0056337940910392015,
+    "promotion": false,
+    "checked_books": 2,
+    "drawdowns": {
+      "control": 0.17312143606439656,
+      "trial": 0.1658039678407447
+    }
+  },
+  "N.activity2.small_trades.main": {
+    "status": "done",
+    "operator": "main",
+    "gain": {
+      "mean": -0.003167072055418133,
+      "halves": [
+        -0.002592279304092322,
+        -0.0037418648067439448
+      ],
+      "ci": [
+        -0.014599579816473982,
+        0.007423998104026455
+      ]
+    },
+    "adjusted_p": 1.0,
+    "net_gap": -0.002827943958567447,
+    "idle_gap": 0.009060217730251598,
+    "promotion": false,
+    "checked_books": 2,
+    "drawdowns": {
+      "control": 0.17312143606439656,
+      "trial": 0.16854192617453978
+    }
+  },
+  "N.activity2.large_trades.main": {
+    "status": "done",
+    "operator": "main",
+    "gain": {
+      "mean": -0.008878578530357395,
+      "halves": [
+        -0.012742135502927288,
+        -0.005015021557787501
+      ],
+      "ci": [
+        -0.018369598192656503,
+        0.000891115612372123
+      ]
+    },
+    "adjusted_p": 1.0,
+    "net_gap": 0.0037974854349305254,
+    "idle_gap": 0.003882104073021593,
+    "promotion": false,
+    "checked_books": 2,
+    "drawdowns": {
+      "control": 0.17312143606439656,
+      "trial": 0.1642452723949629
+    }
+  },
+  "N.activity2.quiet_burst.main": {
+    "status": "done",
+    "operator": "main",
+    "gain": {
+      "mean": 0.0002435712142361069,
+      "halves": [
+        0.00037483555411322,
+        0.00011230687435899365
+      ],
+      "ci": [
+        -0.000916572902895982,
+        0.0014858304745229223
+      ]
+    },
+    "adjusted_p": 1.0,
+    "net_gap": 0.0009704251244881945,
+    "idle_gap": 0.0011515601563458489,
+    "promotion": false,
+    "checked_books": 2,
+    "drawdowns": {
+      "control": 0.17312143606439656,
+      "trial": 0.16657482156632097
+    }
+  },
+  "N.activity2.breadth.main": {
+    "status": "done",
+    "operator": "main",
+    "gain": {
+      "mean": 0.004810770711630913,
+      "halves": [
+        0.011575762845501483,
+        -0.0019542214222396546
+      ],
+      "ci": [
+        -0.0149855923088302,
+        0.025521505347514094
+      ]
+    },
+    "adjusted_p": 1.0,
+    "net_gap": 0.007601057424444724,
+    "idle_gap": -0.015394018261193312,
+    "promotion": false,
+    "checked_books": 2,
+    "drawdowns": {
+      "control": 0.17312143606439656,
+      "trial": 0.1634171816876161
+    }
+  }
+}

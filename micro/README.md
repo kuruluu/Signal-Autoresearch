@@ -36,3 +36,9 @@ Each historical excerpt is an extraction task, with original evidence in history
 Alongside extraction, the [sector pathway](IMPLEMENTATION.md) schedules historical transfers and blocked-input reviews. The reference engine schedules eight individual predictors and all 28 pairs on reused 2016–2023 SPY sessions, followed by hypothesis design. Protocols are stored in tasks.packet before scoring. Feature dates are prior to entry. The closure feature is a Friday entry proxy, including holidays in the following holding period. It cannot measure late-Friday pressure. Fixed expanding-window ridge uses no hyperparameter search. Individual bootstrap intervals are descriptive. Repeated dates and multiple comparisons preclude confirmation. Open-only account calculations are fractional exposure proxies with assumed costs. Cash income, real fills, dividend payment delays and intraday drawdowns require separate validation.
 
 No task can send orders, edit the code, publish findings or execute model text. Inspect CODEX_HANDOFF.txt for reviews and candidates. Publish only reviewed aggregate findings and code in waves. Keep the database, reports, downloads, raw observations, logs and credentials local.
+
+### Activity queue v2
+
+See [activity queue](ACTIVITY_QUEUE.md) for the automatic design, registration,
+sizing and replay stages. Run python micro/activity_report.py for local status
+and reconciliation of completed activity books.

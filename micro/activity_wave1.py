@@ -10,7 +10,7 @@ OUT=HERE/"activity_wave1_result.json"
 SPEC="activity_wave1"
 
 
-def evaluate(check):
+def matrices(check):
     days,t,x,y,spy=activity.inputs_for_study(check)
     price=np.array([spy["opens"][d] for d in days])
     cash=np.cumsum([spy["dividends"].get(d,0) for d in days])
@@ -27,6 +27,11 @@ def evaluate(check):
         "large_trades":np.maximum(volume-count,0),
         "quiet_burst":flag*(move<vol),
         "breadth":np.broadcast_to(flag.mean(1,keepdims=True),y.shape)}
+    return t,y,base,features
+
+
+def evaluate(check):
+    t,y,base,features=matrices(check)
     def loss(a):
         pred=activity.forecast(a,abs(y))
         return ((abs(y[78:])-pred)**2).mean(1)
