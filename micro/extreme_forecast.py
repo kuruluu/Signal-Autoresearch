@@ -40,7 +40,7 @@ def design(prices,volume):
     return np.column_stack([np.ones(len(r)),*map(percentile,cols)])
 
 
-def records(data,previous,check,key):
+def records(data,previous,check,key,extra=None,audit=None):
     days,bars,eligible=data[:3]
     rows={}
     def observe(day,g,prices,labels,mature):
@@ -49,6 +49,10 @@ def records(data,previous,check,key):
             days[i-21]<d<=day and posted<=day for d,posted,_ in data[4].get(s,()))]
         volume=np.array([[bars[s][d]["v"] for d in days[i-21:i+1]] for s in names])
         x=design(prices,volume)
+        if extra is not None:
+            x=np.column_stack([x,extra(names,bars,days,i)])
+        if audit is not None:
+            audit(day,names,labels[:,0])
         rows.setdefault(day,[]).append((x,*intervals(abs(labels[:,0]))))
     parent=json.loads((m.tr.HERE/"maximum_return_result.json").read_bytes())
     assert m.study(data,previous,check,observe)==parent[key]
