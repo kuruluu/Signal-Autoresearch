@@ -1,0 +1,78 @@
+{
+  "N.active1.sector.participation": {
+    "metrics": {
+      "windows": 150,
+      "gain": -0.0005611990668758654,
+      "halves": [
+        -0.00076699599993125,
+        -0.00033067061608818435
+      ],
+      "slope": -0.028659120490995674,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.0007492937412367784,
+      "2022": -0.00040458502707196864,
+      "2023": -0.0004624132402024639
+    },
+    "threshold_check_correct": true
+  },
+  "N.active1.sector.concentration": {
+    "metrics": {
+      "windows": 150,
+      "gain": -0.0009700815527321607,
+      "halves": [
+        -0.0014532659486576243,
+        -0.00042883077419163896
+      ],
+      "slope": -0.112137201367631,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.0021445345042319097,
+      "2022": 0.0006596920100893078,
+      "2023": -0.0008662580483003168
+    },
+    "threshold_check_correct": true
+  },
+  "N.active1.style.participation": {
+    "metrics": {
+      "windows": 150,
+      "gain": 0.0010937202881729816,
+      "halves": [
+        -0.0006639554214750274,
+        0.0028104387702172105
+      ],
+      "slope": 0.09343668187711993,
+      "adjusted_p": 0.8046390721855629,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.0010925291317431807,
+      "2022": 0.0025910465548262263,
+      "2023": 0.00228089448478197
+    },
+    "threshold_check_correct": true
+  },
+  "N.active1.style.concentration": {
+    "metrics": {
+      "windows": 150,
+      "gain": -0.0020077283174563484,
+      "halves": [
+        -0.0023552405405708895,
+        -0.0016683137981099547
+      ],
+      "slope": -0.09460830786585729,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.0033074283171037333,
+      "2022": 0.0010804991821450338,
+      "2023": -0.0027152534394663252
+    },
+    "threshold_check_correct": true
+  }
+}
