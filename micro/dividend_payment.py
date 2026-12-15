@@ -23,20 +23,7 @@ def signal(days,paid,posted):
     return j if j<len(days) and age(days[j],paid)<=7 else None
 
 
-def run(check,observer=None):
-    check()
-    toy=['2023-01-03','2023-01-04','2023-01-05']
-    assert signal(toy,toy[0],toy[1])==2 and signal(toy,'2022-12-01',toy[0]) is None
-    assert comparisons(None,.1)[:2]==(-1,1) and comparisons(-.1,.2)[:2]==(1,1)
-    (days,bars,eligible,cash,structural),meta=q.extension(check)
-    assert meta['prior_added']==85 and days[-1]=='2023-12-29'
-    roster=q.source.original.roster()
-    _,_,_,events,_=q.sr.coverage.load()
-    events,_=q.sr.reconcile(events)
-    check()
-    _,late,h=q.source.fetch()
-    assert h==q.PIN and not events.keys()&late.keys()
-    events.update(late)
+def matched(days,bars,eligible,roster,events,check):
     history=defaultdict(list)
     targets=defaultdict(set)
     for (kind,_),r in events.items():
@@ -49,28 +36,11 @@ def run(check,observer=None):
         j=signal(days,p,d)
         if j is not None and j+6<len(days) and days[j] in eligible:
             targets[j].add(s)
-    daily=[]
-    gaps=[]
-    known=set()
-    count=missing=0
-    halves=[[],[]]
     for i,day in enumerate(days[:-6]):
-        if day<'2023':
-            continue
         if i%15==0:
             check()
-        daily.append([np.nan,np.nan])
-        if not targets[i]:
+        if not targets.get(i):
             continue
-        def outcome(s):
-            start,end=days[i+1],days[i+6]
-            a=q.sr.outcome(s,start,end,bars,cash,structural)[0]
-            if a is not None:
-                o=bars[s][start]['o']
-                ref=(bars[s][end]['o']-o+sum(cash[s].get(t,0) for t in days[i+2:i+7]))/o
-                assert abs(ref-a)<1e-10
-            return a
-        scores=[]
         for group,names in eligible[day].items():
             if not targets[i].intersection(names):
                 continue
@@ -94,15 +64,58 @@ def run(check,observer=None):
             for s in sorted(recent & targets[i]):
                 matches=sorted(peers,key=lambda u:(abs(pos[s]-pos[u]).sum(),u))[:3]
                 assert s not in matches
-                if observer is not None:
-                    observer(days,i,s,matches,bars,structural)
-                a=outcome(s)
-                pairs=np.array([comparisons(a,outcome(u)) for u in matches])
-                scores.append(pairs[:,:2].mean(0))
-                missing+=int(np.isnan(pairs[:,2]).sum())
-                gaps.extend(pairs[:,2])
-                known.add(s)
-                count+=1
+                yield i,s,matches
+
+
+def run(check,observer=None):
+    check()
+    toy=['2023-01-03','2023-01-04','2023-01-05']
+    assert signal(toy,toy[0],toy[1])==2 and signal(toy,'2022-12-01',toy[0]) is None
+    assert comparisons(None,.1)[:2]==(-1,1) and comparisons(-.1,.2)[:2]==(1,1)
+    (days,bars,eligible,cash,structural),meta=q.extension(check)
+    assert meta['prior_added']==85 and days[-1]=='2023-12-29'
+    roster=q.source.original.roster()
+    _,_,_,events,_=q.sr.coverage.load()
+    events,_=q.sr.reconcile(events)
+    check()
+    _,late,h=q.source.fetch()
+    assert h==q.PIN and not events.keys()&late.keys()
+    events.update(late)
+    selected=defaultdict(list)
+    for i,s,peers in matched(days,bars,eligible,roster,events,check):
+        selected[i].append((s,peers))
+    daily=[]
+    gaps=[]
+    known=set()
+    count=missing=0
+    halves=[[],[]]
+    for i,day in enumerate(days[:-6]):
+        if day<'2023':
+            continue
+        if i%15==0:
+            check()
+        daily.append([np.nan,np.nan])
+        if not selected.get(i):
+            continue
+        def outcome(s):
+            start,end=days[i+1],days[i+6]
+            a=q.sr.outcome(s,start,end,bars,cash,structural)[0]
+            if a is not None:
+                o=bars[s][start]['o']
+                ref=(bars[s][end]['o']-o+sum(cash[s].get(t,0) for t in days[i+2:i+7]))/o
+                assert abs(ref-a)<1e-10
+            return a
+        scores=[]
+        for s,matches in selected[i]:
+            if observer is not None:
+                observer(days,i,s,matches,bars,structural)
+            a=outcome(s)
+            pairs=np.array([comparisons(a,outcome(u)) for u in matches])
+            scores.append(pairs[:,:2].mean(0))
+            missing+=int(np.isnan(pairs[:,2]).sum())
+            gaps.extend(pairs[:,2])
+            known.add(s)
+            count+=1
         if scores:
             daily[-1]=np.mean(scores,axis=0)
             halves[int(day>='2023-07')].append(daily[-1][0])

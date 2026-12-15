@@ -33,7 +33,7 @@ def controls():
     assert value() is None
 
 
-def run(check):
+def run(check,trace=None):
     check()
     controls()
     events=defaultdict(list)
@@ -48,6 +48,8 @@ def run(check):
         scores=[]
         for peer in matches:
             b=read(peer)
+            if trace is not None:
+                trace(days[i],s,peer,None if a is None or b is None else a[0]-b[0])
             if a is None or b is None:
                 scores.append([[-1.,-1.],[1.,1.]])
             else:
