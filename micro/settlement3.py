@@ -13,7 +13,7 @@ import preopen
 HERE=exp.HERE
 
 
-def simulate(data,t,pred,lag,label):
+def simulate(data,t,pred,lag,label,*,reserve_orders=preopen.reserve):
     if lag not in (1,2):
         raise ValueError("unsupported settlement")
     _,days,opens,closes,events=data[:5]
@@ -45,7 +45,7 @@ def simulate(data,t,pred,lag,label):
                 target[hold]=shares[hold]
         if i==last:
             target=np.zeros(9,dtype=int)
-        orders=preopen.reserve(prev,shares,target,cash)
+        orders=reserve_orders(prev,shares,target,cash)
         fills=np.zeros(9,dtype=int)
         for j,(qty,limit) in enumerate(orders):
             if not qty:
