@@ -15,8 +15,8 @@ def allocation(row, policy, prior):
     return row
 
 
-def run(check):
-    z,_,_,test,_,days,_,dates = dt.inputs(check)
+def setup(check):
+    z,_,_,test,clean,days,_,dates = dt.inputs(check)
     own,y = z[0]
     alert = own[test,1] > np.array([np.quantile(y[:i-5],.75) for i in test])
     assert alert.sum() == 75
@@ -35,6 +35,12 @@ def run(check):
     original = tr.simulate.__wrapped__
     replay = types.FunctionType(original.__code__,dict(original.__globals__,weights=allocation))
     replay.__kwdefaults__ = original.__kwdefaults__
+    return data,t,scores,plans,original,replay,alert,clean
+
+
+def run(check):
+    data,t,scores,plans,original,replay,_,_ = setup(check)
+    ds = data[1]
     rows = sb.ot.src.load()[0]
     rows = [r for r in rows if ds[t[0]] <= r["t"][:10] <= ds[t[-1]+6]]
     times = [r["t"][:10] for r in rows]
