@@ -1,0 +1,37 @@
+{
+  "decisions": 36,
+  "sectors": 11,
+  "stock_dates": {
+    "observed": 17320,
+    "structural": 635,
+    "corporate_action": 11,
+    "exit": 3,
+    "entry": 1
+  },
+  "residual": {
+    "bounds": [
+      -0.015807179543745206,
+      -0.012402533212463707
+    ],
+    "lower_halves": [
+      0.0001955852284614404,
+      -0.03180994431595185
+    ],
+    "minimum_omission": -0.02189230033423321,
+    "adjusted_p": 1.0,
+    "passes": false
+  },
+  "increment": {
+    "bounds": [
+      -0.02413331405488393,
+      -0.021704579771140504
+    ],
+    "lower_halves": [
+      -0.023420378800214296,
+      -0.02484624930955357
+    ],
+    "minimum_omission": -0.02803203585102783,
+    "adjusted_p": 1.0,
+    "passes": false
+  }
+}
