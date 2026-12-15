@@ -53,3 +53,28 @@ and one real replay. Use python micro/activity_report.py while running to verify
 completed local books against their CSV exports. For registered task packets,
 inspect the local tasks table under N.activity2. Worker progress is recorded in
 micro/state/RESEARCH_PROGRESS.txt. Keep raw results and histories local.
+
+## Market-wide breadth attribution
+
+Post hoc audit on the same dates. Run python micro/breadth_audit.py under the
+guarded paused slot. The forecast is linear before the zero floor. Remove the
+centered breadth term from the full model, retaining the jointly fitted remaining
+coefficients, and separately add that term to the reference forecasts. The
+shared shift leaves uncapped ranks unchanged by construction. Check actual orders
+because the floor could still create ties.
+
+Two identical runs verified the original funded results. With either coefficient
+set, adding the common shift made no order changes at either cost. Refitting the
+other coefficients changed capped ranks on 131 of 170 dates. Trial minus control
+ending equity was -$271.38 at zero cost and +$316.24 at 15 bp per side. The latter
+included $233.40 lower modeled fees on 58.27% lower turnover. Cash available for
+future whole-share trades depends on costs, so the two simulations have different
+paths. Do not interpret the difference between cost scenarios as fees alone.
+The trial held 1.54 percentage points less idle cash. No evidence here that
+the contemporaneous breadth level directly improved ETF selection. Investigate
+a direct turnover control before attributing the gain to forecasting.
+
+The read-only report flags directional or unclear magnitude claims in model
+rationales for human review. This is keyword triage. In particular, the first
+burst proposal described price continuation. Treat its numerical interaction as
+exploratory only. It cannot validate that directional narrative.

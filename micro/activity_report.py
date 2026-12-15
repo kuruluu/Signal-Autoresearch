@@ -3,6 +3,7 @@ import csv
 import json
 import math
 import sqlite3
+import re
 from pathlib import Path
 
 STATE=Path(__file__).resolve().parent/"state"
@@ -29,6 +30,20 @@ def verify(key,books):
         assert sum(int(r["requested"])-int(r["filled"]) for r in orders)==ref["missed"]
 
 
+def design_flags(r):
+    """Triage prose only. The frozen numerical target never comes from this text."""
+    if r["operator"]=="abstain":
+        return ["abstention"]
+    flags=[]
+    for k in ("mechanism","falsifier"):
+        text=r[k].casefold()
+        if re.search(r"continuation|reversal|outperform|underperform|positive returns|negative returns",text):
+            flags.append(k+" directional language")
+        if not re.search(r"absolute|magnitude|volatility|dispersion|size of|large[r]? moves|risk",text):
+            flags.append(k+" magnitude target unclear")
+    return flags
+
+
 def report():
     db=sqlite3.connect((STATE/"lab.db").as_uri()+"?mode=ro",uri=True)
     out={}
@@ -41,6 +56,8 @@ def report():
             continue
         r=json.loads(raw)
         item.update(operator=r["operator"])
+        if r["status"]=="advisory":
+            item["review_flags"]=design_flags(r)
         if "books" in r:
             verify(key,r["books"])
             item.update({k:r[k] for k in ("gain","adjusted_p","net_gap","idle_gap","promotion")})
