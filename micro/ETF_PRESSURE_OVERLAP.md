@@ -1,0 +1,9 @@
+# Descriptive attribution of the failed closing pressure screen
+
+Use unchanged sector and style observations, date splits and forecast schedule. At each refit project standardized pressure ranks onto (1) 126-session momentum, (2) all four baseline controls, (3) all controls plus the contemporaneous five-session raw close return rank. Use unpenalized pooled least squares on matured training rows only. Report out-of-sample 1 - residual sum of squares / pressure sum of squares and mean daily raw, projected and residual contributions to rank IC by half. Contributions use original pressure scale, never rerank residuals. Verify decomposition, QR and planted orthogonal controls. This estimates redundancy and direction instability, not the incremental ridge prediction IC. No new model selection, trading or promotion.
+
+## Results and three-task review
+
+Six-month momentum alone explained 3.23% of sector and 6.29% of style pressure variation out of sample. Baseline controls explained 6.22% and 10.14%. Adding five-day returns raised those figures to 29.13% and 25.45%. Same-window price moves overlap more with the indicator than long-term momentum. After all five controls, the residual contribution to standalone IC was +.0617 then +.0384 in sectors, versus +.0412 then -.0308 in styles. Thus baseline overlap alone does not explain the sector ridge failure, and transfer remains weak. Keep the failed disposition. For future pressure candidates include a matching-horizon return comparator from registration. Both runs agreed and reproduced the original forecast results.
+
+Across the last three variance retries all prompts matched fingerprints. The common-error identity failed a constant-bias example. The influence answer omitted any date concentration statistic. Transfer reached manual review but supplied no concrete benchmark threshold. No reply warrants a new experiment. Keep the deterministic sector attribution and style transfer results.
