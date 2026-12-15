@@ -1,0 +1,26 @@
+{
+  "breadth": {
+    "operator": "shock",
+    "sha256": "8bc9757a752cf5b98b29105478c2c456bcc439bdde618a381b653fe248b264aa"
+  },
+  "burst": {
+    "operator": "liquidity",
+    "sha256": "632458d418a253936d95a0f37a9db1d33c662bfbf0ea5b3f911357ac21344e91"
+  },
+  "large_trades": {
+    "operator": "liquidity",
+    "sha256": "794f078e6aa3284195981144ddfe3f49769d7c782768ed1976ccb083e744e61e"
+  },
+  "quiet_burst": {
+    "operator": "shock",
+    "sha256": "bb11dcb56674ca0b3c8d8ae597d945528ca4b76ffd2af0deb497d31702f65596"
+  },
+  "relative_count": {
+    "operator": "shock",
+    "sha256": "3d1a1d6815ef88d321b465c8b303fefe12c983c229dccef06881b3c525a73a8b"
+  },
+  "small_trades": {
+    "operator": "liquidity",
+    "sha256": "675172f889246d51a3824ebe23ce15dfffeeaf9ae41eb7595dbc98d735972979"
+  }
+}
