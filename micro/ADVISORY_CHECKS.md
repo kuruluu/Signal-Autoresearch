@@ -23,3 +23,11 @@ bounded routes, one clarification limit, unrelated tasks and rejection
 of changed evidence. The live startup flagged the original asymmetry
 response for a directional target, missing comparison and missing
 rejection rule. Its existing clarification was retained.
+
+## ETF variance, SPY complements and implied slope
+
+The generic design instruction elicited unrelated predictors for explicit diagnostic questions. Route these twelve questions by registered ID and apply topic checks to hypothesis and control together. Require rejection language in control. A match only goes to manual review. Keyword checks cannot verify a mathematical identity, causal explanation or timing. Do not promote replies to trading evidence.
+
+At reload the backfill flagged all three original variance replies and two SPY complement replies (activity and down). Preserve the originals and allow one targeted retry each. The remaining seven primary questions use targeted prompts from their first attempt. Recheck actual wire hashes before attributing a change in relevance to prompt wording. Run python micro/check_advisory_checks.py with the original local task archive for regression tests.
+
+Run python micro/verify_advisories.py to audit a consistent read-only snapshot. Missing retries are expected for pending or unflagged primary tasks. All five initial flagged calls matched the reconstructed generic message and result hashes. The verifier labels them legacy_generic, always unresolved. It checks the latest recorded call and the registered parent of targeted retries. Matching fingerprints establish the message and result pair recorded by lab.py, not answer correctness.

@@ -1,9 +1,12 @@
-"""Bounded topic triage for two registered advisory families. Never approves a signal."""
+"""Bounded topic triage for registered advisory families. Never approves a signal."""
 import hashlib
 import json
 import re
 import maximum_review as maximum
 import range_followup as ranges
+import variance_queue
+import spy_complement_queue
+import spy_term_queue
 
 RULES={
     "sector":("sector","omit|remov|drop|exclud|leave|withhold"),
@@ -14,6 +17,24 @@ RULES={
     "transfer":("etf","trailing|lagged|historical|rolling")
 }
 FAMILIES={"maximum":maximum.QUESTIONS,"range":ranges.QUESTIONS}
+DIAGNOSTICS={
+    "variance":(variance_queue.QUESTIONS,{
+        "common":("mean|average","deviation|dispersion|within","squar|mse","=|plus|sum"),
+        "influence":("date|session","share|contribut|concentrat|influence","top|largest|strongest"),
+        "transfer":("style|value|growth","spy|market","baseline|benchmark")}),
+    "spycomp":(spy_complement_queue.QUESTIONS,{
+        "gap":("cash|dividend","open","close","[+=]"),
+        "down":("downside|negative","placebo|shuffle|permut|random"),
+        "activity":("volume","weekday|holiday|friday|monday|calendar|half.day|month.end"),
+        "timing":("open","exit|matur|purge|overlap|embargo"),
+        "redundancy":("vif|inflation|condition number|singular|correlation","range"),
+        "power":("power|68%","uncertain|inconclusive|false negative|type ii|miss")}),
+    "spyterm":(spy_term_queue.QUESTIONS,{
+        "timing":("vix|vxv","holiday|missing","lag|prior|timestamp|publication"),
+        "dependence":("null|false positive","persist|autocor|block|ar[(]","simulat|bootstrap|resampl"),
+        "transfer":("spread|slippage|impact","quote|midpoint|arrival|nbbo|vwap")})
+}
+FAMILIES.update({k:v[0] for k,v in DIAGNOSTICS.items()})
 
 
 def record_call(db,key,started,wire_text,parsed):
@@ -43,6 +64,11 @@ def prompt(key,packet):
     if not match:
         return None
     family,role,retry=match
+    if family in DIAGNOSTICS:
+        return ("Answer the methods question directly. "+FAMILIES[family][role]+
+                " Put the answer or formula in hypothesis. Name a concrete rejection rule in control. "
+                "State information cutoff in timing and inputs in data. No trade suggestions. "+
+                packet["definition"])
     if retry and family=="maximum" and role in REPAIRS:
         return REPAIRS[role]+" Use 20:00 ET prior information. State a rejection rule. No trades."
     target=maximum.TARGETS[role][1] if family=="maximum" else "large move alert precision"
@@ -78,6 +104,10 @@ def issues(family,role,r):
             flags.append(label)
         if role=="asymmetry" and not (re.search("positive|upside|gain",text) and re.search("negative|downside|loss",text)):
             flags.append("missing_side")
+    elif family in DIAGNOSTICS:
+        answer=(r["hypothesis"]+" "+r["control"]).lower()
+        if not all(re.search(p,answer) for p in DIAGNOSTICS[family][1][role]):
+            flags.append("missing_diagnostic")
     elif not all(re.search(pattern,text) for pattern in RULES[role]):
         flags.append("missing_design_terms")
     if not re.search(r"reject|fail|discard|abandon|falsif|[<>]",r["control"].lower()):
@@ -87,6 +117,12 @@ def issues(family,role,r):
 
 def retry_packet(family,role,key):
     question=FAMILIES[family][role]
+    if family in DIAGNOSTICS:
+        return dict(role=question,parent=key,definition={
+            "variance":"Five-session ETF log variance forecast errors on common dates.",
+            "spycomp":"SPY five-session variance with range and return controls.",
+            "spyterm":"Prior-session VIX3M/VIX failed SPY directional prediction."
+        }[family],limitation="End 2023. Methods only. Include a rejection criterion.")
     if family=="maximum":
         return dict(role="Hypothesis must explicitly name "+maximum.TARGETS[role][1]+". "+question,
                     definition="Risk or activity only. Do not predict return direction. Use a feasible statistical control.",
@@ -132,5 +168,5 @@ def inspect(db,key,packet,r):
 
 def backfill(db):
     rows=db.execute("""select id,packet,result from tasks where status='done'
-          and (id glob 'D.maximum*' or id glob 'D.range*') order by finished""").fetchall()
+          and id glob 'D.*' order by finished""").fetchall()
     return {key:inspect(db,key,json.loads(p),json.loads(r)) for key,p,r in rows if identify(key)}

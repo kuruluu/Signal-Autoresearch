@@ -6,7 +6,7 @@ import advisory_checks as a
 db=sqlite3.connect(":memory:")
 db.execute("create table tasks(id text primary key,priority,packet,status default 'queued',finished,result)")
 src=sqlite3.connect((a.maximum.HERE/"state/lab.db").as_uri()+"?mode=ro",uri=True)
-for row in src.execute("select id,priority,packet,status,finished,result from tasks where id like 'D.maximum%' or id like 'D.range%'"):
+for row in src.execute("select id,priority,packet,status,finished,result from tasks where id glob 'D.*'"):
     if row[0]=="D.maximum1.asymmetry":
         db.execute("insert into tasks values(?,?,?,?,?,?)",row)
     elif a.identify(row[0]):
@@ -30,8 +30,8 @@ for family,roles in a.FAMILIES.items():
         assert a.inspect(db,retry,new,wrong)=="unresolved"
         assert a.inspect(db,retry,new,wrong)=="unresolved"
         assert a.inspect(db,retry,new,good)=="evidence_conflict"
-assert db.execute("select count(*) from tasks").fetchone()[0]==24
-print("12 bounded requests. Repeated failures, unrelated routes and evidence conflicts checked.")
+assert db.execute("select count(*) from tasks").fetchone()[0]==48
+print("24 bounded requests. Repeated failures, unrelated routes and evidence conflicts checked.")
 
 for role,claim,control in (
     ("gap","Gap size predicts absolute moves beyond intraday size","Reject on larger error"),
@@ -66,3 +66,28 @@ assert verify.audit(db)[role]["state"]=="manual_review"
 a.record_call(db,key,3.,wire[:-1],answer)
 assert verify.audit(db)[role]["provenance"]=="mismatch"
 print("Untracked, matched and mismatched retries distinguished.")
+
+for key in ("D.variance1.common","D.variance1.influence","D.variance1.transfer","D.spycomp1.activity"):
+    family,role,_=a.identify(key)
+    reply=json.loads(src.execute("select result from tasks where id=?",(key,)).fetchone()[0])
+    assert "missing_diagnostic" in a.issues(family,role,reply)
+for family,role,answer in [
+    ("variance","common","MSE = squared mean error plus within-date variance"),
+    ("spycomp","activity","Half-day sessions depress trading volume"),
+    ("spyterm","transfer","Compare effective spread to the arrival midpoint")]:
+    assert not a.issues(family,role,dict(good,hypothesis=answer))
+print("Four off-topic replies flagged and three synthetic diagnostics retained for review.")
+
+for family,role in (("variance","common"),("spycomp","down")):
+    entry=verify.audit(src,family,False)[role]
+    assert entry["provenance"]=="legacy_generic" and entry["state"]=="unresolved"
+key="D.variance_review1.common"
+p=json.loads(db.execute("select packet from tasks where id=?",(key,)).fetchone()[0])
+r=dict(good,hypothesis="MSE = squared mean error plus within-date variance")
+db.execute("update tasks set status='done',result=? where id=?",(json.dumps(r),key))
+a.record_call(db,key,1.,wire.split("\n")[0]+"\n"+a.prompt(key,p),r)
+assert verify.audit(db,"variance")["common"]["state"]=="manual_review"
+p["parent"]="wrong"
+db.execute("update tasks set packet=? where id=?",(json.dumps(p),key))
+assert verify.audit(db,"variance")["common"]["flags"]==["registration_conflict"]
+print("Legacy generic calls, targeted calls and substituted parent distinguished.")
