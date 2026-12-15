@@ -1,0 +1,82 @@
+{
+  "N.downbeta1.sector.asymmetry": {
+    "metrics": {
+      "windows": 150,
+      "down_days": 348,
+      "gain": 0.0017902018955411728,
+      "halves": [
+        0.0034693627838027433,
+        -0.0005367444283793031
+      ],
+      "adjusted_p": 0.9750049990002,
+      "slope": 0.21865555688092791,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.0022134628636505393,
+      "2022": 0.008255903179485768,
+      "2023": -0.006092281559750834
+    },
+    "threshold_check_correct": true
+  },
+  "N.downbeta1.sector.recency": {
+    "metrics": {
+      "windows": 150,
+      "down_days": 348,
+      "gain": -0.004870480286961982,
+      "halves": [
+        -0.009489097017839922,
+        0.0015299029631747256
+      ],
+      "adjusted_p": 1.0,
+      "slope": 0.08999427519642496,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.026000429147127413,
+      "2022": 0.008447401689917866,
+      "2023": -0.003101706840293872
+    },
+    "threshold_check_correct": true
+  },
+  "N.downbeta1.style.asymmetry": {
+    "metrics": {
+      "windows": 150,
+      "down_days": 348,
+      "gain": -0.006518556412024175,
+      "halves": [
+        -0.010629712932337436,
+        5.5764161996568093e-05
+      ],
+      "adjusted_p": 1.0,
+      "slope": 0.09716060128837922,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.016894352701749993,
+      "2022": 0.007476461148407054,
+      "2023": -0.005573288945704968
+    },
+    "threshold_check_correct": true
+  },
+  "N.downbeta1.style.recency": {
+    "metrics": {
+      "windows": 150,
+      "down_days": 348,
+      "gain": -0.007743652164767616,
+      "halves": [
+        -0.01285953339723395,
+        0.0004373652872965073
+      ],
+      "adjusted_p": 1.0,
+      "slope": 0.01109001663323387,
+      "passed": false
+    },
+    "annual_diagnostic": {
+      "2021": -0.01864669665126617,
+      "2022": -0.00024111079779931543,
+      "2023": 0.000716835563805418
+    },
+    "threshold_check_correct": true
+  }
+}
