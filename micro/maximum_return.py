@@ -44,7 +44,7 @@ def summarize(a,h,primary):
     return result
 
 
-def study(data,previous,check):
+def study(data,previous,check,observer=None):
     days,bars,eligible,cash,events=data
     primary=previous is not None
     start=days.index("2023-01-03" if primary else "2023-10-02")
@@ -80,6 +80,8 @@ def study(data,previous,check):
                     labels.append([y,old])
                 y=np.asarray(labels,float)
                 assert np.isfinite(y[:,0]).sum()>=3
+                if observer is not None and h==5:
+                    observer(day,g,prices.copy(),y.copy(),vintage.mature(b,days[-1]))
                 cells[h].append([[bounds(w,v) for w in weights] for v in y.T])
         for h in horizons:
             tracks[h].append(cells[h])
