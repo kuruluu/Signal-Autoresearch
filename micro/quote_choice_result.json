@@ -1,0 +1,91 @@
+{
+  "N.quotechoice1.2022.plain": {
+    "pairs": 337,
+    "dates": 92,
+    "scored_dates": 92,
+    "switches": 22,
+    "switch_rate": 0.06528189910979229,
+    "complete_switches": 18,
+    "coverage": 0.8181818181818182,
+    "usable": [
+      0.9436201780415431,
+      0.9495548961424333
+    ],
+    "gain": 0.1580864663410809,
+    "units": "half spread bp",
+    "halves": [
+      0.2046074166606837,
+      0.10507422062804521
+    ],
+    "stress": 0.05180429234991873,
+    "adjusted_p": 0.03839232153569286,
+    "passed": true
+  },
+  "N.quotechoice1.2022.history": {
+    "pairs": 337,
+    "dates": 92,
+    "scored_dates": 92,
+    "switches": 8,
+    "switch_rate": 0.02373887240356083,
+    "complete_switches": 7,
+    "coverage": 0.875,
+    "usable": [
+      0.9465875370919882,
+      0.9495548961424333
+    ],
+    "gain": 0.030486044362829055,
+    "units": "half spread bp",
+    "halves": [
+      0.11820552797276854,
+      -0.06947336719268338
+    ],
+    "stress": 0.021542383901649875,
+    "adjusted_p": 1.0,
+    "passed": false
+  },
+  "N.quotechoice1.2023.plain": {
+    "pairs": 484,
+    "dates": 105,
+    "scored_dates": 105,
+    "switches": 21,
+    "switch_rate": 0.04338842975206612,
+    "complete_switches": 21,
+    "coverage": 1.0,
+    "usable": [
+      0.981404958677686,
+      0.981404958677686
+    ],
+    "gain": -0.0902130906678736,
+    "units": "half spread bp",
+    "halves": [
+      -0.10514089312509806,
+      -0.0737925079649267
+    ],
+    "stress": -0.0902130906678736,
+    "adjusted_p": 1.0,
+    "passed": false
+  },
+  "N.quotechoice1.2023.history": {
+    "pairs": 484,
+    "dates": 105,
+    "scored_dates": 105,
+    "switches": 2,
+    "switch_rate": 0.004132231404958678,
+    "complete_switches": 2,
+    "coverage": 1.0,
+    "usable": [
+      0.981404958677686,
+      0.981404958677686
+    ],
+    "gain": 0.0049991240474936745,
+    "units": "half spread bp",
+    "halves": [
+      0.01050133643396598,
+      -0.0010533095776258604
+    ],
+    "stress": 0.0049991240474936745,
+    "adjusted_p": 1.0,
+    "passed": false
+  },
+  "independent_test_warranted": false
+}
