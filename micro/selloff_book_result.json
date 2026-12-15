@@ -1,0 +1,70 @@
+{
+  "events": 134,
+  "start": "2019-01-03",
+  "end": "2023-12-29",
+  "books": {
+    "5": {
+      "selloff": {
+        "ending": 16686.49353700011,
+        "bps": 5.0,
+        "fills": 138,
+        "matches": 69,
+        "missed_shares": 38,
+        "turnover": 1932825.2099999995,
+        "fees": 966.4126050000002,
+        "entries": 69,
+        "skipped": 64,
+        "mean_exposure": 0.26339383216239826,
+        "drawdown": 0.12641750904561921,
+        "cagr": 0.10819108151301227
+      },
+      "passive": {
+        "ending": 20057.309743,
+        "bps": 5.0,
+        "fills": 2,
+        "matches": 1,
+        "missed_shares": 0,
+        "turnover": 28264.08,
+        "fees": 14.13204,
+        "entries": 1,
+        "skipped": 0,
+        "mean_exposure": 0.9466317701976101,
+        "drawdown": 0.32453472226689795,
+        "cagr": 0.1498655604284127
+      },
+      "matched_gross_cagr": 0.04344174156438707
+    },
+    "15": {
+      "selloff": {
+        "ending": 14635.747053999978,
+        "bps": 15.0,
+        "fills": 138,
+        "matches": 69,
+        "missed_shares": 37,
+        "turnover": 1796677.8699999996,
+        "fees": 2695.016805,
+        "entries": 69,
+        "skipped": 64,
+        "mean_exposure": 0.262887307501436,
+        "drawdown": 0.13534073549506498,
+        "cagr": 0.07941472638450664
+      },
+      "passive": {
+        "ending": 20029.045663,
+        "bps": 15.0,
+        "fills": 2,
+        "matches": 1,
+        "missed_shares": 0,
+        "turnover": 28264.08,
+        "fees": 42.396119999999996,
+        "entries": 1,
+        "skipped": 0,
+        "mean_exposure": 0.9472460255827321,
+        "drawdown": 0.3247637488646642,
+        "cagr": 0.14954027479647714
+      },
+      "matched_gross_cagr": 0.04335908683010792
+    }
+  },
+  "promotion": false
+}
