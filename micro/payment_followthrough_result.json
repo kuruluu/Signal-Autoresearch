@@ -1,0 +1,56 @@
+{
+  "2022": {
+    "anchors": 1426,
+    "ineligible": 48,
+    "placebo_ineligible": 6,
+    "year_end": 61,
+    "missing": 5,
+    "placebo_missing": 3,
+    "observed": 4042,
+    "placebo": 1356
+  },
+  "2023": {
+    "anchors": 1456,
+    "ineligible": 38,
+    "placebo_ineligible": 10,
+    "year_end": 57,
+    "placebo_missing": 4,
+    "missing": 10,
+    "observed": 4149,
+    "placebo": 1385
+  },
+  "shares": {
+    "gain": 0.00033048611301089714,
+    "dates": 222,
+    "coverage": 0.9975955758595816,
+    "halves": [
+      -0.00015819626094271122,
+      0.0007731203513479112
+    ],
+    "adjusted_p": 0.6634673065386922,
+    "slope": -0.001489449729803291,
+    "mae_gain": -0.00012039291635290716,
+    "vs_zero": -0.0035629477883545313,
+    "first": -0.00021583584264051048,
+    "others": 0.0005786586645333269,
+    "placebo": -0.00015018330963734172,
+    "passed": false
+  },
+  "transactions": {
+    "gain": 4.402279311910284e-05,
+    "dates": 222,
+    "coverage": 0.9975955758595816,
+    "halves": [
+      -1.5001156916438774e-05,
+      9.748496519645933e-05
+    ],
+    "adjusted_p": 0.671865626874625,
+    "slope": -0.00032376225054421483,
+    "mae_gain": -3.3266604251069865e-05,
+    "vs_zero": -0.0038505268029691564,
+    "first": -5.008647302373603e-05,
+    "others": 8.728837452998128e-05,
+    "placebo": -4.9742277315578676e-05,
+    "passed": false
+  }
+}
