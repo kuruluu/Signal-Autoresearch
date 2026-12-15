@@ -1,0 +1,44 @@
+{
+  "training": {
+    "other": {
+      "input_missing": 0,
+      "outcome_missing": 160,
+      "observed": 120341,
+      "coverage": 0.9986722101891271
+    },
+    "payment": {
+      "input_missing": 0,
+      "outcome_missing": 1,
+      "observed": 1431,
+      "coverage": 0.9993016759776536
+    }
+  },
+  "test": {
+    "other": {
+      "input_missing": 0,
+      "outcome_missing": 115,
+      "observed": 120059,
+      "coverage": 0.9990430542380215
+    },
+    "payment": {
+      "input_missing": 0,
+      "outcome_missing": 0,
+      "observed": 1468,
+      "coverage": 1.0
+    }
+  },
+  "forecast": {
+    "beta": -0.018857657670495874,
+    "mse_gain": 6.803009593773937e-05,
+    "mae_gain": -1.5238184531751742e-05,
+    "vs_zero": 0.11382211837620482,
+    "halves": [
+      7.171926405003106e-05,
+      6.444231844526097e-05
+    ],
+    "p": 0.0669866026794641,
+    "payer": 0.009400093057615898,
+    "passed": false,
+    "other": -2.6614911489476578e-05
+  }
+}

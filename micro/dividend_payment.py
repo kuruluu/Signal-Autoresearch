@@ -67,11 +67,7 @@ def matched(days,bars,eligible,roster,events,check):
                 yield i,s,matches
 
 
-def run(check,observer=None):
-    check()
-    toy=['2023-01-03','2023-01-04','2023-01-05']
-    assert signal(toy,toy[0],toy[1])==2 and signal(toy,'2022-12-01',toy[0]) is None
-    assert comparisons(None,.1)[:2]==(-1,1) and comparisons(-.1,.2)[:2]==(1,1)
+def population(check):
     (days,bars,eligible,cash,structural),meta=q.extension(check)
     assert meta['prior_added']==85 and days[-1]=='2023-12-29'
     roster=q.source.original.roster()
@@ -81,6 +77,15 @@ def run(check,observer=None):
     _,late,h=q.source.fetch()
     assert h==q.PIN and not events.keys()&late.keys()
     events.update(late)
+    return days,bars,eligible,cash,structural,roster,events
+
+
+def run(check,observer=None):
+    check()
+    toy=['2023-01-03','2023-01-04','2023-01-05']
+    assert signal(toy,toy[0],toy[1])==2 and signal(toy,'2022-12-01',toy[0]) is None
+    assert comparisons(None,.1)[:2]==(-1,1) and comparisons(-.1,.2)[:2]==(1,1)
+    days,bars,eligible,cash,structural,roster,events=population(check)
     selected=defaultdict(list)
     for i,s,peers in matched(days,bars,eligible,roster,events,check):
         selected[i].append((s,peers))
