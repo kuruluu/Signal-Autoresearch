@@ -172,7 +172,9 @@ def perform(row):
     if key.startswith("N."):
         return pathway.run(db,key,packet,ask)
     if key.startswith("D."):
-        return ask(key,"Design one distinct falsifiable micro-signal using this parent. Include timing, control and required data. No code. "+str(packet),
+        import advisory_checks
+        task_prompt=advisory_checks.prompt(key,packet)
+        return ask(key,task_prompt or "Design one distinct falsifiable micro-signal using this parent. Include timing, control and required data. No code. "+str(packet),
                    ["hypothesis","timing","control","data"])
     if key.startswith("H"):
         return extraction.extract(db,ask,key,packet)
@@ -238,6 +240,9 @@ def step(handler=perform, row=None):
         if handler is perform:
             if not key.startswith("N."):
                 catalog.record(db,key,json.loads(row["packet"]),json.loads(result))
+                if key.startswith("D."):
+                    import advisory_checks
+                    advisory_checks.inspect(db,key,json.loads(row["packet"]),json.loads(result))
             if enabled():
                 pathway.record(db,key,json.loads(row["packet"]),json.loads(result))
         db.execute("update tasks set status='done',finished=?,result=?,error=null where id=?",(time.time(),result,key))
@@ -519,6 +524,9 @@ def worker():
         try:
             selftest()
             pathway.initialize(db)
+            import advisory_checks
+            with db:
+                advisory_checks.backfill(db)
             failures = 0
             last_wait_report=0
             while get("mode")!="stop":

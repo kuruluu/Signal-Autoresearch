@@ -1,0 +1,100 @@
+"""Bounded topic triage for two registered advisory families. Never approves a signal."""
+import hashlib
+import json
+import re
+import maximum_review as maximum
+import range_followup as ranges
+
+RULES={
+    "sector":("sector","omit|remov|drop|exclud|leave|withhold"),
+    "stress":("spy","stress|volatil"),
+    "concentration":("stock|ticker|name|issuer","cluster|repeat|concentrat"),
+    "direction":("upside|positive|gain","downside|negative|loss"),
+    "price":("price","tick"),
+    "transfer":("etf","trailing|lagged|historical|rolling")
+}
+FAMILIES={"maximum":maximum.QUESTIONS,"range":ranges.QUESTIONS}
+
+
+def identify(key):
+    for family,questions in FAMILIES.items():
+        for retry in (False,True):
+            prefix="D."+family+("_review1." if retry else "1.")
+            if key.startswith(prefix) and key[len(prefix):] in questions:
+                return family,key[len(prefix):],retry
+
+
+def prompt(key,packet):
+    match=identify(key)
+    if not match:
+        return None
+    family,role,_=match
+    target=maximum.TARGETS[role][1] if family=="maximum" else "large move alert precision"
+    return ("Answer this exact diagnostic. Target: "+target+". "+FAMILIES[family][role]+
+            " Hypothesis must name the target. Control must state when to reject. "
+            "No orders or directional predictions. "+packet["limitation"]+" "+packet["definition"])
+
+
+def issues(family,role,r):
+    fields=("hypothesis","control","data","timing")
+    if not all(isinstance(r.get(k),str) and r[k].strip() for k in fields):
+        return ["missing_fields"]
+    text=" ".join(r[k].lower() for k in fields)
+    flags=[]
+    if family=="maximum":
+        label=maximum.status(role,r)
+        if label!="manual_review":
+            flags.append(label)
+        if role=="asymmetry" and not (re.search("positive|upside|gain",text) and re.search("negative|downside|loss",text)):
+            flags.append("missing_side")
+    elif not all(re.search(pattern,text) for pattern in RULES[role]):
+        flags.append("missing_design_terms")
+    if not re.search(r"reject|fail|discard|abandon|falsif|[<>]",r["control"].lower()):
+        flags.append("missing_rejection_rule")
+    return flags
+
+
+def retry_packet(family,role,key):
+    question=FAMILIES[family][role]
+    if family=="maximum":
+        return dict(role="Hypothesis must explicitly name "+maximum.TARGETS[role][1]+". "+question,
+                    definition="Risk or activity only. Do not predict return direction. Use a feasible statistical control.",
+                    parent=key,limitation="Prior-only 20:00 ET. State a rejection rule. No trades.")
+    return dict(parent=key,role=question,definition="21-day squared log high/low. Top fifth alerts for >=5% absolute moves.",
+                limitation="20:00 ET decision, t+1 to t+6 open. State rejection criterion.")
+
+
+def inspect(db,key,packet,r):
+    match=identify(key)
+    if not match:
+        return
+    family,role,retry=match
+    parent="D."+family+"1."+role
+    if (retry and packet!=retry_packet(family,role,parent)) or (
+            not retry and packet.get("role")!=FAMILIES[family][role]):
+        return "registration_conflict"
+    flags=issues(family,role,r)
+    digest=hashlib.sha256(json.dumps([packet,r],sort_keys=True).encode()).hexdigest()
+    state="manual_review"
+    if flags:
+        state="unresolved" if retry else "flagged"
+    db.execute("""create table if not exists advisory_checks_v1(
+        id text primary key, digest text, state text, flags text)""")
+    db.execute("insert or ignore into advisory_checks_v1 values(?,?,?,?)",
+               (key,digest,state,json.dumps(flags)))
+    prior=db.execute("select digest from advisory_checks_v1 where id=?",(key,)).fetchone()
+    if prior[0]!=digest:
+        return "evidence_conflict"
+    if flags and not retry:
+        task="D."+family+"_review1."+role
+        raw=json.dumps(retry_packet(family,role,key),sort_keys=True)
+        db.execute("insert or ignore into tasks(id,priority,packet) values(?,19,?)",(task,raw))
+        if db.execute("select packet from tasks where id=?",(task,)).fetchone()[0]!=raw:
+            return "retry_conflict"
+    return state
+
+
+def backfill(db):
+    rows=db.execute("""select id,packet,result from tasks where status='done'
+          and (id glob 'D.maximum*' or id glob 'D.range*') order by finished""").fetchall()
+    return {key:inspect(db,key,json.loads(p),json.loads(r)) for key,p,r in rows if identify(key)}
