@@ -65,7 +65,12 @@ def run():
     for k,v in screens.items():
         if not db.execute("select 1 from screens_v2 where trial=?",(k,)).fetchone():
             reassess.store(db,k,v)
-    opens=[int(t.astype(int))*86400+14*3600 for t in np.busday_offset(np.datetime64("2032-01-05"),np.arange(801))]
+    opens=list(f.forward_calendar.schedule("2032-01-06")[0])
+    reject(lambda:f.forward_calendar.schedule("2026-12-01"))
+    reject(lambda:f.forward_calendar.schedule("2032-01-01"))
+    reject(lambda:f.forward_calendar.validate([opens[0]-1800]+opens[1:]))
+    reject(lambda:f.forward_calendar.validate(opens[:1]+opens[2:]+[opens[-1]+86400]))
+    assert len({o%86400 for o in opens})==2
     reject(lambda:f.spec(db,next(k for k,v in screens.items() if v["quarantine"]),opens))
     reject(lambda:f.spec(db,trial,[0]+opens[1:]))
     reject(lambda:f.spec(db,trial,opens))
@@ -83,6 +88,8 @@ def run():
     y=np.tile(x*.01,(160,1))
     features=np.column_stack([-x,x*x,abs(x),x])
     h="a"*64
+    with patch("forward.time.time",return_value=s["cutoffs"][0]-1):
+        reject(lambda:f.log(db,trial,s["model"],features,h))
     with patch("forward.time.time",return_value=opens[0]):
         reject(lambda:f.log(db,trial,s["model"],features,h))
     with patch("forward.time.time",return_value=opens[0]-1):

@@ -1,6 +1,6 @@
 """Reviewed prospective ETF ledger. No model or broker calls. Use inside with db:."""
 import json,time,math,re
-from datetime import datetime,timezone
+import forward_calendar
 import numpy as np
 import discovery as ds
 import reassess
@@ -23,9 +23,7 @@ def spec(db,trial,opens,fit=None):
     raw=db.execute("select registration from experiments where id=?",(trial,)).fetchone()[0]
     registration=json.loads(raw)
     require(registration.get("family")!="compose1")
-    require(len(opens)==801 and all(type(t)==int and datetime.fromtimestamp(t,timezone.utc).year>=2026
-            and datetime.fromtimestamp(t,timezone.utc).weekday()<5 for t in opens)
-            and all(80000<b-a<7*86400 for a,b in zip(opens,opens[1:])))
+    cutoffs=forward_calendar.validate(opens)
     # Exactly one estimand per trial. No choosing the better endpoint after observation.
     mode="paired_ridge" if "combination IC" in screen["leads"] else "residual"
     if mode=="paired_ridge":
@@ -34,7 +32,7 @@ def spec(db,trial,opens,fit=None):
     else:
         require("residual ranking" in screen["leads"] and fit is None)
     model=digest(dict(registration=registration,mode=mode,fit=fit,screen=screen))
-    return dict(trial=trial,model=model,opens=opens,plan=ds.PLAN,mode=mode,fit=fit)
+    return dict(trial=trial,model=model,opens=list(opens),cutoffs=list(cutoffs),plan=ds.PLAN,mode=mode,fit=fit)
 
 def freeze(db,trial,opens,review,fit=None):
     subject=spec(db,trial,opens,fit)
@@ -64,7 +62,7 @@ def log(db,trial,model,scores,source_sha256=None):
     now=time.time()
     n=db.execute("select count(*) from predictions_v2 where trial=?",(trial,)).fetchone()[0]
     x=np.asarray(scores,dtype=float)
-    require(n<160 and s["model"]==model and max(reg["at"],s["opens"][5*n]-86400)<=now<s["opens"][5*n])
+    require(n<160 and s["model"]==model and max(reg["at"],s["cutoffs"][n],s["opens"][5*n]-86400)<=now<s["opens"][5*n])
     if s["mode"]=="paired_ridge":
         import paired_ridge
         require(isinstance(source_sha256,str) and re.fullmatch("[0-9a-f]{64}",source_sha256))
@@ -83,7 +81,7 @@ def evidence(db,trial,returns,source_sha256,funded=None):
     require(y.shape==(160,9) and np.isfinite(y).all() and (y>=-1).all())
     for i,(n,t,_) in enumerate(rows):
         entry=reg["subject"]["opens"][5*i]
-        require(i==n and max(reg["at"],entry-86400)<=t<entry)
+        require(i==n and max(reg["at"],reg["subject"]["cutoffs"][i],entry-86400)<=t<entry)
     return dict(reg=reg,rows=rows,returns=y.tolist(),source=source_sha256,funded=funded)
 
 def evaluate(z,*,paired=False):

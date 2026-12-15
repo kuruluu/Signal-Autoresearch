@@ -1,0 +1,28 @@
+{
+  "status": "unsigned",
+  "first": "2027-02-01",
+  "warmup": "2026-01-28",
+  "last": "2030-04-08",
+  "calendar_digest": "699acbbf3377ec0c43d6b3a4f4e082d232f8cd7645fa4cf0997adcaaeea12015",
+  "dates": 160,
+  "trials": [
+    {
+      "trial": "sector-1.290c05f527a940db",
+      "kind": "day_reversal",
+      "mode": "paired_ridge",
+      "digest": "3d16fcb05453121c353da5f2a6b2656778af3eb358f97ce07bbc27a61cecced7"
+    },
+    {
+      "trial": "sector-1.5d44e84968c1fe7b",
+      "kind": "intermediate12",
+      "mode": "residual",
+      "digest": "fdd980d7eca524303bf20c0346bb5bdf7dbe9c00389a2292943b87dc767e4022"
+    },
+    {
+      "trial": "sector-1.f15136360079f02b",
+      "kind": "high",
+      "mode": "paired_ridge",
+      "digest": "f60d7a44f6f751243635b410c45af6c28c534b7985c89fad49b5a310bfe07336"
+    }
+  ]
+}
