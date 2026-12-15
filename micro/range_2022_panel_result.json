@@ -1,0 +1,15 @@
+{
+  "digest": "325b729ce9469db2e12cbcb48dc68598e6f8172c1de7c215298395a1dd6c3995",
+  "dates": 49,
+  "symbols": 505,
+  "renames": 7,
+  "cash": 3142,
+  "counts": {
+    "successor": 15,
+    "before_successor": 3,
+    "missing_sessions": 1879,
+    "incomplete_names": 14,
+    "history": 355,
+    "structural": 75
+  }
+}
