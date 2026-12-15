@@ -14,3 +14,7 @@ Both panels used 487 training and 725 evaluation dates, with 46 unmatched nomina
 | Style | Third Friday | 0.055 | 0.61 | .01200 |
 
 None passed. Sector third Friday is a near miss on the statistical threshold, with overall gain declining from 1.089% to 0.083% between halves. The style result cleared significance but missed the 0.5% overall gain requirement. Only 35 third Fridays were scored per panel. Preserve the thresholds, signs and search history. Event-only improvements cannot substitute for the primary outcome. No trading or independent validation claim.
+
+## Worker completion
+
+All six N.calvol1 tasks finished. Every metrics dictionary matched the independent audit result exactly. All six threshold decisions and quoted numerical comparisons were correct. Only sector third Friday cleared the single 0.005 MSE threshold. Python retained the complete statistical gates and no model passed them.

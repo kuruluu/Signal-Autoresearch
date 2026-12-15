@@ -1,0 +1,39 @@
+{
+  "digest": "c38adee0d81e1145b0ba8d24d10a73ca285fc67a6b41501070627541d57bcda4",
+  "events": 1401,
+  "complete": 1107,
+  "coverage": 0.7901498929336188,
+  "dates": 215,
+  "reasons": {
+    "payer_prior": {
+      "ok": 1310,
+      "stale": 51,
+      "missing": 40
+    },
+    "payer_after": {
+      "ok": 1298,
+      "stale": 57,
+      "missing": 45,
+      "locked_crossed": 1
+    },
+    "peer_prior": {
+      "ok": 1280,
+      "missing": 59,
+      "stale": 62
+    },
+    "peer_after": {
+      "ok": 1303,
+      "stale": 50,
+      "missing": 48
+    }
+  },
+  "mean_bp": 0.41866687632809535,
+  "median_bp": 0.159107147772669,
+  "trimmed_bp": 0.2730543263477067,
+  "halves": [
+    0.0828711815239894,
+    0.7332862660544657
+  ],
+  "p": 0.11857628474305139,
+  "passed": false
+}
