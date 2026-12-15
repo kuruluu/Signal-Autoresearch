@@ -1,0 +1,116 @@
+{
+  "revisions": 85,
+  "affected": 82,
+  "mature_affected": 0,
+  "maximum_change": 0.022359114761578827,
+  "corrected": {
+    "decisions": 36,
+    "sectors": 11,
+    "stock_dates": {
+      "observed": 17320,
+      "structural": 635,
+      "corporate_action": 11,
+      "exit": 3,
+      "entry": 1
+    },
+    "residual": {
+      "bounds": [
+        -0.01538847344284311,
+        -0.011983827111561606
+      ],
+      "lower_halves": [
+        0.0001955852284614404,
+        -0.03097253211414765
+      ],
+      "minimum_omission": -0.022004122555284483,
+      "adjusted_p": 1.0,
+      "passes": false
+    },
+    "increment": {
+      "bounds": [
+        -0.023841122725581726,
+        -0.0214123884418383
+      ],
+      "lower_halves": [
+        -0.023420378800214296,
+        -0.024261866650949156
+      ],
+      "minimum_omission": -0.02817039550373793,
+      "adjusted_p": 1.0,
+      "passes": false
+    }
+  },
+  "quarter": {
+    "decisions": 12,
+    "sectors": 11,
+    "stock_dates": {
+      "observed": 5745,
+      "structural": 209,
+      "exit": 1,
+      "corporate_action": 1
+    },
+    "residual": {
+      "bounds": [
+        -0.02202564232571494,
+        -0.019086149545009867
+      ],
+      "lower_halves": [
+        0.025611500940750324,
+        -0.0696627855921802
+      ],
+      "minimum_omission": -0.0253803765548587,
+      "adjusted_p": 1.0,
+      "passes": false
+    },
+    "increment": {
+      "bounds": [
+        -0.0073815283777041996,
+        -0.004396046873077387
+      ],
+      "lower_halves": [
+        -0.024409763332410073,
+        0.009646706577001672
+      ],
+      "minimum_omission": -0.012078812760813061,
+      "adjusted_p": 1.0,
+      "passes": false
+    }
+  },
+  "lag": {
+    "decisions": 8,
+    "sectors": 11,
+    "stock_dates": {
+      "observed": 3834,
+      "structural": 136,
+      "exit": 1,
+      "corporate_action": 1
+    },
+    "residual": {
+      "bounds": [
+        0.0004292664244007929,
+        0.004838505595458401
+      ],
+      "lower_halves": [
+        0.012394898817299757,
+        -0.01153636596849817
+      ],
+      "minimum_omission": -0.0065289170764193825,
+      "adjusted_p": 0.8814237152569486,
+      "passes": false
+    },
+    "increment": {
+      "bounds": [
+        -0.010447328464812403,
+        -0.005969106207872183
+      ],
+      "lower_halves": [
+        -0.02168705438409805,
+        0.0007923974544732423
+      ],
+      "minimum_omission": -0.018554869193067047,
+      "adjusted_p": 1.0,
+      "passes": false
+    }
+  },
+  "promotion": false
+}

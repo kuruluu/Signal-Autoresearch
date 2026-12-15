@@ -20,8 +20,8 @@ def evaluate(a):
     path=a.mean(1)
     lower=path[:,0]
     n=len(path)
-    assert n==36
-    ix=((np.random.default_rng(876).integers(n,size=(5000,9,1))
+    assert n in (36,12,8)
+    ix=((np.random.default_rng(876).integers(n,size=(5000,n//4,1))
          +np.arange(4))%n).reshape(5000,-1)[:,:n]
     p=min(1.,float(2*(1+(lower[ix].mean(1)>=2*lower.mean()).sum())/5001))
     halves=[float(v.mean()) for v in np.array_split(lower,2)]
@@ -35,14 +35,22 @@ def run(check):
     check()
     controls()
     cm.controls()
-    (days,bars,eligible,cash,structural),_,_=sr.inputs(True)
-    assert days[-1]=="2023-09-29"
+    return score(sr.inputs(True)[0],check)
+
+
+def score(data,check,quarter=False,margin=False,observe=None):
+    from stock_vintage import mature
+    days,bars,eligible,cash,structural=data
+    assert days[-1]==("2023-12-29" if quarter else "2023-09-29")
     start=days.index("2023-01-03")
     groups=sorted(eligible[days[start]])
     counters=Counter()
     output=[]
     assert start==251 and days[start+5]=="2023-01-10"
-    for i in range(start+5,len(days)-6,5):
+    first=days.index("2023-10-02") if quarter else start+5
+    for i in range(first,len(days)-6,5):
+        if margin and not mature(days[i+6],days[-1]):
+            break
         if len(output)%5==0:
             check()
         cells=[]
@@ -61,6 +69,8 @@ def run(check):
                     continue
                 paths.append([bars[s][d]["o"] for d in history])
                 y,reason=sr.outcome(s,days[i+1],days[i+6],bars,cash,structural)
+                if observe:
+                    observe(s,days[i+1],days[i+6],y)
                 labels.append(y)
                 counters[reason]+=1
             prices=np.asarray(paths,float).T
@@ -77,6 +87,7 @@ def run(check):
             cells.append(cell)
         output.append(cells)
     check()
+    assert len(output)==(8 if margin else 12 if quarter else 36)
     a=np.array(output)
     return dict(decisions=len(output),sectors=len(groups),stock_dates=dict(counters),
                 residual=evaluate(a[:,:,0,:]),increment=evaluate(a[:,:,1,:]))
