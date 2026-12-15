@@ -63,3 +63,53 @@ for portfolios. selloff_followup.py queues six diagnostic reviews.
 Keep outside all rankings. These dates contributed to selection and the
 funded diagnostic uses the same returns. Assess timing, volatility, crash
 dependence and cross-asset transfer before seeking independent confirmation.
+
+## Timing diagnostic frozen before running shifts
+
+Use the 15 bp book. Independently circularly shift eligible decision flags
+within each calendar year, including zero offsets, seed 861, 4999 draws.
+Keep yearly counts and cyclic spacing, recompute limits, fills, T+2 and
+compounding. Compare observed terminal equity to shifts with plus-one
+upper tail <= .05. Report trade-count and CAGR quantiles. Also suppress
+each decision year in turn and apply identical offsets to both observed
+and placebo comparisons, requiring a positive gap over the median each
+time. These are robustness checks only. Year boundaries change clustering
+and within-year volatility regimes violate exchangeability. Shifts are
+statistical controls only, never executable predictions. Verify the fast
+event calculation against full ledgers for original and first three shifts.
+
+## Timing disposition
+
+selloff_timing.py reproduced the observed account and three randomized
+ledgers with independent event arithmetic. The complete seeded rerun agreed.
+Median shifted CAGR was -1.74% over 69 median trades, with 2.5th and 97.5th
+percentiles of -9.62% and +6.62%. The observed 7.94% cleared the screen
+(upper tail .015) and exceeded the corresponding median in every omission.
+However, suppressing 2020 decisions left only $10,459.04 across 49 trades
+(0.90% CAGR over the original calendar, upper tail .186). All other
+single-year omissions retained at least 7% CAGR. The apparent advantage
+is highly concentrated in 2020. Keep exploratory and prioritize volatility
+controls. This diagnostic provides no new independent observations.
+
+## Conditional sign diagnostic frozen after timing check
+
+Use the same 4999 draws and 15 bp account, seed 862. Restrict potential
+decisions to absolute open-close moves >=1%. Shuffle selloff versus rally
+labels within year, magnitude [1%,2%) or >=2%, and prior 20-session RMS
+open-close move below or above/equal to 1%. Exclude today from RMS.
+This tests whether direction adds value conditional on a large move and
+recent turbulence. Report mobile events, observed and randomized returns
+and turnover counts, and the same year omissions. Require full and omit-2020
+upper tails <=.05 before treating direction as robust. Label permutation
+breaks serial dependence and changes trade counts. It is a descriptive
+sensitivity test with coarse controls on reused dates.
+
+## Conditional sign disposition
+
+Run selloff_timing.py --sign. Of 262 large moves, 251 could change labels
+across 13 mixed groups. The median placebo earned -0.21% CAGR on 70 trades.
+The observed upper tail was .0082 overall but .0584 without 2020 decisions
+(median placebo -3.00% CAGR). The two-part test failed. Retain this near
+miss without loosening thresholds. Replays matched including the independent
+ledger checks. Test transfer to other instruments using synchronized dates
+to avoid mistaking one shared crash for independent evidence.
