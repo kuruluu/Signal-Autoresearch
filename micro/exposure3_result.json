@@ -1,0 +1,414 @@
+{
+  "sector": {
+    "original": {
+      "market_breakdown": {
+        "average_investment": -1.1935314902098844,
+        "variable_investment": 31.71196012082248,
+        "strongest_day": 15.755074762300296,
+        "top_five_days": 55.440462892861184,
+        "weakest_day": -14.638148875889627,
+        "strongest_eight_decisions": 37.297398878376455,
+        "halves": [
+          10.827571423668266,
+          19.69085720694432
+        ],
+        "days_above_two_points": 106
+      },
+      "gap": 23.894279800009826,
+      "invested_spy": 30.518428630612593,
+      "beta_tilt": -35.22880407556532,
+      "fees": 4.604094430992471,
+      "average_weight_residual": 7.1516825720939625,
+      "varying_weight_residual": 16.848878241865457,
+      "mean_active_investment": -0.00023951944016963075,
+      "mean_active_beta": 0.00018527216424494522,
+      "residual_by_symbol": {
+        "XLB": -2.60388302671396,
+        "XLE": 0.2535442619364861,
+        "XLF": 1.394493290590542,
+        "XLI": -0.15823414617271234,
+        "XLK": 31.471414109946863,
+        "XLP": 0.2392929889492118,
+        "XLU": -38.764233031793324,
+        "XLV": 28.50647753915511,
+        "XLY": 3.6616888280611772
+      }
+    },
+    "free": {
+      "market_breakdown": {
+        "average_investment": 4.352011518907274,
+        "variable_investment": 34.07160566029467,
+        "strongest_day": 17.520037398799236,
+        "top_five_days": 67.4187828808938,
+        "weakest_day": -15.441031563746975,
+        "strongest_eight_decisions": 46.64695821019421,
+        "halves": [
+          28.14306302305924,
+          10.280554156142726
+        ],
+        "days_above_two_points": 122
+      },
+      "gap": -27.469497000000047,
+      "invested_spy": 38.423617179201955,
+      "beta_tilt": -35.01993207762296,
+      "fees": 0.0,
+      "average_weight_residual": -0.36506143322231677,
+      "varying_weight_residual": -30.508120668357062,
+      "mean_active_investment": 0.0008421334181899655,
+      "mean_active_beta": 0.00023217865435543495,
+      "residual_by_symbol": {
+        "XLB": -7.970960110984433,
+        "XLE": -0.6043896601886964,
+        "XLF": 28.943019094579768,
+        "XLI": -8.277355235351884,
+        "XLK": -7.467990167021112,
+        "XLP": 1.9383114787322206,
+        "XLU": -32.28693272701899,
+        "XLV": 8.394119940817282,
+        "XLY": -13.54100471514354
+      }
+    },
+    "base": {
+      "market_breakdown": {
+        "average_investment": -1.5065239136507025,
+        "variable_investment": 97.23186608553104,
+        "strongest_day": 18.266866527538546,
+        "top_five_days": 73.04468637410986,
+        "weakest_day": -15.41608060326601,
+        "strongest_eight_decisions": 44.553381854825176,
+        "halves": [
+          37.26009686245525,
+          58.46524530942509
+        ],
+        "days_above_two_points": 123
+      },
+      "gap": 42.4247470999926,
+      "invested_spy": 95.7253421718803,
+      "beta_tilt": -17.872596643772994,
+      "fees": 0.9380101770706581,
+      "average_weight_residual": 2.2042044518174873,
+      "varying_weight_residual": -38.57021305699466,
+      "mean_active_investment": -0.00029683018878364203,
+      "mean_active_beta": -0.0002804034819744766,
+      "residual_by_symbol": {
+        "XLB": -4.197739775352557,
+        "XLE": 0.028580806077833282,
+        "XLF": -25.290836614273957,
+        "XLI": 14.98535392692288,
+        "XLK": 18.86595585370877,
+        "XLP": 4.137095845500661,
+        "XLU": 5.640615735316091,
+        "XLV": -8.060869281744903,
+        "XLY": -42.47416510133194
+      }
+    },
+    "even": {
+      "market_breakdown": {
+        "average_investment": -3.885481111757342,
+        "variable_investment": 60.38017525075994,
+        "strongest_day": 15.599303272243741,
+        "top_five_days": 60.69997578426235,
+        "weakest_day": -14.313265315675757,
+        "strongest_eight_decisions": 36.87799150486524,
+        "halves": [
+          17.827832509560352,
+          38.66686162944225
+        ],
+        "days_above_two_points": 92
+      },
+      "gap": 32.99791699999878,
+      "invested_spy": 56.494694139002604,
+      "beta_tilt": -21.533077215161722,
+      "fees": 4.435582474051437,
+      "average_weight_residual": 5.470593113048869,
+      "varying_weight_residual": -11.869875510941037,
+      "mean_active_investment": -0.0007798523799913162,
+      "mean_active_beta": 0.0004133442903671514,
+      "residual_by_symbol": {
+        "XLB": -21.25559879372269,
+        "XLE": -0.0019565795089361085,
+        "XLF": -2.6413267317604854,
+        "XLI": 19.847973495911212,
+        "XLK": -3.8987858761434087,
+        "XLP": 4.516388332666019,
+        "XLU": -3.52778495580814,
+        "XLV": 5.934341474507856,
+        "XLY": -5.37253276403354
+      }
+    },
+    "odd": {
+      "market_breakdown": {
+        "average_investment": -1.678627621455605,
+        "variable_investment": 62.73910286809316,
+        "strongest_day": 14.79092752408706,
+        "top_five_days": 51.498087248771455,
+        "weakest_day": -10.085428152385125,
+        "strongest_eight_decisions": 34.59863915079912,
+        "halves": [
+          23.593946491813576,
+          37.46652875482396
+        ],
+        "days_above_two_points": 64
+      },
+      "gap": 39.0533628999965,
+      "invested_spy": 61.06047524663756,
+      "beta_tilt": -11.969333323260223,
+      "fees": 5.348403460005708,
+      "average_weight_residual": 4.365298479629571,
+      "varying_weight_residual": -19.75148096301142,
+      "mean_active_investment": -0.0003225745857433722,
+      "mean_active_beta": -0.00011978045639934634,
+      "residual_by_symbol": {
+        "XLB": 2.6717297647898373,
+        "XLE": 0.8121599305859436,
+        "XLF": -32.393344747295515,
+        "XLI": 2.190888713074773,
+        "XLK": 9.263795004196322,
+        "XLP": -14.777324253380517,
+        "XLU": 23.01391871422522,
+        "XLV": -35.126703912679915,
+        "XLY": 28.958698303101936
+      }
+    },
+    "stale": {
+      "market_breakdown": {
+        "average_investment": 7.488682993690826,
+        "variable_investment": 54.47039749035996,
+        "strongest_day": 16.189043516761046,
+        "top_five_days": 64.09562984742699,
+        "weakest_day": -12.725095023410832,
+        "strongest_eight_decisions": 30.051686444879806,
+        "halves": [
+          50.516053581111606,
+          11.443026902939183
+        ],
+        "days_above_two_points": 131
+      },
+      "gap": 121.1610449999971,
+      "invested_spy": 61.959080484050794,
+      "beta_tilt": 2.908543412950413,
+      "fees": 20.974067531379045,
+      "average_weight_residual": 1.0859270172738151,
+      "varying_weight_residual": 34.23342655434598,
+      "mean_active_investment": 0.0015070863317097525,
+      "mean_active_beta": 0.001511260908237848,
+      "residual_by_symbol": {
+        "XLB": -24.98458348663778,
+        "XLE": 3.450585499653136,
+        "XLF": 17.93379536724392,
+        "XLI": -2.473052851196104,
+        "XLK": 9.541723600200903,
+        "XLP": 12.656535522767122,
+        "XLU": 24.859180439203534,
+        "XLV": -17.3332557013656,
+        "XLY": 11.6684251817506
+      }
+    }
+  },
+  "style": {
+    "original": {
+      "market_breakdown": {
+        "average_investment": -6.218129391360106,
+        "variable_investment": 229.31334338874552,
+        "strongest_day": 39.07500723686051,
+        "top_five_days": 130.39938758299667,
+        "weakest_day": -29.810904593560636,
+        "strongest_eight_decisions": 115.08126524499693,
+        "halves": [
+          126.64346927923123,
+          96.45174471815422
+        ],
+        "days_above_two_points": 332
+      },
+      "gap": 248.66260689999763,
+      "invested_spy": 223.0952139973854,
+      "beta_tilt": 3.0321015416562616,
+      "fees": -11.2077899867658,
+      "average_weight_residual": 11.420888664959609,
+      "varying_weight_residual": 22.322192682765234,
+      "mean_active_investment": -0.0013227043498640146,
+      "mean_active_beta": -0.0010345047031341775,
+      "residual_by_symbol": {
+        "IWM": -12.459205214077826,
+        "IWF": -11.38923399630018,
+        "IWD": 17.131752843078427,
+        "IJR": -3.999013591068036,
+        "IJH": 8.201797630695507,
+        "IVV": 0.11244903687974958,
+        "VTI": -1.6653871899403447,
+        "VUG": -26.492040758183588,
+        "VTV": 64.30196258664098
+      }
+    },
+    "free": {
+      "market_breakdown": {
+        "average_investment": 10.924010061062315,
+        "variable_investment": 138.88008992980872,
+        "strongest_day": 52.487566941887565,
+        "top_five_days": 147.8160071909069,
+        "weakest_day": -38.90930656565733,
+        "strongest_eight_decisions": 125.81912480874233,
+        "halves": [
+          139.1356968785593,
+          10.668403112311818
+        ],
+        "days_above_two_points": 326
+      },
+      "gap": 282.28843300000153,
+      "invested_spy": 149.80409999087112,
+      "beta_tilt": 7.877541534020029,
+      "fees": 0.0,
+      "average_weight_residual": 7.0030519644458975,
+      "varying_weight_residual": 117.60373951066306,
+      "mean_active_investment": 0.002208765991271392,
+      "mean_active_beta": 0.0018127978758169085,
+      "residual_by_symbol": {
+        "IWM": -21.977661738243846,
+        "IWF": 7.0537245907454365,
+        "IWD": 51.92039197297929,
+        "IJR": 29.58037946603899,
+        "IJH": 30.614455647653607,
+        "IVV": 0.17778518823553985,
+        "VTI": 0.28331911482780725,
+        "VUG": -11.731072108118633,
+        "VTV": 38.68546934099096
+      }
+    },
+    "base": {
+      "market_breakdown": {
+        "average_investment": 1.9098787379441877,
+        "variable_investment": 216.89783099242402,
+        "strongest_day": 36.590984960362896,
+        "top_five_days": 141.7077901583121,
+        "weakest_day": -46.85131484401005,
+        "strongest_eight_decisions": 116.27136607625071,
+        "halves": [
+          191.37219201178408,
+          27.43551771858411
+        ],
+        "days_above_two_points": 377
+      },
+      "gap": 312.7992417000023,
+      "invested_spy": 218.80770973036806,
+      "beta_tilt": 1.7643220124689223,
+      "fees": -1.4465398770914057,
+      "average_weight_residual": 10.836248115841169,
+      "varying_weight_residual": 82.83750171841382,
+      "mean_active_investment": 0.0003925165754969271,
+      "mean_active_beta": 0.000237707938788516,
+      "residual_by_symbol": {
+        "IWM": -28.857763176536,
+        "IWF": 10.629134521409974,
+        "IWD": 18.613424895827492,
+        "IJR": 24.916312080907986,
+        "IJH": 35.19629251836245,
+        "IVV": -0.5179419145006972,
+        "VTI": -5.6394614693358305,
+        "VUG": -4.7357426742319175,
+        "VTV": 44.06949505235148
+      }
+    },
+    "even": {
+      "market_breakdown": {
+        "average_investment": 0.45786011758732265,
+        "variable_investment": 95.12643578512349,
+        "strongest_day": 32.99956726853487,
+        "top_five_days": 98.16585839612827,
+        "weakest_day": -24.316980359905276,
+        "strongest_eight_decisions": 109.62415490888138,
+        "halves": [
+          -40.63093861036317,
+          136.215234513074
+        ],
+        "days_above_two_points": 277
+      },
+      "gap": 125.85076950000075,
+      "invested_spy": 95.58429590271082,
+      "beta_tilt": -30.59660091658135,
+      "fees": -14.904441013523762,
+      "average_weight_residual": 8.807715762692983,
+      "varying_weight_residual": 66.9597997647007,
+      "mean_active_investment": 9.57209273671929e-05,
+      "mean_active_beta": 0.0003451689167582565,
+      "residual_by_symbol": {
+        "IWM": -19.211701071943057,
+        "IWF": -29.377550354959638,
+        "IWD": 27.676142855757394,
+        "IJR": 34.90442502883316,
+        "IJH": 15.35136911743639,
+        "IVV": 0.3961617490076744,
+        "VTI": -4.281508347599281,
+        "VUG": 45.19662814614016,
+        "VTV": 5.113548404720923
+      }
+    },
+    "odd": {
+      "market_breakdown": {
+        "average_investment": 5.401114606702703,
+        "variable_investment": 381.2442102107242,
+        "strongest_day": 37.02349576023269,
+        "top_five_days": 157.9376874781352,
+        "weakest_day": -18.04842974389652,
+        "strongest_eight_decisions": 137.5296673533301,
+        "halves": [
+          156.3651353580532,
+          230.2801894593737
+        ],
+        "days_above_two_points": 344
+      },
+      "gap": 471.02463839999837,
+      "invested_spy": 386.64532481742697,
+      "beta_tilt": 2.3646173836038415,
+      "fees": 2.8746271308358717,
+      "average_weight_residual": 4.610555575761644,
+      "varying_weight_residual": 74.52951349237199,
+      "mean_active_investment": 0.0011307148497996249,
+      "mean_active_beta": 0.0015324277319067573,
+      "residual_by_symbol": {
+        "IWM": -103.26908112424118,
+        "IWF": -0.9345602554541348,
+        "IWD": -11.859465577988516,
+        "IJR": 82.91819917309039,
+        "IJH": 42.1084602442652,
+        "IVV": -0.7963963933297526,
+        "VTI": 1.7110277647244074,
+        "VUG": 13.09512199838293,
+        "VTV": 56.16676323868442
+      }
+    },
+    "stale": {
+      "market_breakdown": {
+        "average_investment": -1.3438154311579302,
+        "variable_investment": 115.01391923992263,
+        "strongest_day": 27.729412257775724,
+        "top_five_days": 128.61214163104333,
+        "weakest_day": -36.60630385505753,
+        "strongest_eight_decisions": 94.4726618064696,
+        "halves": [
+          69.82885750087536,
+          43.841246307889364
+        ],
+        "days_above_two_points": 329
+      },
+      "gap": 149.9869904999996,
+      "invested_spy": 113.67010380876468,
+      "beta_tilt": 17.854481118132107,
+      "fees": -1.1411903666303826,
+      "average_weight_residual": 10.698386679916462,
+      "varying_weight_residual": 8.905209259816882,
+      "mean_active_investment": -0.00028909977904777406,
+      "mean_active_beta": -0.0007523931479676994,
+      "residual_by_symbol": {
+        "IWM": -40.58034758416174,
+        "IWF": -5.546323424287749,
+        "IWD": 11.141331726188247,
+        "IJR": 68.05506808298958,
+        "IJH": 30.74571245647598,
+        "IVV": 0.21753440435008237,
+        "VTI": 3.4650762240297825,
+        "VUG": -32.73974493116747,
+        "VTV": -15.15471101468341
+      }
+    }
+  }
+}
