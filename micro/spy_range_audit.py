@@ -16,7 +16,7 @@ def estimate(x,y,t):
     return z,logvar,b
 
 
-def run(check):
+def run(check,observer=None,diagnostic=None):
     check()
     days,opens,div=sr.mh.inputs()
     with open("research/replication_first/p118_execution_inputs/SPY_1993_2023.csv") as f:
@@ -50,6 +50,10 @@ def run(check):
             losses=[]
             for a in (x[:,:k],x):
                 pred,lv,b=estimate(a[:n],y[:n],a[j])
+                if observer is not None and name=="strong":
+                    observer(i,len(losses),lv)
+                if diagnostic is not None and name=="strong":
+                    diagnostic(i,len(losses),pred)
                 losses.append(((target-pred)**2,math.exp(target-lv)+lv-target-1))
             out["earlier" if days[i][:4]<"2016" else "later"].append(
                 [losses[0][0],losses[1][0],losses[0][1]-losses[1][1],b[-1],int(days[i][:4])])

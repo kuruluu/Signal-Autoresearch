@@ -1,0 +1,120 @@
+{
+  "earlier-base-15bp-delay0": {
+    "n": 1036,
+    "counts": {
+      "cap": 466,
+      "round": 30,
+      "cash": 94,
+      "miss": 6,
+      "distinct": 440
+    },
+    "contribution": {
+      "cap": 0.016786292175148525,
+      "round": 0.00032478321731730086,
+      "cash": 0.005352985645720709,
+      "miss": 0.0011652448091221052,
+      "distinct": 0.014821893414809181
+    },
+    "mean_weight": [
+      0.8436944757425371,
+      0.8474289446481316
+    ],
+    "rms": [
+      0.13608817888940336,
+      0.13630154800753105
+    ],
+    "normalized": [
+      0.1613003081116916,
+      0.16084127037238033
+    ]
+  },
+  "earlier-range-15bp-delay0": {
+    "n": 1036,
+    "counts": {
+      "cap": 466,
+      "round": 42,
+      "cash": 94,
+      "miss": 6,
+      "distinct": 428
+    }
+  },
+  "earlier-base-15bp-delay1": {
+    "n": 1036,
+    "counts": {
+      "cap": 466,
+      "round": 36,
+      "cash": 89,
+      "miss": 12,
+      "distinct": 433
+    }
+  },
+  "earlier-range-15bp-delay1": {
+    "n": 1036,
+    "counts": {
+      "cap": 466,
+      "round": 42,
+      "cash": 87,
+      "miss": 16,
+      "distinct": 425
+    }
+  },
+  "later-base-15bp-delay0": {
+    "n": 401,
+    "counts": {
+      "cap": 224,
+      "round": 32,
+      "cash": 14,
+      "miss": 1,
+      "distinct": 130
+    },
+    "contribution": {
+      "cap": 0.03934855017307448,
+      "round": 0.002030878030988976,
+      "cash": 0.0026370617034990585,
+      "miss": 0.004472345172725882,
+      "distinct": 0.004502721636759091
+    },
+    "mean_weight": [
+      0.8769089890026766,
+      0.885426151818341
+    ],
+    "rms": [
+      0.1266545977863912,
+      0.12897091978530548
+    ],
+    "normalized": [
+      0.14443300202731144,
+      0.14565971371011174
+    ]
+  },
+  "later-range-15bp-delay0": {
+    "n": 401,
+    "counts": {
+      "cap": 224,
+      "round": 34,
+      "cash": 12,
+      "miss": 1,
+      "distinct": 130
+    }
+  },
+  "later-base-15bp-delay1": {
+    "n": 401,
+    "counts": {
+      "cap": 224,
+      "round": 25,
+      "cash": 17,
+      "miss": 4,
+      "distinct": 131
+    }
+  },
+  "later-range-15bp-delay1": {
+    "n": 401,
+    "counts": {
+      "cap": 224,
+      "round": 27,
+      "cash": 18,
+      "miss": 2,
+      "distinct": 130
+    }
+  }
+}
