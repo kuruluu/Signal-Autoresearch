@@ -8,7 +8,7 @@ def turnover(a,b):
     return .5*sum(abs(a.get(k,0)-b.get(k,0)) for k in sorted(a.keys()|b.keys()))
 
 
-def evaluate(data,year,check):
+def evaluate(data,year,check,observer=None):
     days,bars,eligible,cash,events=data
     dates=sorted(eligible) if year==2022 else [
         d for start,end in (("2023-01-03","2023-09-29"),("2023-10-02","2023-12-29"))
@@ -31,6 +31,8 @@ def evaluate(data,year,check):
             weights=[flags(names,-v) for v in
                      (feature(names,bars,days,i),r[:,-21:].std(1),r.std(1))]
             y=np.array([rp.sr.outcome(s,days[i+1],days[i+6],bars,cash,events)[0] for s in names],float)
+            if observer is not None:
+                observer(i,sector,len(group),names,y.copy())
             outcomes.append([metrics(w-weights[0],y) for w in weights[1:]])
             current=[{s:float(v) for s,v in zip(names,w) if v} for w in weights]
             if j:
