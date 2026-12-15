@@ -1,0 +1,152 @@
+{
+  "history": {
+    "metrics": {
+      "early": {
+        "n": 392,
+        "gain": 0.015896002916954904,
+        "halves": [
+          0.014583041836722904,
+          0.0182787968465667
+        ],
+        "adjusted_p": 1.0,
+        "vs_unscaled": 0.06587022921959562,
+        "breach": 0.09438775510204081,
+        "unscaled_breach": 0.08673469387755102,
+        "passed": false
+      },
+      "late": {
+        "n": 401,
+        "gain": 0.004805563145444885,
+        "halves": [
+          0.00851242244705469,
+          0.0024985125694357013
+        ],
+        "adjusted_p": 1.0,
+        "vs_unscaled": 0.06499753750771498,
+        "breach": 0.08478802992518704,
+        "unscaled_breach": 0.08478802992518704,
+        "passed": false
+      },
+      "gain": 0.004805563145444885,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "counts": {
+      "early": {
+        "first": "2008-03-13",
+        "last": "2015-12-16",
+        "joint_breaches": 37,
+        "comparator_breaches": 34,
+        "unscaled_breaches": 34
+      },
+      "late": {
+        "first": "2016-01-08",
+        "last": "2023-12-19",
+        "joint_breaches": 34,
+        "comparator_breaches": 34,
+        "unscaled_breaches": 34
+      }
+    },
+    "threshold_check_correct": true
+  },
+  "range": {
+    "metrics": {
+      "early": {
+        "n": 392,
+        "gain": 0.00923301333310323,
+        "halves": [
+          0.000806597341547607,
+          0.024223311431212764
+        ],
+        "adjusted_p": 1.0,
+        "vs_unscaled": 0.06587022921959562,
+        "breach": 0.09438775510204081,
+        "unscaled_breach": 0.08673469387755102,
+        "passed": false
+      },
+      "late": {
+        "n": 401,
+        "gain": -0.017239813294979194,
+        "halves": [
+          -0.012660993926747263,
+          -0.02009315642939651
+        ],
+        "adjusted_p": 1.0,
+        "vs_unscaled": 0.06499753750771498,
+        "breach": 0.08478802992518704,
+        "unscaled_breach": 0.08478802992518704,
+        "passed": false
+      },
+      "gain": -0.017239813294979194,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "counts": {
+      "early": {
+        "first": "2008-03-13",
+        "last": "2015-12-16",
+        "joint_breaches": 37,
+        "comparator_breaches": 35,
+        "unscaled_breaches": 34
+      },
+      "late": {
+        "first": "2016-01-08",
+        "last": "2023-12-19",
+        "joint_breaches": 34,
+        "comparator_breaches": 33,
+        "unscaled_breaches": 34
+      }
+    },
+    "threshold_check_correct": true
+  },
+  "vix": {
+    "metrics": {
+      "early": {
+        "n": 392,
+        "gain": 0.006316658216140668,
+        "halves": [
+          0.011550061237018646,
+          -0.003360615951311369
+        ],
+        "adjusted_p": 0.8230353929214157,
+        "vs_unscaled": 0.06587022921959562,
+        "breach": 0.09438775510204081,
+        "unscaled_breach": 0.08673469387755102,
+        "passed": false
+      },
+      "late": {
+        "n": 401,
+        "gain": 0.009813208715912609,
+        "halves": [
+          0.011210674261865344,
+          0.008946727647665548
+        ],
+        "adjusted_p": 0.16916616676664667,
+        "vs_unscaled": 0.06499753750771498,
+        "breach": 0.08478802992518704,
+        "unscaled_breach": 0.08478802992518704,
+        "passed": false
+      },
+      "gain": 0.006316658216140668,
+      "adjusted_p": 0.8230353929214157,
+      "passed": false
+    },
+    "counts": {
+      "early": {
+        "first": "2008-03-13",
+        "last": "2015-12-16",
+        "joint_breaches": 37,
+        "comparator_breaches": 35,
+        "unscaled_breaches": 34
+      },
+      "late": {
+        "first": "2016-01-08",
+        "last": "2023-12-19",
+        "joint_breaches": 34,
+        "comparator_breaches": 35,
+        "unscaled_breaches": 34
+      }
+    },
+    "threshold_check_correct": true
+  }
+}
