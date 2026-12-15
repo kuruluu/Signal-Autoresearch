@@ -58,11 +58,9 @@ def summarize(a):
     return result
 
 
-def run(check):
-    check()
-    data,frozen,extra=sr.inputs(True)
+def evaluate(data,first,check):
     days,bars,eligible,cash,structural=data
-    start=days.index("2023-01-03")
+    start=days.index(first)
     groups=sorted(eligible[days[start]])
     results=[]
     reasons=Counter()
@@ -83,6 +81,13 @@ def run(check):
                 y.append(outcome)
             row.append(cell(np.array(x),np.array(y,dtype=float)))
         results.append(row)
+    return results,reasons,groups
+
+
+def run(check):
+    check()
+    data,frozen,extra=sr.inputs(True)
+    results,reasons,groups=evaluate(data,"2023-01-03",check)
     old=json.loads(Path(__file__).with_name("stocks_v2.json").read_bytes())
     if dict(reasons)!=old["outcomes"] or len(results)!=37 or len(groups)!=11:
         raise ValueError("cohort drift")

@@ -1,0 +1,194 @@
+{
+  "quarter_hash": "a1a83b5f408b2731634757c7ff1101e8bbdad78f50fa8ba82e3421a33baae980",
+  "history_hash": "4cee764e34d1ee62837fa37f3cd27df578b1b2f3719b31717cedfd9162af1d9f",
+  "supplement": "34f754811c62d901524f8b032ad8c4358b8993fda5be91e4af8a76723c496447",
+  "additional_cash_actions": 3,
+  "correction": "successor cash actions 1",
+  "prior_added": 85,
+  "missing_symbols": 2,
+  "successor_dividends": 3,
+  "actions": {
+    "cash_dividends": 398,
+    "cash_mergers": 2,
+    "stock_mergers": 4,
+    "spin_offs": 2,
+    "stock_and_cash_mergers": 1
+  },
+  "earlier_formation_dates_verified": 187,
+  "sessions": 63,
+  "early_dates": 8,
+  "early_end": "2023-11-29",
+  "early_sensitivity": {
+    "attention": {
+      "bounds": [
+        0.031226433436247723,
+        0.03782851699431581
+      ],
+      "halves": [
+        0.0034075857079703883,
+        0.059045281164525065
+      ],
+      "lower_ci": [
+        -0.0014729636175186836,
+        0.06392583049001413
+      ],
+      "adjusted_p": 0.1349730053989202,
+      "weakest_omission": 0.016442484755490955,
+      "lead": false
+    },
+    "small_reversal": {
+      "bounds": [
+        -0.002883424273450565,
+        0.002381633593069468
+      ],
+      "halves": [
+        -0.007853579366193752,
+        0.0020867308192926235
+      ],
+      "lower_ci": [
+        -0.02254666515510351,
+        0.01677981660820238
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.020482685684131516,
+      "lead": false
+    },
+    "large_continuation": {
+      "bounds": [
+        -0.006579670848801799,
+        0.0014349663625945388
+      ],
+      "halves": [
+        -0.01775814179942148,
+        0.004598800101817882
+      ],
+      "lower_ci": [
+        -0.021860417132108054,
+        0.00870107543450446
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.0206029599675843,
+      "lead": false
+    }
+  },
+  "corrected_prior": {
+    "attention": {
+      "bounds": [
+        0.012815272150136652,
+        0.016322752761079706
+      ],
+      "halves": [
+        0.01843895394218726,
+        0.0068791635918610105
+      ],
+      "lower_ci": [
+        -0.0036031773539797036,
+        0.029651065153573776
+      ],
+      "adjusted_p": 0.20515896820635873,
+      "weakest_omission": 0.010298767684571657,
+      "lead": false
+    },
+    "small_reversal": {
+      "bounds": [
+        0.00238339582510724,
+        0.006663858067857134
+      ],
+      "halves": [
+        -0.0017074956945827477,
+        0.006701559095891115
+      ],
+      "lower_ci": [
+        -0.010792301150195763,
+        0.016117145719877185
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.0003184158689463066,
+      "lead": false
+    },
+    "large_continuation": {
+      "bounds": [
+        0.00035176442943078327,
+        0.005001730798706924
+      ],
+      "halves": [
+        0.009700581876777846,
+        -0.009516431764991118
+      ],
+      "lower_ci": [
+        -0.01506188482421085,
+        0.014465788890342269
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.0046803718184518115,
+      "lead": false
+    }
+  },
+  "prior_outcomes": {
+    "observed": 17865,
+    "corporate_action": 12,
+    "exit": 3,
+    "entry": 1
+  },
+  "dates": 12,
+  "groups": 11,
+  "outcomes": {
+    "observed": 5776,
+    "exit": 1,
+    "corporate_action": 2
+  },
+  "studies": {
+    "attention": {
+      "bounds": [
+        0.015373304441090042,
+        0.0197746934798021
+      ],
+      "halves": [
+        0.023600937272390946,
+        0.007145671609789145
+      ],
+      "lower_ci": [
+        -0.006213678880321875,
+        0.04471528190349885
+      ],
+      "adjusted_p": 0.4205158968206359,
+      "weakest_omission": 0.006296143065387745,
+      "lead": false
+    },
+    "small_reversal": {
+      "bounds": [
+        -0.00016409595292826012,
+        0.003345942624751762
+      ],
+      "halves": [
+        -0.0061180716705314326,
+        0.005789879764674912
+      ],
+      "lower_ci": [
+        -0.017837117764771333,
+        0.017580779462623878
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.01288037809547179,
+      "lead": false
+    },
+    "large_continuation": {
+      "bounds": [
+        0.0006056052825622373,
+        0.0059486967568264625
+      ],
+      "halves": [
+        -0.004373112348078997,
+        0.005584322913203473
+      ],
+      "lower_ci": [
+        -0.018082823836059466,
+        0.02145399270639242
+      ],
+      "adjusted_p": 1.0,
+      "weakest_omission": -0.006927236835661428,
+      "lead": false
+    }
+  },
+  "promotion": false
+}
