@@ -1,0 +1,230 @@
+{
+  "N.stockquote2.spread.imbalance": {
+    "both_positive": false,
+    "correct": true,
+    "diagnostic": {
+      "days": 106,
+      "omit_month": [
+        -0.0017372900618015663,
+        0.0010764293813376735
+      ],
+      "omit_stock": [
+        -0.002016122570615675,
+        0.0013723897471273894
+      ],
+      "stocks": 353
+    },
+    "metrics": {
+      "adjusted_p": 1.0,
+      "baseline": 0.24803026567537212,
+      "coverage": [
+        0.8225231646471846,
+        0.8864818024263431
+      ],
+      "dates": 106,
+      "gain": -0.0008357659584980458,
+      "halves": [
+        0.004516640132658942,
+        -0.004513280522094315
+      ],
+      "passed": false,
+      "slope": -0.07075334219513923,
+      "test": 1023,
+      "train": 1028
+    },
+    "promotion": false,
+    "reference": "N.stockquote1.spread.imbalance",
+    "slope_agreement": true,
+    "status": "retrospective only"
+  },
+  "N.stockquote2.spread.size": {
+    "both_positive": true,
+    "correct": true,
+    "diagnostic": {
+      "days": 106,
+      "omit_month": [
+        -0.007130241747161481,
+        0.015342099479839555
+      ],
+      "omit_stock": [
+        -0.0024542945788861292,
+        0.012965450382417809
+      ],
+      "stocks": 353
+    },
+    "metrics": {
+      "adjusted_p": 1.0,
+      "baseline": 0.24803026567537212,
+      "coverage": [
+        0.8225231646471846,
+        0.8864818024263431
+      ],
+      "dates": 106,
+      "gain": 0.00904408644962753,
+      "halves": [
+        -0.018864838860387343,
+        0.028219664224167114
+      ],
+      "passed": false,
+      "slope": -0.118724487359348,
+      "test": 1023,
+      "train": 1028
+    },
+    "promotion": false,
+    "reference": "N.stockquote1.spread.size",
+    "slope_agreement": true,
+    "status": "retrospective only"
+  },
+  "N.stockquote2.spread.updates": {
+    "both_positive": true,
+    "correct": true,
+    "diagnostic": {
+      "days": 106,
+      "omit_month": [
+        0.03601392058221753,
+        0.058228750830543796
+      ],
+      "omit_stock": [
+        0.041737588487409494,
+        0.05652236434192215
+      ],
+      "stocks": 353
+    },
+    "metrics": {
+      "adjusted_p": 0.10077984403119376,
+      "baseline": 0.24803026567537212,
+      "coverage": [
+        0.8225231646471846,
+        0.8864818024263431
+      ],
+      "dates": 106,
+      "gain": 0.04708448939495717,
+      "halves": [
+        0.04992782947577728,
+        0.04513089611776758
+      ],
+      "passed": false,
+      "slope": -0.09102681569083247,
+      "test": 1023,
+      "train": 1028
+    },
+    "promotion": false,
+    "reference": "N.stockquote1.spread.updates",
+    "slope_agreement": true,
+    "status": "retrospective only"
+  },
+  "N.stockquote2.unusable.imbalance": {
+    "both_positive": true,
+    "correct": true,
+    "diagnostic": {
+      "days": 107,
+      "omit_month": [
+        0.002068775042573634,
+        0.004551953392629482
+      ],
+      "omit_stock": [
+        0.001963237835021947,
+        0.003296697735776788
+      ],
+      "stocks": 363
+    },
+    "metrics": {
+      "adjusted_p": 0.3047390521895621,
+      "baseline": 0.09833404742814873,
+      "coverage": [
+        0.8225231646471846,
+        1.0
+      ],
+      "dates": 107,
+      "gain": 0.0027254695763749334,
+      "halves": [
+        0.0038568241311634755,
+        0.0020321832889701207
+      ],
+      "passed": false,
+      "slope": 0.02344289565730059,
+      "test": 1154,
+      "train": 1167
+    },
+    "promotion": false,
+    "reference": "N.stockquote1.unusable.imbalance",
+    "slope_agreement": false,
+    "status": "retrospective only"
+  },
+  "N.stockquote2.unusable.size": {
+    "both_positive": false,
+    "correct": true,
+    "diagnostic": {
+      "days": 107,
+      "omit_month": [
+        9.424451544914891e-05,
+        0.0002718826129681773
+      ],
+      "omit_stock": [
+        0.00012300699226353018,
+        0.0002813053604622251
+      ],
+      "stocks": 363
+    },
+    "metrics": {
+      "adjusted_p": 0.4175164967006599,
+      "baseline": 0.09833404742814873,
+      "coverage": [
+        0.8225231646471846,
+        1.0
+      ],
+      "dates": 107,
+      "gain": 0.00019774845910639445,
+      "halves": [
+        0.00012511223937506827,
+        0.00024225943481733208
+      ],
+      "passed": false,
+      "slope": -0.0011878864963260894,
+      "test": 1154,
+      "train": 1167
+    },
+    "promotion": false,
+    "reference": "N.stockquote1.unusable.size",
+    "slope_agreement": true,
+    "status": "retrospective only"
+  },
+  "N.stockquote2.unusable.updates": {
+    "both_positive": false,
+    "correct": true,
+    "diagnostic": {
+      "days": 107,
+      "omit_month": [
+        0.004537661454086628,
+        0.008484470350117568
+      ],
+      "omit_stock": [
+        0.004466406209907237,
+        0.009695165789872728
+      ],
+      "stocks": 363
+    },
+    "metrics": {
+      "adjusted_p": 0.7330533893221356,
+      "baseline": 0.09833404742814873,
+      "coverage": [
+        0.8225231646471846,
+        1.0
+      ],
+      "dates": 107,
+      "gain": 0.0068629394399403396,
+      "halves": [
+        0.004904156136345797,
+        0.008063268371866918
+      ],
+      "passed": false,
+      "slope": -0.020741841862682502,
+      "test": 1154,
+      "train": 1167
+    },
+    "promotion": false,
+    "reference": "N.stockquote1.unusable.updates",
+    "slope_agreement": false,
+    "status": "retrospective only"
+  }
+}
