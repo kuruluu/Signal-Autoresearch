@@ -145,6 +145,10 @@ def ask(key,prompt,fields,choices=None):
             raise ValueError("Invalid fields")
         if any(parsed[k] not in options for k,options in (choices or {}).items()):
             raise ValueError("Invalid selection")
+        if key.startswith("D."):
+            import advisory_checks
+            with db:
+                advisory_checks.record_call(db,key,start,prompt,parsed)
         success = 1
         return parsed
     except http.HTTPError as exc:

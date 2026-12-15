@@ -44,3 +44,25 @@ for role,claim,control in (
     assert a.issues("maximum",role,original)
     assert a.prompt("D.maximum_review1."+role,a.retry_packet("maximum",role,key)).startswith(a.REPAIRS[role])
 print("Three historical mismatches flagged and three aligned examples retained.")
+
+message="test message longer than prefix"
+a.record_call(db,key,1.,message,valid)
+saved=db.execute("select message_sha,result_sha from advisory_calls_v1").fetchone()
+assert saved==a.fingerprints(message,dict(reversed(list(valid.items()))))
+assert saved!=a.fingerprints(message[:10],valid)
+assert saved!=a.fingerprints(message,wrong)
+print("Message truncation and response substitution detected.")
+
+import verify_advisories as verify
+role="gap"
+key="D.maximum_review1."+role
+packet=json.loads(db.execute("select packet from tasks where id=?",(key,)).fetchone()[0])
+answer=dict(good,hypothesis="Gap and intraday extremes predict absolute moves")
+db.execute("update tasks set status='done',result=? where id=?",(json.dumps(answer),key))
+assert verify.audit(db)[role]["provenance"]=="untracked"
+wire="Use at most 15 words per field. Return only the requested JSON.\n"+a.prompt(key,packet)
+a.record_call(db,key,2.,wire,answer)
+assert verify.audit(db)[role]["state"]=="manual_review"
+a.record_call(db,key,3.,wire[:-1],answer)
+assert verify.audit(db)[role]["provenance"]=="mismatch"
+print("Untracked, matched and mismatched retries distinguished.")

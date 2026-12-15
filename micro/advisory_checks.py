@@ -16,6 +16,20 @@ RULES={
 FAMILIES={"maximum":maximum.QUESTIONS,"range":ranges.QUESTIONS}
 
 
+def record_call(db,key,started,wire_text,parsed):
+    """Fingerprint the actual post-budget message and response without storing text."""
+    db.execute("""create table if not exists advisory_calls_v1(
+        id text, started real, message_sha text, result_sha text,
+        primary key(id,started))""")
+    db.execute("insert into advisory_calls_v1 values(?,?,?,?)",
+               (key,started,*fingerprints(wire_text,parsed)))
+
+
+def fingerprints(message,parsed):
+    return tuple(hashlib.sha256(s.encode()).hexdigest() for s in
+                 (message,json.dumps(parsed,sort_keys=True,allow_nan=False)))
+
+
 def identify(key):
     for family,questions in FAMILIES.items():
         for retry in (False,True):
