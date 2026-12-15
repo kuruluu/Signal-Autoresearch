@@ -1,0 +1,650 @@
+{
+  "earlier": {
+    "first": "2006-02-09",
+    "last": "2015-12-16",
+    "n": 497,
+    "books": {
+      "0bp-delay0": {
+        "history": {
+          "ending": 19541.05418493652,
+          "bps": 0.0,
+          "fills": 163,
+          "matches": 150,
+          "missed_shares": 54,
+          "turnover": 196806.81930541992,
+          "fees": 0.0,
+          "cagr": 0.07029768186419583,
+          "vol": 0.1323331315620911,
+          "drawdown": 0.35188736564566825,
+          "exposure": 0.840436366102805,
+          "dividend_claims": 2265.9739999999997
+        },
+        "range": {
+          "ending": 19974.333902954102,
+          "bps": 0.0,
+          "fills": 168,
+          "matches": 157,
+          "missed_shares": 66,
+          "turnover": 213062.95928955078,
+          "fees": 0.0,
+          "cagr": 0.07268061169944606,
+          "vol": 0.13177927521696217,
+          "drawdown": 0.34873918363920275,
+          "exposure": 0.8406240610123713,
+          "dividend_claims": 2296.5739999999996
+        },
+        "vix": {
+          "ending": 18484.41100366211,
+          "bps": 0.0,
+          "fills": 177,
+          "matches": 162,
+          "missed_shares": 52,
+          "turnover": 233962.21925354004,
+          "fees": 0.0,
+          "cagr": 0.06428108627329743,
+          "vol": 0.12916823223680113,
+          "drawdown": 0.3488353057330915,
+          "exposure": 0.8295908111931838,
+          "dividend_claims": 2160.751
+        },
+        "joint": {
+          "ending": 18915.04187548828,
+          "bps": 0.0,
+          "fills": 180,
+          "matches": 168,
+          "missed_shares": 52,
+          "turnover": 239370.88919067383,
+          "fees": 0.0,
+          "cagr": 0.06676952424958693,
+          "vol": 0.1294595343492158,
+          "drawdown": 0.3469546797973573,
+          "exposure": 0.8319450819465815,
+          "dividend_claims": 2208.232
+        },
+        "passive": {
+          "ending": 18367.821070495607,
+          "bps": 0.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 25575.550117492676,
+          "fees": 0.0,
+          "cagr": 0.0635984020509448,
+          "vol": 0.1858517761107184,
+          "drawdown": 0.5166041583921586,
+          "exposure": 0.9004477840416851,
+          "dividend_claims": 2262.491
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        }
+      },
+      "5bp-delay0": {
+        "history": {
+          "ending": 19318.728715026864,
+          "bps": 5.0,
+          "fills": 166,
+          "matches": 155,
+          "missed_shares": 56,
+          "turnover": 195164.9093017578,
+          "fees": 97.58245465087892,
+          "cagr": 0.06905645728177978,
+          "vol": 0.13220693261693783,
+          "drawdown": 0.35394401138336296,
+          "exposure": 0.8389609098703558,
+          "dividend_claims": 2248.4809999999998
+        },
+        "range": {
+          "ending": 19856.354308555616,
+          "bps": 5.0,
+          "fills": 171,
+          "matches": 157,
+          "missed_shares": 65,
+          "turnover": 215397.16926574707,
+          "fees": 107.69858463287353,
+          "cagr": 0.07203639127747463,
+          "vol": 0.1319364991776524,
+          "drawdown": 0.3489618405973811,
+          "exposure": 0.8420769722499167,
+          "dividend_claims": 2294.3029999999994
+        },
+        "vix": {
+          "ending": 18252.74861071779,
+          "bps": 5.0,
+          "fills": 180,
+          "matches": 164,
+          "missed_shares": 51,
+          "turnover": 232830.74926757812,
+          "fees": 116.41537463378907,
+          "cagr": 0.06292077432645038,
+          "vol": 0.12908118350107728,
+          "drawdown": 0.3513240949325911,
+          "exposure": 0.8287471169401127,
+          "dividend_claims": 2140.554
+        },
+        "joint": {
+          "ending": 18785.67193217851,
+          "bps": 5.0,
+          "fills": 183,
+          "matches": 174,
+          "missed_shares": 53,
+          "turnover": 237293.90920257568,
+          "fees": 118.64695460128785,
+          "cagr": 0.06602734442536606,
+          "vol": 0.1295000805573151,
+          "drawdown": 0.3483445660816259,
+          "exposure": 0.8326760472710499,
+          "dividend_claims": 2200.3489999999997
+        },
+        "passive": {
+          "ending": 18355.03329543686,
+          "bps": 5.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 25575.550117492676,
+          "fees": 12.787775058746337,
+          "cagr": 0.06352328732986234,
+          "vol": 0.18594869761435248,
+          "drawdown": 0.5168030096899809,
+          "exposure": 0.9008260468021302,
+          "dividend_claims": 2262.491
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        }
+      },
+      "15bp-delay0": {
+        "history": {
+          "ending": 19034.034627742767,
+          "bps": 15.0,
+          "fills": 160,
+          "matches": 148,
+          "missed_shares": 54,
+          "turnover": 191857.69930267334,
+          "fees": 287.78654895401,
+          "cagr": 0.06744815505130042,
+          "vol": 0.13210883368107576,
+          "drawdown": 0.35740687181942243,
+          "exposure": 0.8381990393928813,
+          "dividend_claims": 2224.1009999999997
+        },
+        "range": {
+          "ending": 19422.204059444426,
+          "bps": 15.0,
+          "fills": 169,
+          "matches": 158,
+          "missed_shares": 65,
+          "turnover": 209740.5592880249,
+          "fees": 314.6108389320374,
+          "cagr": 0.06963573958635605,
+          "vol": 0.1316115653213104,
+          "drawdown": 0.3539989540747962,
+          "exposure": 0.8393739849184744,
+          "dividend_claims": 2253.7549999999997
+        },
+        "vix": {
+          "ending": 17889.42609636688,
+          "bps": 15.0,
+          "fills": 176,
+          "matches": 160,
+          "missed_shares": 52,
+          "turnover": 228919.25932312012,
+          "fees": 343.3788889846802,
+          "cagr": 0.06075578863029918,
+          "vol": 0.12911911123779082,
+          "drawdown": 0.35613098440430346,
+          "exposure": 0.8292484856242787,
+          "dividend_claims": 2113.4449999999997
+        },
+        "joint": {
+          "ending": 18354.440803344733,
+          "bps": 15.0,
+          "fills": 172,
+          "matches": 161,
+          "missed_shares": 54,
+          "turnover": 232484.71923828125,
+          "fees": 348.7270788574219,
+          "cagr": 0.06351980592259254,
+          "vol": 0.12923983929682453,
+          "drawdown": 0.35224771270654465,
+          "exposure": 0.8309317383878466,
+          "dividend_claims": 2162.1479999999997
+        },
+        "passive": {
+          "ending": 18329.457745319367,
+          "bps": 15.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 25575.550117492676,
+          "fees": 38.363325176239016,
+          "cagr": 0.0633729167067496,
+          "vol": 0.1861435614601835,
+          "drawdown": 0.5172011718905556,
+          "exposure": 0.9015835830486126,
+          "dividend_claims": 2262.491
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        },
+        "vol_reduction_interval": [
+          0.0006579737070851483,
+          0.0051552085277732015
+        ]
+      },
+      "15bp-delay1": {
+        "history": {
+          "ending": 19985.317687217714,
+          "bps": 15.0,
+          "fills": 164,
+          "matches": 156,
+          "missed_shares": 66,
+          "turnover": 201875.87022399902,
+          "fees": 302.81380533599855,
+          "cagr": 0.07274041387619956,
+          "vol": 0.13358416063026332,
+          "drawdown": 0.3432907076406948,
+          "exposure": 0.8392346085937109,
+          "dividend_claims": 2309.8609999999994
+        },
+        "range": {
+          "ending": 20369.19773698807,
+          "bps": 15.0,
+          "fills": 167,
+          "matches": 157,
+          "missed_shares": 67,
+          "turnover": 220353.1201248169,
+          "fees": 330.5296801872253,
+          "cagr": 0.07481214944150394,
+          "vol": 0.13315772119498656,
+          "drawdown": 0.3425621745594235,
+          "exposure": 0.8413889985730777,
+          "dividend_claims": 2327.1670000000004
+        },
+        "vix": {
+          "ending": 18544.130632881166,
+          "bps": 15.0,
+          "fills": 180,
+          "matches": 170,
+          "missed_shares": 53,
+          "turnover": 237661.409866333,
+          "fees": 356.4921147994995,
+          "cagr": 0.06462927314374922,
+          "vol": 0.1307661127393374,
+          "drawdown": 0.346203023991009,
+          "exposure": 0.8303740460847076,
+          "dividend_claims": 2166.3720000000003
+        },
+        "joint": {
+          "ending": 19055.49530731964,
+          "bps": 15.0,
+          "fills": 171,
+          "matches": 162,
+          "missed_shares": 52,
+          "turnover": 240590.89961242676,
+          "fees": 360.8863494186401,
+          "cagr": 0.06757014207961021,
+          "vol": 0.13090069856905495,
+          "drawdown": 0.34330686647807274,
+          "exposure": 0.8322065964993987,
+          "dividend_claims": 2211.5209999999997
+        },
+        "passive": {
+          "ending": 18250.22753459549,
+          "bps": 15.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 25522.419929504395,
+          "fees": 38.28362989425659,
+          "cagr": 0.06290588552693044,
+          "vol": 0.18641254034036647,
+          "drawdown": 0.517738315432249,
+          "exposure": 0.9025605305072438,
+          "dividend_claims": 2262.491
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        },
+        "vol_reduction_interval": [
+          0.0004758527591319049,
+          0.0049657939429539845
+        ]
+      }
+    },
+    "passes": false
+  },
+  "later": {
+    "first": "2016-01-08",
+    "last": "2023-12-19",
+    "n": 401,
+    "books": {
+      "0bp-delay0": {
+        "history": {
+          "ending": 22030.545524291992,
+          "bps": 0.0,
+          "fills": 154,
+          "matches": 134,
+          "missed_shares": 2,
+          "turnover": 271522.3904876709,
+          "fees": 0.0,
+          "cagr": 0.10436694235116217,
+          "vol": 0.12342016500588618,
+          "drawdown": 0.20978103054838648,
+          "exposure": 0.8463162880256252,
+          "dividend_claims": 1808.555
+        },
+        "range": {
+          "ending": 22047.72394909668,
+          "bps": 0.0,
+          "fills": 160,
+          "matches": 147,
+          "missed_shares": 11,
+          "turnover": 326952.80046081543,
+          "fees": 0.0,
+          "cagr": 0.10447513796505525,
+          "vol": 0.12421228280248273,
+          "drawdown": 0.21134962099333532,
+          "exposure": 0.8492410385339189,
+          "dividend_claims": 1824.423
+        },
+        "vix": {
+          "ending": 21272.390779418944,
+          "bps": 0.0,
+          "fills": 163,
+          "matches": 147,
+          "missed_shares": 3,
+          "turnover": 359746.47023010254,
+          "fees": 0.0,
+          "cagr": 0.09951674928377985,
+          "vol": 0.1237700431869649,
+          "drawdown": 0.21754011050438782,
+          "exposure": 0.8446338166632039,
+          "dividend_claims": 1785.9199999999996
+        },
+        "joint": {
+          "ending": 21407.534267700194,
+          "bps": 0.0,
+          "fills": 155,
+          "matches": 145,
+          "missed_shares": 9,
+          "turnover": 363856.95988464355,
+          "fees": 0.0,
+          "cagr": 0.10039226468085549,
+          "vol": 0.12404588615850146,
+          "drawdown": 0.21806130218054665,
+          "exposure": 0.8452961143937804,
+          "dividend_claims": 1800.8129999999996
+        },
+        "passive": {
+          "ending": 26742.790529174803,
+          "bps": 0.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 34164.38996887207,
+          "fees": 0.0,
+          "cagr": 0.131602276602641,
+          "vol": 0.17050418774188433,
+          "drawdown": 0.31533509868162224,
+          "exposure": 0.9386255932273686,
+          "dividend_claims": 2265.42
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        }
+      },
+      "5bp-delay0": {
+        "history": {
+          "ending": 21853.406838325518,
+          "bps": 5.0,
+          "fills": 155,
+          "matches": 139,
+          "missed_shares": 2,
+          "turnover": 270837.4305267334,
+          "fees": 135.4187152633667,
+          "cagr": 0.10324693909492355,
+          "vol": 0.12374489476170714,
+          "drawdown": 0.21273447863485007,
+          "exposure": 0.8483205609163345,
+          "dividend_claims": 1808.555
+        },
+        "range": {
+          "ending": 21693.980847312945,
+          "bps": 5.0,
+          "fills": 159,
+          "matches": 145,
+          "missed_shares": 11,
+          "turnover": 321442.23042297363,
+          "fees": 160.72111521148682,
+          "cagr": 0.10223212140328553,
+          "vol": 0.12396577391068199,
+          "drawdown": 0.21167430938874576,
+          "exposure": 0.8471291226044254,
+          "dividend_claims": 1812.2309999999998
+        },
+        "vix": {
+          "ending": 21053.241626396204,
+          "bps": 5.0,
+          "fills": 166,
+          "matches": 150,
+          "missed_shares": 3,
+          "turnover": 357086.3402252197,
+          "fees": 178.54317011260986,
+          "cagr": 0.09808661889111558,
+          "vol": 0.12395118074055664,
+          "drawdown": 0.22001895171874952,
+          "exposure": 0.8445848324970592,
+          "dividend_claims": 1776.984
+        },
+        "joint": {
+          "ending": 21138.41994023897,
+          "bps": 5.0,
+          "fills": 157,
+          "matches": 149,
+          "missed_shares": 9,
+          "turnover": 367240.5499420166,
+          "fees": 183.6202749710083,
+          "cagr": 0.09864401760370445,
+          "vol": 0.12407311574406212,
+          "drawdown": 0.21919445863691445,
+          "exposure": 0.8453253703155077,
+          "dividend_claims": 1791.0289999999995
+        },
+        "passive": {
+          "ending": 26725.70833419037,
+          "bps": 5.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 34164.38996887207,
+          "fees": 17.082194984436036,
+          "cagr": 0.13151140289836083,
+          "vol": 0.17055719447744364,
+          "drawdown": 0.3154193092310488,
+          "exposure": 0.9389080241281154,
+          "dividend_claims": 2265.42
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        }
+      },
+      "15bp-delay0": {
+        "history": {
+          "ending": 21579.407149208066,
+          "bps": 15.0,
+          "fills": 155,
+          "matches": 140,
+          "missed_shares": 1,
+          "turnover": 269443.600479126,
+          "fees": 404.16540071868894,
+          "cagr": 0.10149877400534923,
+          "vol": 0.12377533825732202,
+          "drawdown": 0.21581881494126276,
+          "exposure": 0.8485840293286253,
+          "dividend_claims": 1800.212
+        },
+        "range": {
+          "ending": 21416.466237724308,
+          "bps": 15.0,
+          "fills": 155,
+          "matches": 138,
+          "missed_shares": 11,
+          "turnover": 319173.160446167,
+          "fees": 478.7597406692505,
+          "cagr": 0.10044995927212375,
+          "vol": 0.12431300441223479,
+          "drawdown": 0.21252406232833687,
+          "exposure": 0.8502504588198572,
+          "dividend_claims": 1809.145
+        },
+        "vix": {
+          "ending": 20580.296371192933,
+          "bps": 15.0,
+          "fills": 160,
+          "matches": 152,
+          "missed_shares": 5,
+          "turnover": 350478.9502105713,
+          "fees": 525.718425315857,
+          "cagr": 0.09495535947122824,
+          "vol": 0.12390182120126027,
+          "drawdown": 0.2231221293869491,
+          "exposure": 0.8448123220924008,
+          "dividend_claims": 1763.9640000000004
+        },
+        "joint": {
+          "ending": 20633.447569129945,
+          "bps": 15.0,
+          "fills": 159,
+          "matches": 148,
+          "missed_shares": 9,
+          "turnover": 364225.7298736572,
+          "fees": 546.3385948104858,
+          "cagr": 0.09531038059922081,
+          "vol": 0.12406694166589843,
+          "drawdown": 0.22240308658404329,
+          "exposure": 0.845578517974513,
+          "dividend_claims": 1777.0149999999999
+        },
+        "passive": {
+          "ending": 26691.5439442215,
+          "bps": 15.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 34164.38996887207,
+          "fees": 51.2465849533081,
+          "cagr": 0.13132950303664215,
+          "vol": 0.1706642972775017,
+          "drawdown": 0.3155878653330698,
+          "exposure": 0.9394734367295965,
+          "dividend_claims": 2265.42
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        },
+        "vol_reduction_interval": [
+          -0.002812062475672311,
+          0.0021775989712756703
+        ]
+      },
+      "15bp-delay1": {
+        "history": {
+          "ending": 21798.265823524478,
+          "bps": 15.0,
+          "fills": 152,
+          "matches": 135,
+          "missed_shares": 5,
+          "turnover": 269331.879776001,
+          "fees": 403.9978196640015,
+          "cagr": 0.10289667627763976,
+          "vol": 0.12479307727617936,
+          "drawdown": 0.20257419143510458,
+          "exposure": 0.8466086252864305,
+          "dividend_claims": 1803.545
+        },
+        "range": {
+          "ending": 21496.087434333804,
+          "bps": 15.0,
+          "fills": 151,
+          "matches": 140,
+          "missed_shares": 20,
+          "turnover": 317442.9898223877,
+          "fees": 476.16448473358156,
+          "cagr": 0.10096333174630345,
+          "vol": 0.12475427002197605,
+          "drawdown": 0.19936684780100433,
+          "exposure": 0.8466483893561941,
+          "dividend_claims": 1779.0629999999996
+        },
+        "vix": {
+          "ending": 21129.90643338775,
+          "bps": 15.0,
+          "fills": 162,
+          "matches": 149,
+          "missed_shares": 9,
+          "turnover": 355478.649307251,
+          "fees": 533.2179739608765,
+          "cagr": 0.0985883944505892,
+          "vol": 0.12511001834244995,
+          "drawdown": 0.20690515327435488,
+          "exposure": 0.8448097413207022,
+          "dividend_claims": 1778.9350000000004
+        },
+        "joint": {
+          "ending": 21106.917761444085,
+          "bps": 15.0,
+          "fills": 154,
+          "matches": 147,
+          "missed_shares": 16,
+          "turnover": 363877.86932373047,
+          "fees": 545.8168039855957,
+          "cagr": 0.09843809959101346,
+          "vol": 0.12556329038548636,
+          "drawdown": 0.20710795300130547,
+          "exposure": 0.8475743504567175,
+          "dividend_claims": 1783.3049999999998
+        },
+        "passive": {
+          "ending": 26630.310413604737,
+          "bps": 15.0,
+          "fills": 2,
+          "matches": 1,
+          "missed_shares": 0,
+          "turnover": 34185.80987548828,
+          "fees": 51.278714813232426,
+          "cagr": 0.1310029702177169,
+          "vol": 0.17106313305122628,
+          "drawdown": 0.3162982868210953,
+          "exposure": 0.9418187741962823,
+          "dividend_claims": 2265.42
+        },
+        "passes": {
+          "history": false,
+          "range": false,
+          "vix": false
+        },
+        "vol_reduction_interval": [
+          -0.0032153587292385118,
+          0.0016701930425704811
+        ]
+      }
+    },
+    "passes": false
+  }
+}

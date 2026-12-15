@@ -8,7 +8,7 @@ import spy_range_audit as audit
 tr=audit.tr
 
 
-def book(data,grid,weights,name,bps,delay,check,observer=None):
+def book(data,grid,weights,name,bps,delay,check,observer=None,return_observer=None):
     days,o,c,div,events=data
     start,end=grid[0]+1+delay,grid[-1]+6+delay
     cost=bps/10000
@@ -55,6 +55,8 @@ def book(data,grid,weights,name,bps,delay,check,observer=None):
     h.finish(nav)
     v=np.array(curve)
     r=v[1:]/v[:-1]-1
+    if return_observer is not None:
+        return_observer(r.copy())
     return dict(**h.summary,cagr=float((nav/10000)**(252/(end-start))-1),
                 vol=float(r.std(ddof=1)*np.sqrt(252)),drawdown=float(max(1-v/np.maximum.accumulate(v))),
                 exposure=float(np.mean(exposure)),dividend_claims=float(claims))
