@@ -145,6 +145,9 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="stockquote1":
+        import stock_quote_forecast
+        return stock_quote_forecast.execute(key,p,ask)
     if stage=="calvol1":
         import calendar_volume
         return calendar_volume.execute(key,p,ask)
@@ -289,7 +292,7 @@ def record(db,key,p,r):
     if not key.startswith("N."):
         return
     stage=p["stage"]
-    if stage in ("stock_pair","preopen","common_spreads","activity2","friday1","interpret1","calvol1"):
+    if stage in ("stock_pair","preopen","common_spreads","activity2","friday1","interpret1","calvol1","stockquote1"):
         return
     if stage=="reviewed":
         reviewed.record(db,key,p,r)
