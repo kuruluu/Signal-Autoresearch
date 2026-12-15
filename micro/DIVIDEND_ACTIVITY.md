@@ -1,0 +1,9 @@
+# Payment follow-through in stock transaction counts
+
+Register before scoring. Reuse the exact 2023 dividend_payment events, decision cutoff and peer matches. Delayed reinvestment may produce elevated trade counts even without directional reversal. Test the next five sessions' mean daily transaction count relative to the trailing twenty ending at decision. Compare log ratios between payer and each peer. Use an acceleration control by subtracting the analogous last-five vs preceding-twenty log ratio for each name. Cash dates remain retrospective proxies.
+
+For raw and acceleration contrasts require positive payer minus peer sign in each calendar half, lower mean signed advantage >=.04, one-sided centered 20-session block bootstrap p times two <=.05 and observed mean log advantage >=log(1.02). Use 5000 draws seed 926. Bound missing comparisons [-1,1], average peers then events then active dates. Preserve empty days in bootstrap. Flag missing, nonpositive counts or structural events in outcome window. Require both comparisons, 100 dates and 200 issuers. Reconcile the original signed-return replay. Check constant, planted, missing, timing boundaries and exact replay. Activity alone does not establish fill quality or tradability.
+
+## Disposition
+
+Reject the proposed increase. Over 227 dates and 380 issuers, 4366 of 4368 pair comparisons had valid count data. Geometric mean payer-to-peer relative activity was 1.68% lower and acceleration was 2.17% lower. The mean signed raw difference was bounded between -.04751 and -.04420, acceleration between -.04961 and -.04631. Both halves were negative under conservative treatment, adjusted one-sided p 1 for both. Bounds reflect missing pairs only. No prespecified lower-tail test, no sign flip, no inference of lower execution costs. The parent forecast sample and results reconciled exactly. Controls and replay passed.
