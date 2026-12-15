@@ -32,3 +32,20 @@ Next replication should lock 1.5x and test separate unviewed eligible data,
 including a broad-market volatility control and ticker effects. Assess movement
 risk before considering any portfolio change. Absolute movement gives no direction.
 See activity_result.json for all dates grouped into halves and interval summaries.
+
+## Activity wave 1
+
+Run micro/activity_wave1.py in the guarded idle slot with single-thread BLAS.
+The optional --register switch adds two local design tasks per measured feature
+after a deterministic replay. Task IDs are stable and a changed packet fails closed.
+The tasks ask Nemotron to propose independent replication and risk sizing designs.
+They cannot place orders or validate a strategy.
+
+The six exploratory comparisons use the original 170 dates and absolute five-session
+total return. Add ticker indicators and trailing 20-session SPY open-return volatility
+to the earlier controls. Test one feature at a time. Size features are proxies based
+on share volume and transaction counts. No individual investor identities are known.
+The 150% burst reduced MSE by 0.136%, positive in both halves. Breadth reduced
+MSE by 0.481% overall but worsened it in the second half. All six descriptive
+95% intervals include zero. No selection or promotion. Full results in
+activity_wave1_result.json. Independent data and execution tests remain outstanding.

@@ -28,7 +28,7 @@ def forecast(x,y):
     return np.array(predictions)
 
 
-def study(folder,check):
+def inputs_for_study(check):
     check()
     p,days,o,c,events,inputs,div,spy=panel.panel()
     bars=p.load(panel.DATA/"p06_sector_feasibility_bars.json",panel.BARS)
@@ -46,6 +46,12 @@ def study(folder,check):
     vol=np.array([r[i-20:i].std(0) for i in t])
     x=np.stack([vol,abs(r[t-1]),surprise(inputs["volume"]),count],axis=2)
     y=panel.labels(o,div,t,5)
+    return days,t,x,y,spy
+
+
+def study(folder,check):
+    days,t,x,y,spy=inputs_for_study(check)
+    count=x[:,:,3]
     reduced,full=[forecast(a,abs(y)) for a in (x[:,:,:3],x)]
     actual=abs(y[78:])
     mse=lambda pred: ((pred-actual)**2).mean(1)
