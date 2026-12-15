@@ -28,11 +28,20 @@ def prompt(key,packet):
     match=identify(key)
     if not match:
         return None
-    family,role,_=match
+    family,role,retry=match
+    if retry and family=="maximum" and role in REPAIRS:
+        return REPAIRS[role]+" Use 20:00 ET prior information. State a rejection rule. No trades."
     target=maximum.TARGETS[role][1] if family=="maximum" else "large move alert precision"
     return ("Answer this exact diagnostic. Target: "+target+". "+FAMILIES[family][role]+
             " Hypothesis must name the target. Control must state when to reject. "
             "No orders or directional predictions. "+packet["limitation"]+" "+packet["definition"])
+
+
+REPAIRS={
+    "gap":"Compare maximum-day overnight and intraday components as predictors of absolute five-session moves. Specify a volatility baseline and reject on held-out error.",
+    "censoring":"Give worst and best ranks for missing outcomes within a sector. Reject if the lower bound on downside rank improvement is nonpositive.",
+    "downside":"State a falsifiable prediction about whether negative extreme size increases five-session loss magnitude beyond prior downside and volatility."
+}
 
 
 def issues(family,role,r):
@@ -42,6 +51,14 @@ def issues(family,role,r):
     text=" ".join(r[k].lower() for k in fields)
     flags=[]
     if family=="maximum":
+        h=r["hypothesis"].lower()
+        control=r["control"].lower()
+        if role in REPAIRS and not re.sub(r"^target:\s*"+re.escape(maximum.TARGETS[role][1])+r"\.?\s*", "",h.strip()):
+            flags.append("label_only")
+        if role=="gap" and not re.search("absolute|magnitude|unsigned|variance|volatility|squared",h):
+            flags.append("missing_unsigned_outcome")
+        if role=="censoring" and not re.search("bound|worst|best|unknown|missing|censor|unobserved",control):
+            flags.append("unrelated_censoring_control")
         label=maximum.status(role,r)
         if label!="manual_review":
             flags.append(label)
@@ -85,6 +102,11 @@ def inspect(db,key,packet,r):
     prior=db.execute("select digest from advisory_checks_v1 where id=?",(key,)).fetchone()
     if prior[0]!=digest:
         return "evidence_conflict"
+    if family=="maximum" and role in REPAIRS:
+        db.execute("""create table if not exists advisory_checks_v2(
+            id text primary key, digest text, state text, flags text)""")
+        db.execute("insert or ignore into advisory_checks_v2 values(?,?,?,?)",
+                   (key,digest,state,json.dumps(flags)))
     if flags and not retry:
         task="D."+family+"_review1."+role
         raw=json.dumps(retry_packet(family,role,key),sort_keys=True)

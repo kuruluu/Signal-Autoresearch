@@ -32,3 +32,15 @@ for family,roles in a.FAMILIES.items():
         assert a.inspect(db,retry,new,good)=="evidence_conflict"
 assert db.execute("select count(*) from tasks").fetchone()[0]==24
 print("12 bounded requests. Repeated failures, unrelated routes and evidence conflicts checked.")
+
+for role,claim,control in (
+    ("gap","Gap size predicts absolute moves beyond intraday size","Reject on larger error"),
+    ("downside","Extremes predict larger downside losses","Reject on worse error"),
+    ("censoring","Missing outcomes can reverse the rank improvement","Reject if worst bound <=0")):
+    valid=dict(good,hypothesis=claim,control=control)
+    assert not a.issues("maximum",role,valid)
+    key="D.maximum1."+role
+    original=json.loads(src.execute("select result from tasks where id=?",(key,)).fetchone()[0])
+    assert a.issues("maximum",role,original)
+    assert a.prompt("D.maximum_review1."+role,a.retry_packet("maximum",role,key)).startswith(a.REPAIRS[role])
+print("Three historical mismatches flagged and three aligned examples retained.")
