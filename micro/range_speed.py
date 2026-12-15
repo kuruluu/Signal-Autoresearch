@@ -7,7 +7,7 @@ from range_risk import measure
 from range_alert import bound
 
 
-def compare(data,year,check):
+def compare(data,year,check,observer=None):
     days,bars=data[:2]
     previous={}
     rows={}
@@ -20,7 +20,10 @@ def compare(data,year,check):
                      for d in days[i-62:i+1]] for s in names],float)
         assert x.shape==(len(names),63,4)
         fast=rs.flags(names,rs.feature(names,bars,days,i))
-        slow=rs.flags(names,measure(x))
+        width=measure(x)
+        slow=rs.flags(names,width)
+        if observer is not None:
+            observer(i,sector,tuple(names),fast>0,width,y.copy())
         for w,k in ((fast,21),(slow,63)):
             scores=[sum(math.log(h/l)**2 for _,h,l,_ in block[-k:])/k for block in x]
             selected=sorted(zip(names,scores),key=lambda item:(-item[1],item[0]))[:len(names)//5]
