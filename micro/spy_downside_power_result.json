@@ -1,0 +1,188 @@
+{
+  "4": {
+    "null": {
+      "early": {
+        "raw": 0.054,
+        "adjusted": 0.006,
+        "practical": 0.116,
+        "passed": 0.006
+      },
+      "late": {
+        "raw": 0.041,
+        "adjusted": 0.003,
+        "practical": 0.096,
+        "passed": 0.003
+      },
+      "both": {
+        "raw": 0.003,
+        "adjusted": 0.0,
+        "practical": 0.012,
+        "passed": 0.0
+      }
+    },
+    "half": {
+      "early": {
+        "raw": 0.23,
+        "adjusted": 0.047,
+        "practical": 0.334,
+        "passed": 0.047
+      },
+      "late": {
+        "raw": 0.126,
+        "adjusted": 0.021,
+        "practical": 0.241,
+        "passed": 0.021
+      },
+      "both": {
+        "raw": 0.029,
+        "adjusted": 0.002,
+        "practical": 0.073,
+        "passed": 0.002
+      }
+    },
+    "full": {
+      "early": {
+        "raw": 0.483,
+        "adjusted": 0.206,
+        "practical": 0.621,
+        "passed": 0.204
+      },
+      "late": {
+        "raw": 0.299,
+        "adjusted": 0.074,
+        "practical": 0.445,
+        "passed": 0.074
+      },
+      "both": {
+        "raw": 0.149,
+        "adjusted": 0.015,
+        "practical": 0.283,
+        "passed": 0.014
+      }
+    }
+  },
+  "8": {
+    "null": {
+      "early": {
+        "raw": 0.051,
+        "adjusted": 0.01,
+        "practical": 0.111,
+        "passed": 0.01
+      },
+      "late": {
+        "raw": 0.049,
+        "adjusted": 0.008,
+        "practical": 0.111,
+        "passed": 0.008
+      },
+      "both": {
+        "raw": 0.004,
+        "adjusted": 0.0,
+        "practical": 0.017,
+        "passed": 0.0
+      }
+    },
+    "half": {
+      "early": {
+        "raw": 0.208,
+        "adjusted": 0.046,
+        "practical": 0.321,
+        "passed": 0.046
+      },
+      "late": {
+        "raw": 0.16,
+        "adjusted": 0.033,
+        "practical": 0.275,
+        "passed": 0.033
+      },
+      "both": {
+        "raw": 0.035,
+        "adjusted": 0.001,
+        "practical": 0.089,
+        "passed": 0.001
+      }
+    },
+    "full": {
+      "early": {
+        "raw": 0.468,
+        "adjusted": 0.199,
+        "practical": 0.615,
+        "passed": 0.199
+      },
+      "late": {
+        "raw": 0.37,
+        "adjusted": 0.11,
+        "practical": 0.489,
+        "passed": 0.11
+      },
+      "both": {
+        "raw": 0.179,
+        "adjusted": 0.027,
+        "practical": 0.298,
+        "passed": 0.027
+      }
+    }
+  },
+  "16": {
+    "null": {
+      "early": {
+        "raw": 0.069,
+        "adjusted": 0.008,
+        "practical": 0.124,
+        "passed": 0.008
+      },
+      "late": {
+        "raw": 0.049,
+        "adjusted": 0.005,
+        "practical": 0.108,
+        "passed": 0.005
+      },
+      "both": {
+        "raw": 0.005,
+        "adjusted": 0.0,
+        "practical": 0.012,
+        "passed": 0.0
+      }
+    },
+    "half": {
+      "early": {
+        "raw": 0.224,
+        "adjusted": 0.068,
+        "practical": 0.344,
+        "passed": 0.068
+      },
+      "late": {
+        "raw": 0.162,
+        "adjusted": 0.037,
+        "practical": 0.258,
+        "passed": 0.037
+      },
+      "both": {
+        "raw": 0.036,
+        "adjusted": 0.002,
+        "practical": 0.083,
+        "passed": 0.002
+      }
+    },
+    "full": {
+      "early": {
+        "raw": 0.494,
+        "adjusted": 0.204,
+        "practical": 0.623,
+        "passed": 0.204
+      },
+      "late": {
+        "raw": 0.374,
+        "adjusted": 0.125,
+        "practical": 0.521,
+        "passed": 0.123
+      },
+      "both": {
+        "raw": 0.173,
+        "adjusted": 0.027,
+        "practical": 0.324,
+        "passed": 0.025
+      }
+    }
+  }
+}

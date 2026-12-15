@@ -44,7 +44,7 @@ def report(a):
                 passes=bool(g>=.01 and min(halves+[worst,q.mean()])>0 and p<=.05))
 
 
-def run(check):
+def run(check,observer=None):
     check()
     controls()
     predictions={}
@@ -93,6 +93,8 @@ def run(check):
                 scores[k]["earlier" if days[i]<"2016" else "later"].append(
                     [base[0],loss,base[1]-q,int(days[i][:4])])
     check()
+    if observer is not None:
+        observer(scores)
     return {k:{p:report(a) for p,a in periods.items()} for k,periods in scores.items()}
 
 
