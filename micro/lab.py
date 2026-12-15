@@ -273,7 +273,7 @@ def review_evidence(rows):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
             if key.startswith("N.interpret1."):
                 subset.update(correct=result["correct"],synthetic=result["synthetic"],promotion=False)
-            if key.startswith(("N.calvol1.","N.stockquote1.","N.stockquote2.","N.quotechoice1.","N.downbeta1.","N.active1.")):
+            if key.startswith(("N.calvol1.","N.stockquote1.","N.stockquote2.","N.quotechoice1.","N.downbeta1.","N.active1.","N.spytail1.")):
                 subset.update(correct=result["correct"],promotion=False,
                               metrics={k:result["metrics"][k] for k in ("gain","adjusted_p","passed")})
             if key.startswith(("N.reviewed.","N.friday1.")) and "metrics" in result:
