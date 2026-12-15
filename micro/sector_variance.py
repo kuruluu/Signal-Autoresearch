@@ -26,13 +26,16 @@ def controls():
         assert abs(c[-1]-k)<1e-10
 
 
-def run(check):
+def run(check,observer=None,*,cohort=None):
     check()
     controls()
-    data=panel.panel()
+    if cohort is None:
+        data=panel.panel()
+        bars=data[0].load(panel.DATA/"p06_sector_feasibility_bars.json",panel.BARS)
+    else:
+        data,bars=cohort
     p,days,o,c,_,_,cash,_=data
     assert not panel.audit(data)["exclusions"] and days[-1]=="2023-12-29"
-    bars=p.load(panel.DATA/"p06_sector_feasibility_bars.json",panel.BARS)
     sd,so,div=sr.mh.inputs()
     start=sd.index(days[0])
     assert sd[start:]==days
@@ -78,6 +81,8 @@ def run(check):
         for k in (23,24,25):
             pred,lv,b=fit(x[:n,:,:k].reshape(-1,k),y[:n].ravel(),x[j,:,:k])
             u=y[j]-lv
+            if observer is not None:
+                observer(days[i],k,pred-y[j])
             loss.append(((pred-y[j])**2,np.expm1(u)-u,b[-2:]))
         scores.append(loss)
     assert len(scores)==251
