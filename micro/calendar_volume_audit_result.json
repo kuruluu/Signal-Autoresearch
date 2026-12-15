@@ -1,0 +1,96 @@
+{
+  "sector": {
+    "first": {
+      "train_dates": 487,
+      "test_dates": 725,
+      "events": 33,
+      "skipped": 46,
+      "gain": 0.0006596282600396474,
+      "halves": [
+        -0.006908776512347779,
+        0.010977114441320433
+      ],
+      "event_gain": 0.12166642939770152,
+      "slope": 0.19180341883232216,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "last": {
+      "train_dates": 487,
+      "test_dates": 725,
+      "events": 34,
+      "skipped": 46,
+      "gain": 0.003644759761255779,
+      "halves": [
+        0.007487519850879704,
+        -0.0015938110228178475
+      ],
+      "event_gain": 0.1229430379641435,
+      "slope": 0.13314367151352127,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "third": {
+      "train_dates": 487,
+      "test_dates": 725,
+      "events": 35,
+      "skipped": 46,
+      "gain": 0.006634653416698187,
+      "halves": [
+        0.010892347530431728,
+        0.0008304315887595104
+      ],
+      "event_gain": 0.12884454599747155,
+      "slope": 0.07554543686324967,
+      "adjusted_p": 0.05158968206358728,
+      "passed": false
+    }
+  },
+  "style": {
+    "first": {
+      "train_dates": 487,
+      "test_dates": 725,
+      "events": 33,
+      "skipped": 46,
+      "gain": 0.001556590258471362,
+      "halves": [
+        -0.0005098311327391799,
+        0.003804438555707492
+      ],
+      "event_gain": 0.06041280829659866,
+      "slope": 0.08786108949674301,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "last": {
+      "train_dates": 487,
+      "test_dates": 725,
+      "events": 34,
+      "skipped": 46,
+      "gain": -0.0004619668117534625,
+      "halves": [
+        0.008285795873364907,
+        -0.009977762350847168
+      ],
+      "event_gain": 0.04745787005584644,
+      "slope": 0.2778798359469623,
+      "adjusted_p": 1.0,
+      "passed": false
+    },
+    "third": {
+      "train_dates": 487,
+      "test_dates": 725,
+      "events": 35,
+      "skipped": 46,
+      "gain": 0.0005483451426845974,
+      "halves": [
+        0.0007550994581014907,
+        0.00032343828785194096
+      ],
+      "event_gain": 0.006063972725175604,
+      "slope": 0.007131913316311846,
+      "adjusted_p": 0.01199760047990402,
+      "passed": false
+    }
+  }
+}
