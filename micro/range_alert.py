@@ -31,7 +31,7 @@ def summary(rows,primary=False):
     return result
 
 
-def run(check):
+def run(check,observer=None):
     check()
     assert bound(np.array([1.,-1.,0]),np.array([np.nan,.05,np.nan]))==[-1.,0.]
     assert flags(["Z","A","B","C","D"],np.ones(5)).tolist()==[0,1,0,0,0]
@@ -56,6 +56,8 @@ def run(check):
             assert np.array_equal(ok,np.isfinite(y))
             base,aug=[flags(names,x[:,ac.COLUMNS[k]]@coef[k]) for k in ("base","count")]
             direct=flags(names,x[:,-1])
+            if observer is not None:
+                observer(day,len(result),y,base,direct,aug)
             all_names=np.full(len(y),1/len(y))
             result.append([bound(w,y) for w in (all_names,base,direct,aug,aug-base,aug-direct)])
         row=np.mean(result,axis=0)
