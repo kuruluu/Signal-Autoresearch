@@ -49,7 +49,7 @@ def assess(a):
                 passes=bool(lo/base>=.01 and min(halves+[worst])>0 and p<=.05))
 
 
-def evaluate(data,year,check):
+def evaluate(data,year,check,extra=None):
     days,bars,_,_,events=data
     rows={}
     missing=[0,0]
@@ -62,10 +62,13 @@ def evaluate(data,year,check):
         base=[np.ones(len(c)),percentile(abs(c[:,-1]/c[:,-2]-1)),percentile(vol),
               percentile(np.log(ratio)),percentile((c[:,1:-1]*v[:,:-1]).mean(1))]
         inputs=features(v),features(n)
+        additions=[] if extra is None else extra(c)
+        if extra is not None:
+            assert len(additions)==3
         d=days[i+1]
         cell=[]
         for j,(k,x) in enumerate((("v",v),("n",n))):
-            design=np.column_stack(base+inputs[j]+inputs[1-j])
+            design=np.column_stack(base+inputs[j]+inputs[1-j]+additions)
             target=[]
             for idx,s in enumerate(names):
                 r=bars[s].get(d)
