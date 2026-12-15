@@ -1,0 +1,9 @@
+# ETF session composition and relative performance
+
+Exploratory transfer from SESSION_PERSISTENCE on stocks to the fixed sector and style cohorts. Before scoring, use all 248 aligned dates and 170 forecasts per panel from ETF_CLOSE_LOCATION. At 20:00 ET sum the last five raw log close-to-open returns minus open-to-close returns. The contrast could reveal different sources of buying pressure even at equal five-day returns. No imposed direction. No distribution predictors or future corrections. Flag possible raw ex-date distortion with a secondary descriptive comparison excluding dates with any fund distributing in formation.
+
+Predict next-to-sixth open returns including cash. Compare diagnostics.walk pooled rank ridge to the same fit excluding the contrast, keeping matching five-day close return, one-day return, 126-day momentum, risk and volume. Initial 78 dates, embargo previous date, refit every 26. Require positive mean rank correlation and incremental rank correlation in both halves of both panels, >=.01 overall incremental per panel and centered one-sided circular eight-date p times two <=.05 in each (5000 draws seed 921). Shared dates, exploratory only. No portfolio unless both pass. Verify raw log identity, synthetic contrasts, chronological prefix, benchmark fits and replay.
+
+## Result
+
+Reject for relative return prediction. Mean incremental rank IC -0.00892 sectors and -0.00304 styles, negative in both halves of each, adjusted p 1 for both. Removing forecast dates with known formation distributions left -0.00648 over 157 dates and -0.00201 over 149 respectively. This diagnostic omits scoring dates only and leaves training unchanged. Scalar log identity, fixtures with equal five-day change but opposite timing, truncated inputs, independent augmented least squares and two full runs agreed. No inversion or order simulation.

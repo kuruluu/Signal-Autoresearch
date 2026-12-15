@@ -271,6 +271,8 @@ def review_evidence(rows):
         result = json.loads(raw)
         if key.startswith("N."):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
+            if key.startswith("N.interpret1."):
+                subset.update(correct=result["correct"],synthetic=result["synthetic"],promotion=False)
             if key.startswith(("N.reviewed.","N.friday1.")) and "metrics" in result:
                 subset.update(role=result["role"],metrics=result["metrics"])
             if key=="N.common_spreads.1":

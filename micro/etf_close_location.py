@@ -11,7 +11,7 @@ def location(h,l,c):
     return np.divide(2*c-h-l,h-l,out=np.zeros_like(c,dtype=float),where=h>l)
 
 
-def evaluate(data,t,y,bars,check,observer=None):
+def evaluate(data,t,y,bars,check,observer=None,trace=None):
     check()
     p,days,o,c,_,_,cash,_=data
     assert days[-1]=='2023-12-29' and len(t)==248 and np.all(np.diff(t)==5)
@@ -49,6 +49,8 @@ def evaluate(data,t,y,bars,check,observer=None):
     check()
     ic=panel.corr(pred,y[78:])
     diff=ic-panel.corr(base,y[78:])
+    if trace is not None:
+        trace([days[i] for i in t[78:]],diff)
     ix=((np.random.default_rng(920).integers(170,size=(5000,22,1))+np.arange(8))%170).reshape(5000,-1)[:,:170]
     pval=min(1.,2*(1+int((diff[ix].mean(1)>=2*diff.mean()).sum()))/5001)
     halves=[[float(v.mean()) for v in np.array_split(a,2)] for a in (ic,diff)]
@@ -57,7 +59,7 @@ def evaluate(data,t,y,bars,check,observer=None):
                 passed=bool(diff.mean()>=.01 and min(halves[0]+halves[1])>0 and np.median(b)>0 and pval<=.05))
 
 
-def run(check,observer=None):
+def run(check,observer=None,trace=None):
     check()
     np.testing.assert_array_equal(location(np.array([2,2,2,1]),np.array([0,0,0,1]),np.array([0,1,2,1])),[-1,0,1,0])
     style,t,y=dt.cohort()
@@ -70,8 +72,8 @@ def run(check,observer=None):
     assert not panel.audit(data)['exclusions']
     sector=data[0].load(panel.DATA/'p06_sector_feasibility_bars.json',panel.BARS)
     u=np.array([data[1].index(style[1][i]) for i in t])
-    report=dict(sector=evaluate(data,u,panel.labels(data[2],data[6],u,5),sector,check,observer),
-                style=evaluate(style,t,y,bars,check,observer))
+    report=dict(sector=evaluate(data,u,panel.labels(data[2],data[6],u,5),sector,check,observer,trace),
+                style=evaluate(style,t,y,bars,check,observer,trace))
     check()
     return report
 

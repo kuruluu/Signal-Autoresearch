@@ -1,0 +1,7 @@
+# Local numerical interpretation calibration
+
+The six completed advisory retries available before this wave yielded five unresolved checks. The variance transfer reply reached manual review but did not identify a concrete threshold. Test a smaller responsibility before assigning further numerical interpretation to the local model.
+
+Six fixed single-condition decisions use three observed results (credit forecast error, sector session contrast and eight-window joint search) paired with artificial numbers reflected around each cutoff. These synthetic values are solely calibration fixtures. Each prompt displays the scalar and rule without the answer, source ID or observed/synthetic label. Each pair tests opposite decisions. No answer-dependent retry, action or strategy promotion. The normal worker still handles operational failures and scheduled reviews.
+
+Run python micro/check_interpretation_probe.py for in-memory controls. With the updated worker installed, call interpretation_probe.register(db,pathway.add) inside a transaction to queue once. Inspect N.interpret1.* tasks. Require six correct decisions and independently check each explanation against the prompt before considering qualitative delegation. Even perfect performance on these six comparisons cannot validate broader reasoning. Python retains every statistical, data integrity and execution gate.

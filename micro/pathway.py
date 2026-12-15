@@ -145,6 +145,9 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="interpret1":
+        import interpretation_probe
+        return interpretation_probe.execute(key,p,ask)
     if stage=="friday1":
         import friday_queue
         return friday_queue.execute(db,key,p,ask)
@@ -283,7 +286,7 @@ def record(db,key,p,r):
     if not key.startswith("N."):
         return
     stage=p["stage"]
-    if stage in ("stock_pair","preopen","common_spreads","activity2","friday1"):
+    if stage in ("stock_pair","preopen","common_spreads","activity2","friday1","interpret1"):
         return
     if stage=="reviewed":
         reviewed.record(db,key,p,r)

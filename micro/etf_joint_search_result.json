@@ -1,0 +1,102 @@
+{
+  "sector_winner": "high.sector",
+  "style_gain": -0.003921568627450977,
+  "means": {
+    "day_reversal.sector": 0.013137254901960785,
+    "day_reversal.style": -0.02024530357306407,
+    "intermediate12.sector": -0.002941176470588227,
+    "intermediate12.style": -0.018040037821668006,
+    "high.sector": 0.021470588235294123,
+    "high.style": -0.003921568627450976,
+    "etf_close_location.sector": 0.013235294117647053,
+    "etf_close_location.style": 0.000888107888930991,
+    "etf_session_split.sector": -0.008921568627450973,
+    "etf_session_split.style": -0.0030375714154875035
+  },
+  "blocks": {
+    "4": {
+      "null_median": 0.029093240021826155,
+      "cutoff": 0.07651981337698566,
+      "lower": {
+        "day_reversal.sector": -0.06338255847502487,
+        "day_reversal.style": -0.09676511695004973,
+        "intermediate12.sector": -0.07946098984757388,
+        "intermediate12.style": -0.09455985119865366,
+        "high.sector": -0.055049225141691534,
+        "high.style": -0.08044138200443664,
+        "etf_close_location.sector": -0.0632845192593386,
+        "etf_close_location.style": -0.07563170548805466,
+        "etf_session_split.sector": -0.08544138200443663,
+        "etf_session_split.style": -0.07955738479247317
+      },
+      "adjusted": {
+        "day_reversal.sector": 0.8712257548490302,
+        "day_reversal.style": 1.0,
+        "intermediate12.sector": 0.9994001199760048,
+        "intermediate12.style": 1.0,
+        "high.sector": 0.6736652669466107,
+        "high.style": 0.9996000799840032,
+        "etf_close_location.sector": 0.8692261547690462,
+        "etf_close_location.style": 0.9968006398720256,
+        "etf_session_split.sector": 1.0,
+        "etf_session_split.style": 0.9996000799840032
+      }
+    },
+    "8": {
+      "null_median": 0.02882352941176471,
+      "cutoff": 0.07495077485830849,
+      "lower": {
+        "day_reversal.sector": -0.06181351995634771,
+        "day_reversal.style": -0.09519607843137257,
+        "intermediate12.sector": -0.07789195132889672,
+        "intermediate12.style": -0.0929908126799765,
+        "high.sector": -0.05348018662301437,
+        "high.style": -0.07887234348575947,
+        "etf_close_location.sector": -0.06171548074066144,
+        "etf_close_location.style": -0.0740626669693775,
+        "etf_session_split.sector": -0.08387234348575946,
+        "etf_session_split.style": -0.077988346273796
+      },
+      "adjusted": {
+        "day_reversal.sector": 0.8768246350729854,
+        "day_reversal.style": 1.0,
+        "intermediate12.sector": 0.9998000399920016,
+        "intermediate12.style": 1.0,
+        "high.sector": 0.673865226954609,
+        "high.style": 0.9998000399920016,
+        "etf_close_location.sector": 0.8752249550089982,
+        "etf_close_location.style": 0.9964007198560288,
+        "etf_session_split.sector": 1.0,
+        "etf_session_split.style": 0.9998000399920016
+      }
+    },
+    "16": {
+      "null_median": 0.02588235294117648,
+      "cutoff": 0.07725449089308754,
+      "lower": {
+        "day_reversal.sector": -0.06411723599112676,
+        "day_reversal.style": -0.09749979446615162,
+        "intermediate12.sector": -0.08019566736367577,
+        "intermediate12.style": -0.09529452871475555,
+        "high.sector": -0.05578390265779342,
+        "high.style": -0.08117605952053852,
+        "etf_close_location.sector": -0.06401919677544049,
+        "etf_close_location.style": -0.07636638300415655,
+        "etf_session_split.sector": -0.08617605952053851,
+        "etf_session_split.style": -0.08029206230857505
+      },
+      "adjusted": {
+        "day_reversal.sector": 0.8362327534493101,
+        "day_reversal.style": 1.0,
+        "intermediate12.sector": 0.9998000399920016,
+        "intermediate12.style": 1.0,
+        "high.sector": 0.6080783843231353,
+        "high.style": 1.0,
+        "etf_close_location.sector": 0.8340331933613278,
+        "etf_close_location.style": 0.9956008798240352,
+        "etf_session_split.sector": 1.0,
+        "etf_session_split.style": 0.9998000399920016
+      }
+    }
+  }
+}
