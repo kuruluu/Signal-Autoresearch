@@ -1,0 +1,20 @@
+{
+  "records": 1457,
+  "counts": {
+    "late": 1362,
+    "usable": 5,
+    "nonstandard": 74,
+    "unmatched": 10,
+    "alias": 6
+  },
+  "lag": {
+    "over_five": 1362,
+    "5": 4,
+    "0": 1
+  },
+  "timely": 0.003657644476956823,
+  "issuers": 2,
+  "dates": 5,
+  "peak": 1,
+  "feasible": false
+}

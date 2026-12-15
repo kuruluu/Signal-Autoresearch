@@ -26,3 +26,25 @@ for key,raw in rows:
         continue
     raise AssertionError('source substitution')
 print('Six cases, two answer paths each, idempotence and source substitution passed.')
+
+import audit_interpretation as audit
+db.executescript("alter table tasks add column status default 'done'; alter table tasks add column result;")
+for key,raw in rows:
+    p=json.loads(raw)
+    a,b,answer=audit.question(p['prompt'])
+    op='>' if a>b else '<'
+    def compare(*args):
+        return dict(decision=answer,reason=f'{a} {op} {b}')
+    output=probe.execute(key,p,compare)
+    db.execute('update tasks set result=? where id=?',(json.dumps(output),key))
+results=audit.audit(db)
+assert all(r['correct'] and r['comparison']=='true_comparison' for r in results.values())
+assert audit.explanation(f'{b} {op} {a}',a,b)=='false_comparison'
+assert audit.explanation(f'{a} > 99',a,b)=='different_numbers'
+assert audit.explanation(f'{a} {op} {b} but incorrect',a,b)=='read_manually'
+output['correct']=False
+db.execute('update tasks set result=? where id=?',(json.dumps(output),key))
+assert audit.audit(db)[p['name']]['state']=='record_conflict'
+db.execute("update tasks set packet='{}' where id=?",(key,))
+assert audit.audit(db)[p['name']]['state']=='packet_conflict'
+print('Independent numeric decisions, explanation checks and record substitution controls passed.')
