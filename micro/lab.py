@@ -266,6 +266,9 @@ def register():
             for names in itertools.combinations(engine.RULES,size):
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
                     protocol=engine.PROTOCOL,digest=engine.DIGEST))
+        if enabled():
+            import auto_discovery
+            auto_discovery.refill(db,pathway.add)
 
 def review_evidence(rows):
     lines = []
@@ -277,6 +280,10 @@ def review_evidence(rows):
                 subset.update(correct=result["correct"],synthetic=result["synthetic"],promotion=False)
             if key.startswith("N.direction1."):
                 subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
+            if key.startswith("N.discovery1."):
+                subset.update({k:result[k] for k in ("anchor","partner","sign","pair","gains","verified") if k in result})
+                if "scores" in result:
+                    subset["gain"]={k:v["gain"] for k,v in result["scores"].items()}
             if key.startswith(("N.calvol1.","N.stockquote1.","N.stockquote2.","N.quotechoice1.","N.downbeta1.","N.active1.","N.spytail1.")):
                 subset.update(correct=result["correct"],promotion=False,
                               metrics={k:result["metrics"][k] for k in ("gain","adjusted_p","passed")})
@@ -360,7 +367,7 @@ def report():
         if row["status"]=="failed":
             groups["FAILED_HYPOTHESES"].append("Technical failure "+line)
         if row["result"]:
-            if key.startswith("N.activity2."):
+            if key.startswith(("N.activity2.","N.discovery1.")):
                 groups["RESEARCH_PROGRESS"].append(line)
             if key.startswith("H"):
                 groups["CYCLE_FINDINGS"].append(line)
@@ -542,6 +549,7 @@ def worker():
                 advisory_checks.backfill(db)
             failures = 0
             last_wait_report=0
+            plan_next=True
             while get("mode")!="stop":
                 if get("mode")=="pause":
                     put("activity","paused")
@@ -549,6 +557,13 @@ def worker():
                     continue
                 if get("plan") != hashlib.sha256(PLAN.read_bytes()).hexdigest():
                     raise ValueError("Review plan and refresh migration")
+                # Persist pending work before waiting on thermal readiness.
+                # Only metadata is scheduled here. Scoring remains guarded.
+                if plan_next and enabled():
+                    import auto_discovery
+                    with db:
+                        auto_discovery.refill(db,pathway.add)
+                    plan_next=False
                 if not (MODEL/"ready").exists():
                     put("activity","waiting for verified weights")
                     time.sleep(10)
@@ -585,6 +600,7 @@ def worker():
                     put("activity","running "+task[0])
                     report()
                     measured(server,task[0],lambda:step(row=task))
+                    plan_next=task[0].startswith("N.discovery1.")
                     failures = 0
                     report()
                 except Exception as exc:
