@@ -260,6 +260,8 @@ def register():
             activity_queue.refill(db,pathway.add)
             import friday_queue
             friday_queue.refill(db,pathway.add)
+            import direction_pipeline
+            direction_pipeline.refill(db,pathway.add)
         for size in (1,2):
             for names in itertools.combinations(engine.RULES,size):
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
@@ -273,6 +275,8 @@ def review_evidence(rows):
             subset={k:result[k] for k in ("status","kind","sign","stress","reopen","needs_review") if k in result}
             if key.startswith("N.interpret1."):
                 subset.update(correct=result["correct"],synthetic=result["synthetic"],promotion=False)
+            if key.startswith("N.direction1."):
+                subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
             if key.startswith(("N.calvol1.","N.stockquote1.","N.stockquote2.","N.quotechoice1.","N.downbeta1.","N.active1.","N.spytail1.")):
                 subset.update(correct=result["correct"],promotion=False,
                               metrics={k:result["metrics"][k] for k in ("gain","adjusted_p","passed")})
