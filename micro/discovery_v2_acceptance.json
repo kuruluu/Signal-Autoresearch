@@ -1,0 +1,108 @@
+{
+  "legacy": {
+    "declines": 11,
+    "unscored_pairs": 63
+  },
+  "results": [
+    {
+      "id": "N.discovery2.001.propose",
+      "decision": "registered",
+      "model_calls": 2,
+      "hypothesis": "Higher 20d volatility makes the five-session slope on proximity to annual high more positive",
+      "channel": "High volatility amplifies mean-reversion and momentum trading as investors chase proximity to annual highs.",
+      "confound": "Institutional rebalancing",
+      "formula_hash": "e0802f3e6bfeb2a780d8fbc3c7237101b61535174b3cf5da1602a544e5c582e7",
+      "data_digest": "9ca22513b494b21ab1fce2cc3f1bc1855e827a00b3fa4aa21cd62e4feb74a421",
+      "scores": {
+        "sector": {
+          "n": 170,
+          "gain": -0.001176470588235299,
+          "ic": 0.08029411764705882,
+          "halves": [
+            [
+              0.08372549019607843,
+              0.07686274509803921
+            ],
+            [
+              -0.0035294117647058855,
+              0.001176470588235287
+            ]
+          ],
+          "slope": 0.00023338099911224963,
+          "adjusted_p": 1.0,
+          "passed": false
+        },
+        "style": {
+          "n": 170,
+          "gain": 0.0006292390818741301,
+          "ic": 0.024066777646345017,
+          "halves": [
+            [
+              -0.02539585647201586,
+              0.0735294117647059
+            ],
+            [
+              0.004591811497081601,
+              -0.003333333333333338
+            ]
+          ],
+          "slope": -0.0003932873145007076,
+          "adjusted_p": 1.0,
+          "passed": false
+        }
+      },
+      "verified": true,
+      "disposition": "unsupported"
+    },
+    {
+      "id": "N.discovery2.002.propose",
+      "decision": "registered",
+      "model_calls": 2,
+      "hypothesis": "Higher persistence of daily peer return ranks makes the five-session slope on skipped momentum more positive",
+      "channel": "Traders chase recent winners, amplifying momentum when peer rankings persist.",
+      "confound": "Institutional rebalancing",
+      "formula_hash": "25f936cb9eb4c03db73f2815467609270edd72bd8860f47a71896fd831a919f3",
+      "data_digest": "9ca22513b494b21ab1fce2cc3f1bc1855e827a00b3fa4aa21cd62e4feb74a421",
+      "scores": {
+        "sector": {
+          "n": 170,
+          "gain": -0.00715686274509804,
+          "ic": 0.04176470588235295,
+          "halves": [
+            [
+              0.07647058823529411,
+              0.007058823529411769
+            ],
+            [
+              -0.0076470588235294104,
+              -0.006666666666666671
+            ]
+          ],
+          "slope": 0.0006546643232767972,
+          "adjusted_p": 1.0,
+          "passed": false
+        },
+        "style": {
+          "n": 170,
+          "gain": 0.005385579779597073,
+          "ic": 0.03534375385644708,
+          "halves": [
+            [
+              -0.01362621777730192,
+              0.08431372549019608
+            ],
+            [
+              0.010967237990566692,
+              -0.00019607843137254343
+            ]
+          ],
+          "slope": -0.0005581033630938331,
+          "adjusted_p": 1.0,
+          "passed": false
+        }
+      },
+      "verified": true,
+      "disposition": "unsupported"
+    }
+  ]
+}

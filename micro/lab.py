@@ -267,8 +267,8 @@ def register():
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
                     protocol=engine.PROTOCOL,digest=engine.DIGEST))
         if enabled():
-            import auto_discovery
-            auto_discovery.refill(db,pathway.add)
+            import discovery_v2
+            discovery_v2.refill(db,pathway.add)
 
 def review_evidence(rows):
     lines = []
@@ -280,7 +280,7 @@ def review_evidence(rows):
                 subset.update(correct=result["correct"],synthetic=result["synthetic"],promotion=False)
             if key.startswith("N.direction1."):
                 subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
-            if key.startswith("N.discovery1."):
+            if key.startswith(("N.discovery1.","N.discovery2.")):
                 subset.update({k:result[k] for k in ("anchor","partner","sign","pair","gains","verified") if k in result})
                 if "scores" in result:
                     subset["gain"]={k:v["gain"] for k,v in result["scores"].items()}
@@ -367,7 +367,7 @@ def report():
         if row["status"]=="failed":
             groups["FAILED_HYPOTHESES"].append("Technical failure "+line)
         if row["result"]:
-            if key.startswith(("N.activity2.","N.discovery1.")):
+            if key.startswith(("N.activity2.","N.discovery1.","N.discovery2.")):
                 groups["RESEARCH_PROGRESS"].append(line)
             if key.startswith("H"):
                 groups["CYCLE_FINDINGS"].append(line)
@@ -560,10 +560,12 @@ def worker():
                 # Persist pending work before waiting on thermal readiness.
                 # Only metadata is scheduled here. Scoring remains guarded.
                 if plan_next and enabled():
-                    import auto_discovery
+                    import discovery_v2
                     with db:
-                        auto_discovery.refill(db,pathway.add)
+                        discovery_v2.refill(db,pathway.add)
                     plan_next=False
+                    if get("mode")!="run":
+                        continue
                 if not (MODEL/"ready").exists():
                     put("activity","waiting for verified weights")
                     time.sleep(10)
@@ -591,6 +593,8 @@ def worker():
                     if get("mode")!="run" or guard.event.is_set():
                         continue
                     register()
+                    if get("mode")!="run":
+                        continue
                     task = next_task()
                     if not task:
                         put("activity","idle, inspect failures or add registered work")
@@ -600,7 +604,7 @@ def worker():
                     put("activity","running "+task[0])
                     report()
                     measured(server,task[0],lambda:step(row=task))
-                    plan_next=task[0].startswith("N.discovery1.")
+                    plan_next=task[0].startswith("N.discovery2.") and not task[0].endswith(".verify")
                     failures = 0
                     report()
                 except Exception as exc:
