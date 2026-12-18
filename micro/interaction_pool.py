@@ -23,7 +23,7 @@ def adjust(d,check):
         hits+=(null.max(1)[:,None]>=d.mean(0)-1e-12).sum(0)
     return (hits+1)/20001
 
-def run():
+def run(observer=None,design_review=None):
     check=tr.idle_check()
     check()
     np.testing.assert_allclose(adjust(np.tile([0.,.1],(170,1)),check),[1.,1/20001])
@@ -33,6 +33,7 @@ def run():
         return json.loads(db.execute("select result from tasks where id=? and status='done'",(key,)).fetchone()[0])
     records=[]
     gains=[]
+    pooled=[]
     dates=None
     for panel in a.PANELS:
         data,t,y=a.dp.inputs(panel)
@@ -59,6 +60,8 @@ def run():
             base,full=[tr.panel.corr(x,y[78:]) for x in p]
             delta=full-base
             gains.append(delta)
+            if i==22:
+                pooled.append((base,delta))
             if i<=21:
                 np.testing.assert_allclose([full.mean(),delta.mean(),slope],[s['ic'],s['gain'],s['slope']],atol=1e-10)
             halves=lambda x:[float(v.mean()) for v in np.array_split(x,2)]
@@ -81,6 +84,11 @@ def run():
         with path.open('x') as f:
             json.dump(out,f,indent=2,allow_nan=False)
             f.write('\n')
+
+    if design_review is not None:
+        design_review(np.column_stack([v for pair in pooled for v in pair]),check)
+    if observer is not None:
+        observer(np.column_stack(gains),records,check)
 
 if __name__=='__main__':
     run()

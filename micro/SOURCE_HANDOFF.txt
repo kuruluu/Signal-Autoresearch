@@ -283,3 +283,30 @@ panel passed even before statistical or sign filters. All 42 individual
 scores reproduced. Shared-block maximum across 44 comparisons gave
 minimum p .684. Reused data, local diagnostic only. Keep cross-panel
 criteria. Avoid screening subsets of these interactions for winners.
+
+Discovery2 pool power diagnostic. Original raw maximum over 44 weekly
+gain statistics reproduced. Its 8-week block critical gain .03990
+overwhelms .01. Zero joint detections at +.01 in 20,000 evaluation
+draws. Scaling by bootstrap SE gives 9.3% joint power, preselecting
+only two pooled forecasts gives 47.0%. Global null rates 4.8-4.9%.
+Conditional significance only. Do not generalize to worker Bonferroni
+tests or alter prior dispositions. Actual gains below all thresholds.
+Prospective design rule for new ensemble studies: before inspecting
+held-out outcomes specify primary pooled comparisons, separate exploratory
+components without promotion, estimate noise on development data,
+standardize comparable tests and record joint power at economic floor.
+If power below 80%, label study exploratory and seek independent data.
+Do not drop tested variants from historical adjustments.
+
+Capacity checkpoint. Only 170 scored dates after 78 training. For
+preselected pooled tests and +.01 shift, first simulated grid length
+with 80% joint significance across block choices was 425. Full gates
+at 170 and 680 yielded worst-case 9.0% and 15.7%. A true effect at
+the observed magnitude cutoff is inherently hard to qualify jointly.
+Use effects above the floor for planning. Even +.02 reached only
+76.3% at 680 under full gates. Long samples are simulations only.
+Initial bitwise power replay differed by up to .035 percentage point.
+All 60000 paired noise draws and critical cutoffs agree within 1e-13,
+and original rates are within numerical tie bounds. Preserve results.
+Prioritize evaluating feature increments separately from standalone
+model quality in future studies. No relaxed deployment tests.
