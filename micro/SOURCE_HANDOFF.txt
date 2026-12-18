@@ -1,0 +1,30 @@
+Paper and GitHub research | wave w01 | exploratory SPY risk
+Read PAPER_GITHUB_RESEARCH_METAPROMPT.md, micro/SOURCE_WAVE.md and the worker handoff.
+Frozen cards, method links and query failures in micro/source_wave01.json.
+Registrations, successful local calls and replays in micro/source_wave01_result.json.
+
+Five papers and five eligible repositories. TTR and arch are method analogues.
+PyPortfolioOpt, cvxportfolio and backtesting.py are infrastructure. No third-party code run.
+One Crossref liquidity search failed. Retry separately next sourcing wave.
+Rogers and Satchell https://doi.org/10.1214/aoap/1177005835 with joshuaulrich/TTR
+Corsi https://doi.org/10.1093/jjfinec/nbp001 with bashtage/arch
+
+Six worker tasks completed first try. Both proposals aligned with fixed positive signs.
+Synthetic drift and lag recovery passed. Exact original empirical replication unavailable.
+Early 497 and later 401 walk-forward predictions. No missing prior-session VIX on the grid.
+MSE gain vs joint controls, early / late. Positive means improvement.
+Intraday shape -0.501% / -0.197%. One-session delay -0.484% / -0.177%.
+Latest open shock -0.222% / -0.270%. Delay +0.114% / -0.612%.
+All primary adjusted p values 1. Both replays agree. Both fail, neither close.
+Both exposures had positive median slopes, but neither improved on existing risk information.
+Do not combine or tune on viewed history. No portfolio, ledger events or ranking changes.
+Single SPY history cannot establish instrument robustness. No independent confirmation.
+
+Reviews 2058 and 2061 requested replay and registration checks. Both are enforced.
+HAR model response identified the endpoint only. The immutable Python plan supplied the gate.
+Next worker reload will show the numeric criterion in proposal reviews.
+Wave exhausted. Existing queues continue. Check live status with micro/lab.py status.
+Next source wave should prioritize distinct liquidity or execution mechanisms conditional
+on range and turnover. Require point-in-time coverage before spending a trial.
+Keep prior failures. Reopen only after a specific relevant defect or changed dependency.
+Review 2064 requested same-parameter verification. Separate offline replay confirmed both failures.

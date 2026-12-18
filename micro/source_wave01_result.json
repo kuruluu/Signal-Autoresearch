@@ -1,0 +1,334 @@
+{
+  "wave": "w01",
+  "hash": "156f9c615b3fba3bd68caa0fb9f6d327db4085ad51483931cf94eccb15c34fe5",
+  "code": "782aa6639e080189c44a3e6f95e7109c361c444e0eb764408dbf690f34191f5f",
+  "tasks": {
+    "N.sources1.w01.rs.propose": {
+      "state": "done",
+      "result": {
+        "status": "registered",
+        "reason": "aligned",
+        "proposal": {
+          "direction": "increases",
+          "mechanism": "high intraday path oscillation signals elevated volatility clustering",
+          "confound": "overnight gap risk and macro news shocks",
+          "falsification": "out-of-sample regression: next-week RV on lagged RS metric, controlling for range, momentum, and VIX; significant positive coefficient falsifies null of no predictive power"
+        },
+        "spec": {
+          "version": 1,
+          "code": "782aa6639e080189c44a3e6f95e7109c361c444e0eb764408dbf690f34191f5f",
+          "wave": "156f9c615b3fba3bd68caa0fb9f6d327db4085ad51483931cf94eccb15c34fe5",
+          "idea": "rs",
+          "sources": [
+            "db5ccc301fd95071b7bd53f1ea590995cf77a19808763014d3a9033b60f05271",
+            "7fe67536677efc591136695cc8fd22fbaa98094fc8e0b66ad6937627789c725a"
+          ],
+          "formula": "Rogers-Satchell drift-insensitive intraday variance. Log five-day mean of log(H/O)*log(H/C)+log(L/O)*log(L/C). Tests path shape beyond range.",
+          "plan": "SPY only after close, 2004-2023 viewed, every fifth session on existing grid.\nNext open through five open returns, log mean square. Delay one session stress.\nPositive conditional OLS coefficient. Baseline log MS close and open 5/21/63,\n21-session return, log 5-day mean squared log range and prior session log VIX.\nDrop missing VIX only (max 5%). Expanding 104 mature rows minimum. Exclude split straddlers.\nThrough 2015 and 2016-23 separately require >=300 forecasts each, >=1% MSE reduction,\npositive median coefficient, both halves, every year deletion, best five removed,\npositive delay gain and centered one-sided circular block p x4 <= .05 (2 ideas x2 eras,\n5000 draws, block 8, seed 911). Within-wave only. No trading, costs NA.\nPass requires fresh confirmation, instrument stress and separately registered net ledger test."
+        },
+        "registration": "0640dd3d5e095ddb29175a71cbde830cf11a9e106b4af34d1006ab06d9a4ba91",
+        "packet": "d2c5d486fbfbddb6929d1f61d7d6b2efed63b7c2189d5548d8de1b7b7f3c2260"
+      },
+      "error": null
+    },
+    "N.sources1.w01.rs.score": {
+      "state": "done",
+      "result": {
+        "status": "awaiting replay",
+        "scores": {
+          "early": {
+            "first": "2006-02-09",
+            "last": "2015-12-16",
+            "n": 497,
+            "gain": -0.005008761580997372,
+            "halves": [
+              -0.006307298298728171,
+              -0.0037786766298150932
+            ],
+            "worst": -0.0071316228306272204,
+            "slope": 0.15962099797105916,
+            "adjusted_p": 1,
+            "omit_five": -0.009146029562979772,
+            "missing": 0,
+            "delayed": -0.004841612456041395,
+            "passed": false
+          },
+          "late": {
+            "first": "2016-01-08",
+            "last": "2023-12-19",
+            "n": 401,
+            "gain": -0.001971332345792787,
+            "halves": [
+              -0.002577649521622347,
+              -0.0012550051066867267
+            ],
+            "worst": -0.003199842891676097,
+            "slope": 0.05754440444364045,
+            "adjusted_p": 1,
+            "omit_five": -0.004004270323888187,
+            "missing": 0,
+            "delayed": -0.0017713612002585762,
+            "passed": false
+          }
+        },
+        "verified": false,
+        "registration": "0640dd3d5e095ddb29175a71cbde830cf11a9e106b4af34d1006ab06d9a4ba91",
+        "controls": {
+          "rs_vs_squared": [
+            [
+              0.863056326312016,
+              1.029119459666655
+            ],
+            [
+              0.852213971911297,
+              2.041779890651932
+            ]
+          ],
+          "har": [
+            0.3877353978389103,
+            0.2360231783110926,
+            0.2555510173958826
+          ]
+        },
+        "promotion": false
+      },
+      "error": null
+    },
+    "N.sources1.w01.rs.verify": {
+      "state": "done",
+      "result": {
+        "status": "failed transfer",
+        "scores": {
+          "early": {
+            "first": "2006-02-09",
+            "last": "2015-12-16",
+            "n": 497,
+            "gain": -0.005008761580997904,
+            "halves": [
+              -0.006307298298729347,
+              -0.0037786766298150212
+            ],
+            "worst": -0.0071316228306277,
+            "slope": 0.1596209979710584,
+            "adjusted_p": 1,
+            "omit_five": -0.009146029562980733,
+            "missing": 0,
+            "delayed": -0.004841612456042007,
+            "passed": false
+          },
+          "late": {
+            "first": "2016-01-08",
+            "last": "2023-12-19",
+            "n": 401,
+            "gain": -0.0019713323457930683,
+            "halves": [
+              -0.0025776495216242464,
+              -0.0012550051066850965
+            ],
+            "worst": -0.0031998428916768344,
+            "slope": 0.05754440444365991,
+            "adjusted_p": 1,
+            "omit_five": -0.004004270323888388,
+            "missing": 0,
+            "delayed": -0.0017713612002588962,
+            "passed": false
+          }
+        },
+        "verified": true,
+        "registration": "0640dd3d5e095ddb29175a71cbde830cf11a9e106b4af34d1006ab06d9a4ba91",
+        "controls": {
+          "rs_vs_squared": [
+            [
+              0.863056326312016,
+              1.029119459666655
+            ],
+            [
+              0.852213971911297,
+              2.041779890651932
+            ]
+          ],
+          "har": [
+            0.3877353978389103,
+            0.2360231783110926,
+            0.2555510173958826
+          ]
+        },
+        "promotion": false
+      },
+      "error": null
+    },
+    "N.sources1.w01.har.propose": {
+      "state": "done",
+      "result": {
+        "status": "registered",
+        "reason": "aligned",
+        "proposal": {
+          "direction": "increases",
+          "mechanism": "Corsi heterogeneous persistence",
+          "confound": "lagged VIX",
+          "falsification": "out-of-sample realized variance"
+        },
+        "spec": {
+          "version": 1,
+          "code": "782aa6639e080189c44a3e6f95e7109c361c444e0eb764408dbf690f34191f5f",
+          "wave": "156f9c615b3fba3bd68caa0fb9f6d327db4085ad51483931cf94eccb15c34fe5",
+          "idea": "har",
+          "sources": [
+            "7dc7c8624da114cb78434616fdc795a962d9378f4a116c098b019c9b98dbe051",
+            "b1300b670fc42e9c9f52fe13308c52b0b5f53fe2059040232b30ef308ada944f"
+          ],
+          "formula": "Corsi heterogeneous persistence. Daily component proxy log(max(squared latest dividend-adjusted open return,1e-12)). Tests transient shocks beyond weekly and longer averages.",
+          "plan": "SPY only after close, 2004-2023 viewed, every fifth session on existing grid.\nNext open through five open returns, log mean square. Delay one session stress.\nPositive conditional OLS coefficient. Baseline log MS close and open 5/21/63,\n21-session return, log 5-day mean squared log range and prior session log VIX.\nDrop missing VIX only (max 5%). Expanding 104 mature rows minimum. Exclude split straddlers.\nThrough 2015 and 2016-23 separately require >=300 forecasts each, >=1% MSE reduction,\npositive median coefficient, both halves, every year deletion, best five removed,\npositive delay gain and centered one-sided circular block p x4 <= .05 (2 ideas x2 eras,\n5000 draws, block 8, seed 911). Within-wave only. No trading, costs NA.\nPass requires fresh confirmation, instrument stress and separately registered net ledger test."
+        },
+        "registration": "a375ed88844dffa2d95fc8945c51320a5935241719787bd2acd6cc448fa7d1f9",
+        "packet": "7427761b2bac5216b414fd61555283a93f7fb0be2768c522b129ce248ad16b0c"
+      },
+      "error": null
+    },
+    "N.sources1.w01.har.score": {
+      "state": "done",
+      "result": {
+        "status": "awaiting replay",
+        "scores": {
+          "early": {
+            "first": "2006-02-09",
+            "last": "2015-12-16",
+            "n": 497,
+            "gain": -0.002217175072924724,
+            "halves": [
+              -0.008838302226556587,
+              0.0040549224044416085
+            ],
+            "worst": -0.005233252911986354,
+            "slope": 0.025267740791326265,
+            "adjusted_p": 1,
+            "omit_five": -0.008411480526563294,
+            "missing": 0,
+            "delayed": 0.0011442271168763056,
+            "passed": false
+          },
+          "late": {
+            "first": "2016-01-08",
+            "last": "2023-12-19",
+            "n": 401,
+            "gain": -0.002700970878126948,
+            "halves": [
+              0.004305054611575183,
+              -0.010978168187074323
+            ],
+            "worst": -0.007630505627924785,
+            "slope": 0.024128724209428524,
+            "adjusted_p": 1,
+            "omit_five": -0.009428062187282553,
+            "missing": 0,
+            "delayed": -0.006117342968555688,
+            "passed": false
+          }
+        },
+        "verified": false,
+        "registration": "a375ed88844dffa2d95fc8945c51320a5935241719787bd2acd6cc448fa7d1f9",
+        "controls": {
+          "rs_vs_squared": [
+            [
+              0.863056326312016,
+              1.029119459666655
+            ],
+            [
+              0.852213971911297,
+              2.041779890651932
+            ]
+          ],
+          "har": [
+            0.3877353978389103,
+            0.2360231783110926,
+            0.2555510173958826
+          ]
+        },
+        "promotion": false
+      },
+      "error": null
+    },
+    "N.sources1.w01.har.verify": {
+      "state": "done",
+      "result": {
+        "status": "failed transfer",
+        "scores": {
+          "early": {
+            "first": "2006-02-09",
+            "last": "2015-12-16",
+            "n": 497,
+            "gain": -0.002217175072927449,
+            "halves": [
+              -0.008838302226561274,
+              0.0040549224044407126
+            ],
+            "worst": -0.0052332529119885965,
+            "slope": 0.0252677407913268,
+            "adjusted_p": 1,
+            "omit_five": -0.008411480526566444,
+            "missing": 0,
+            "delayed": 0.0011442271168726956,
+            "passed": false
+          },
+          "late": {
+            "first": "2016-01-08",
+            "last": "2023-12-19",
+            "n": 401,
+            "gain": -0.002700970878126788,
+            "halves": [
+              0.004305054611575181,
+              -0.010978168187073973
+            ],
+            "worst": -0.0076305056279249986,
+            "slope": 0.024128724209429016,
+            "adjusted_p": 1,
+            "omit_five": -0.009428062187282787,
+            "missing": 0,
+            "delayed": -0.0061173429685558115,
+            "passed": false
+          }
+        },
+        "verified": true,
+        "registration": "a375ed88844dffa2d95fc8945c51320a5935241719787bd2acd6cc448fa7d1f9",
+        "controls": {
+          "rs_vs_squared": [
+            [
+              0.863056326312016,
+              1.029119459666655
+            ],
+            [
+              0.852213971911297,
+              2.041779890651932
+            ]
+          ],
+          "har": [
+            0.3877353978389103,
+            0.2360231783110926,
+            0.2555510173958826
+          ]
+        },
+        "promotion": false
+      },
+      "error": null
+    }
+  },
+  "calls": [
+    [
+      "N.sources1.w01.rs.propose",
+      1797551721.4530833,
+      86,
+      1
+    ],
+    [
+      "N.sources1.w01.har.propose",
+      1797551904.7357056,
+      48,
+      1
+    ]
+  ],
+  "reviews": [
+    2058,
+    2061,
+    2064
+  ]
+}

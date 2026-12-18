@@ -145,6 +145,9 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="sources1":
+        import source_wave
+        return source_wave.execute(db,key,p,ask)
     if stage=="discovery2":
         import discovery_v2
         return discovery_v2.execute(db,key,p,ask)
@@ -316,7 +319,7 @@ def record(db,key,p,r):
     if not key.startswith("N."):
         return
     stage=p["stage"]
-    if stage in ("direction1","discovery1","discovery2"):
+    if stage in ("direction1","discovery1","discovery2","sources1"):
         return
     if stage in ("stock_pair","preopen","common_spreads","activity2","friday1","interpret1","calvol1","stockquote1","stockquote2","quotechoice1","downbeta1","active1","spytail1"):
         return
@@ -371,7 +374,7 @@ def choose(db):
     n=db.execute("select count(*) from tasks where status='done' and id like 'N.%'").fetchone()[0]
     last=db.execute("select id from tasks where status='done' order by finished desc limit 1").fetchone()
     queue="""select t.* from tasks t join stages s using(id) where t.status='queued'
-        order by case when s.stage='stock_pair' then -3
+        order by case when s.stage='sources1' then -4 when s.stage='stock_pair' then -3
                       when s.stage='preopen' and json_extract(t.packet,'$.trial')
                          in (select value from json_each(?)) then -2
                       when s.stage='common_spreads' then -1

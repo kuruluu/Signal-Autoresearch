@@ -174,6 +174,7 @@ def perform(row):
     key = row["id"]
     packet = json.loads(row["packet"])
     if key.startswith("N."):
+        ask.cancelled=guard.event.is_set
         return pathway.run(db,key,packet,ask)
     if key.startswith("D."):
         import advisory_checks
@@ -267,7 +268,8 @@ def register():
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
                     protocol=engine.PROTOCOL,digest=engine.DIGEST))
         if enabled():
-            import discovery_v2
+            import discovery_v2, source_wave
+            source_wave.refill(db,pathway.add)
             discovery_v2.refill(db,pathway.add)
 
 def review_evidence(rows):
@@ -280,7 +282,10 @@ def review_evidence(rows):
                 subset.update(correct=result["correct"],synthetic=result["synthetic"],promotion=False)
             if key.startswith("N.direction1."):
                 subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
-            if key.startswith(("N.discovery1.","N.discovery2.")):
+            if key.startswith("N.sources1.") and "proposal" in result:
+                proposal=result["proposal"]
+                subset.update(sign=proposal["direction"],criterion=">=1% lower SPY log variance MSE per era plus registered robustness gates",model_check=proposal["falsification"][:110])
+            if key.startswith(("N.discovery1.","N.discovery2.","N.sources1.")):
                 subset.update({k:result[k] for k in ("anchor","partner","sign","pair","gains","verified") if k in result})
                 if "scores" in result:
                     subset["gain"]={k:v["gain"] for k,v in result["scores"].items()}
@@ -367,7 +372,7 @@ def report():
         if row["status"]=="failed":
             groups["FAILED_HYPOTHESES"].append("Technical failure "+line)
         if row["result"]:
-            if key.startswith(("N.activity2.","N.discovery1.","N.discovery2.")):
+            if key.startswith(("N.activity2.","N.discovery1.","N.discovery2.","N.sources1.")):
                 groups["RESEARCH_PROGRESS"].append(line)
             if key.startswith("H"):
                 groups["CYCLE_FINDINGS"].append(line)
@@ -560,8 +565,9 @@ def worker():
                 # Persist pending work before waiting on thermal readiness.
                 # Only metadata is scheduled here. Scoring remains guarded.
                 if plan_next and enabled():
-                    import discovery_v2
+                    import discovery_v2, source_wave
                     with db:
+                        source_wave.refill(db,pathway.add)
                         discovery_v2.refill(db,pathway.add)
                     plan_next=False
                     if get("mode")!="run":

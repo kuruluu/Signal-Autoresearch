@@ -1,0 +1,426 @@
+{
+  "wave": "w01",
+  "search": {
+    "utc": "2026-12-17T23:48:38.853919+00:00",
+    "queries": {
+      "technical analysis language:R": [
+        "joshuaulrich/TTR",
+        "Manudecara/Algo-Trading"
+      ],
+      "volatility models arch": [
+        "bashtage/arch",
+        "s-broda/ARCHModels.jl"
+      ],
+      "portfolio optimization": [
+        "dcajasn/Riskfolio-Lib",
+        "PyPortfolio/PyPortfolioOpt",
+        "cvxgrp/cvxportfolio",
+        "jankrepl/deepdow",
+        "NVIDIA-AI-Blueprints/portfolio-optimization",
+        "skfolio/skfolio",
+        "czielinski/portfolioopt",
+        "shashankvemuri/Finance",
+        "areed1192/portfolio-optimization",
+        "kvsnoufal/portfolio-optimization",
+        "MOSEK/PortfolioOptimization",
+        "CFMTech/Deep-RL-for-Portfolio-Optimization",
+        "convexfi/riskparity.py",
+        "evelyyyyynnnnn/3.0-Financial-Ai-Systems",
+        "dppalomar/riskParityPortfolio"
+      ],
+      "backtesting python": [
+        "mementum/backtrader",
+        "kernc/backtesting.py",
+        "pmorissette/bt",
+        "cuemacro/finmarketpy",
+        "fasiondog/hikyuu",
+        "goldspanlabs/optopsy",
+        "ematvey/pybacktest",
+        "ricequant/rqalpha",
+        "shashankvemuri/Finance",
+        "Chandlercjy/OnePy",
+        "QuantMLResearch/pyrust-bt",
+        "constverum/Quantdom",
+        "OptionsnPython/Option-strategies-backtesting-in-Python",
+        "fmzquant/backtest_python",
+        "letianzj/quanttrader"
+      ],
+      "stock forecasting": [
+        "krishnaik06/Stock-MArket-Forecasting",
+        "pushpendughosh/Stock-market-forecasting",
+        "SJTU-DMTai/StockMixer",
+        "scorpionhiccup/StockPricePrediction",
+        "DMTSource/daily-stock-forecast",
+        "SJTU-DMTai/MASTER",
+        "JordiCorbilla/stock-prediction-deep-neural-learning",
+        "jinglescode/time-series-forecasting-pytorch",
+        "ayushjain1594/Stock-Forecasting",
+        "NGYB/Stocks",
+        "arsenyturin/Capstone-Project",
+        "deshpandenu/Time-Series-Forecasting-of-Amazon-Stock-Prices-using-Neural-Networks-LSTM-and-GAN-",
+        "gdroguski/GaussianProcesses",
+        "jinglescode/time-series-forecasting-tensorflowjs",
+        "ErikThiart/ai-stock-dashboard"
+      ],
+      "algorithmic trading": [
+        "nickmccullum/algorithmic-trading-python",
+        "quantopian/zipline",
+        "QuantConnect/Lean",
+        "chrisconlan/algorithmic-trading-with-python",
+        "PacktPublishing/Learn-Algorithmic-Trading",
+        "PacktPublishing/Hands-On-Machine-Learning-for-Algorithmic-Trading",
+        "StockSharp/StockSharp",
+        "PacktPublishing/Python-for-Algorithmic-Trading-Cookbook",
+        "ranaroussi/qtpylib",
+        "PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original",
+        "zslucky/algorithmic_trading_book",
+        "moondevonyt/Harvard-Algorithmic-Trading-with-AI",
+        "Superalgos/Superalgos",
+        "ricequant/rqalpha",
+        "joelowj/awesome-algorithmic-trading"
+      ],
+      "volatility estimation high low open close drift": [
+        "10.1086/209650",
+        "10.1080/14697688.2010.492233",
+        "10.1016/j.iimb.2016.02.010",
+        "10.1016/j.iimb.2016.02.001",
+        "10.2139/ssrn.3892335",
+        "10.1016/j.jfineco.2024.103916",
+        "10.1016/j.physa.2015.02.054",
+        "10.1080/10920277.2010.10597578",
+        "10.1016/s0165-1889(97)00052-3",
+        "10.32614/cran.package.bidask"
+      ],
+      "heterogeneous autoregressive realized volatility": [
+        "10.5351/kjas.2023.36.4.295",
+        "10.1111/jtsa.12470",
+        "10.4324/9781315162737-3",
+        "10.1007/s42952-020-00090-5",
+        "10.29220/csam.2018.25.6.659",
+        "10.2139/ssrn.2813310",
+        "10.1016/j.ijforecast.2016.09.002",
+        "10.26481/umagsb.2015033",
+        "10.37197/arfr.2017.30.2.3",
+        "10.1007/978-1-4614-7789-1_14"
+      ],
+      "stock return cross sectional forecasting": [
+        "10.1002/9781119751182.ch1",
+        "10.2139/ssrn.3428095",
+        "10.1080/1351847x.2014.997369",
+        "10.2139/ssrn.2038497",
+        "10.2139/ssrn.2027555",
+        "10.4324/9781003145769-14",
+        "10.1108/jes-01-2024-0021",
+        "10.2139/ssrn.1273450",
+        "10.1017/s0022109013000513",
+        "10.1080/13504850701719777"
+      ]
+    },
+    "blocked": {
+      "liquidity ETF forecasting trading costs": "HTTPError"
+    }
+  },
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.1086/296071",
+      "url": "https://doi.org/10.1086/296071",
+      "title": "The Extreme Value Method for Estimating the Variance of the Rate of Return",
+      "authors": [
+        "Michael Parkinson"
+      ],
+      "published": [
+        1980,
+        1
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-17T23:50:20.785060+00:00",
+      "source_hash": "56c187565ab2fa62f0d1c229352b6263d41710b632ea280617c3c9822aaaca16",
+      "references": [],
+      "evidence": "Section III, PDF excerpt. Diffusion high-low variance vs close returns. Existing range control, redundant.",
+      "sample": "not established from inspected material",
+      "costs": "no execution evidence credited",
+      "timing": "method known at publication only, historical transfer exploratory"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1086/296072",
+      "url": "https://doi.org/10.1086/296072",
+      "title": "On the Estimation of Security Price Volatilities from Historical Data",
+      "authors": [
+        "Mark B. Garman",
+        "Michael J. Klass"
+      ],
+      "published": [
+        1980,
+        1
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-17T23:50:20.929520+00:00",
+      "source_hash": "8055da15872eceb48351f41a0a0b1df2f0c90f112f6fab324165272142773334",
+      "references": [],
+      "evidence": "OHLC efficiency comparison, PDF excerpt. Opening and intraday variance versus close estimator. Related control.",
+      "sample": "not established from inspected material",
+      "costs": "no execution evidence credited",
+      "timing": "method known at publication only, historical transfer exploratory"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1214/aoap/1177005835",
+      "url": "https://doi.org/10.1214/aoap/1177005835",
+      "title": "Estimating Variance From High, Low and Closing Prices",
+      "authors": [
+        "L. C. G. Rogers",
+        "S. E. Satchell"
+      ],
+      "published": [
+        1991,
+        11,
+        1
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-17T23:50:21.111078+00:00",
+      "source_hash": "db5ccc301fd95071b7bd53f1ea590995cf77a19808763014d3a9033b60f05271",
+      "references": [],
+      "evidence": "Drift-independent variance, abstract and TTR volatility formula. Brownian intraday OHLC vs squared return. Discrete extrema bias.",
+      "sample": "not established from inspected material",
+      "costs": "no execution evidence credited",
+      "timing": "method known at publication only, historical transfer exploratory"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1086/209650",
+      "url": "https://doi.org/10.1086/209650",
+      "title": "Drift Independent Volatility Estimation Based on High, Low, Open, and Close Prices",
+      "authors": [
+        "Dennis Yang",
+        "Qiang Zhang"
+      ],
+      "published": [
+        2000,
+        7
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-17T23:50:21.260067+00:00",
+      "source_hash": "ef074c91f397a97a42960f35ba6360fd7256d5da5cdd580c24a950db8cfc030e",
+      "references": [
+        "10.1086/296071",
+        "10.1086/296072",
+        "10.1214/aoap/1177005835"
+      ],
+      "evidence": "Abstract. Multi-day variance including opening jumps vs range estimators. Defer pending distinct overnight controls.",
+      "sample": "not established from inspected material",
+      "costs": "no execution evidence credited",
+      "timing": "method known at publication only, historical transfer exploratory"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1093/jjfinec/nbp001",
+      "url": "https://doi.org/10.1093/jjfinec/nbp001",
+      "title": "A Simple Approximate Long-Memory Model of Realized Volatility",
+      "authors": [
+        "F. Corsi"
+      ],
+      "published": [
+        2008,
+        11,
+        7
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-17T23:50:21.392680+00:00",
+      "source_hash": "7dc7c8624da114cb78434616fdc795a962d9378f4a116c098b019c9b98dbe051",
+      "references": [],
+      "evidence": "Abstract, 2009 journal issue. HAR-RV additive time scales vs long memory dynamics. Intraday realized measures unavailable.",
+      "sample": "not established from inspected material",
+      "costs": "no execution evidence credited",
+      "timing": "method known at publication only, historical transfer exploratory"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 353,
+        "utc": "2026-12-17T23:48:26.119966+00:00",
+        "id": 27998376,
+        "name": "joshuaulrich/TTR",
+        "url": "https://github.com/joshuaulrich/TTR",
+        "branch": "master",
+        "license": "GPL-2.0"
+      },
+      "sha": "e6a5ee8bef7aa4d2059788da6f398ba8625dafff",
+      "file": "R/volatility.R",
+      "source_hash": "7fe67536677efc591136695cc8fd22fbaa98094fc8e0b66ad6937627789c725a",
+      "permalink": "https://github.com/joshuaulrich/TTR/blob/e6a5ee8bef7aa4d2059788da6f398ba8625dafff/R/volatility.R",
+      "file_update": "2023-08-20T17:23:28Z",
+      "change": "Add space between roxygen comment and text",
+      "last_substantive_file_change": [
+        "ec82e353c9fbd07d86c72dd8d31e5a385070f9db",
+        "2015-03-22T18:45:02Z",
+        "Allow Cl/Cl volatility to assume mean=0"
+      ],
+      "role": "volatility RS and related OHLC estimators",
+      "related": [
+        "10.1086/296071",
+        "10.1086/296072",
+        "10.1214/aoap/1177005835",
+        "10.1086/209650"
+      ],
+      "admission": {
+        "stars": 353,
+        "utc": "2026-12-17T23:52:50.362593+00:00",
+        "id": 27998376,
+        "name": "joshuaulrich/TTR",
+        "url": "https://github.com/joshuaulrich/TTR",
+        "branch": "master",
+        "license": "GPL-2.0"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 1722,
+        "utc": "2026-12-17T23:48:26.949326+00:00",
+        "id": 23468876,
+        "name": "bashtage/arch",
+        "url": "https://github.com/bashtage/arch",
+        "branch": "main",
+        "license": "NOASSERTION"
+      },
+      "sha": "b416227788ea6a806e2033b02d3542b85e017fba",
+      "file": "arch/univariate/mean.py",
+      "source_hash": "b1300b670fc42e9c9f52fe13308c52b0b5f53fe2059040232b30ef308ada944f",
+      "permalink": "https://github.com/bashtage/arch/blob/b416227788ea6a806e2033b02d3542b85e017fba/arch/univariate/mean.py",
+      "file_update": "2026-11-09T11:31:31Z",
+      "change": "REF: Store whether the r-squared is centered as an attribute",
+      "last_substantive_file_change": [
+        "b416227788ea6a806e2033b02d3542b85e017fba",
+        "2026-11-09T11:31:31Z",
+        "REF: Store whether the r-squared is centered as an attribute"
+      ],
+      "role": "HARX lag design 1/5/22, method analogue",
+      "related": [
+        "10.1093/jjfinec/nbp001"
+      ],
+      "admission": {
+        "stars": 1722,
+        "utc": "2026-12-17T23:52:50.656166+00:00",
+        "id": 23468876,
+        "name": "bashtage/arch",
+        "url": "https://github.com/bashtage/arch",
+        "branch": "main",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 6240,
+        "utc": "2026-12-17T23:48:27.835529+00:00",
+        "id": 135300551,
+        "name": "PyPortfolio/PyPortfolioOpt",
+        "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "sha": "d7f2fc6225bf07ebd7edfaee7d3d8481597e1bad",
+      "file": "pypfopt/risk_models.py",
+      "source_hash": "fba14f75f40023e3a7c4f8273073f3e6cc0c6c5c9fc3b7fc917c06c69e10544a",
+      "permalink": "https://github.com/PyPortfolio/PyPortfolioOpt/blob/d7f2fc6225bf07ebd7edfaee7d3d8481597e1bad/pypfopt/risk_models.py",
+      "file_update": "2026-02-27T08:19:26Z",
+      "change": "[ENH] Convert all docstrings to numpydoc format (#712)",
+      "last_substantive_file_change": [
+        "4c5f94b4977e23d85974bdac264fe54f4e0c88dc",
+        "2025-11-15T10:24:55Z",
+        "[MNT] Isolate `scikit-learn` dependency with checks (#674)"
+      ],
+      "role": "infrastructure semicovariance and exp_cov",
+      "related": [],
+      "admission": {
+        "stars": 6240,
+        "utc": "2026-12-17T23:52:50.952434+00:00",
+        "id": 135300551,
+        "name": "PyPortfolio/PyPortfolioOpt",
+        "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+        "branch": "main",
+        "license": "MIT"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 1338,
+        "utc": "2026-12-17T23:48:28.660829+00:00",
+        "id": 78590085,
+        "name": "cvxgrp/cvxportfolio",
+        "url": "https://github.com/cvxgrp/cvxportfolio",
+        "branch": "master",
+        "license": "GPL-3.0"
+      },
+      "sha": "e7cf37b00da0c3fab7cc328fd26bd14949d36b33",
+      "file": "cvxportfolio/costs.py",
+      "source_hash": "04c0940134d90e98ff9c8dee2c6fd7071977579c262a85b582fb4b6db0bf1aef",
+      "permalink": "https://github.com/cvxgrp/cvxportfolio/blob/e7cf37b00da0c3fab7cc328fd26bd14949d36b33/cvxportfolio/costs.py",
+      "file_update": "2024-08-29T12:19:05Z",
+      "change": "draft fix for #174, providing exception traceback information",
+      "last_substantive_file_change": [
+        "e7cf37b00da0c3fab7cc328fd26bd14949d36b33",
+        "2024-08-29T12:19:05Z",
+        "draft fix for #174, providing exception traceback information"
+      ],
+      "role": "infrastructure HoldingCost and TransactionCost",
+      "related": [],
+      "admission": {
+        "stars": 1338,
+        "utc": "2026-12-17T23:52:51.226034+00:00",
+        "id": 78590085,
+        "name": "cvxgrp/cvxportfolio",
+        "url": "https://github.com/cvxgrp/cvxportfolio",
+        "branch": "master",
+        "license": "GPL-3.0"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 9417,
+        "utc": "2026-12-17T23:48:29.549945+00:00",
+        "id": 163788469,
+        "name": "kernc/backtesting.py",
+        "url": "https://github.com/kernc/backtesting.py",
+        "branch": "master",
+        "license": "AGPL-3.0"
+      },
+      "sha": "cadcbe22fc2abe426256634fa946a48326b96c8e",
+      "file": "backtesting/backtesting.py",
+      "source_hash": "30d8b5ed9c69e4891bd41fe6fa157dcdd9915c2aff279056c8975b0918178852",
+      "permalink": "https://github.com/kernc/backtesting.py/blob/cadcbe22fc2abe426256634fa946a48326b96c8e/backtesting/backtesting.py",
+      "file_update": "2026-07-21T15:02:49Z",
+      "change": "BUG: Fix \"Indicators must return ... same length as data\" ValueError in some edge cases",
+      "last_substantive_file_change": [
+        "cadcbe22fc2abe426256634fa946a48326b96c8e",
+        "2026-07-21T15:02:49Z",
+        "BUG: Fix \"Indicators must return ... same length as data\" ValueError i"
+      ],
+      "role": "infrastructure _Broker and Backtest",
+      "related": [],
+      "admission": {
+        "stars": 9417,
+        "utc": "2026-12-17T23:52:51.515541+00:00",
+        "id": 163788469,
+        "name": "kernc/backtesting.py",
+        "url": "https://github.com/kernc/backtesting.py",
+        "branch": "master",
+        "license": "AGPL-3.0"
+      }
+    }
+  ],
+  "ideas": {
+    "rs": [
+      "10.1214/aoap/1177005835",
+      "joshuaulrich/TTR"
+    ],
+    "har": [
+      "10.1093/jjfinec/nbp001",
+      "bashtage/arch"
+    ]
+  }
+}
