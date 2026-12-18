@@ -1,0 +1,10 @@
+{
+  "plan": "Exploratory one-day cross-sectional transfer. Freeze before scoring.\nSame pinned panel formation rules on every fifth session from Jan 3 each\nyear to six sessions before year end. At 20:00 ET exclude known structural\nactions in 21 preceding sessions. No month-end filter. All sectors >=16 names.\nScore = minus sign of stock minus SPY daily raw return times log ratio of\ndollar volume to its previous 20-day average. Positive means high volume\nrelative loser or low volume relative winner. Control sign, raw return,\nmagnitude of excess return, sign times squared excess, dollar volume ratio,\npast dollar volume, risk, momentum, 5-day return and count surprise via\nsector-date ranks. Primary lower conditional rank correlation vs tomorrow\nopen-to-close. Delay one session. Bound missing ranks. Require >=40 dates\nand >=10 groups/date. Each year >=.01 mean, halves positive, worst sector\ndeletion and three best date deletion positive, positive delayed response,\none-sided centered circular block p x2 <=.05, 5000 draws seed 3044 length 4.\nReport marginal IC separately. No trading. Viewed data and local correction.\nV1 aborted before summary on zero residual. If the predictor is spanned by\ncontrols, assign zero incremental contribution and retain the cell weight.\nNo economic or sample threshold changed.",
+  "parent": "d398023db9e2e18c634310ab5751c8182540306e0445732372d1e3a49f71ddc7",
+  "sign": "911b2681679aa3e77ece261495495d4aceb9fd9fba1477d90817ed5dd0328e02",
+  "code": {
+    "impact_rank_v2.py": "9763bcb1361c361e9b563b8d0c774e7ff84eed381d5c2d7181963f7e4064817c",
+    "stock_revisit.py": "b788f2caeb99b24e0523dc750626b19bf97c1ca506df304c9d0f298896ca4238",
+    "stock_reversal.py": "9b9feb6f27d1b4569512f639f19447fe7dfa85f354267f8ac46492360144adee"
+  }
+}

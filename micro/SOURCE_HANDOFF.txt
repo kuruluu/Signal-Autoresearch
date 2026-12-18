@@ -66,3 +66,29 @@ descriptive only. No inference about executable profit. Next isolate overnight
 and next-open contributions and control for bid-ask bounce before portfolio use.
 Keep the original decline. Distinguish temporary price movement from return
 after it in future prompts. No direction tuning on these observations.
+
+Wave 03 follow-up | three-task checkpoint
+1. impact_timing reconciles all 24 monthly estimates. Next open through close
+accounts for 81.8% and 79.4% of the signed flow coefficient. Fractions refer
+to slope attribution, never captured profits. Ex-date exclusions preserve sign.
+2. impact_sign adds direction to the raw-return control. The daily volume
+coefficient is negative in 11/12 months each year. Complete-month regressions
+are descriptive and share the original membership and price limitations.
+3. impact_rank transfers the interaction to a prior-only sector ranking. V1
+aborted before summary on an exactly spanned signal. V2 retained every cell,
+assigning zero conditional contribution in 28 and 14 cells respectively.
+Synthetic one-sided sector test confirms the fix. All three studies replayed
+twice with matching outputs. Run each successful script with run in a guarded
+idle slot. Keep original failed registration. No changes to the declared gates.
+
+2022 and 2023 each have 49 decision dates. Lower conditional rank IC .01760
+and .00927, within-test adjusted p .014 and .195. Marginal IC lower bounds
+-.00017 and -.00408. One-session delays reduce conditional IC to .00188
+and .00037. 2023 upper bound .00967 misses .01. Failed joint gate, retain
+as exploratory conditional candidate only. No inversion, tuning or trades.
+Diagnosis: a monthly relationship is insufficient for cross-sectional ranking.
+The projection may reflect nonlinear reversal or measurement effects. Next
+evaluate frozen baseline versus augmented forecasts via ablation on separate
+eligible dates, including opening price sensitivity and explicit costs.
+Only 98 dates, reused history, no correction for the entire prior search.
+Review source_wave03.json for original mechanism and declined five-day idea.

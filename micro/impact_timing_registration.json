@@ -1,0 +1,6 @@
+{
+  "plan": "Freeze before decomposing the viewed monthly signed-volume estimates.\nSame cells and equal stock weights as impact_registration.json. Split close\nreturn at next open with both terms scaled by prior close, subtract matching\nSPY legs. Reconcile their sum to the previous estimate. Primary diagnostic\nis next open-to-close divided by next open, net of SPY intraday return.\nRequire negative means, halves, leave-one-month and leave-one-stock means,\nnegative ex-cash-date sensitivity and centered 3-month circular block p x2\n<=.05 per year, 5000 draws seed 3042. Retain only >=15 pairs when omitting\nstock ex-date predictor or response days. No independent confirmation.\nMonth roster and complete-month filters remain retrospective. No fill model\nor inference of trading profitability. Unobserved quotes leave bounce unresolved.",
+  "base": "f2264439f6fafa24e55bd16674dd409f958a924c5f516367e36b27e3c99e0d3c",
+  "source": "c9ea427fc915512fb6528119586e129e0094df80222741d9397f7f9f68e88830",
+  "previous": "3fc72eab9ba4e94974a0e9755637a23b81960a69801cd8597d98c26e796a5568"
+}

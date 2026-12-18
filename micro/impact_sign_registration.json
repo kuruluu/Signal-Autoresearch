@@ -1,0 +1,6 @@
+{
+  "plan": "Same retrospective timing sample. Test if volume adds explanatory\ncontent beyond sign of SPY-relative return. Add sign alone to the original\nraw return and intercept. Compare nested signed volume coefficient on\nopen-to-close excess return. Keep stock-months where identified. Require\n>=95% retained each year, mean, both halves and worst month deletion negative,\none-sided circular three-month centered block p x2 <=.05 per year, 5000\ndraws seed 3043. Raw return-control replication and incremental sign-only\nslope are diagnostics. No ex post sign changes, no return forecast.",
+  "base": "d398023db9e2e18c634310ab5751c8182540306e0445732372d1e3a49f71ddc7",
+  "timing": "10af2787315c756492609d9fcb1a85b0a419caeae2092bbb0297003b23db532d",
+  "code": "f0d9aa8f40fcb05179090fc8673b133234f350c6314686934df840fb1b480228"
+}
