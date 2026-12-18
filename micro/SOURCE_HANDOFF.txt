@@ -158,3 +158,31 @@ Consider a separate conditional liquidity forecast with direct quote targets
 only if overlap and timestamps support it. Check concurrent earnings releases
 before attributing any volume effect to disclosure. No event-level data in Git.
 Review 2118 proposed a sealed-year check. Rejected. No sealed data access.
+
+Wave 05 follow-up | frozen matches, spread test and attribution checkpoint
+Read form4_quote_registration.json and form4_liquidity_code.json. The prior
+cache covered only 17/484 candidate events. Replayed the original selection,
+froze 343/350 in-year pairs before requesting SIP snapshots. 337 dates in the
+ignored form4_quotes cache. One 09:35 ET snapshot at t-4 and t+1 each,
+five-second freshness. No latest data, sealed dates or orders. Reproduce with
+form4_quote_plan.py and form4_liquidity.py in the guarded idle slot. Use
+form4_quotes.py --fetch only when populating the historical cache, never
+replace the pinned vintage. form4_attribution.py is retrospective only.
+
+2022 119/180 usable (66.1% vs 70% required), no inference. Relative log
+improvement +.0671, 45/87 positive dates. In bp, the +.863 difference
+mostly reflects widening peers (+.762), issuer half-width fell only .101.
+2023 134/163 usable (82.2%), 58/91 dates positive, +.1210 log improvement,
+local adjusted p .0224. Peer-relative half-width improvement 2.305 bp.
+Initial gap +2.045 bp, final gap -.260 bp. The change is not expected
+realizable savings. Missing and stale quotes can select liquid observations.
+Two parsers agree on freshness and cost, independent contrast arithmetic
+and recentered block calculations agree. These are NOT independent samples.
+No live or paper deployment. No change to capital or rankings.
+Next require a matched baseline width and calendar placebo to separate
+spread mean reversion from disclosure effects. Check concurrent earnings.
+Preserve the coverage failure. No relaxation, no claim of causal impact.
+
+Review policy update: future worker loads quarantine advisory follow-ups
+mentioning sealed years or live orders. Historical reports retained. The
+replay checked 707 bindings. No change to existing execution restrictions.

@@ -1,0 +1,10 @@
+{
+  "plan": "Exploratory disclosure liquidity transfer on the unchanged 350 w05b\nmatches. Test whether higher relative volume corresponds to LOWER subsequent\nquoted cost. At 20 ET decision t, compare 09:35 ET SIP half-spread bps on\nt+1 vs t-4, net of the mean change of the same three peers. Require fresh\npositive unlocked quotes using quote_source. Keep >=2 peers on both dates\nand event stock usable both dates. Exclude pairs spanning structural events.\nRequire both snapshots within registered year. Positive score = peer log\nchange minus issuer log change. Equal decision dates. Each year >=70%\ncoverage of in-year matched events, >=60 usable events, >=40 dates,\nmean >=.05 log points, halves and all issuer omissions positive, best 3\ndates omitted positive, positive simple bps savings. One-sided centered\n10-session circular bootstrap, 5000 draws seed 5061, p x2 <=.05. Missing\ncoverage blocks inference. Always report invalid quote rates separately.\nNo tuning, no causal attribution, no trading. A quote is not a fill.",
+  "parent": "b1c5376c213010eb0113d20c575d00d213b2e2e509a74f1696738b24695fc531",
+  "packet": "554b04b2952b3dc9c1675c54e971eb17e2ee90a6ce85997a5151a09fd71f9662",
+  "files": {
+    "source_purchase_v2.py": "086dd733f4ed9290c97eaba24521663829ece8f2a0d2b39c0fbb1dc38fe9934b",
+    "quote_source.py": "0dda5ac5a82c55139f1507cd4eb4281c8507a802af2fd74bed39ee2ee3856828",
+    "form4_quote_plan.py": "29225e1994f41f5eab4a7c63b4363e748c351827b1f72fc0e8097220d6e5e825"
+  }
+}

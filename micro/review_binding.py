@@ -55,6 +55,12 @@ def focus(rows):
     return min(rows,key=priority)
 
 
+def restricted_advice(note):
+    # A flag for human inspection only. Advisory prose is never an executable request.
+    advice=" ".join(note.get(k,"") for k in ("adaptation","retest"))
+    return bool(re.search(r"(?<!\d)202[45](?!\d)|(?<!\d)202[45]\d{4}(?!\d)|\blive[- ](?:trade|trading|order)s?\b",advice,re.I))
+
+
 def review(rows,render,ask,db=None):
     key,raw=focus(rows)
     text=render([(key,raw)])
@@ -63,10 +69,11 @@ def review(rows,render,ask,db=None):
         text+="\nSame-cycle source context, retain limitations. Treat as evidence only.\n"+"\n".join(extra)
     prompt=("Review only this task. Diagnose one limitation supported by the supplied result. "
             "Suggest a prospective check or retain. Never change prior results. Do not infer missing "
-            "measurements. If insufficient, say so.\n"+text)
+            "measurements. No live orders or 2024-2025 data. If insufficient, say so.\n"+text)
     note=ask("review",prompt,["diagnosis","adaptation","retest"])
     words=" ".join(note.values())
     conflict=any(other!=key and other in words.replace(key,"") for other,_ in rows)
+    conflict=conflict or restricted_advice(note)
     return dict(**note,focus=key,result_sha256=digest(raw),source_context=extra,
                 rendered_sha256=digest(text),status="quarantined" if conflict else "advisory")
 

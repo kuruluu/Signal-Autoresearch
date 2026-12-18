@@ -1,0 +1,30 @@
+{
+  "2022": {
+    "issuer_before": 9.11932263689758,
+    "issuer_after": 9.018561901062993,
+    "peer_before": 9.104972534080646,
+    "peer_after": 9.867016588864146,
+    "initial_gap": 0.01435010281693394,
+    "final_gap": -0.8484546878011532,
+    "initial_log_gap": -0.0397585130126302,
+    "final_log_gap": -0.10682444811685292,
+    "positive_date_count": 45,
+    "days": 87,
+    "zero_fill_log_effect": 0.044397444636795284,
+    "unobserved_log_effect_for_null": -0.1293868386558034
+  },
+  "2023": {
+    "issuer_before": 11.805374611292686,
+    "issuer_after": 9.386187843615238,
+    "peer_before": 9.760245992299371,
+    "peer_after": 9.646510104907682,
+    "initial_gap": 2.0451286189933153,
+    "final_gap": -0.26032226129244407,
+    "initial_log_gap": 0.08777424706787693,
+    "final_log_gap": -0.033224267424025046,
+    "positive_date_count": 58,
+    "days": 91,
+    "zero_fill_log_effect": 0.10630157427382399,
+    "unobserved_log_effect_for_null": -0.5926547946239744
+  }
+}

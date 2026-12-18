@@ -1,0 +1,87 @@
+{
+  "registration": "a16151377ba06b1cb58cd6715978cc1bd91abb498e29f4d3c8b9304a941a7275",
+  "snapshots": "94fefd9b2f408b3eefa2895397f98c9fba2c18217bfdff296338b474f988d7c3",
+  "promotion": false,
+  "2022": {
+    "n": 119,
+    "eligible": 180,
+    "issuers": 75,
+    "dates": 87,
+    "coverage": 0.6611111111111111,
+    "mean": 0.06706593510422272,
+    "bps": 0.8628047906180863,
+    "passed": false,
+    "status": "coverage blocked",
+    "adjusted_p": null,
+    "quotes": {
+      "issuer_pre": {
+        "ok": 161,
+        "stale": 11,
+        "missing": 8,
+        "invalid_rate": 0.10555555555555551
+      },
+      "peer_pre": {
+        "ok": 468,
+        "stale": 47,
+        "missing": 25,
+        "invalid_rate": 0.1333333333333333
+      },
+      "issuer_post": {
+        "ok": 156,
+        "stale": 14,
+        "missing": 10,
+        "invalid_rate": 0.1333333333333333
+      },
+      "peer_post": {
+        "ok": 481,
+        "missing": 22,
+        "stale": 37,
+        "invalid_rate": 0.10925925925925928
+      }
+    }
+  },
+  "2023": {
+    "n": 134,
+    "eligible": 163,
+    "issuers": 86,
+    "dates": 91,
+    "coverage": 0.8220858895705522,
+    "mean": 0.12099851449190198,
+    "bps": 2.3054508802857607,
+    "passed": true,
+    "status": "screen only",
+    "adjusted_p": 0.022395520895820836,
+    "halves": [
+      0.10244439092946139,
+      0.13996495191128572
+    ],
+    "trim": 0.07935539710775406,
+    "omit": 0.10477324857076534,
+    "quotes": {
+      "issuer_pre": {
+        "ok": 152,
+        "missing": 7,
+        "stale": 4,
+        "invalid_rate": 0.06748466257668717
+      },
+      "peer_pre": {
+        "missing": 17,
+        "stale": 26,
+        "ok": 446,
+        "invalid_rate": 0.08793456032719837
+      },
+      "issuer_post": {
+        "stale": 6,
+        "ok": 151,
+        "missing": 6,
+        "invalid_rate": 0.07361963190184051
+      },
+      "peer_post": {
+        "ok": 453,
+        "stale": 23,
+        "missing": 13,
+        "invalid_rate": 0.07361963190184051
+      }
+    }
+  }
+}

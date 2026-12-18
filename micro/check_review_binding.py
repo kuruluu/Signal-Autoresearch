@@ -5,6 +5,10 @@ import lab
 import review_binding as b
 
 def run():
+    assert not b.restricted_advice(dict(retest="Keep the 2023 controls."))
+    assert not b.restricted_advice(dict(diagnosis="2024 is sealed."))
+    for text in ("Verify for 2024.", "use 2025Q1","20241231","place live orders"):
+        assert b.restricted_advice(dict(adaptation=text))
     db=sqlite3.connect(":memory:")
     lab.db.backup(db)
     count=0
