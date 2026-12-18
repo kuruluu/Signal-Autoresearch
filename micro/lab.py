@@ -613,6 +613,10 @@ def worker():
                         continue
                     task = next_task()
                     if not task:
+                        import paper_reader
+                        if paper_reader.run_one(ask,guard,put,lambda key,fn: measured(server,key,fn)):
+                            failures = 0
+                            continue
                         put("activity","idle, inspect failures or add registered work")
                         report()
                         time.sleep(60)
