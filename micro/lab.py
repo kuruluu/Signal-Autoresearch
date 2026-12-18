@@ -284,11 +284,14 @@ def review_evidence(rows):
                 subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
             if key.startswith("N.sources1.") and "proposal" in result:
                 proposal=result["proposal"]
-                subset.update(sign=proposal["direction"],criterion=">=1% lower SPY log variance MSE per era plus registered robustness gates",model_check=proposal["falsification"][:110])
+                subset.update(sign=proposal["direction"],criterion=">=1% lower MSE per period plus registered robustness gates",model_check=proposal["falsification"][:110])
             if key.startswith(("N.discovery1.","N.discovery2.","N.sources1.")):
                 subset.update({k:result[k] for k in ("anchor","partner","sign","pair","gains","verified") if k in result})
                 if "scores" in result:
                     subset["gain"]={k:v["gain"] for k,v in result["scores"].items()}
+                    if key.startswith("N.sources1.w02."):
+                        subset["coverage_pass"]={k:v["coverage_ok"] for k,v in result["scores"].items()}
+                        subset["note"]="Gain measures prediction only. Coverage measures usable rows."
             if key.startswith(("N.calvol1.","N.stockquote1.","N.stockquote2.","N.quotechoice1.","N.downbeta1.","N.active1.","N.spytail1.")):
                 subset.update(correct=result["correct"],promotion=False,
                               metrics={k:result["metrics"][k] for k in ("gain","adjusted_p","passed")})

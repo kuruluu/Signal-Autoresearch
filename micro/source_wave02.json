@@ -1,0 +1,368 @@
+{
+  "wave": "w02",
+  "search": {
+    "utc": "2026-12-18T00:02:45.537389+00:00",
+    "queries": {
+      "bid ask spread": [
+        "eguidotti/bidask"
+      ],
+      "market microstructure": [
+        "gjimzhou/MTH9879-Market-Microstructure-Models",
+        "suislanchez/polymarket-kalshi-weather-bot",
+        "bigmacman1129/crypto-ai-trading-bot"
+      ],
+      "quantitative finance language:R": [
+        "joshuaulrich/quantmod",
+        "Manudecara/Algo-Trading"
+      ],
+      "transaction cost analysis": [
+        "cuemacro/tcapy"
+      ],
+      "liquidity trading indicators": [
+        "joshyattridge/smart-money-concepts",
+        "ajayprabhuraj/institutional-orderflow-mt5"
+      ],
+      "financial econometrics": [
+        "cantaro86/Financial-Models-Numerical-Methods",
+        "rsvp/fecon235",
+        "TommasoBelluzzo/SystemicRisk",
+        "MathSci/fecon236",
+        "yzoz/python-option-calculator"
+      ],
+      "bid ask spread high low prices": [
+        "10.2139/ssrn.2967117",
+        "10.1016/j.irfa.2018.08.014",
+        "10.1002/9781118785317.weom040091",
+        "10.4135/9781412964289.n86",
+        "10.1007/0-387-26336-5_197",
+        "10.1007/springerreference_835",
+        "10.1016/j.jempfin.2018.06.003",
+        "10.1080/09603100600829105",
+        "10.1002/9781119203100.ch8",
+        "10.1016/j.finmar.2018.09.003"
+      ],
+      "liquidity daily stock returns Amihud": [
+        "10.2469/faj.v42.n3.43",
+        "10.2139/ssrn.4389864",
+        "10.1016/j.intfin.2022.101526",
+        "10.3905/jpm.1991.35",
+        "10.1016/j.adiac.2016.08.002",
+        "10.20434/kricm.2026.5.17.2.353",
+        "10.1016/j.intfin.2019.101139",
+        "10.2139/ssrn.2395267",
+        "10.1016/0304-405x(85)90042-x",
+        "10.1086/374184"
+      ],
+      "estimating bid ask spreads daily closing high low prices": [
+        "10.2139/ssrn.2725981",
+        "10.1093/rfs/hhx084",
+        "10.1111/j.1540-6261.2012.01729.x",
+        "10.2469/faj.v51.n5.1937",
+        "10.2139/ssrn.2809692",
+        "10.2139/ssrn.2967117",
+        "10.1016/j.irfa.2018.08.014",
+        "10.2139/ssrn.3892335",
+        "10.1016/j.jfineco.2024.103916",
+        "10.1111/mafi.12230"
+      ]
+    },
+    "blocked": {}
+  },
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.1093/rfs/hhx084",
+      "url": "https://doi.org/10.1093/rfs/hhx084",
+      "title": "A Simple Estimation of Bid-Ask Spreads from Daily Close, High, and Low Prices",
+      "authors": [
+        "Farshid Abdi",
+        "Angelo Ranaldo"
+      ],
+      "published": [
+        2017,
+        8,
+        26
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:03:47.333518+00:00",
+      "source_hash": "8398b72fbe8fced02b9bf9aa4f52e14e59beba6f94e18c6eb3b0293efa1b405a",
+      "references": [
+        "10.1111/j.1540-6261.1984.tb03897.x",
+        "10.1111/j.1540-6261.2012.01729.x"
+      ],
+      "evidence": "CHL estimator from close and log high-low midpoint, compare HL and Roll. Target effective spread. Abstract and method excerpt.",
+      "sample": "not verified in inspected excerpt",
+      "costs": "no P&L claim",
+      "timing": "method available from publication only"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1111/j.1540-6261.2012.01729.x",
+      "url": "https://doi.org/10.1111/j.1540-6261.2012.01729.x",
+      "title": "A Simple Way to Estimate Bid\u2010Ask Spreads from Daily High and Low Prices",
+      "authors": [
+        "SHANE A. CORWIN",
+        "PAUL SCHULTZ"
+      ],
+      "published": [
+        2012,
+        3,
+        27
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:03:47.468280+00:00",
+      "source_hash": "e131541f9e9d75d608ee8162bab6741da5b0a896f1062d386b61c984a331cb61",
+      "references": [],
+      "evidence": "One vs two-day range, volatility separation. Abstract.",
+      "sample": "not verified in inspected excerpt",
+      "costs": "no P&L claim",
+      "timing": "method available from publication only"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1016/j.jfineco.2024.103916",
+      "url": "https://doi.org/10.1016/j.jfineco.2024.103916",
+      "title": "Efficient estimation of bid\u2013ask spreads from open, high, low, and close prices",
+      "authors": [
+        "David Ardia",
+        "Emanuele Guidotti",
+        "Tim A. Kroencke"
+      ],
+      "published": [
+        2024,
+        11
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:03:47.661444+00:00",
+      "source_hash": "b0886f28d4082b0c68eec6f1e52c76694a79c57c043cf8396f1f62df55d1c351",
+      "references": [
+        "10.1093/rfs/hhx084",
+        "10.1111/j.1540-6261.2012.01729.x"
+      ],
+      "evidence": "OHLC spread estimator. Abstract. Competing estimator subject to sparse trading. Post-sample publication.",
+      "sample": "not verified in inspected excerpt",
+      "costs": "no P&L claim",
+      "timing": "method available from publication only"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1111/j.1540-6261.1984.tb03897.x",
+      "url": "https://doi.org/10.1111/j.1540-6261.1984.tb03897.x",
+      "title": "A Simple Implicit Measure of the Effective Bid\u2010Ask Spread in an Efficient Market",
+      "authors": [
+        "RICHARD ROLL"
+      ],
+      "published": [
+        1984,
+        9
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:03:47.809008+00:00",
+      "source_hash": "6739e3167fec5955dc0bf492310e7d545edad13bfae2e599f10f9c096c082aad",
+      "references": [],
+      "evidence": "First serial covariance of price changes. Abstract. Efficient price assumption.",
+      "sample": "not verified in inspected excerpt",
+      "costs": "no P&L claim",
+      "timing": "method available from publication only"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1016/s1386-4181(01)00024-6",
+      "url": "https://doi.org/10.1016/s1386-4181(01)00024-6",
+      "title": "Illiquidity and stock returns: cross-section and time-series effects",
+      "authors": [
+        "Yakov Amihud"
+      ],
+      "published": [
+        2002,
+        1
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:04:20.217462+00:00",
+      "source_hash": "a98759b6c505149abb94e0ade8c56137390fe089d23c884d09aedb2370c8e1a5",
+      "references": [],
+      "evidence": "Ratio of absolute return to dollar volume. Abstract. Price impact proxy, distinct from quoted width.",
+      "sample": "not verified in inspected excerpt",
+      "costs": "no P&L claim",
+      "timing": "method available from publication only"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 139,
+        "utc": "2026-12-18T00:03:20.789600+00:00",
+        "id": 490046911,
+        "name": "eguidotti/bidask",
+        "url": "https://github.com/eguidotti/bidask",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "sha": "e827b09275298ba1bbd0c07f4d43c2270570beb4",
+      "file": "python/bidask/_ar.py",
+      "source_hash": "652782b036010b9ca7167f647f8cf28b88a81f5c8517ac3b23ce1144a2a049a5",
+      "permalink": "https://github.com/eguidotti/bidask/blob/e827b09275298ba1bbd0c07f4d43c2270570beb4/python/bidask/_ar.py",
+      "file_update": "2026-11-09T12:15:02Z",
+      "change": "Python: add spread() with AR, AR2, CS, CS2, ROLL, OHL, OHLC, CHL, CHLO",
+      "last_substantive_file_change": [
+        "e827b09275298ba1bbd0c07f4d43c2270570beb4",
+        "2026-11-09T12:15:02Z",
+        "Python: add spread() with AR, AR2, CS, CS2, ROLL, OHL, OHLC, CHL, CHLO"
+      ],
+      "role": "AR and AR2, prior close and adjacent log midranges",
+      "related": [
+        "10.1093/rfs/hhx084"
+      ],
+      "admission": {
+        "stars": 139,
+        "utc": "2026-12-18T00:07:29.648648+00:00",
+        "id": 490046911,
+        "name": "eguidotti/bidask",
+        "url": "https://github.com/eguidotti/bidask",
+        "branch": "main",
+        "license": "MIT"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 254,
+        "utc": "2026-12-18T00:03:21.785967+00:00",
+        "id": 142280236,
+        "name": "cuemacro/tcapy",
+        "url": "https://github.com/cuemacro/tcapy",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "sha": "6a06f7322bc0de8ed54c40a0d5347e7d0aa63a53",
+      "file": "tcapy/analysis/algos/metric.py",
+      "source_hash": "113a6e6373e9bb1b1fce24f98cbd2a8b04a273ee68cd6489575cf6012accc037",
+      "permalink": "https://github.com/cuemacro/tcapy/blob/6a06f7322bc0de8ed54c40a0d5347e7d0aa63a53/tcapy/analysis/algos/metric.py",
+      "file_update": "2022-05-22T23:27:52Z",
+      "change": "Conversion of timestamp to datetime64 in market impact",
+      "last_substantive_file_change": [
+        "6a06f7322bc0de8ed54c40a0d5347e7d0aa63a53",
+        "2022-05-22T23:27:52Z",
+        "Conversion of timestamp to datetime64 in market impact"
+      ],
+      "role": "execution infrastructure, trade vs benchmark metrics",
+      "related": [],
+      "admission": {
+        "stars": 254,
+        "utc": "2026-12-18T00:07:29.797370+00:00",
+        "id": 142280236,
+        "name": "cuemacro/tcapy",
+        "url": "https://github.com/cuemacro/tcapy",
+        "branch": "master",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 910,
+        "utc": "2026-12-18T00:03:22.488518+00:00",
+        "id": 30127909,
+        "name": "joshuaulrich/quantmod",
+        "url": "https://github.com/joshuaulrich/quantmod",
+        "branch": "main",
+        "license": "GPL-3.0"
+      },
+      "sha": "91fba23dc4df33fd31d8e20bdb2bd94d9345b68d",
+      "file": "R/OHLC.transformations.R",
+      "source_hash": "267fee2518a5e3263d9f5a694c0fcfda49892e8580bfb790f6d01c6a77cb94f3",
+      "permalink": "https://github.com/joshuaulrich/quantmod/blob/91fba23dc4df33fd31d8e20bdb2bd94d9345b68d/R/OHLC.transformations.R",
+      "file_update": "2024-11-05T16:44:22Z",
+      "change": "Improve detection of ambiguous OHLCVA colnames",
+      "last_substantive_file_change": [
+        "91fba23dc4df33fd31d8e20bdb2bd94d9345b68d",
+        "2024-11-05T16:44:22Z",
+        "Improve detection of ambiguous OHLCVA colnames"
+      ],
+      "role": "infrastructure OHLC field identification",
+      "related": [],
+      "admission": {
+        "stars": 910,
+        "utc": "2026-12-18T00:07:29.927246+00:00",
+        "id": 30127909,
+        "name": "joshuaulrich/quantmod",
+        "url": "https://github.com/joshuaulrich/quantmod",
+        "branch": "main",
+        "license": "GPL-3.0"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 191,
+        "utc": "2026-12-18T00:03:23.167624+00:00",
+        "id": 83904842,
+        "name": "TommasoBelluzzo/SystemicRisk",
+        "url": "https://github.com/TommasoBelluzzo/SystemicRisk",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "sha": "365846efdd54bba2d1cd812b1e547af1247e61e2",
+      "file": "Core/Data/extract_rolling_windows.m",
+      "source_hash": "a94b9db0fc5cf15bdda62215131c9ab6cde47f721c76b2e8395614b0c8c894f3",
+      "permalink": "https://github.com/TommasoBelluzzo/SystemicRisk/blob/365846efdd54bba2d1cd812b1e547af1247e61e2/Core/Data/extract_rolling_windows.m",
+      "file_update": "2026-12-15T11:28:58Z",
+      "change": "Modernization",
+      "last_substantive_file_change": [
+        "365846efdd54bba2d1cd812b1e547af1247e61e2",
+        "2026-12-15T11:28:58Z",
+        "Modernization"
+      ],
+      "role": "infrastructure rolling window extraction",
+      "related": [],
+      "admission": {
+        "stars": 191,
+        "utc": "2026-12-18T00:07:30.066435+00:00",
+        "id": 83904842,
+        "name": "TommasoBelluzzo/SystemicRisk",
+        "url": "https://github.com/TommasoBelluzzo/SystemicRisk",
+        "branch": "master",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 2347,
+        "utc": "2026-12-18T00:03:23.815535+00:00",
+        "id": 694848632,
+        "name": "joshyattridge/smart-money-concepts",
+        "url": "https://github.com/joshyattridge/smart-money-concepts",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "sha": "1b62fd6c41e1f508e7ed76831a039fa4c82d42f6",
+      "file": "smartmoneyconcepts/smc.py",
+      "source_hash": "6dd994e65322233be420ae750075cbe11a6ca55531521f2afe26b14adf036793",
+      "permalink": "https://github.com/joshyattridge/smart-money-concepts/blob/1b62fd6c41e1f508e7ed76831a039fa4c82d42f6/smartmoneyconcepts/smc.py",
+      "file_update": "2026-04-03T14:16:50Z",
+      "change": "Update version to 0.0.27 in setup.py and smc.py",
+      "last_substantive_file_change": [
+        "960cac647fd25e094134e7043d99b897ed62c35d",
+        "2026-03-16T13:24:05Z",
+        "Fix RuntimeWarning: divide by zero in retracement calculation"
+      ],
+      "role": "quarantined fair value gap uses following bar at event index",
+      "related": [],
+      "admission": {
+        "stars": 2347,
+        "utc": "2026-12-18T00:07:30.208151+00:00",
+        "id": 694848632,
+        "name": "joshyattridge/smart-money-concepts",
+        "url": "https://github.com/joshyattridge/smart-money-concepts",
+        "branch": "master",
+        "license": "MIT"
+      }
+    }
+  ],
+  "ideas": {
+    "chl": [
+      "10.1093/rfs/hhx084",
+      "eguidotti/bidask"
+    ]
+  }
+}

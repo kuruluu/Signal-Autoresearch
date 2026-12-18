@@ -67,7 +67,7 @@ def verify(name):
 
 
 def inspect(name,path):
-    if not re.fullmatch(r'[\w./-]+\.(py|R|jl)',path) or '..' in path or re.search(r'(?i)fixture|dataset|202[45]|test[s]?/',path):
+    if not re.fullmatch(r'[\w./-]+\.(py|R|jl|m)',path) or '..' in path or re.search(r'(?i)fixture|dataset|202[45]|test[s]?/',path):
         raise ValueError('source code only')
     before=verify(name)
     entry=fetch(GH+'/repos/'+name+'/commits?'+urlencode(dict(path=path,sha=before['branch'],per_page=1)))[0]
@@ -90,7 +90,7 @@ def recheck(record):
 
 def paper(doi):
     doi=doi.lower()
-    if not re.fullmatch(r'10\.\d+/[a-z0-9./_-]+',doi):
+    if not re.fullmatch(r'10\.\d+/[a-z0-9./_()-]+',doi):
         raise ValueError('DOI')
     m=fetch(CR+'/'+doi)['message']
     if m['DOI'].lower()!=doi:

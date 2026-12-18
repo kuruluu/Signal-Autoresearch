@@ -28,3 +28,21 @@ Next source wave should prioritize distinct liquidity or execution mechanisms co
 on range and turnover. Require point-in-time coverage before spending a trial.
 Keep prior failures. Reopen only after a specific relevant defect or changed dependency.
 Review 2064 requested same-parameter verification. Separate offline replay confirmed both failures.
+
+Wave w02 | Abdi-Ranaldo CHL transfer | retrospective stock liquidity
+https://doi.org/10.1093/rfs/hhx084 and https://github.com/eguidotti/bidask/blob/e827b09275298ba1bbd0c07f4d43c2270570beb4/python/bidask/_ar.py
+Five papers, five repositories. One distinct reviewed test after overlap review.
+See source_wave02.json and source_wave02_result.json. Local proposal, monthly
+forecast and scalar/QR replay all completed in one attempt. Review 2073 required
+confirmation of the reported losses. Replay agreed within 1e-8.
+
+2022 usable 2041/2730. Valid prior and outcome quotes 2051. Ten more rows lost
+to daily controls. 1019 test rows on 106 dates. MSE gain -0.020%, descriptive
+only because coverage 74.76% misses the 80% gate. No inference.
+2023 usable 2425/2761. Valid quote pairs 2435. 1306 test rows on 112 dates.
+MSE gain -0.094%, adjusted p 1.0. Negative worst monthly slope and delay gain.
+Even complete 2022 coverage cannot rescue the 2023 failure under these gates.
+No tuning, execution, ranking or capital change. Source queue exhausted.
+Next prioritize distinct price impact channels. Avoid other range-based spread
+variants on these same quotes without a documented mechanism change.
+Review 2076 incorrectly inferred a data outage from negative gains. Sources loaded and replayed. Coverage flags added to future review packets. No retry.

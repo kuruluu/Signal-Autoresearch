@@ -1,0 +1,141 @@
+{
+  "wave": "w02",
+  "hash": "1c7ca9987cccba444494211d3087b74e4674f177f0a7656bcd767f0cd79657be",
+  "code": "6a4a618564873e8762ecb0bc40b14412327ac93694be5972f06e155414b9e3de",
+  "tasks": {
+    "N.sources1.w02.chl.propose": {
+      "state": "done",
+      "result": {
+        "status": "registered",
+        "proposal": {
+          "direction": "increases",
+          "mechanism": "High AR2 signals elevated frictions, widening spreads to compensate market makers.",
+          "confound": "Unobserved volatility shocks jointly drive AR2 and quoted width.",
+          "falsification": "Reject if AR2 fails to reduce next-morning width MSE by 1% in both years."
+        },
+        "spec": {
+          "wave": "1c7ca9987cccba444494211d3087b74e4674f177f0a7656bcd767f0cd79657be",
+          "code": "6a4a618564873e8762ecb0bc40b14412327ac93694be5972f06e155414b9e3de",
+          "version": 2,
+          "sources": [
+            "8398b72fbe8fced02b9bf9aa4f52e14e59beba6f94e18c6eb3b0293efa1b405a",
+            "652782b036010b9ca7167f647f8cf28b88a81f5c8517ac3b23ce1144a2a049a5"
+          ],
+          "sign": "positive",
+          "plan": "Viewed 2022 and 2023 separately, pinned stockquote matched stock cohorts.\nAfter decision close predict next session log quoted half-width bps just before\n09:35 Eastern. No orders, fills or realized costs. Valid SIP snapshots only.\nPrior quote four sessions before decision. Baseline intercept, log price, log\nwidth, log min depth, log1p updates, absolute imbalance plus trailing mean\nlog range and log dollar volume. Add AR2 mean over 20 adjacent pairs through\ndecision close, bps, positive slope. Stress all bars one session older.\nFirst half fit expanding monthly OLS, only labels strictly before decision.\nSecond half equal-date MSE. Each year require 80% usable rows, 500 train,\n500 test, 60 dates, >=1% gain, positive slope all fits, both quarters,\ndelayed gain, every stock and best-five-date deletion positive. Centered\ncircular block 5 dates 5000 draws seed 2202 one-sided p x2 <=.05 both years.\nFailure of coverage blocks inference. Retain descriptive losses without p values. No promotion without new confirmation.",
+          "formula": "mean 20000 sqrt(max(0,(logCprev-Mprev)(logCprev-M))) where M=(logH+logL)/2"
+        },
+        "registration": "f60acd8ebcfc126de5244db94ca089f72525327f9700ef4a9f5388623e55dbe2",
+        "packet": "98583647a1ca49fafaff259a9be5a64dc239879957a37f496113de8b9fcb9e1a",
+        "reason": "aligned"
+      },
+      "error": null
+    },
+    "N.sources1.w02.chl.score": {
+      "state": "done",
+      "result": {
+        "status": "awaiting replay",
+        "registration": "f60acd8ebcfc126de5244db94ca089f72525327f9700ef4a9f5388623e55dbe2",
+        "scores": {
+          "2022": {
+            "gain": -0.00019962065365608517,
+            "n": 1019,
+            "dates": 106,
+            "coverage": 0.7476190476190476,
+            "min_slope": 0.00028314792589723137,
+            "coverage_ok": false,
+            "adjusted_p": null,
+            "quarters": [
+              -0.0007038324070194335,
+              0.000177244749794081
+            ],
+            "omit_five": -0.00434733011618027,
+            "omit_stock": -0.00280932922456012,
+            "delayed": -0.00041741350184532067,
+            "passed": false
+          },
+          "2023": {
+            "gain": -0.0009368750380727153,
+            "n": 1306,
+            "dates": 112,
+            "coverage": 0.8783049619703006,
+            "min_slope": -0.0007562562381661642,
+            "coverage_ok": true,
+            "adjusted_p": 1.0,
+            "quarters": [
+              -0.0022082378223919896,
+              0.0002050836022837732
+            ],
+            "omit_five": -0.0028555827039840054,
+            "omit_stock": -0.001882702245609602,
+            "delayed": -0.00046108156629531827,
+            "passed": false
+          }
+        },
+        "verified": false,
+        "controls": "fixed midpoint symmetric bounce 20bp and zero recovered",
+        "promotion": false
+      },
+      "error": null
+    },
+    "N.sources1.w02.chl.verify": {
+      "state": "done",
+      "result": {
+        "status": "coverage blocked",
+        "registration": "f60acd8ebcfc126de5244db94ca089f72525327f9700ef4a9f5388623e55dbe2",
+        "scores": {
+          "2022": {
+            "gain": -0.00019962065364742543,
+            "n": 1019,
+            "dates": 106,
+            "coverage": 0.7476190476190476,
+            "min_slope": 0.00028314792589742793,
+            "coverage_ok": false,
+            "adjusted_p": null,
+            "quarters": [
+              -0.0007038324070163249,
+              0.00017724474980829186
+            ],
+            "omit_five": -0.004347330116184045,
+            "omit_stock": -0.002809329224560786,
+            "delayed": -0.0004174135018331082,
+            "passed": false
+          },
+          "2023": {
+            "gain": -0.0009368750380769342,
+            "n": 1306,
+            "dates": 112,
+            "coverage": 0.8783049619703006,
+            "min_slope": -0.0007562562381659518,
+            "coverage_ok": true,
+            "adjusted_p": 1.0,
+            "quarters": [
+              -0.0022082378223975407,
+              0.00020508360228055356
+            ],
+            "omit_five": -0.0028555827039908888,
+            "omit_stock": -0.0018827022456155973,
+            "delayed": -0.0004610815662975387,
+            "passed": false
+          }
+        },
+        "verified": true,
+        "controls": "fixed midpoint symmetric bounce 20bp and zero recovered",
+        "promotion": false
+      },
+      "error": null
+    }
+  },
+  "calls": [
+    [
+      "N.sources1.w02.chl.propose",
+      1797552605.6150434,
+      83,
+      1
+    ]
+  ],
+  "reviews": [
+    2073,
+    2076
+  ]
+}

@@ -146,6 +146,9 @@ def compact(facts):
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
     if stage=="sources1":
+        if source=="w02":
+            import source_next
+            return source_next.execute(db,key,p,ask)
         import source_wave
         return source_wave.execute(db,key,p,ask)
     if stage=="discovery2":

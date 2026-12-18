@@ -19,3 +19,33 @@ The source cards preserve the information at registration. These additional chec
 - [Corsi, Figure 8 and Tables 4-5](https://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/References/Corsi2009JFinEtrics_LMmodelRealizedVola.pdf) uses USD/CHF Dec 1989-Jul 2003, S&P 500 futures Jan 1990-Jul 2007 and Treasury bond futures Jan 1990-Oct 2003. Comparators include AR(1), AR(3) and ARFIMA. The rolling forecast window is 1,000 observations. Fractional integration used full-sample estimation, which we exclude. [HARX](https://github.com/bashtage/arch/blob/b416227788ea6a806e2033b02d3542b85e017fba/arch/univariate/mean.py#L478) illustrates multiple horizons. GitHub reports NOASSERTION for its [license](https://github.com/bashtage/arch/blob/b416227788ea6a806e2033b02d3542b85e017fba/LICENSE.md). No source copied. Exact intraday inputs unavailable. Test only the latest daily innovation conditional on existing longer horizons.
 - Existing spy_range and spy_vix_ablation already test width and lagged volatility. Historical worker searches found no prior named RS or HAR-RV study. Both transfers target risk, with a common variance-persistence mechanism and shared benchmark. No direct directional return claim. The family correction is local to this exploratory wave. Earlier research and reused history preclude independent confirmation. Single-instrument sensitivity remains blocked until matching additional inputs are registered.
 - Any surviving screen requires a separate portfolio registration using the standard ledger and execution constraints, SPY, cash and simpler risk controls. Charge spread, commission, slippage and financing, enforce sessions, fills, settlement, dividends and corporate actions. Keep aggregate paper capital at $10,000 and rank robust net CAGR separately under 50%, 30% and 20% drawdown. No live orders. Keep sealed observations inaccessible.
+
+## Wave 02
+
+Read source_wave02.json, source_chl.PLAN and SOURCE_HANDOFF.txt. Wave 02 uses
+source_next.py for admission and execution. The original registry and refill
+function remain in force. Run check_chl.py before admission. Run source_next.py
+only for w02. Snapshot as for wave 01. Separate offline replay of the large
+stock panels requires a guarded idle maintenance slot. Automatic verification
+already runs inside the worker with independent scalar features and QR fits.
+
+[Abdi and Ranaldo](https://academic.oup.com/rfs/article/30/12/4437/4047344)
+compare a daily spread estimator with an effective spread benchmark from TAQ.
+The [AR2 implementation](https://github.com/eguidotti/bidask/blob/e827b09275298ba1bbd0c07f4d43c2270570beb4/python/bidask/_ar.py)
+truncates each negative daily product before taking roots and averaging.
+Its shared origin counts once. The frictionless midpoint and symmetric
+bid-ask bounce controls test the formula. The historical transfer predicts
+a single next-morning quoted half-width, which differs from an effective
+spread paid by actual trades. Historical fill data for the original benchmark
+are unavailable. Do not use predicted widths directly as realized trade costs.
+
+Roll and Corwin-Schultz are competing spread estimators in the same family.
+EDGE postdates both panels. Amihud measures price impact and merits separate
+conditional review. TCA, OHLC field parsing and rolling windows are infrastructure.
+The smart-money gap definition at the central bar reads the next bar. Quarantine
+that timestamp. No external executable content was imported.
+
+Matched payer and peer samples inherit previous universe and event selection.
+Prior quotes and contemporaneous market information overlap previous stock
+experiments. The incremental CHL predictor is distinct from size, updates,
+imbalance, turnover and simple high-low width. No retrospective promotion.
