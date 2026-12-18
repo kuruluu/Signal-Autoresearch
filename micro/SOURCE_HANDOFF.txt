@@ -269,3 +269,17 @@ twice, no execution. Variance break diagnostic failed in both eras.
 also unfavorable. Synthetic shifts and independent segment and regression
 calculations agreed. Always splitting may fit noise. Avoid threshold
 search on viewed SPY history. No strategy or portfolio stage.
+
+Wave 06 index correction. Use index_reviewed_wave.py to register completed
+standalone evidence. Review status supersedes pending in the frozen source
+packet. All 12 source IDs and the failed hypothesis now share duplicate
+constraints with worker admissions. No second scoring job. Original checks
+in wave06_registry.json. Replay on a new database rechecks eligibility.
+
+Discovery2 001-021 ensemble. 170 aligned dates. Incremental rank gains
++.00343 sector and +.00368 style, both positive in both halves but
+below .01. Style full forecasts negative in first half. No single
+panel passed even before statistical or sign filters. All 42 individual
+scores reproduced. Shared-block maximum across 44 comparisons gave
+minimum p .684. Reused data, local diagnostic only. Keep cross-panel
+criteria. Avoid screening subsets of these interactions for winners.

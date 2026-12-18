@@ -1,0 +1,50 @@
+{
+  "hash": "b776f171671306e93e521f85f41a8fa24f09b6022b983dceb625b57921a23ec0",
+  "checks": [
+    {
+      "stars": 2140,
+      "utc": "2026-12-18T08:08:54.670573+00:00",
+      "id": 118264731,
+      "name": "deepcharles/ruptures",
+      "url": "https://github.com/deepcharles/ruptures",
+      "branch": "master",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "stars": 113,
+      "utc": "2026-12-18T08:08:54.812227+00:00",
+      "id": 224084956,
+      "name": "gwgundersen/bocd",
+      "url": "https://github.com/gwgundersen/bocd",
+      "branch": "master",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "stars": 147,
+      "utc": "2026-12-18T08:08:54.951970+00:00",
+      "id": 232149650,
+      "name": "alan-turing-institute/TCPDBench",
+      "url": "https://github.com/alan-turing-institute/TCPDBench",
+      "branch": "master",
+      "license": "MIT"
+    },
+    {
+      "stars": 174,
+      "utc": "2026-12-18T08:08:55.101633+00:00",
+      "id": 251264883,
+      "name": "majianthu/pycopent",
+      "url": "https://github.com/majianthu/pycopent",
+      "branch": "master",
+      "license": "GPL-3.0"
+    },
+    {
+      "stars": 103,
+      "utc": "2026-12-18T08:08:55.241262+00:00",
+      "id": 538772555,
+      "name": "doccstat/fastcpd",
+      "url": "https://github.com/doccstat/fastcpd",
+      "branch": "r",
+      "license": "Apache-2.0"
+    }
+  ]
+}
