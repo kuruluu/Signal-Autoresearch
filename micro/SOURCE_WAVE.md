@@ -49,3 +49,36 @@ Matched payer and peer samples inherit previous universe and event selection.
 Prior quotes and contemporaneous market information overlap previous stock
 experiments. The incremental CHL predictor is distinct from size, updates,
 imbalance, turnover and simple high-low width. No retrospective promotion.
+
+## Wave 03
+
+Five papers, zero repositories admitted. Public GitHub metadata reached its
+limit before the required independent admission check. The connector does not
+supply stargazers_count. Search results remain unverified leads. No external
+code informs the study. Registry admission is via source_papers.py, with
+check_impact.py as the synthetic preflight. The worker performs direct
+projections and independent least squares on the same frozen inputs. Offline
+replay uses the guarded idle command in source_report.py.
+
+[Pastor and Stambaugh, equation 1](https://www.nber.org/system/files/working_papers/w8462/w8462.pdf)
+estimate next-day excess returns conditional on raw return and signed dollar
+volume. [Campbell, Grossman and Wang](https://www.nber.org/papers/w4193)
+supply the mechanism. Treat these as linked evidence. A negative historical
+impact slope is the first check. Its predictive use for a five-session holding
+period is a separate hypothesis. A current-sector median replaces the CRSP
+index and the prior 60 pairs replace a calendar month. Volume uses closing
+price times shares. Current constituents of each eligible cell are used for
+its trailing medians. Raw closes can reflect ex-dividend drops. These are
+proxies and not a reproduction of aggregate liquidity risk pricing.
+
+The sample is viewed. The two cross-sections follow their own pinned rosters.
+Each includes 49 nonoverlapping decision dates and all 11 sectors. Minimum
+peer counts were 19 and 21 after the structural filter. Existing transaction
+count tests condition on contemporaneous print size. This registration asks
+whether the stock's own historical response to signed volume matters beyond
+those tests, including after removing signed flow and slope individually.
+Maturity ends before the decision return. Missing outcomes retain rank bounds.
+The gain field here is the lower conditional rank correlation, not MSE.
+Both projections share the rank-bound routine and the same bars. A positive
+screen still requires instrument influence, selection across prior waves,
+fresh data and execution checks against SPY before any portfolio promotion.

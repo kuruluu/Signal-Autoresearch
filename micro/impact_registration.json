@@ -1,0 +1,12 @@
+{
+  "plan": "w03 independent equation 1 approximation. Fixed eligible roster each month\nfrom first grid decision that month, 2022 and 2023 separately. Daily within-month\nraw close returns with SPY raw return substituted for CRSP. Require full monthly\nbars and 15+ pairs, first close $5-$1000, no known structural action in month\nas of month end. Next excess return on constant, raw return, signed millions of\ndollars using excess-return sign. Primary diagnostic negative equal-weight mean\nslope in each year and both halves, worst month deletion negative. Circular\n3-month centered bootstrap, 5000 draws seed 303, one-sided p x2 <=.05 per year.\nSmall viewed sample. No strategy, no five-day predictions. No gate relaxation.",
+  "spy": "d4284f173a1c43960b8e7ab8109a529e5ce113e015baa454548247b6018c4174",
+  "wave": "d5373088c718683cf5adc400645be36f5a79708d6bf6bcead3f981cc0db0d7bf",
+  "code": {
+    "impact_replication.py": "ff2035ba7faf90e3df84b8a112ea8d05cc01c9a0fb20d44835232a6b92836e09",
+    "stock_q4.py": "620167e8e10cd9a21b970ae79717253f790ca3b0855e313c137e7a82253f0c67",
+    "stock_reversal.py": "9b9feb6f27d1b4569512f639f19447fe7dfa85f354267f8ac46492360144adee",
+    "range_2022_panel.py": "d8a79a6398a6a597e2953a5b98f3893a779fdfabdaa1ea802d2efbc2698e21bd",
+    "range_2022_source.py": "92188425cea67eb65d6a57fbded2462c398923f65d6d6013e075c215a470a184"
+  }
+}

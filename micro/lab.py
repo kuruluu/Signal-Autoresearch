@@ -284,11 +284,14 @@ def review_evidence(rows):
                 subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
             if key.startswith("N.sources1.") and "proposal" in result:
                 proposal=result["proposal"]
-                subset.update(sign=proposal["direction"],criterion=">=1% lower MSE per period plus registered robustness gates",model_check=proposal["falsification"][:110])
+                subset.update(sign=proposal["direction"],criterion=("conditional rank IC >=.01 per year plus robustness gates" if key.startswith("N.sources1.w03.") else ">=1% lower MSE per period plus registered robustness gates"),model_check=proposal["falsification"][:110])
             if key.startswith(("N.discovery1.","N.discovery2.","N.sources1.")):
                 subset.update({k:result[k] for k in ("anchor","partner","sign","pair","gains","verified") if k in result})
                 if "scores" in result:
                     subset["gain"]={k:v["gain"] for k,v in result["scores"].items()}
+                    if key.startswith("N.sources1.w03."):
+                        subset["lower_rank_IC"]=subset.pop("gain")
+                        subset["gamma"]={k:v["median_gamma"] for k,v in result["scores"].items()}
                     if key.startswith("N.sources1.w02."):
                         subset["coverage_pass"]={k:v["coverage_ok"] for k,v in result["scores"].items()}
                         subset["note"]="Gain measures prediction only. Coverage measures usable rows."

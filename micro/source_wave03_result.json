@@ -1,0 +1,45 @@
+{
+  "wave": "w03",
+  "hash": "d5373088c718683cf5adc400645be36f5a79708d6bf6bcead3f981cc0db0d7bf",
+  "code": "450659d904605f1b551c3edc753d66e1b80463e6215fc6be643ac5138c9814e1",
+  "tasks": {
+    "N.sources1.w03.impact.propose": {
+      "state": "done",
+      "result": {
+        "status": "declined",
+        "proposal": {
+          "direction": "increases",
+          "mechanism": "liquidity providers demand compensation for absorbing large positive order flow, pushing prices up temporarily",
+          "confound": "short-term reversal, volume, and risk factors",
+          "falsification": "next-week relative return <= 0 or conditional rank IC < 0.01 in any year"
+        },
+        "spec": {
+          "wave": "d5373088c718683cf5adc400645be36f5a79708d6bf6bcead3f981cc0db0d7bf",
+          "code": "450659d904605f1b551c3edc753d66e1b80463e6215fc6be643ac5138c9814e1",
+          "version": 3,
+          "sources": [
+            "1dabe1929fd078dce1a504806b6af1af6e74264d806eeee6c83aa5e513b04fd0",
+            "f7ccf08fce9f6c7b20a181613f069111d0a581fa2e5867d192703fbdac410eed"
+          ],
+          "sign": "negative response to positive flow with negative historical gamma",
+          "plan": "Exploratory prior-only US stock sector ranks. 2022 and 2023 separate viewed\npanels. Same 252-session eligibility and 5-session stride as stock activity.\nAt 20:00 ET exclude known structural breaks in 63 bars. Require >=16 peers.\nSector median raw close return replaces market. For each stock estimate 60\npairs ending t-1: next sector-excess return on constant, raw return, signed\ndollar volume in millions (sign of sector excess). Negative slope expected.\nPredict t+1 to t+6 open cash-inclusive returns with estimated slope times\ntoday signed dollar volume. No trading. Delay to t+2 through t+7 on same grid.\nResidualize ranks within sector-date against raw return, magnitude, prior\nvolatility and mean dollar volume, volume surprise, momentum, count surprise,\n5-day reversal, slope, signed flow, small-print reversal and large-print trend.\nBound unknown outcome ranks. Each year >=40 dates, >=10 sectors per date.\nRequire negative median historical gamma, positive standalone IC and lower\nconditional rank IC >=.01, both halves positive, every sector deletion positive,\nbest 3 dates deleted positive, delayed lower IC positive, one-sided centered\ncircular block p x2 <=.05 per year (4 dates,5000 draws,seed 3041). No strategy\nwithout independent confirmation and separate net-cost ledger registration."
+        },
+        "registration": "663ebcb878956a55fa57d04cada7e06839253a1d3686a83d0b8383b9fe92ff6a",
+        "packet": "fb11b272f1715fd05f560c55349717262aa67c33b510ba3d4515c8d18144a7c6",
+        "reason": "unsupported or conflicts with reversal"
+      },
+      "error": null
+    }
+  },
+  "calls": [
+    [
+      "N.sources1.w03.impact.propose",
+      1797553337.7545052,
+      81,
+      1
+    ]
+  ],
+  "reviews": [
+    2082
+  ]
+}

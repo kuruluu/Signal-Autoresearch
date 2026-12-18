@@ -1,0 +1,212 @@
+{
+  "wave": "w03",
+  "search": {
+    "utc": "2026-12-18T00:15:53.706228+00:00",
+    "queries": {
+      "market impact trading": [
+        "jettbrains/-L-"
+      ],
+      "quant finance microstructure": [],
+      "order flow imbalance": [],
+      "algorithmic trading execution": [
+        "automatedalgo/apex",
+        "dsinyakov/quant",
+        "Thomvanoorschot/zigma",
+        "Markfans/cryptoquant-ai"
+      ],
+      "financial machine learning": [
+        "firmai/financial-machine-learning",
+        "jjakimoto/finance_ml",
+        "JackBrady/Financial-Machine-Learning",
+        "Finance-781/FinML",
+        "Rachnog/Advanced-Deep-Trading",
+        "BlackArbsCEO/Adv_Fin_ML_Exercises",
+        "fernandodelacalle/adv-financial-ml-marcos-exercises",
+        "mmargenot/machine-learning-market-maker",
+        "boyboi86/AFML",
+        "JannesKlaas/MLiFC",
+        "jo-cho/Technical_Analysis_and_Feature_Engineering",
+        "evelyyyyynnnnn/3.0-Financial-Ai-Systems",
+        "gbencke/pyAstroTrader",
+        "financial-astrology-research/financial-astrology-stats",
+        "manujajay/machinelearning4finance"
+      ],
+      "portfolio backtesting language:R": [],
+      "liquidity provision short term reversal stock returns": [
+        "10.1016/j.finmar.2018.02.001",
+        "10.2139/ssrn.1537923",
+        "10.1016/j.mulfin.2020.100664",
+        "10.1016/j.jbankfin.2022.106430",
+        "10.1007/s10690-025-09586-8",
+        "10.1016/j.frl.2022.103220",
+        "10.2469/faj.v42.n3.43",
+        "10.2139/ssrn.3092325",
+        "10.2139/ssrn.4389864",
+        "10.1007/bf01205998"
+      ],
+      "price impact signed volume illiquidity stock returns reversal": [
+        "10.1016/j.finmar.2022.100765",
+        "10.2139/ssrn.2699529",
+        "10.21833/ijaas.2022.02.008",
+        "10.1108/raf-02-2017-0024",
+        "10.1561/104.00000073",
+        "10.2139/ssrn.1571056",
+        "10.1016/j.pacfin.2013.10.001",
+        "10.1109/icsssm.2013.6602542",
+        "10.1016/j.iref.2013.04.003",
+        "10.2139/ssrn.1646859"
+      ],
+      "liquidity shocks stock returns reversal": [
+        "10.1016/j.pacfin.2018.04.008",
+        "10.2139/ssrn.3067801",
+        "10.2469/faj.v42.n3.43",
+        "10.1016/j.intfin.2014.12.010",
+        "10.2139/ssrn.2292171",
+        "10.2139/ssrn.4389864",
+        "10.1016/j.intfin.2022.101526",
+        "10.3905/jpm.1991.35",
+        "10.1016/j.adiac.2016.08.002",
+        "10.20434/kricm.2026.5.17.2.353"
+      ]
+    },
+    "blocked": {},
+    "extra": {
+      "utc": "2026-12-18T00:16:15.204941+00:00",
+      "queries": {},
+      "blocked": {
+        "alphalens": "HTTPError",
+        "zipline backtester": "HTTPError",
+        "qlib quantitative": "HTTPError",
+        "portfolio analytics python": "HTTPError",
+        "factor research python": "HTTPError"
+      }
+    }
+  },
+  "shortfall": "GitHub public API exhausted before second metadata check. Zero repositories admitted or used. No repository implementation required.",
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.3386/w8462",
+      "url": "https://doi.org/10.3386/w8462",
+      "title": "Liquidity Risk and Expected Stock Returns",
+      "authors": [
+        "Lubos Pastor",
+        "Robert Stambaugh"
+      ],
+      "published": [
+        2001,
+        9
+      ],
+      "version": "report",
+      "utc": "2026-12-18T00:16:53.806436+00:00",
+      "source_hash": "1dabe1929fd078dce1a504806b6af1af6e74264d806eeee6c83aa5e513b04fd0",
+      "references": [],
+      "evidence": "Section I, July 1962-Dec 1999 NYSE/AMEX, monthly daily regression next excess return on intercept, current stock return and dollar volume signed by excess return. Expected negative impact slope. CRSP and historical membership unavailable.",
+      "timing": "published before panel, no publication lag applied to prices",
+      "costs": "no execution evidence credited",
+      "sample": "see evidence if verified, otherwise unresolved"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1111/j.1540-6261.2006.01060.x",
+      "url": "https://doi.org/10.1111/j.1540-6261.2006.01060.x",
+      "title": "Liquidity and Autocorrelations in Individual Stock Returns",
+      "authors": [
+        "DORON AVRAMOV",
+        "TARUN CHORDIA",
+        "AMIT GOYAL"
+      ],
+      "published": [
+        2006,
+        9,
+        19
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:16:53.929338+00:00",
+      "source_hash": "ef7f920e697050aebacbc3e6a821b0021c24c52b2e6a7c7ae3f1566fe537b016",
+      "references": [],
+      "evidence": "Abstract. Individual stock autocorrelation and liquidity. Mechanism context only.",
+      "timing": "published before panel, no publication lag applied to prices",
+      "costs": "no execution evidence credited",
+      "sample": "see evidence if verified, otherwise unresolved"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1093/rfs/15.4.1005",
+      "url": "https://doi.org/10.1093/rfs/15.4.1005",
+      "title": "Dynamic Volume-Return Relation of Individual Stocks",
+      "authors": [
+        "Guillermo Llorente",
+        "Roni Michaely",
+        "Gideon Saar",
+        "Jiang Wang"
+      ],
+      "published": [
+        2002,
+        7
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:16:54.073057+00:00",
+      "source_hash": "4be461cb52c71fedc95fd6f1f90a1de7dc0ddd608f4cdd37d4fb5984e347f740",
+      "references": [],
+      "evidence": "Abstract. Speculative and hedging trades may lead to different persistence. Alternative explanation.",
+      "timing": "published before panel, no publication lag applied to prices",
+      "costs": "no execution evidence credited",
+      "sample": "see evidence if verified, otherwise unresolved"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.3386/w4193",
+      "url": "https://doi.org/10.3386/w4193",
+      "title": "Trading Volume and Serial Correlation in Stock Returns",
+      "authors": [
+        "John Campbell",
+        "Sanford Grossman",
+        "Jiang Wang"
+      ],
+      "published": [
+        1992,
+        10
+      ],
+      "version": "report",
+      "utc": "2026-12-18T00:16:54.213846+00:00",
+      "source_hash": "f7ccf08fce9f6c7b20a181613f069111d0a581fa2e5867d192703fbdac410eed",
+      "references": [],
+      "evidence": "Abstract. Aggregate volume conditions autocorrelation. Predecessor cited by Pastor and Stambaugh.",
+      "timing": "published before panel, no publication lag applied to prices",
+      "costs": "no execution evidence credited",
+      "sample": "see evidence if verified, otherwise unresolved"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1093/rfs/hhs066",
+      "url": "https://doi.org/10.1093/rfs/hhs066",
+      "title": "Evaporating Liquidity",
+      "authors": [
+        "Stefan Nagel"
+      ],
+      "published": [
+        2012,
+        6,
+        19
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T00:16:54.365109+00:00",
+      "source_hash": "9b0f673194585ebc472b2c41ff2da742badb7a303b659ebfa148817126c07d84",
+      "references": [
+        "10.1093/rfs/15.4.1005",
+        "10.1111/j.1540-6261.2006.01060.x"
+      ],
+      "evidence": "Abstract. Reversal returns vary with VIX. Potential confounding market state.",
+      "timing": "published before panel, no publication lag applied to prices",
+      "costs": "no execution evidence credited",
+      "sample": "see evidence if verified, otherwise unresolved"
+    }
+  ],
+  "ideas": {
+    "impact": [
+      "10.3386/w8462",
+      "10.3386/w4193"
+    ]
+  }
+}

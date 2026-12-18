@@ -46,3 +46,23 @@ No tuning, execution, ranking or capital change. Source queue exhausted.
 Next prioritize distinct price impact channels. Avoid other range-based spread
 variants on these same quotes without a documented mechanism change.
 Review 2076 incorrectly inferred a data outage from negative gains. Sources loaded and replayed. Coverage flags added to future review packets. No retry.
+
+Wave w03 | signed volume and reversal
+https://www.nber.org/system/files/working_papers/w8462/w8462.pdf equation 1
+Five papers admitted. GitHub metadata limit prevented second verification.
+The local proposal predicted continuation after positive flow despite negative
+historical response. Registered direction conflict retired the idea. No
+five-session test, no portfolio, no change to rankings. Review 2082 raised
+gate sensitivity. This was a model decline, not a statistical rejection.
+The wave 03 design in SOURCE_WAVE.md describes the unscored proposal.
+
+Separate mechanism registration impact_registration.json. Monthly regressions
+on previously viewed stock cohorts using SPY in place of CRSP and raw closes.
+Mean signed volume coefficient negative 12 of 12 months 2022 and 11 of 12
+months 2023. Both half-years and month omissions agree. Two numerical methods
+and two runs matched. Only 12 months per year, so treat bootstrap as exploratory.
+Contemporaneous month eligibility and complete month requirements are
+descriptive only. No inference about executable profit. Next isolate overnight
+and next-open contributions and control for bid-ask bounce before portfolio use.
+Keep the original decline. Distinguish temporary price movement from return
+after it in future prompts. No direction tuning on these observations.

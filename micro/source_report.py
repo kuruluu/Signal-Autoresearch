@@ -18,23 +18,26 @@ def snapshot(db,name):
 def replay(w,data):
     # Offline numerical replay from the tracked registration and pinned local inputs.
     assert sw.digest(w)==data['hash']
-    if w['wave']=='w02':
-        import source_next as adapter
+    if w['wave'] in ('w02','w03'):
+        if w['wave']=='w03':
+            import source_papers as adapter
+        else:
+            import source_next as adapter
         import translation
         assert adapter.code()==data['code']
         tasks=data['tasks']
-        prefix='N.sources1.w02.chl.'
+        prefix='N.sources1.'+w['wave']+'.'+next(iter(w['ideas']))+'.'
         reg=tasks[prefix+'propose']['result']
         if reg['status']=='declined':
             return
         assert reg['spec']['wave']==data['hash'] and reg['spec']['code']==data['code']
         assert reg['registration']==sw.digest([reg['spec'],reg['proposal']])
-        scores=adapter.test.run(True,translation.idle_check())
+        scores=(adapter.method if w["wave"]=="w03" else adapter.test).run(True,translation.idle_check())
         for action in ('score','verify'):
             r=tasks[prefix+action]['result']
             assert r['registration']==reg['registration']
             adapter.compare(r['scores'],scores)
-        print('chl replayed')
+        print(prefix,'replayed')
         return
     assert sw.fingerprint()==data['code']
     for k in w['ideas']:
