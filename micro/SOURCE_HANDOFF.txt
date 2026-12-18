@@ -201,3 +201,26 @@ Synthetic checks and alternate arithmetic passed. No promotion, no
 trade or ranking change. Future designs should check starting coverage
 before outcomes, preregister broader point-in-time peer pools and screen
 earnings overlap. Do not tune the threshold on these observations.
+
+Discovery2 001-016 checkpoint. Replay interaction_gate_audit.py with
+local completed task records. Counts are overlapping diagnostics.
+Style baseline rank correlation median -.0333 then +.0858. Six
+interactions improved both halves but none of those had positive
+full-model correlation in both. Sector baseline positive 16/16 in
+each half. Only two sector gains positive in both halves. No common
+stable gain. Zero qualify even before adjusted significance.
+These share observations and predictors. No independent evidence from
+counts. Keep registrations unchanged. In future report incremental
+feature stability separately from standalone portfolio eligibility.
+For the next diagnostic, test the sector baseline alone against simpler
+components and cost hurdles before adding further complexity.
+
+Sector core diagnostic 2020-07-22 to 2023-12-06. 170 decisions.
+At 5 bp per side the seven shared inputs earned 14.16% CAGR vs
+12.90% price-only and 11.88% SPY sizing proxy. First and second
+half core CAGR 27.57% and 2.15%. Core fell to 11.69% at 15 bp.
+All 13 ledgers reconciled by summing matched net P&L. Two ridge
+solvers agree and future-label perturbation passed. These are
+viewed observations. No ranking, promotion or trading. Next isolate
+sector exposure with a matched equal-weight control and compare
+paired weekly differences with uncertainty before interpreting alpha.
