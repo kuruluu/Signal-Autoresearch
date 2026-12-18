@@ -243,3 +243,20 @@ and nine ledgers reconciled. At 5 bp turnover fell 34.8% but CAGR fell
 1.00 point versus core. Blend also lagged equal by .48 point and failed
 the stress criterion. Retire smoothing on this window. Avoid optimizing
 lag length. Check pending independent source hypotheses next.
+
+Wave 05 followup. All eight 2022-23 reportingowner parquet schemas lack
+officer titles. CFO role study 10.1108/mf-02-2013-0035 needs new inputs.
+SSRN 2128127 inspired a separate issuer recurrence diagnostic. Prior
+30-day filing rule reached at most 71/89 events and 28/27 issuers before
+matching, below 40 issuers in each year. Independent all-pairs scan agreed
+on 160 candidates. No outcomes accessed. Revisit with wider historical
+issuer mappings and owner-specific sequences. Do not label this an exact
+replication. Prioritize other mechanisms while these inputs are missing.
+
+Wave 04 followup. Industry returns to SPY, 45 successive 21-session
+forecasts from March 2020 to December 2023. Adding relative sector
+returns increased MSE 13.51% vs SPY-only and 11.43% vs expanding mean.
+Both differences reversed from favorable to unfavorable by half.
+Synthetic and alternate regression checks passed. No portfolio stage.
+Together with the two wave 05 feasibility failures this closes three
+followups. Prioritize longer samples with directly observed inputs.

@@ -1,0 +1,16 @@
+{
+  "digest": "61c7217e30de71b2955d1b423da41c3493397c19ee23d59c254d83dc1b563058",
+  "promotion": false,
+  "2022": {
+    "events": 71,
+    "issuers": 28,
+    "dates": 58,
+    "blocked": true
+  },
+  "2023": {
+    "events": 89,
+    "issuers": 27,
+    "dates": 76,
+    "blocked": true
+  }
+}
