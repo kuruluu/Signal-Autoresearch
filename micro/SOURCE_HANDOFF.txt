@@ -260,3 +260,12 @@ Both differences reversed from favorable to unfavorable by half.
 Synthetic and alternate regression checks passed. No portfolio stage.
 Together with the two wave 05 feasibility failures this closes three
 followups. Prioritize longer samples with directly observed inputs.
+
+Wave 06 standalone source review completed. Deduplicate future intake
+against source_wave06.json as well as the worker registry. Seven DOI
+records, four metadata-only. Five static GitHub methods files verified
+twice, no execution. Variance break diagnostic failed in both eras.
+497/401 forecasts, MSE increased 0.54%/0.15%. Delay and both halves
+also unfavorable. Synthetic shifts and independent segment and regression
+calculations agreed. Always splitting may fit noise. Avoid threshold
+search on viewed SPY history. No strategy or portfolio stage.
