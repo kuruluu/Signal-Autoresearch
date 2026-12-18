@@ -115,3 +115,13 @@ least squares. Both 48-book ledgers reconciled 12762 round trips each.
 Local folders impact_book-tmptxd0ockm and impact_book_replay-tmp7h1tcqf3.
 All-in costs are scenarios. No broker fill or depth verification. SPY
 is held over the matched sessions only. No annualization or live trading.
+
+Deployment checkpoint. Use python -m paperlab preflight for read-only Alpaca
+paper checks before any portfolio pilot. No strategy auto-approval. Require
+matched universe, data feed, session clock, order types, partial fill handling,
+settlement, position reconciliation and aggregate $10k cap. The day-limit
+ETF runner cannot execute the opening/closing auction stock experiment.
+Keep live endpoints disabled. Treat paper fills as simulated.
+Paired impact_switch.py on both ledgers: among switched sector picks with
+both fills, 86/150 helped in 2022 (+$245.35) and 34/72 in 2023 (-$68.44).
+Differences include share sizing. No alternate portfolio selected.

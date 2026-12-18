@@ -38,7 +38,7 @@ def write_report(journal, config, directory):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="ETF Paper Lab — paper-only forward testing")
-    parser.add_argument("command", choices=["demo", "check", "once", "run", "report"])
+    parser.add_argument("command", choices=["demo", "preflight", "check", "once", "run", "report"])
     parser.add_argument("--config", default="config.json")
     parser.add_argument("--state", default="state/paper.sqlite")
     parser.add_argument("--output", default="reports/paper")
@@ -70,6 +70,10 @@ def main(argv=None):
             journal.db.close()
         return
     broker = Alpaca(config.feed)
+    if args.command == "preflight":
+        from .preflight import inspect
+        print(json.dumps(inspect(broker, config), indent=2))
+        return
     if args.command == "check":
         account, clock = broker.account(), broker.clock()
         quotes = broker.quotes(config.symbols)

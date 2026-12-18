@@ -1,0 +1,101 @@
+{
+  "2022_1": {
+    "unchanged": {
+      "count": 203,
+      "positive": 24,
+      "delta": -11.54
+    },
+    "switch": {
+      "count": 150,
+      "positive": 86,
+      "delta": 245.35
+    },
+    "miss": {
+      "count": 4,
+      "positive": 3,
+      "delta": 49.47
+    },
+    "incomplete": {
+      "count": 3,
+      "positive": 2,
+      "delta": 14.81
+    },
+    "switch_dates": [
+      32,
+      17
+    ]
+  },
+  "2022_2": {
+    "unchanged": {
+      "count": 203,
+      "positive": 11,
+      "delta": -1.26
+    },
+    "switch": {
+      "count": 135,
+      "positive": 55,
+      "delta": -283.19
+    },
+    "miss": {
+      "count": 19,
+      "positive": 7,
+      "delta": 5.32
+    },
+    "incomplete": {
+      "count": 3,
+      "positive": 2,
+      "delta": 25.48
+    },
+    "switch_dates": [
+      32,
+      12
+    ]
+  },
+  "2023_1": {
+    "unchanged": {
+      "count": 279,
+      "positive": 7,
+      "delta": 1.39
+    },
+    "switch": {
+      "count": 72,
+      "positive": 34,
+      "delta": -68.44
+    },
+    "incomplete": {
+      "count": 5,
+      "positive": 4,
+      "delta": -0.56
+    },
+    "switch_dates": [
+      32,
+      13
+    ]
+  },
+  "2023_2": {
+    "unchanged": {
+      "count": 279,
+      "positive": 2,
+      "delta": 0.98
+    },
+    "switch": {
+      "count": 68,
+      "positive": 33,
+      "delta": 27.37
+    },
+    "miss": {
+      "count": 4,
+      "positive": 3,
+      "delta": 24.24
+    },
+    "incomplete": {
+      "count": 5,
+      "positive": 4,
+      "delta": 10.37
+    },
+    "switch_dates": [
+      32,
+      15
+    ]
+  }
+}
