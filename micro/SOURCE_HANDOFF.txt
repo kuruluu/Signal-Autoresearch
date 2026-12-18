@@ -310,3 +310,20 @@ All 60000 paired noise draws and critical cutoffs agree within 1e-13,
 and original rates are within numerical tie bounds. Preserve results.
 Prioritize evaluating feature increments separately from standalone
 model quality in future studies. No relaxed deployment tests.
+
+Discovery2 contribution view installed. Run feature_contribution.py for
+live read-only audit. Through 023, four of 46 panel results had positive
+incremental halves and signed slope. Only 016 sector also had positive
+full halves. 004 and 018 style cleared .01 mean gain. All four adjusted
+p values 1.0. No ranking or promotion. Do not pool just these winners
+on viewed dates. Synthetic insert sequence verified automatic inclusion
+only after verification. Python replay agreed on every panel result.
+
+Feature schedule checkpoint. 024 auto-indexed to 48 panel results.
+Of four tracked features from 023, only 018 jump x liquidity style
+retained positive gains and direction at all offsets. Mean alternate
+gain .00684 vs .01854 original and minimum .00010. Overlapping dates,
+selected family, no inference. 010 alternate gain .01390 but signed
+slope negative on all four alternates. Never reverse it on this sample.
+004 and 016 also changed sign. No promotion. Next check whether 018
+depends on a single ETF with a frozen leave-one-out diagnostic.
