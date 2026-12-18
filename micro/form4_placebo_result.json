@@ -1,0 +1,101 @@
+{
+  "registration": "bd65f04c1f1913094afa4fd580e50165b2379b364f73b3b77d10361775164ed2",
+  "snapshots": "24c11d73449260ea6c0f29bc57be750795c4e7eee3c7a4aa6358a204e5635ea8",
+  "columns": [
+    "pre log gap",
+    "post log gap",
+    "log improvement",
+    "bp improvement"
+  ],
+  "paired_order": [
+    "event",
+    "placebo",
+    "event minus placebo"
+  ],
+  "2022": {
+    "eligible": 136,
+    "coverage": 0.1323529411764706,
+    "counts": {
+      "event ok": 53,
+      "event no baseline match": 114,
+      "placebo ok": 18,
+      "placebo no baseline match": 20,
+      "event unusable post": 13,
+      "placebo unusable post": 1
+    },
+    "events": {
+      "n": 53,
+      "dates": 46,
+      "mean": [
+        -0.005327686674224737,
+        -0.15449629787746447,
+        0.14916861120323974,
+        1.205290362602715
+      ]
+    },
+    "paired": {
+      "n": 18,
+      "dates": 16,
+      "mean": [
+        0.003485402173489043,
+        0.03107315747769912,
+        -0.02758775530421005,
+        -0.8127604182615997,
+        -0.020979664190777684,
+        0.04509573254400386,
+        -0.06607539673478158,
+        -0.5737583144053555,
+        0.024465066364266732,
+        -0.014022575066304777,
+        0.03848764143057151,
+        -0.23900210385624465
+      ]
+    },
+    "adjusted": 0.038380671368254106,
+    "status": "coverage blocked",
+    "promotion": false
+  },
+  "2023": {
+    "eligible": 116,
+    "coverage": 0.09482758620689655,
+    "counts": {
+      "event no baseline match": 113,
+      "event ok": 44,
+      "event unusable post": 6,
+      "placebo ok": 11,
+      "placebo no baseline match": 23,
+      "placebo unusable post": 1
+    },
+    "events": {
+      "n": 44,
+      "dates": 38,
+      "mean": [
+        -0.012081646136163731,
+        -0.07966142802480855,
+        0.06757978188864483,
+        -0.11834867325099935
+      ]
+    },
+    "paired": {
+      "n": 11,
+      "dates": 11,
+      "mean": [
+        0.011680518689070336,
+        0.029754670552644965,
+        -0.018074151863574636,
+        -0.795076155458042,
+        -0.025369394663307256,
+        -0.060285656797715026,
+        0.034916262134407794,
+        -1.2282967572528294,
+        0.037049913352377596,
+        0.09004032735036001,
+        -0.052990413997982426,
+        0.4332206017947875
+      ]
+    },
+    "adjusted": -0.028306199222629315,
+    "status": "coverage blocked",
+    "promotion": false
+  }
+}

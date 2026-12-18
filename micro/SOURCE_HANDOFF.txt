@@ -186,3 +186,18 @@ Preserve the coverage failure. No relaxation, no claim of causal impact.
 Review policy update: future worker loads quarantine advisory follow-ups
 mentioning sealed years or live orders. Historical reports retained. The
 replay checked 707 bindings. No change to existing execution restrictions.
+
+Form 4 baseline and calendar diagnostic (descriptive, closed)
+Nearest eligible peer within a 1.25 starting half-width ratio, chosen
+before post quotes. Across all original events 53/180 and 44/163 matched
+with usable outcomes in 2022 and 2023. Relative narrowing averaged
++1.205 and -0.118 bp by date. Changing samples prevents attribution
+to mean reversion alone. Log improvement remained positive in both.
+Earlier same-issuer windows shifted 20 sessions excluded known qualifying
+purchases in the archive. Peer selection repeated within each group.
+Only 18/136 and 11/116 complete pairs (13.2%, 9.5%) vs 70% required.
+Event minus placebo narrowing -0.239 and +0.433 bp respectively.
+Synthetic checks and alternate arithmetic passed. No promotion, no
+trade or ranking change. Future designs should check starting coverage
+before outcomes, preregister broader point-in-time peer pools and screen
+earnings overlap. Do not tune the threshold on these observations.
