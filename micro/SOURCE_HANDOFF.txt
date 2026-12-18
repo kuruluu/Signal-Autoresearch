@@ -140,3 +140,21 @@ only. Delayed results negative. In-sample delay ratios below reversed-time
 control in both years. Do not invert or tune these estimates. No orders.
 Next prioritize independent data such as vintage economic links or timed
 public disclosures over another price-only variant. Respect sealed dates.
+
+Wave 05 | direct purchase disclosures, reviewed 2115
+Brochet https://doi.org/10.2308/accr.2010.85.2.419
+and Jeng et al https://www.nber.org/papers/w6913
+Six papers incl. the routine-study revisit and five EDGAR infrastructure repos.
+24 local mirror tables reproduced 484 issuer dates. V1 had an undefined
+volume ratio. V2 requires valid volume, same event digest, gates and proposal.
+After spacing and matching, 182 events in 2022 and 168 in 2023, all peer
+outcomes resolved. Matched log activity +.0384 and +.0297. Signed win score
++.06795 and -.10955. Delay -.00689 and -.05348. Adjusted p .184 and 1.
+Date-weighted raw five-session return differences +27.08 and -35.67 bp
+before any costs. Alternate match ranks and cash replay agree. No promotion.
+The original routine-trader classification failure remains closed. Avoid
+inverting, subgroup searches or changes to spacing on these viewed samples.
+Consider a separate conditional liquidity forecast with direct quote targets
+only if overlap and timestamps support it. Check concurrent earnings releases
+before attributing any volume effect to disclosure. No event-level data in Git.
+Review 2118 proposed a sealed-year check. Rejected. No sealed data access.

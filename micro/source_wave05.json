@@ -1,0 +1,393 @@
+{
+  "wave": "w05",
+  "search": {
+    "utc": "2026-12-18T07:17:07.610117+00:00",
+    "queries": {
+      "SEC filings EDGAR": [
+        "sec-edgar/sec-edgar",
+        "jadchaar/sec-edgar-downloader",
+        "dgunning/edgartools",
+        "edgarminers/python-edgar",
+        "lukerosiak/pysec",
+        "datasets/edgar",
+        "alions7000/SEC-EDGAR-text",
+        "rsljr/edgarParser",
+        "eddmpython/dartlab",
+        "Pierre-Bouquet/pibou-filings",
+        "alphanome-ai/sec-parser",
+        "ryansmccoy/py-sec-edgar",
+        "SEC-API-io/sec-api-node",
+        "SEC-API-io/sec-api-python"
+      ],
+      "insider trading SEC": [],
+      "edgar form 4": [
+        "dgunning/edgartools"
+      ],
+      "financial statements SEC": [
+        "EricHe98/Financial-Statements-Text-Analysis",
+        "SEC-API-io/sec-api-node",
+        "SEC-API-io/sec-api-python"
+      ],
+      "SEC filings language:R": [],
+      "cluster insider purchases stock returns": [
+        "10.1108/mrr-06-2017-0192",
+        "10.1108/03074359910765849",
+        "10.7551/mitpress/3951.003.0005",
+        "10.2139/ssrn.1341511",
+        "10.2139/ssrn.685143",
+        "10.1109/icise.2009.1234",
+        "10.1002/ijfe.1699",
+        "10.2139/ssrn.4468867",
+        "10.2307/2118390",
+        "10.2307/2331423"
+      ],
+      "insider trades multiple insiders herding": [
+        "10.3390/jrfm18110629",
+        "10.2139/ssrn.2781761",
+        "10.1111/jfir.12172",
+        "10.3386/w6656",
+        "10.1016/j.jcorpfin.2021.101940",
+        "10.2139/ssrn.216168",
+        "10.1016/s0165-4101(03)00036-3",
+        "10.2139/ssrn.278055",
+        "10.1093/rfs/14.1.79",
+        "10.1111/j.1540-6288.1979.tb01816.x"
+      ],
+      "directors executive insider trading profitability": [
+        "10.1016/j.frl.2026.110873",
+        "10.1016/j.jcorpfin.2019.02.001",
+        "10.67929/ecgi-fin-573-2018",
+        "10.2139/ssrn.3229606",
+        "10.1007/s11293-006-9060-8",
+        "10.2139/ssrn.3896937",
+        "10.1080/1351847x.2023.2216730",
+        "10.2139/ssrn.4757309",
+        "10.2139/ssrn.930839",
+        "10.1080/09638180.2015.1040045"
+      ]
+    },
+    "blocked": {}
+  },
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.2308/accr.2010.85.2.419",
+      "url": "https://doi.org/10.2308/accr.2010.85.2.419",
+      "title": "Information Content of Insider Trades before and after the Sarbanes-Oxley Act",
+      "authors": [
+        "Francois Brochet"
+      ],
+      "published": [
+        2010,
+        3,
+        1
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:18:38.771842+00:00",
+      "source_hash": "c4db7885041b5f6718baaf1fa205fc2b3c7d2042e8ebe65ed368f916e7ea94b4",
+      "references": [
+        "10.1093/rfs/14.1.79"
+      ],
+      "evidence": "Abstract. Compare abnormal stock returns and trading volume around purchase filings before/after reporting reform. No pre-reform panel.",
+      "sample": "unresolved unless recorded in evidence",
+      "costs": "no trading result credited",
+      "timing": "method predates panel; use filing date lag"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1093/rfs/14.1.79",
+      "url": "https://doi.org/10.1093/rfs/14.1.79",
+      "title": "Are Insider Trades Informative?",
+      "authors": [
+        "Josef Lakonishok",
+        "Inmoo Lee"
+      ],
+      "published": [
+        2001,
+        1
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:18:38.940013+00:00",
+      "source_hash": "96d3db938422f434d8ccaff7ee0ae30e58579029e2246dae179d261470901aeb",
+      "references": [
+        "10.3386/w6913"
+      ],
+      "evidence": "Abstract. Insider trade information, limited immediate price movement. Size may condition results.",
+      "sample": "unresolved unless recorded in evidence",
+      "costs": "no trading result credited",
+      "timing": "method predates panel; use filing date lag"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.3386/w6913",
+      "url": "https://doi.org/10.3386/w6913",
+      "title": "The Profits to Insider Trading:  A Performance-Evaluation Perspective",
+      "authors": [
+        "Leslie Jeng",
+        "Andrew Metrick",
+        "Richard Zeckhauser"
+      ],
+      "published": [
+        1999,
+        1
+      ],
+      "version": "report",
+      "utc": "2026-12-18T07:18:39.181811+00:00",
+      "source_hash": "7d80f5634e07b5cbe4917498a60f69f468a4591c2154922dce28abff7d23ba3a",
+      "references": [],
+      "evidence": "NBER abstract 1975-1996. Purchase portfolio from transaction time, not available to outsider before publication.",
+      "sample": "unresolved unless recorded in evidence",
+      "costs": "no trading result credited",
+      "timing": "method predates panel; use filing date lag"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.3386/w16454",
+      "url": "https://doi.org/10.3386/w16454",
+      "title": "Decoding Inside Information",
+      "authors": [
+        "Lauren Cohen",
+        "Christopher Malloy",
+        "Lukasz Pomorski"
+      ],
+      "published": [
+        2010,
+        10
+      ],
+      "version": "report",
+      "utc": "2026-12-18T07:18:39.367723+00:00",
+      "source_hash": "58b4480336564d0026a24ae3ac39938383abcbf88bd68adcaeb9befe464c28ee",
+      "references": [],
+      "evidence": "NBER abstract. Routine trades may dilute effects. Previous routine classifier failed coverage; no reopening.",
+      "sample": "unresolved unless recorded in evidence",
+      "costs": "no trading result credited",
+      "timing": "method predates panel; use filing date lag"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.2128127",
+      "url": "https://doi.org/10.2139/ssrn.2128127",
+      "title": "Insider Trading Patterns",
+      "authors": [
+        "Lee Biggerstaff",
+        "David C. Cicero",
+        "Modupe Babajide Wintoki"
+      ],
+      "published": [
+        2012
+      ],
+      "version": "posted-content",
+      "utc": "2026-12-18T07:18:39.502147+00:00",
+      "source_hash": "33f42ea293bdcb9445e6175671308f6917724003b69008f83d0ef75d39c5325d",
+      "references": [
+        "10.2308/accr.2010.85.2.419"
+      ],
+      "evidence": "SSRN abstract. Duration of trading strategies matters, not identified by a first public purchase.",
+      "sample": "unresolved unless recorded in evidence",
+      "costs": "no trading result credited",
+      "timing": "method predates panel; use filing date lag"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1108/mf-02-2013-0035",
+      "url": "https://doi.org/10.1108/mf-02-2013-0035",
+      "title": "Why are CFO insider trades more informative?",
+      "authors": [
+        "Heather S. Knewtson",
+        "John R. Nofsinger"
+      ],
+      "published": [
+        2014,
+        1,
+        7
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:18:39.682438+00:00",
+      "source_hash": "9a6237f0a621f604e0f0b695cd88740dc5278fa17e7c20746547b39e35f053a5",
+      "references": [
+        "10.1093/rfs/14.1.79",
+        "10.2308/accr.2010.85.2.419"
+      ],
+      "evidence": "Working paper abstract. Role asymmetry hypothesis. Officer titles missing here.",
+      "sample": "unresolved unless recorded in evidence",
+      "costs": "no trading result credited",
+      "timing": "method predates panel; use filing date lag"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 1431,
+        "utc": "2026-12-18T07:17:55.516002+00:00",
+        "id": 14759456,
+        "name": "sec-edgar/sec-edgar",
+        "url": "https://github.com/sec-edgar/sec-edgar",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "sha": "f36d94293e08873f2ca82b76570cb724c54fa288",
+      "file": "secedgar/cik_lookup.py",
+      "source_hash": "4d67380883955d44f90e7e88c8b93a7fa2618d0d6f454593ac3892c147a4050f",
+      "permalink": "https://github.com/sec-edgar/sec-edgar/blob/f36d94293e08873f2ca82b76570cb724c54fa288/secedgar/cik_lookup.py",
+      "file_update": "2024-07-20T02:40:38Z",
+      "change": "MAINT: Get CI working back to normal (#301)",
+      "role": "infrastructure: CIK lookup, live mappings unsuitable for historical joins",
+      "last_substantive_file_change": [
+        "eb5c3b8de8af70e8511f9e024cca89693cf7af1a",
+        "2024-01-28T19:15:15Z",
+        "Pass user agent to CIK lookup (#297)"
+      ],
+      "related": [],
+      "admission": {
+        "stars": 1431,
+        "utc": "2026-12-18T07:24:07.648636+00:00",
+        "id": 14759456,
+        "name": "sec-edgar/sec-edgar",
+        "url": "https://github.com/sec-edgar/sec-edgar",
+        "branch": "master",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 732,
+        "utc": "2026-12-18T07:17:56.091691+00:00",
+        "id": 162630779,
+        "name": "jadchaar/sec-edgar-downloader",
+        "url": "https://github.com/jadchaar/sec-edgar-downloader",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "sha": "15ebd0d538cd28145dffc87b5b6b88bcc579b655",
+      "file": "sec_edgar_downloader/_orchestrator.py",
+      "source_hash": "75990612e4774826378c06684189fd103b65363ef37f13a3f70d3b508a736f60",
+      "permalink": "https://github.com/jadchaar/sec-edgar-downloader/blob/15ebd0d538cd28145dffc87b5b6b88bcc579b655/sec_edgar_downloader/_orchestrator.py",
+      "file_update": "2024-07-26T04:49:02Z",
+      "change": "Add download option to skip accession numbers (#142)",
+      "role": "infrastructure: download orchestration and accession filtering",
+      "last_substantive_file_change": [
+        "15ebd0d538cd28145dffc87b5b6b88bcc579b655",
+        "2024-07-26T04:49:02Z",
+        "Add download option to skip accession numbers (#142)"
+      ],
+      "related": [],
+      "admission": {
+        "stars": 732,
+        "utc": "2026-12-18T07:24:08.005776+00:00",
+        "id": 162630779,
+        "name": "jadchaar/sec-edgar-downloader",
+        "url": "https://github.com/jadchaar/sec-edgar-downloader",
+        "branch": "master",
+        "license": "MIT"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 2979,
+        "utc": "2026-12-18T07:17:56.727088+00:00",
+        "id": 581872397,
+        "name": "dgunning/edgartools",
+        "url": "https://github.com/dgunning/edgartools",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "sha": "6c0be08203a180224afe8f01a9bdf75c3931851d",
+      "file": "edgar/ownership/core.py",
+      "source_hash": "e6681a7b2b4c4dc3bb5fba005c70540d24986aaea1a9c4fc99390646d7ce3851",
+      "permalink": "https://github.com/dgunning/edgartools/blob/6c0be08203a180224afe8f01a9bdf75c3931851d/edgar/ownership/core.py",
+      "file_update": "2026-09-28T23:00:26Z",
+      "change": "fix: handle pandas extension dtypes in ownership calculations (#1377)",
+      "role": "infrastructure: ownership and transaction code translation",
+      "last_substantive_file_change": [
+        "6c0be08203a180224afe8f01a9bdf75c3931851d",
+        "2026-09-28T23:00:26Z",
+        "fix: handle pandas extension dtypes in ownership calculations (#1377)"
+      ],
+      "related": [],
+      "admission": {
+        "stars": 2979,
+        "utc": "2026-12-18T07:24:08.413818+00:00",
+        "id": 581872397,
+        "name": "dgunning/edgartools",
+        "url": "https://github.com/dgunning/edgartools",
+        "branch": "main",
+        "license": "MIT"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 357,
+        "utc": "2026-12-18T07:17:57.417319+00:00",
+        "id": 20707618,
+        "name": "edgarminers/python-edgar",
+        "url": "https://github.com/edgarminers/python-edgar",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "sha": "4c23009317e76e3486994a2bea4f912821ca5aa0",
+      "file": "edgar/main.py",
+      "source_hash": "8e8c56cef1fe92b67cddf534b39db0ff4255319cfe863b436a649c5c61c1ba19",
+      "permalink": "https://github.com/edgarminers/python-edgar/blob/4c23009317e76e3486994a2bea4f912821ca5aa0/edgar/main.py",
+      "file_update": "2021-08-13T06:03:31Z",
+      "change": "Handle 403 from SEC (#22)",
+      "role": "infrastructure: quarterly EDGAR indexes",
+      "last_substantive_file_change": [
+        "4c23009317e76e3486994a2bea4f912821ca5aa0",
+        "2021-08-13T06:03:31Z",
+        "Handle 403 from SEC (#22)"
+      ],
+      "related": [],
+      "admission": {
+        "stars": 357,
+        "utc": "2026-12-18T07:24:08.726481+00:00",
+        "id": 20707618,
+        "name": "edgarminers/python-edgar",
+        "url": "https://github.com/edgarminers/python-edgar",
+        "branch": "master",
+        "license": "MIT"
+      }
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 327,
+        "utc": "2026-12-18T07:17:58.114505+00:00",
+        "id": 376328272,
+        "name": "SEC-API-io/sec-api-python",
+        "url": "https://github.com/SEC-API-io/sec-api-python",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "sha": "d376d8b93d2ac43eb89ef55fbe504fa57bacfc91",
+      "file": "sec_api/index.py",
+      "source_hash": "85a1a51e636371ff5a9e067e241afc78e42c3a3dcd242d8d1b71db7ee98dcc60",
+      "permalink": "https://github.com/SEC-API-io/sec-api-python/blob/d376d8b93d2ac43eb89ef55fbe504fa57bacfc91/sec_api/index.py",
+      "file_update": "2026-04-09T11:46:14Z",
+      "change": "Add Datasets class, DownloadApi, and bulk dataset download/sync support",
+      "role": "infrastructure: filing metadata and search",
+      "last_substantive_file_change": [
+        "d376d8b93d2ac43eb89ef55fbe504fa57bacfc91",
+        "2026-04-09T11:46:14Z",
+        "Add Datasets class, DownloadApi, and bulk dataset download/sync suppor"
+      ],
+      "related": [],
+      "admission": {
+        "stars": 327,
+        "utc": "2026-12-18T07:24:09.018552+00:00",
+        "id": 376328272,
+        "name": "SEC-API-io/sec-api-python",
+        "url": "https://github.com/SEC-API-io/sec-api-python",
+        "branch": "master",
+        "license": "MIT"
+      }
+    }
+  ],
+  "ideas": {
+    "purchase": [
+      "10.2308/accr.2010.85.2.419",
+      "10.3386/w6913"
+    ]
+  }
+}

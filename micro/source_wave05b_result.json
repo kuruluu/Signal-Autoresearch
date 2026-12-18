@@ -1,0 +1,142 @@
+{
+  "wave": "w05b",
+  "hash": "2728de38c1e8236bbe523e246c77d652c86c2f0095265c47d2464a8255bff95c",
+  "code": "19b5bf77c5ee8e041175ff0f57c8c9b06722da6a07421221718347d40397d02d",
+  "tasks": {
+    "N.sources1.w05b.purchase.propose": {
+      "state": "done",
+      "result": {
+        "status": "registered",
+        "advice": "aligned",
+        "proposal": {
+          "direction": "increases",
+          "mechanism": "Officer/director buying signals positive private information, attracting buyers after disclosure.",
+          "confound": "Sector-wide news or earnings announcements coinciding with the Form 4 filing.",
+          "falsification": "Reject if the signed peer win score is not +0.05 in any annual test period."
+        },
+        "spec": {
+          "wave": "2728de38c1e8236bbe523e246c77d652c86c2f0095265c47d2464a8255bff95c",
+          "code": "19b5bf77c5ee8e041175ff0f57c8c9b06722da6a07421221718347d40397d02d",
+          "version": "5b",
+          "sources": [
+            "c4db7885041b5f6718baaf1fa205fc2b3c7d2042e8ebe65ed368f916e7ea94b4",
+            "7d80f5634e07b5cbe4917498a60f69f468a4591c2154922dce28abff7d23ba3a"
+          ],
+          "sign": "positive signed peer wins",
+          "plan": "Fixed 2022 and 2023 SEC mirror digest 61c7217e30de71b2955d1b423da41c3493397c19ee23d59c254d83dc1b563058. Viewed annual stock\ncohorts intersect unique CIK candidates in 2018 mapping, alphabetic filing\nsymbol, direct positive common/ordinary purchases by single officer/director\nwithin 7 days, no swaps. Collapse by issuer and day. Skip ten sessions after\naccepted event. First full trading day strictly after filing at 20 ET.\nSame-sector three nearest peers by equal-weight percentile ranks of 5/20\nday return, prior 20-day risk and dollar volume. Require 252 bars, $5 close,\n$1m trailing ADV, no known structural action in 21 sessions. Exclude other\npurchase names in previous ten sessions. Activity diagnostic is decision-day\nlog share volume vs preceding 20 days, less peer mean. Primary is signed\nwin vs each peer over next open to open five sessions later incl cash.\nUnknown comparisons count as losses. Equal date weights. One session delay\nand raw price sensitivity. Each year >=75 events, >=40 issuers, >=50 dates,\n>=95% pairs resolved, mean win score >=.05, both halves, best three dates\nremoved, each issuer omitted and both sensitivities positive. One-sided\ncentered circular 10-session blocks over full calendar with empty sessions,\n5000 draws seed 5051, p x2 <=.05. Diagnostic only. No orders or promotion.\nCorrection w05b: require positive finite decision volume and positive mean\nprior volume and finite positive prices. V1 stopped on log zero before\nany aggregate was published. Keep original hypotheses and gates."
+        },
+        "registration": "b1c5376c213010eb0113d20c575d00d213b2e2e509a74f1696738b24695fc531",
+        "packet": "4945812235ca1a5026600f890de475f910eba1dd1e4d96cec0b6176426122282",
+        "reason": "fixed literature mechanism, no model-selected sign"
+      },
+      "error": null
+    },
+    "N.sources1.w05b.purchase.score": {
+      "state": "done",
+      "result": {
+        "status": "awaiting replay",
+        "registration": "b1c5376c213010eb0113d20c575d00d213b2e2e509a74f1696738b24695fc531",
+        "scores": {
+          "2022": {
+            "n": 182,
+            "issuers": 111,
+            "dates": 121,
+            "coverage": 1.0,
+            "activity": 0.03842642320518794,
+            "gain": 0.06795224977043159,
+            "halves": [
+              0.0983606557377049,
+              0.03703703703703702
+            ],
+            "omit": 0.046685340802987856,
+            "trim": 0.04425612052730699,
+            "delayed": -0.006887052341597799,
+            "raw": 0.06703397612488521,
+            "adjusted_p": 0.1843631273745251,
+            "resolved_mean_spread": 0.0027078615901196634,
+            "passed": false
+          },
+          "2023": {
+            "n": 168,
+            "issuers": 96,
+            "dates": 107,
+            "coverage": 1.0,
+            "activity": 0.02966048127134254,
+            "gain": -0.10955347871235721,
+            "halves": [
+              -0.1718106995884774,
+              -0.046121593291404604
+            ],
+            "omit": -0.12328042328042328,
+            "trim": -0.14155982905982906,
+            "delayed": -0.053478712357217024,
+            "raw": -0.10747663551401869,
+            "adjusted_p": 1.0,
+            "resolved_mean_spread": -0.003566826220211828,
+            "passed": false
+          }
+        },
+        "verified": false,
+        "controls": "cutoff, missing, null and planted passed",
+        "promotion": false
+      },
+      "error": null
+    },
+    "N.sources1.w05b.purchase.verify": {
+      "state": "done",
+      "result": {
+        "status": "failed transfer",
+        "registration": "b1c5376c213010eb0113d20c575d00d213b2e2e509a74f1696738b24695fc531",
+        "scores": {
+          "2022": {
+            "n": 182,
+            "issuers": 111,
+            "dates": 121,
+            "coverage": 1.0,
+            "activity": 0.03842642320518794,
+            "gain": 0.06795224977043159,
+            "halves": [
+              0.0983606557377049,
+              0.03703703703703702
+            ],
+            "omit": 0.046685340802987856,
+            "trim": 0.04425612052730699,
+            "delayed": -0.006887052341597799,
+            "raw": 0.06703397612488521,
+            "adjusted_p": 0.1843631273745251,
+            "resolved_mean_spread": 0.0027078615901196634,
+            "passed": false
+          },
+          "2023": {
+            "n": 168,
+            "issuers": 96,
+            "dates": 107,
+            "coverage": 1.0,
+            "activity": 0.02966048127134254,
+            "gain": -0.10955347871235721,
+            "halves": [
+              -0.1718106995884774,
+              -0.046121593291404604
+            ],
+            "omit": -0.12328042328042328,
+            "trim": -0.14155982905982906,
+            "delayed": -0.053478712357217024,
+            "raw": -0.10747663551401869,
+            "adjusted_p": 1.0,
+            "resolved_mean_spread": -0.003566826220211828,
+            "passed": false
+          }
+        },
+        "verified": true,
+        "controls": "cutoff, missing, null and planted passed",
+        "promotion": false
+      },
+      "error": null
+    }
+  },
+  "calls": [],
+  "reviews": [
+    2115,
+    2118
+  ]
+}

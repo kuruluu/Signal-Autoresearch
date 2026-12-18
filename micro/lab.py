@@ -284,7 +284,7 @@ def review_evidence(rows):
                 subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
             if key.startswith("N.sources1.") and "proposal" in result:
                 proposal=result["proposal"]
-                subset.update(sign=proposal["direction"],criterion=("conditional rank IC >=.01 per year plus robustness gates" if key.startswith(("N.sources1.w03.","N.sources1.w04.")) else ">=1% lower MSE per period plus registered robustness gates"),model_check=proposal["falsification"][:110])
+                subset.update(sign=proposal["direction"],criterion=("signed peer wins >=.05 each year plus robustness gates" if key.startswith(("N.sources1.w05.","N.sources1.w05b.")) else "conditional rank IC >=.01 per year plus robustness gates" if key.startswith(("N.sources1.w03.","N.sources1.w04.")) else ">=1% lower MSE per period plus registered robustness gates"),model_check=proposal["falsification"][:110])
             if key.startswith(("N.discovery1.","N.discovery2.","N.sources1.")):
                 subset.update({k:result[k] for k in ("anchor","partner","sign","pair","gains","verified") if k in result})
                 if "scores" in result:
@@ -293,6 +293,9 @@ def review_evidence(rows):
                         subset["lower_rank_IC"]=subset.pop("gain")
                         metric="lag" if key.startswith("N.sources1.w04.") else "median_gamma"
                         subset[metric]={k:v[metric] for k,v in result["scores"].items()}
+                    if key.startswith(("N.sources1.w05.","N.sources1.w05b.")):
+                        subset["signed_peer_win"]=subset.pop("gain")
+                        subset["activity"]={k:v["activity"] for k,v in result["scores"].items()}
                     if key.startswith("N.sources1.w02."):
                         subset["coverage_pass"]={k:v["coverage_ok"] for k,v in result["scores"].items()}
                         subset["note"]="Gain measures prediction only. Coverage measures usable rows."

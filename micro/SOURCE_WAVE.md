@@ -119,3 +119,45 @@ the separately frozen design irrespective of advisory prose. Offline replay
 via source_report.py replay source_wave04.json source_wave04_result.json in
 a guarded idle slot. No automatic deployment. A passing result would still
 need individual security influence, vintage audit and portfolio review.
+
+## Wave 05
+
+Six paper records, including the prior routine-insider study. Five verified
+EDGAR libraries are infrastructure only. Never use a present-day ticker lookup
+as historical identity evidence. Review and source links in source_wave05.json.
+
+[Brochet](https://doi.org/10.2308/accr.2010.85.2.419) motivates separate filing
+activity and post-disclosure return tests. The archive has no pre-reform panel.
+[Jeng et al.](https://www.nber.org/papers/w6913) start at transaction time.
+An outsider cannot assume those prices. [Cohen et al.](https://www.nber.org/papers/w16454)
+distinguish routine trading. Preserve the previous 11-issuer coverage failure.
+This wave has no routine classification. It tests all qualifying direct
+purchases by officers or directors, so administrative trades may dilute effects.
+
+Only use existing SEC mirror extracts and local identifier mapping in the
+guarded slot. The 2018 schedule map is a candidate match. Historical filing
+symbols must also match an eligible stock. One symbol per security does not
+guarantee historical identity, and a P code can include private transactions.
+No acceptance timestamps. The first decision follows one full session.
+Missing or amended forms do not change older decisions. Event screening
+uses original non-derivative purchase rows and ignores later amendments.
+Issuer matches are provisional. No trading or strategy endorsement.
+
+Run form4_source.py in the guarded idle slot to build the local cache, then
+check_purchase.py --extract for the pinned cache comparison. Only a digest
+and aggregate counts leave local state. Source admission uses source_five.py.
+A new data revision needs a separate registration. Source report replay uses
+the same frozen inputs with independent rank and dividend arithmetic.
+Activity is the matched log-volume difference on decision day and does not
+measure exact announcement-time response. Signed wins give one point per
+peer beaten and minus one per loss or missing outcome. Equal date weighting,
+ten-session calendar blocks, no raw trade histories for forecasts.
+
+Correction w05b. The w05 scorer stopped at log zero in a candidate peer.
+The failure and all attempts are retained. No aggregate from w05 was
+published. The registered w05b amendment requires valid positive volume
+inputs and prices. It references the prior cards and original proposal,
+with no new source votes or inference calls. Run source_five_b.py for
+idempotent amendment admission. Replay the corrected result using
+source_report.py replay source_wave05b.json source_wave05b_result.json
+in a guarded idle slot. Neither batch creates orders.

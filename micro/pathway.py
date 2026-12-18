@@ -146,6 +146,12 @@ def compact(facts):
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
     if stage=="sources1":
+        if source=="w05b":
+            import source_five_b
+            return source_five_b.execute(db,key,p,ask)
+        if source=="w05":
+            import source_five
+            return source_five.execute(db,key,p,ask)
         if source=="w04":
             import source_four
             return source_four.execute(db,key,p,ask)

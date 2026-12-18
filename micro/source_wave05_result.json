@@ -1,0 +1,51 @@
+{
+  "wave": "w05",
+  "hash": "40fbf8601f732c903c5ffd166390fe4e0807dc262058921c51b0008a82ab3973",
+  "code": "1c068d2fd7f403c114ad26564800c600fbf1fd1b4717632447bca2c021abca09",
+  "tasks": {
+    "N.sources1.w05.purchase.propose": {
+      "state": "done",
+      "result": {
+        "status": "registered",
+        "advice": "aligned",
+        "proposal": {
+          "direction": "increases",
+          "mechanism": "Officer/director buying signals positive private information, attracting buyers after disclosure.",
+          "confound": "Sector-wide news or earnings announcements coinciding with the Form 4 filing.",
+          "falsification": "Reject if the signed peer win score is not +0.05 in any annual test period."
+        },
+        "spec": {
+          "wave": "40fbf8601f732c903c5ffd166390fe4e0807dc262058921c51b0008a82ab3973",
+          "code": "1c068d2fd7f403c114ad26564800c600fbf1fd1b4717632447bca2c021abca09",
+          "version": 5,
+          "sources": [
+            "c4db7885041b5f6718baaf1fa205fc2b3c7d2042e8ebe65ed368f916e7ea94b4",
+            "7d80f5634e07b5cbe4917498a60f69f468a4591c2154922dce28abff7d23ba3a"
+          ],
+          "sign": "positive signed peer wins",
+          "plan": "Fixed 2022 and 2023 SEC mirror digest 61c7217e30de71b2955d1b423da41c3493397c19ee23d59c254d83dc1b563058. Viewed annual stock\ncohorts intersect unique CIK candidates in 2018 mapping, alphabetic filing\nsymbol, direct positive common/ordinary purchases by single officer/director\nwithin 7 days, no swaps. Collapse by issuer and day. Skip ten sessions after\naccepted event. First full trading day strictly after filing at 20 ET.\nSame-sector three nearest peers by equal-weight percentile ranks of 5/20\nday return, prior 20-day risk and dollar volume. Require 252 bars, $5 close,\n$1m trailing ADV, no known structural action in 21 sessions. Exclude other\npurchase names in previous ten sessions. Activity diagnostic is decision-day\nlog share volume vs preceding 20 days, less peer mean. Primary is signed\nwin vs each peer over next open to open five sessions later incl cash.\nUnknown comparisons count as losses. Equal date weights. One session delay\nand raw price sensitivity. Each year >=75 events, >=40 issuers, >=50 dates,\n>=95% pairs resolved, mean win score >=.05, both halves, best three dates\nremoved, each issuer omitted and both sensitivities positive. One-sided\ncentered circular 10-session blocks over full calendar with empty sessions,\n5000 draws seed 5051, p x2 <=.05. Diagnostic only. No orders or promotion."
+        },
+        "registration": "c2e7df7c9857a7e8f82e02a6d3873e8556775da901e64f3cef12b488990570c5",
+        "packet": "4945812235ca1a5026600f890de475f910eba1dd1e4d96cec0b6176426122282",
+        "reason": "fixed literature mechanism, no model-selected sign"
+      },
+      "error": null
+    },
+    "N.sources1.w05.purchase.score": {
+      "state": "failed",
+      "result": {},
+      "error": "ValueError"
+    }
+  },
+  "calls": [
+    [
+      "N.sources1.w05.purchase.propose",
+      1797578792.0703304,
+      85,
+      1
+    ]
+  ],
+  "reviews": [
+    2115
+  ]
+}
