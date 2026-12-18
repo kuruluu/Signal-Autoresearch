@@ -224,3 +224,22 @@ solvers agree and future-label perturbation passed. These are
 viewed observations. No ranking, promotion or trading. Next isolate
 sector exposure with a matched equal-weight control and compare
 paired weekly differences with uncertainty before interpreting alpha.
+
+Equal sector control checkpoint. Identical buffered sizing and schedule.
+Core minus equal CAGR +1.58/+0.52/-1.88 percentage points at 0/5/15 bp.
+At 5 bp, 1312 vs 34 fills. $735 zero-cost advantage fell to $239.
+Paired 8-week block 95% interval -2.95 to +4.22 points at 5 bp.
+First half -0.35 and second +1.21 points. No promotion. All six local
+ledgers reconciled. First audit attempt used a 2D verifier on 3D data
+and failed before simulation. Per-input ranks agree exactly and frozen
+core replay was identical. Next investigate forecast persistence and
+weight drift to motivate a single turnover control before retesting.
+
+Sector persistence checkpoint. Adjacent rank correlation .377 but
+next-return rank correlation .073 fresh vs -.009 one week stale.
+A synthetic reversal caught false ties from floating arithmetic before
+simulation. Exact half-rank units passed. Both prior books reproduced
+and nine ledgers reconciled. At 5 bp turnover fell 34.8% but CAGR fell
+1.00 point versus core. Blend also lagged equal by .48 point and failed
+the stress criterion. Retire smoothing on this window. Avoid optimizing
+lag length. Check pending independent source hypotheses next.
