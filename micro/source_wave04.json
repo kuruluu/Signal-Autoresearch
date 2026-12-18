@@ -1,0 +1,408 @@
+{
+  "wave": "w04",
+  "search": {
+    "utc": "2026-12-18T07:05:06.627038+00:00",
+    "queries": {
+      "alphalens": [
+        "quantopian/alphalens",
+        "popbo/alphas",
+        "GenjiYin/alphalens_modify",
+        "hugo2046/streamlit_alphalens",
+        "zer0quant/zer0factor"
+      ],
+      "zipline backtesting": [],
+      "qlib quantitative": [
+        "UFund-Me/Qbot"
+      ],
+      "financial machine learning": [
+        "firmai/financial-machine-learning",
+        "jjakimoto/finance_ml",
+        "JackBrady/Financial-Machine-Learning",
+        "Finance-781/FinML",
+        "Rachnog/Advanced-Deep-Trading",
+        "BlackArbsCEO/Adv_Fin_ML_Exercises",
+        "fernandodelacalle/adv-financial-ml-marcos-exercises",
+        "mmargenot/machine-learning-market-maker",
+        "boyboi86/AFML",
+        "JannesKlaas/MLiFC",
+        "jo-cho/Technical_Analysis_and_Feature_Engineering",
+        "gbencke/pyAstroTrader",
+        "evelyyyyynnnnn/3.0-Financial-Ai-Systems",
+        "financial-astrology-research/financial-astrology-stats",
+        "manujajay/machinelearning4finance"
+      ],
+      "portfolio backtest language:R": [],
+      "vectorbt": [
+        "polakowo/vectorbt",
+        "marketcalls/vectorbt-backtesting-skills",
+        "woung717/backtest-manager-vscode",
+        "OnePunchMonk/AgentQuant"
+      ],
+      "lead lag industry returns cross predictability": [
+        "10.2139/ssrn.3777064",
+        "10.1093/revfin/hhm003",
+        "10.2139/ssrn.4505004",
+        "10.2139/ssrn.463005",
+        "10.1111/irfi.12426",
+        "10.1080/00036840802360260",
+        "10.2139/ssrn.675441",
+        "10.1002/1099-131x(200103)20:2<145::aid-for787>3.0.co;2-5",
+        "10.2139/ssrn.6811380",
+        "10.1111/j.1540-6261.2010.01578.x"
+      ],
+      "information diffusion industry momentum slow stocks": [
+        "10.2139/ssrn.2339711",
+        "10.1016/j.jbankfin.2016.11.010",
+        "10.2139/ssrn.2311756",
+        "10.1016/j.iref.2026.105679",
+        "10.1080/15427560.2015.1095757",
+        "10.2139/ssrn.3695892",
+        "10.2139/ssrn.423987",
+        "10.1016/j.pacfin.2016.05.015",
+        "10.1111/j.1354-7798.2005.00286.x",
+        "10.1177/13548166261444769"
+      ],
+      "weekly stock returns lead lag trading volume": [
+        "10.2139/ssrn.2146532",
+        "10.1016/j.ememar.2009.06.001",
+        "10.2139/ssrn.6811380",
+        "10.1057/palgrave.crr.1540092",
+        "10.1177/2277975213507835",
+        "10.1016/j.intfin.2006.10.001",
+        "10.1016/j.irfa.2021.101923",
+        "10.2307/2118454",
+        "10.1080/09603100110053317",
+        "10.14711/thesis-b603970"
+      ]
+    },
+    "blocked": {}
+  },
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.1111/0022-1082.00231",
+      "url": "https://doi.org/10.1111/0022-1082.00231",
+      "title": "Trading Volume and Cross\u2010Autocorrelations in Stock Returns",
+      "authors": [
+        "Tarun Chordia",
+        "Bhaskaran Swaminathan"
+      ],
+      "published": [
+        2000,
+        4
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:05:54.710694+00:00",
+      "source_hash": "ad47897aeb8fef8db0ad65fce2eef6f322a21ef9a5ec108c1574a204e34654d9",
+      "references": [
+        "10.1093/rfs/3.2.175"
+      ],
+      "evidence": "Paper excerpt. Volume-conditioned cross-autocorrelations. Overlaps earlier leader diffusion proxy.",
+      "sample": "See method audit if available, otherwise unresolved",
+      "costs": "no execution evidence credited",
+      "timing": "published before evaluation, all returns viewed"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1111/j.1540-6261.2008.01379.x",
+      "url": "https://doi.org/10.1111/j.1540-6261.2008.01379.x",
+      "title": "Economic Links and Predictable Returns",
+      "authors": [
+        "LAUREN COHEN",
+        "ANDREA FRAZZINI"
+      ],
+      "published": [
+        2008,
+        7,
+        19
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:05:55.009155+00:00",
+      "source_hash": "2521a4d7bbe47e48fdcf0df0816fc50b8c3238ef715d69498e969e5a0e5cfcab",
+      "references": [
+        "10.1016/j.jfineco.2005.09.010",
+        "10.1093/revfin/hhm003",
+        "10.1093/rfs/3.2.175",
+        "10.1093/rfs/hhi023",
+        "10.1111/0022-1082.00231"
+      ],
+      "evidence": "Paper excerpt. Customer links and delayed reaction. Blocked on point-in-time supplier links.",
+      "sample": "See method audit if available, otherwise unresolved",
+      "costs": "no execution evidence credited",
+      "timing": "published before evaluation, all returns viewed"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1093/rfs/hhi023",
+      "url": "https://doi.org/10.1093/rfs/hhi023",
+      "title": "Market Frictions, Price Delay, and the Cross-Section of Expected Returns",
+      "authors": [
+        "Kewei Hou",
+        "Tobias J. Moskowitz"
+      ],
+      "published": [
+        2005
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:05:55.147033+00:00",
+      "source_hash": "bf05e542883dd9e2d9f0dffd9be9e246e561d70852c27fcdb6eb6445c6d49fa0",
+      "references": [
+        "10.1093/rfs/3.2.175",
+        "10.1111/0022-1082.00231"
+      ],
+      "evidence": "Published method section. Weekly Wednesday regression with contemporaneous and four market lags over a year. Revisit P165 mechanism only. No re-test of long-run delay premium.",
+      "sample": "See method audit if available, otherwise unresolved",
+      "costs": "no execution evidence credited",
+      "timing": "published before evaluation, all returns viewed"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1093/rfs/3.2.175",
+      "url": "https://doi.org/10.1093/rfs/3.2.175",
+      "title": "When Are Contrarian Profits Due to Stock Market Overreaction?",
+      "authors": [
+        "Andrew W. Lo",
+        "A. Craig MacKinlay"
+      ],
+      "published": [
+        1990,
+        4
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:05:55.283613+00:00",
+      "source_hash": "d8c4de67f6596b9a2fe67c66d91a5157ac873c9531033a53691948009071c787",
+      "references": [],
+      "evidence": "Paper excerpt. Contrarian gains can reflect cross-security lag effects. Compare own reversal.",
+      "sample": "See method audit if available, otherwise unresolved",
+      "costs": "no execution evidence credited",
+      "timing": "published before evaluation, all returns viewed"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1093/revfin/hhm003",
+      "url": "https://doi.org/10.1093/revfin/hhm003",
+      "title": "Industry Information Diffusion and the Lead-lag Effect in Stock Returns",
+      "authors": [
+        "Kewei Hou"
+      ],
+      "published": [
+        2007,
+        1,
+        22
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:06:10.251966+00:00",
+      "source_hash": "e14b0c238c27392031bafe7cccfe9e5e7c7db859fab3132f7a4baeec82cc4943",
+      "references": [
+        "10.1093/rfs/3.2.175",
+        "10.1093/rfs/hhi023",
+        "10.1111/0022-1082.00231"
+      ],
+      "evidence": "Working paper abstract. Intra-industry information diffusion. Link SSRN 463005 and earlier LEADER_DIFFUSION.md. Retain failed prior transfer.",
+      "sample": "See method audit if available, otherwise unresolved",
+      "costs": "no execution evidence credited",
+      "timing": "published before evaluation, all returns viewed"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1016/j.jfineco.2005.09.010",
+      "url": "https://doi.org/10.1016/j.jfineco.2005.09.010",
+      "title": "Do industries lead stock markets?",
+      "authors": [
+        "Harrison Hong",
+        "Walter Torous",
+        "Rossen Valkanov"
+      ],
+      "published": [
+        2007,
+        2
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-18T07:07:21.391998+00:00",
+      "source_hash": "05ebd7af1fadabd41200065bf34b507a8dcd3b55218641c3bd73d25fcc109357",
+      "references": [
+        "10.1093/rfs/3.2.175"
+      ],
+      "evidence": "Abstract. Industry portfolios as market predictors. Different target, reserve for separately registered study.",
+      "sample": "See method audit if available, otherwise unresolved",
+      "costs": "no execution evidence credited",
+      "timing": "published before evaluation, all returns viewed"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 4545,
+        "utc": "2026-12-18T07:05:18.082170+00:00",
+        "id": 60379729,
+        "name": "quantopian/alphalens",
+        "url": "https://github.com/quantopian/alphalens",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "sha": "32cfed87e826ff62f00cf1194c77bc67c52b541b",
+      "file": "alphalens/performance.py",
+      "source_hash": "b4e4d72d0f1fa8da6de5699136c5e1ca47b611cabcfd25ef50d6196e56d10b5f",
+      "permalink": "https://github.com/quantopian/alphalens/blob/32cfed87e826ff62f00cf1194c77bc67c52b541b/alphalens/performance.py",
+      "file_update": "2020-04-27T14:50:34Z",
+      "change": "MAINT: Test fixes + miscellaneous cleanup",
+      "admission": {
+        "stars": 4545,
+        "utc": "2026-12-18T07:09:36.815758+00:00",
+        "id": 60379729,
+        "name": "quantopian/alphalens",
+        "url": "https://github.com/quantopian/alphalens",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "last_substantive_file_change": [
+        "7eda0a414c976811558609364d4fd0a439f4ec3c",
+        "2020-03-10T17:58:12Z",
+        "Performance improvements and other changes."
+      ],
+      "role": "factor_information_coefficient, Spearman ranking infrastructure",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 20325,
+        "utc": "2026-12-18T07:05:18.965680+00:00",
+        "id": 6297520,
+        "name": "quantopian/zipline",
+        "url": "https://github.com/quantopian/zipline",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "sha": "6181b089d53379fddfc6c526e053b3ee5f7f95fa",
+      "file": "zipline/finance/slippage.py",
+      "source_hash": "7e102b5db39948073201c2fbc2842537b0a1e23aa7b903c216c48389be3c8cc0",
+      "permalink": "https://github.com/quantopian/zipline/blob/6181b089d53379fddfc6c526e053b3ee5f7f95fa/zipline/finance/slippage.py",
+      "file_update": "2019-07-23T13:42:10Z",
+      "change": "DOC: More docs updates.",
+      "admission": {
+        "stars": 20325,
+        "utc": "2026-12-18T07:09:37.126294+00:00",
+        "id": 6297520,
+        "name": "quantopian/zipline",
+        "url": "https://github.com/quantopian/zipline",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "last_substantive_file_change": [
+        "1f50b1b0d3b4f1a43b22a111196467b34b4c0971",
+        "2018-02-26T22:48:14Z",
+        "ENH: new risk metrics API"
+      ],
+      "role": "VolumeShareSlippage quadratic participation impact",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 51151,
+        "utc": "2026-12-18T07:05:19.800825+00:00",
+        "id": 287463830,
+        "name": "microsoft/qlib",
+        "url": "https://github.com/microsoft/qlib",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "sha": "a7d5a9b500de5df053e32abf00f6a679546636eb",
+      "file": "qlib/contrib/data/loader.py",
+      "source_hash": "814b7f7ab3d418ae3c87ce352220080b239eba2670eac9e38376b794be4075cb",
+      "permalink": "https://github.com/microsoft/qlib/blob/a7d5a9b500de5df053e32abf00f6a679546636eb/qlib/contrib/data/loader.py",
+      "file_update": "2024-07-05T07:44:16Z",
+      "change": "Nested data loader (#1822)",
+      "admission": {
+        "stars": 51151,
+        "utc": "2026-12-18T07:09:37.415626+00:00",
+        "id": 287463830,
+        "name": "microsoft/qlib",
+        "url": "https://github.com/microsoft/qlib",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "last_substantive_file_change": [
+        "a7d5a9b500de5df053e32abf00f6a679546636eb",
+        "2024-07-05T07:44:16Z",
+        "Nested data loader (#1822)"
+      ],
+      "role": "VSTD and WVMA rolling features",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 10201,
+        "utc": "2026-12-18T07:05:21.059020+00:00",
+        "id": 110684325,
+        "name": "polakowo/vectorbt",
+        "url": "https://github.com/polakowo/vectorbt",
+        "branch": "master",
+        "license": "NOASSERTION"
+      },
+      "sha": "42806997265395da9f684dbff76d7678f69ffc03",
+      "file": "vectorbt/portfolio/base.py",
+      "source_hash": "2fa60e4b4d6b58a8e720ff300e0587391a028ca9fc6e8a2b6529aa3d2321ec13",
+      "permalink": "https://github.com/polakowo/vectorbt/blob/42806997265395da9f684dbff76d7678f69ffc03/vectorbt/portfolio/base.py",
+      "file_update": "2026-11-11T17:28:23Z",
+      "change": "fix(portfolio): divide gross exposure by portfolio value (#903)",
+      "admission": {
+        "stars": 10201,
+        "utc": "2026-12-18T07:09:37.707969+00:00",
+        "id": 110684325,
+        "name": "polakowo/vectorbt",
+        "url": "https://github.com/polakowo/vectorbt",
+        "branch": "master",
+        "license": "NOASSERTION"
+      },
+      "last_substantive_file_change": [
+        "42806997265395da9f684dbff76d7678f69ffc03",
+        "2026-11-11T17:28:23Z",
+        "fix(portfolio): divide gross exposure by portfolio value (#903)"
+      ],
+      "role": "from_signals portfolio simulation, license unresolved",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 3057,
+        "utc": "2026-12-18T07:05:21.874439+00:00",
+        "id": 21006723,
+        "name": "pmorissette/bt",
+        "url": "https://github.com/pmorissette/bt",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "sha": "eaf0c80b8aec32dd09ebc4663fc5ea6e959f96be",
+      "file": "bt/algos.py",
+      "source_hash": "7e83b32c7a9865ec6488427de946f0fb9883d1f6afeadff71f4d09ea2900c561",
+      "permalink": "https://github.com/pmorissette/bt/blob/eaf0c80b8aec32dd09ebc4663fc5ea6e959f96be/bt/algos.py",
+      "file_update": "2026-12-16T18:05:43Z",
+      "change": "Skip empty trade frames in daily tax runs",
+      "admission": {
+        "stars": 3057,
+        "utc": "2026-12-18T07:09:37.985820+00:00",
+        "id": 21006723,
+        "name": "pmorissette/bt",
+        "url": "https://github.com/pmorissette/bt",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "last_substantive_file_change": [
+        "eaf0c80b8aec32dd09ebc4663fc5ea6e959f96be",
+        "2026-12-16T18:05:43Z",
+        "Skip empty trade frames in daily tax runs"
+      ],
+      "role": "WeighEqually portfolio construction",
+      "related": []
+    }
+  ],
+  "ideas": {
+    "lagbeta": [
+      "10.1093/rfs/hhi023",
+      "10.1093/rfs/3.2.175"
+    ]
+  }
+}

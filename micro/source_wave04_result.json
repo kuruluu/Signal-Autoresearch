@@ -1,0 +1,152 @@
+{
+  "wave": "w04",
+  "hash": "e35414b75c43dc67fd12ec2a378ac77d122f3593809eeb66cf644b75d6cab556",
+  "code": "1fc936b59133855b6470c5e89593715544b61a7445385a90bcec219a963b811c",
+  "tasks": {
+    "N.sources1.w04.lagbeta.propose": {
+      "state": "done",
+      "result": {
+        "status": "registered",
+        "advice": "aligned",
+        "proposal": {
+          "direction": "increases",
+          "mechanism": "delayed reaction to market news",
+          "confound": "own reversal",
+          "falsification": "conditional IC below 0.01"
+        },
+        "spec": {
+          "wave": "e35414b75c43dc67fd12ec2a378ac77d122f3593809eeb66cf644b75d6cab556",
+          "code": "1fc936b59133855b6470c5e89593715544b61a7445385a90bcec219a963b811c",
+          "version": 4,
+          "sources": [
+            "bf05e542883dd9e2d9f0dffd9be9e246e561d70852c27fcdb6eb6445c6d49fa0",
+            "d8c4de67f6596b9a2fe67c66d91a5157ac873c9531033a53691948009071c787"
+          ],
+          "sign": "positive rank slope for signed market lag",
+          "plan": "Viewed 2022 and 2023 separately. Pinned stock panel grid every five\nsessions from Jan 3, 20:00 ET. Require 252 continuous bars, existing liquidity\nfilters, no known structural break across 250 sessions and >=16 peers.\nFit 45 weekly raw close returns on constant plus same-week and four lagged\nSPY returns, last training week ends t-5. Predict relative catch-up using\nfirst lag slope times latest five-session SPY return. Positive rank expected.\nWithin sector remove ranked current beta (also spans beta times SPY return),\nlag-explanatory R2 fraction, own 5 and 20 day returns, prior 20-day volatility\nand mean dollar volume. Outcome t+1 to t+6 open total return, one day delay\nstress. Bound missing ranks. >=40 dates, >=10 groups per date. Each year\nlower conditional IC >=.01, halves positive, best three omitted positive,\nevery sector deletion and delayed IC positive, centered one-sided circular\nblock p x2 <=.05 (4 dates, 5000 draws seed 4041). Compare average first\nlag slope and compare in-sample delay fraction to reversed-series control as\ndiagnostics. No trading, fresh validation and net ledger required."
+        },
+        "registration": "159fe5b6a987d753d00af28d015c4f1fb74d3a8f1cb6c785a02a11acd05fcc60",
+        "packet": "9d6611988559339a741051799aa04921c63cacd4b65802f6f76e9430a31647df",
+        "reason": "fixed literature mechanism, no model-selected sign"
+      },
+      "error": null
+    },
+    "N.sources1.w04.lagbeta.score": {
+      "state": "done",
+      "result": {
+        "status": "awaiting replay",
+        "registration": "159fe5b6a987d753d00af28d015c4f1fb74d3a8f1cb6c785a02a11acd05fcc60",
+        "scores": {
+          "2022": {
+            "n": 49,
+            "gain": -0.003325209940429545,
+            "upper": 0.002091757613616576,
+            "raw": -0.009762825589941387,
+            "halves": [
+              -0.019575993452067283,
+              0.013602689550859762
+            ],
+            "worst": -0.005986418265282721,
+            "trim": -0.010147227693674305,
+            "late": -0.002746223877141901,
+            "adjusted_p": 1.0,
+            "lag": -0.009648249378915782,
+            "delay": 0.2764636013708872,
+            "reverse": 0.31095329918458053,
+            "passed": false,
+            "total": 23488,
+            "missing": 28
+          },
+          "2023": {
+            "n": 49,
+            "gain": -0.007494193151338158,
+            "upper": -0.0031543313501467677,
+            "raw": -0.004752158528447307,
+            "halves": [
+              -0.014703939691484601,
+              1.5959494647721506e-05
+            ],
+            "worst": -0.01227448515699506,
+            "trim": -0.014742284947778546,
+            "late": -0.0038093252066201287,
+            "adjusted_p": 1.0,
+            "lag": -0.00466305050897839,
+            "delay": 0.21207185485994984,
+            "reverse": 0.2146790101323474,
+            "passed": false,
+            "total": 23514,
+            "missing": 19
+          }
+        },
+        "verified": false,
+        "controls": "null, planted lag, training cutoff and QR passed",
+        "promotion": false
+      },
+      "error": null
+    },
+    "N.sources1.w04.lagbeta.verify": {
+      "state": "done",
+      "result": {
+        "status": "failed transfer",
+        "registration": "159fe5b6a987d753d00af28d015c4f1fb74d3a8f1cb6c785a02a11acd05fcc60",
+        "scores": {
+          "2022": {
+            "n": 49,
+            "gain": -0.003325209940429559,
+            "upper": 0.002091757613616565,
+            "raw": -0.009762825589941387,
+            "halves": [
+              -0.019575993452067307,
+              0.01360268955085976
+            ],
+            "worst": -0.00598641826528273,
+            "trim": -0.010147227693674321,
+            "late": -0.0027462238771419137,
+            "adjusted_p": 1.0,
+            "lag": -0.009648249378915816,
+            "delay": 0.2764636013708872,
+            "reverse": 0.31095329918458053,
+            "passed": false,
+            "total": 23488,
+            "missing": 28
+          },
+          "2023": {
+            "n": 49,
+            "gain": -0.007494193151338164,
+            "upper": -0.0031543313501467734,
+            "raw": -0.004752158528447307,
+            "halves": [
+              -0.014703939691484598,
+              1.5959494647705314e-05
+            ],
+            "worst": -0.012274485156995066,
+            "trim": -0.014742284947778553,
+            "late": -0.0038093252066201417,
+            "adjusted_p": 1.0,
+            "lag": -0.004663050508978435,
+            "delay": 0.21207185485994984,
+            "reverse": 0.2146790101323474,
+            "passed": false,
+            "total": 23514,
+            "missing": 19
+          }
+        },
+        "verified": true,
+        "controls": "null, planted lag, training cutoff and QR passed",
+        "promotion": false
+      },
+      "error": null
+    }
+  },
+  "calls": [
+    [
+      "N.sources1.w04.lagbeta.propose",
+      1797577922.0494487,
+      51,
+      1
+    ]
+  ],
+  "reviews": [
+    2100
+  ]
+}

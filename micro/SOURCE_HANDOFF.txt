@@ -125,3 +125,18 @@ Keep live endpoints disabled. Treat paper fills as simulated.
 Paired impact_switch.py on both ledgers: among switched sector picks with
 both fills, 86/150 helped in 2022 (+$245.35) and 34/72 in 2023 (-$68.44).
 Differences include share sizing. No alternate portfolio selected.
+
+Wave 04 | review 2100 | five-session market response
+See SOURCE_WAVE.md, source_wave04.json and source_wave04_result.json.
+Six papers including P165, five verified repositories for infrastructure.
+No SSRN PDFs in local inbox. P165 and leader diffusion results retained.
+Nemotron expected positive catch-up. Fixed Python design tested on 49 dates
+each year. Both numerical fits agree. Review 2100 sign check confirmed
+negative mean lag coefficients and failed rank gates. Corrected the review
+label for the lag coefficient. No change to historical advice or gates.
+2022 conditional IC bounds [-.00333,.00209], 28 unknown of 23488.
+2023 [-.00749,-.00315], 19 unknown of 23514. Bounds cover missing labels
+only. Delayed results negative. In-sample delay ratios below reversed-time
+control in both years. Do not invert or tune these estimates. No orders.
+Next prioritize independent data such as vintage economic links or timed
+public disclosures over another price-only variant. Respect sealed dates.

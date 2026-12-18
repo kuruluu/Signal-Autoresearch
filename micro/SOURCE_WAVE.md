@@ -82,3 +82,40 @@ The gain field here is the lower conditional rank correlation, not MSE.
 Both projections share the rank-bound routine and the same bars. A positive
 screen still requires instrument influence, selection across prior waves,
 fresh data and execution checks against SPY before any portfolio promotion.
+
+## Wave 04
+
+Six paper records including the P165 revisit. Five repositories rechecked at
+admission. Reviewed code is infrastructure only. See source_wave04.json for
+queries, licenses, point-in-time star checks and commit links. A separate
+finance_ml file could not be pinned and is excluded. The vectorbt license
+was unresolved. No code imports, external scripts, or copied implementations.
+
+- [Hou and Moskowitz](https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/3/2019/09/MarketFrictionsPriceDelayandtheCross-SectionofExpectedReturns.pdf)
+  use CRSP common stocks July 1963-Dec 2001, Wednesday weeks and annual June
+  estimates with four market lags. Existing P165 external long-run decile
+  results remain unchanged. This transfer asks about the signed one-week
+  response, conditional on contemporaneous beta and total delay. The predictor
+  uses the latest SPY return, excluded from every slope fit. The reversed
+  history comparison is diagnostic only. Lag variance ratios can be unstable
+  for small R squared. Raw prices may contain dividend drops.
+- [Lo and MacKinlay](https://www.finance.martinsewell.com/stylized-facts/dependence/LoMacKinlay1990.pdf)
+  Table 1 uses weekly indexes July 1962-Dec 1987. Own-return controls help
+  distinguish reversal from cross-security effects.
+- [Chordia and Swaminathan](https://www.cis.upenn.edu/~mkearns/finread/Chordia_lead_lag.pdf)
+  use size quartiles with their NYSE/AMEX sample in 1963-96. The archive lacks
+  equivalent share turnover and size inputs. Retain LEADER_DIFFUSION failure.
+- [Cohen and Frazzini](https://pages.stern.nyu.edu/~afrazzin/pdf/Economic%20Links%20and%20Predictable%20Returns%20-%20Cohen%20and%20Frazzini.pdf)
+  use 1980-2004 principal customer data with six-month reporting delay.
+  Blocked pending vintage links. No sector proxy.
+- [Hou working paper](https://doi.org/10.2139/ssrn.463005) links to the
+  industry lead-lag publication. Count once. Hong et al. remains an abstract
+  lead with market rather than stock targets.
+
+Run check_lag.py for planted, null, timing and solver checks. source_four.py
+registers the fixed mechanism. The proposal records the model interpretation.
+Any conflicting model alternative is retired without scoring. Python tests
+the separately frozen design irrespective of advisory prose. Offline replay
+via source_report.py replay source_wave04.json source_wave04_result.json in
+a guarded idle slot. No automatic deployment. A passing result would still
+need individual security influence, vintage audit and portfolio review.

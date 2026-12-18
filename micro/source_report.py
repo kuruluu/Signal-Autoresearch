@@ -18,8 +18,10 @@ def snapshot(db,name):
 def replay(w,data):
     # Offline numerical replay from the tracked registration and pinned local inputs.
     assert sw.digest(w)==data['hash']
-    if w['wave'] in ('w02','w03'):
-        if w['wave']=='w03':
+    if w['wave'] in ('w02','w03','w04'):
+        if w['wave']=='w04':
+            import source_four as adapter
+        elif w['wave']=='w03':
             import source_papers as adapter
         else:
             import source_next as adapter
@@ -32,7 +34,7 @@ def replay(w,data):
             return
         assert reg['spec']['wave']==data['hash'] and reg['spec']['code']==data['code']
         assert reg['registration']==sw.digest([reg['spec'],reg['proposal']])
-        scores=(adapter.method if w["wave"]=="w03" else adapter.test).run(True,translation.idle_check())
+        scores=(adapter.method if w["wave"] in ("w03","w04") else adapter.test).run(True,translation.idle_check())
         for action in ('score','verify'):
             r=tasks[prefix+action]['result']
             assert r['registration']==reg['registration']
