@@ -1,0 +1,20 @@
+{
+  "2022": {
+    "delta": 298.08,
+    "positive_dates": 18,
+    "days": 33,
+    "omit_best_date": 200.49,
+    "omit_best_three": 46.9,
+    "omit_best_name": 169.35,
+    "omit_best_three_names": 53.89
+  },
+  "2023": {
+    "delta": -67.61,
+    "positive_dates": 13,
+    "days": 33,
+    "omit_best_date": -91.63,
+    "omit_best_three": -130.82,
+    "omit_best_name": -95.79,
+    "omit_best_three_names": -144.66
+  }
+}

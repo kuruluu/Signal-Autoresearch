@@ -1,0 +1,9 @@
+{
+  "plan": "Viewed 2022/23 separately. Prior grid universe at i-1, decision i at\n20:00 ET (one session later than impact_rank_v2). Require current $5 close,\npositive bar inputs and no known structural action in 21 sessions, >=16 peers.\nSame ten ranked controls plus or minus the signed-volume rank. Pooled ridge\non within-cell unit ranks, penalty 10, expanding within year after 16 dates.\nTrain on mature observed labels only. Compare tomorrow open-close rank IC,\nunknown outcomes bounded. Equal sector-date weights. Both years require\nlower delta IC >=.005, both halves and all sector omissions positive, positive\nafter removing best three dates, circular 4-date bootstrap centered one-sided\np x2 <=.05 (5000 seed 411), positive feature coefficient and >=30 test dates.\nOne top name per sector, simple reversal and session SPY controls. Whole shares\nsized from decision close, limit-on-open +3% rounded down to cent, market on\nclose on filled names. Block unresolved held exits. Cash $10k each scenario,\nno leverage, positions flat daily, no dividend entitlement. Settlement T+2,\nfive sessions between trades. All-in spread/slippage/fee proxies 0,5,15 bps\neach side with zero separate commission. Stress one session delayed round\ntrip. Require 15bp incremental and absolute gains vs cash, controls in each\nyear, both timings. Diagnostic only, no intraday quote or depth guarantees.\nNo promotion without new data, broader selection correction and funded review.",
+  "parent": "41d03549f42c2e1a1afc303ee2ec6eb1dda30cb57d9f28606a46bad15af18a15",
+  "prior": "2db56e87f00e240966cff0c7f96716b4b7422eeefb09afdffd62f2b4daed4d55",
+  "code": {
+    "impact_book.py": "f48cf2a88e6a9066076754d1547a81e156229b69d10cc059ec74375367230205",
+    "ledger.py": "bb4114a0eecf84d21179eb7cdf41bf943b98b57f0a318bb855bdda0ba9431a4f"
+  }
+}

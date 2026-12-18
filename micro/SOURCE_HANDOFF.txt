@@ -92,3 +92,26 @@ evaluate frozen baseline versus augmented forecasts via ablation on separate
 eligible dates, including opening price sensitivity and explicit costs.
 Only 98 dates, reused history, no correction for the entire prior search.
 Review source_wave03.json for original mechanism and declined five-day idea.
+
+Wave 03 conditional candidate | forecast, execution and influence checkpoint
+impact_book.py registered offset ridge comparison on previously viewed panels.
+Each year 16 training dates then 33 expanding tests. No overlapping trades.
+Lower bound on full vs baseline rank IC change -0.002805 and -0.001913,
+both fail the +0.005 gate. These are conservative differences of bounds.
+Five bp per side, next open to close, $10k independent simulated books.
+2022 baseline $9762.08, augmented $10060.16, session SPY $10203.56.
+2023 baseline $9632.89, augmented $9565.28, session SPY $10068.20.
+One-session delay reverses both relative comparisons. 15 bp all lose.
+2023 augmented also loses before fees. 2022 improvement drops from $298.08
+to $46.90 excluding the best three dates or $53.89 excluding the best three
+names with trades held fixed. Influence is retrospective, no reranking.
+Not a stable incremental predictor. Retain mechanism evidence only. No
+promotion, no parameter search. Next isolate forecast versus concentrated
+selection using breadth diagnostics before entertaining new sizing methods.
+
+Guarded single-thread commands: impact_book.py replay followed by
+audit_impact_book.py and impact_book_influence.py. Replay uses augmented
+least squares. Both 48-book ledgers reconciled 12762 round trips each.
+Local folders impact_book-tmptxd0ockm and impact_book_replay-tmp7h1tcqf3.
+All-in costs are scenarios. No broker fill or depth verification. SPY
+is held over the matched sessions only. No annualization or live trading.

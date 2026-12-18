@@ -1,0 +1,598 @@
+{
+  "registration": "38cd7a178dd5f6fc98292516c938e3a1aa96076c1eb7070e3c3bc794877d4c47",
+  "promotion": false,
+  "2022": {
+    "stats": {
+      "n": 33,
+      "base_upper": 0.013396037790355855,
+      "full_lower": 0.010591163409749253,
+      "delta": -0.0028048743806066024,
+      "halves": [
+        0.0013395247269667291,
+        -0.007208298432403268
+      ],
+      "trim": -0.0058217851059524485,
+      "omit": -0.004518628180163287,
+      "p": 1.0,
+      "passed": false,
+      "unknown": 8,
+      "min_beta": 0.005534704517718525
+    },
+    "books": {
+      "1_0": {
+        "base": {
+          "ending": 10037.592000000017,
+          "bps": 0.0,
+          "fills": 712,
+          "matches": 356,
+          "missed_shares": 22,
+          "turnover": 574365.828,
+          "fees": 0.0,
+          "drawdown": 0.04850011036174118,
+          "unaffordable": 5
+        },
+        "full": {
+          "ending": 10357.989000000009,
+          "bps": 0.0,
+          "fills": 710,
+          "matches": 355,
+          "missed_shares": 69,
+          "turnover": 588326.511,
+          "fees": 0.0,
+          "drawdown": 0.044698486438499385,
+          "unaffordable": 4
+        },
+        "reversal": {
+          "ending": 9895.255000000008,
+          "bps": 0.0,
+          "fills": 722,
+          "matches": 361,
+          "missed_shares": 4,
+          "turnover": 597679.665,
+          "fees": 0.0,
+          "drawdown": 0.07295276601965561,
+          "unaffordable": 1
+        },
+        "spy": {
+          "ending": 10541.214569091797,
+          "bps": 0.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 652424.5909729004,
+          "fees": 0.0,
+          "drawdown": 0.061185208872600816,
+          "unaffordable": 0
+        }
+      },
+      "1_5": {
+        "base": {
+          "ending": 9762.077526000026,
+          "bps": 5.0,
+          "fills": 712,
+          "matches": 356,
+          "missed_shares": 22,
+          "turnover": 565308.948,
+          "fees": 282.654474,
+          "drawdown": 0.05134218099814325,
+          "unaffordable": 5
+        },
+        "full": {
+          "ending": 10060.155139500035,
+          "bps": 5.0,
+          "fills": 710,
+          "matches": 355,
+          "missed_shares": 67,
+          "turnover": 578367.721,
+          "fees": 289.1838605,
+          "drawdown": 0.04821643723487856,
+          "unaffordable": 4
+        },
+        "reversal": {
+          "ending": 9610.216003500016,
+          "bps": 5.0,
+          "fills": 722,
+          "matches": 361,
+          "missed_shares": 4,
+          "turnover": 588381.993,
+          "fees": 294.1909965,
+          "drawdown": 0.07655442883405117,
+          "unaffordable": 1
+        },
+        "spy": {
+          "ending": 10203.558699279823,
+          "bps": 5.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 646211.5809326172,
+          "fees": 323.1057904663086,
+          "drawdown": 0.06584469829449624,
+          "unaffordable": 0
+        }
+      },
+      "1_15": {
+        "base": {
+          "ending": 9232.813310500002,
+          "bps": 15.0,
+          "fills": 712,
+          "matches": 356,
+          "missed_shares": 21,
+          "turnover": 544315.793,
+          "fees": 816.4736895,
+          "drawdown": 0.08669396669999985,
+          "unaffordable": 5
+        },
+        "full": {
+          "ending": 9509.698586000008,
+          "bps": 15.0,
+          "fills": 710,
+          "matches": 355,
+          "missed_shares": 65,
+          "turnover": 560750.276,
+          "fees": 841.125414,
+          "drawdown": 0.06032479814999936,
+          "unaffordable": 4
+        },
+        "reversal": {
+          "ending": 9076.304883500008,
+          "bps": 15.0,
+          "fills": 722,
+          "matches": 361,
+          "missed_shares": 4,
+          "turnover": 569229.411,
+          "fees": 853.8441165,
+          "drawdown": 0.09557411099360147,
+          "unaffordable": 1
+        },
+        "spy": {
+          "ending": 9575.15648535156,
+          "bps": 15.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 623585.2109375,
+          "fees": 935.3778164062501,
+          "drawdown": 0.0733306550412407,
+          "unaffordable": 0
+        }
+      },
+      "2_0": {
+        "base": {
+          "ending": 9743.724999999999,
+          "bps": 0.0,
+          "fills": 660,
+          "matches": 330,
+          "missed_shares": 276,
+          "turnover": 525607.595,
+          "fees": 0.0,
+          "drawdown": 0.0372155246586694,
+          "unaffordable": 5
+        },
+        "full": {
+          "ending": 9478.537,
+          "bps": 0.0,
+          "fills": 648,
+          "matches": 324,
+          "missed_shares": 374,
+          "turnover": 510781.203,
+          "fees": 0.0,
+          "drawdown": 0.056051030965856286,
+          "unaffordable": 4
+        },
+        "reversal": {
+          "ending": 9978.330000000007,
+          "bps": 0.0,
+          "fills": 628,
+          "matches": 314,
+          "missed_shares": 618,
+          "turnover": 509597.75,
+          "fees": 0.0,
+          "drawdown": 0.03810880454263532,
+          "unaffordable": 1
+        },
+        "spy": {
+          "ending": 9869.77944946289,
+          "bps": 0.0,
+          "fills": 64,
+          "matches": 32,
+          "missed_shares": 24,
+          "turnover": 605914.5810241699,
+          "fees": 0.0,
+          "drawdown": 0.057016239813369785,
+          "unaffordable": 0
+        }
+      },
+      "2_5": {
+        "base": {
+          "ending": 9478.239392500029,
+          "bps": 5.0,
+          "fills": 660,
+          "matches": 330,
+          "missed_shares": 272,
+          "turnover": 516731.215,
+          "fees": 258.3656075,
+          "drawdown": 0.06215778522670312,
+          "unaffordable": 5
+        },
+        "full": {
+          "ending": 9224.593223500033,
+          "bps": 5.0,
+          "fills": 648,
+          "matches": 324,
+          "missed_shares": 364,
+          "turnover": 503387.553,
+          "fees": 251.6937765,
+          "drawdown": 0.07985284550334781,
+          "unaffordable": 4
+        },
+        "reversal": {
+          "ending": 9711.489040000026,
+          "bps": 5.0,
+          "fills": 628,
+          "matches": 314,
+          "missed_shares": 610,
+          "turnover": 502581.92,
+          "fees": 251.29096,
+          "drawdown": 0.05217367117431615,
+          "unaffordable": 1
+        },
+        "spy": {
+          "ending": 9561.329921279937,
+          "bps": 5.0,
+          "fills": 64,
+          "matches": 32,
+          "missed_shares": 23,
+          "turnover": 595039.0710144043,
+          "fees": 297.51953550720214,
+          "drawdown": 0.05952453032646321,
+          "unaffordable": 0
+        }
+      },
+      "2_15": {
+        "base": {
+          "ending": 8996.348654999994,
+          "bps": 15.0,
+          "fills": 660,
+          "matches": 330,
+          "missed_shares": 263,
+          "turnover": 500934.23,
+          "fees": 751.401345,
+          "drawdown": 0.10691275298143954,
+          "unaffordable": 5
+        },
+        "full": {
+          "ending": 8759.822380500002,
+          "bps": 15.0,
+          "fills": 648,
+          "matches": 324,
+          "missed_shares": 358,
+          "turnover": 488696.413,
+          "fees": 733.0446195000001,
+          "drawdown": 0.12467427943655396,
+          "unaffordable": 4
+        },
+        "reversal": {
+          "ending": 9233.27536749999,
+          "bps": 15.0,
+          "fills": 628,
+          "matches": 314,
+          "missed_shares": 590,
+          "turnover": 490259.755,
+          "fees": 735.3896325000001,
+          "drawdown": 0.09610191656705291,
+          "unaffordable": 1
+        },
+        "spy": {
+          "ending": 9005.573473968503,
+          "bps": 15.0,
+          "fills": 64,
+          "matches": 32,
+          "missed_shares": 22,
+          "turnover": 576404.0609741211,
+          "fees": 864.6060914611817,
+          "drawdown": 0.10007180976456409,
+          "unaffordable": 0
+        }
+      }
+    },
+    "execution": false
+  },
+  "2023": {
+    "stats": {
+      "n": 33,
+      "base_upper": 0.05243259637744937,
+      "full_lower": 0.05051940308362273,
+      "delta": -0.0019131932938266309,
+      "halves": [
+        -0.0017009964733941372,
+        -0.0021386524155361554
+      ],
+      "trim": -0.004007036588662771,
+      "omit": -0.0029521319432945716,
+      "p": 1.0,
+      "passed": false,
+      "unknown": 4,
+      "min_beta": 0.006746878479535867
+    },
+    "books": {
+      "1_0": {
+        "base": {
+          "ending": 9896.6,
+          "bps": 0.0,
+          "fills": 708,
+          "matches": 354,
+          "missed_shares": 0,
+          "turnover": 542364.9,
+          "fees": 0.0,
+          "drawdown": 0.039844999999999686,
+          "unaffordable": 9
+        },
+        "full": {
+          "ending": 9827.63,
+          "bps": 0.0,
+          "fills": 706,
+          "matches": 353,
+          "missed_shares": 0,
+          "turnover": 540535.23,
+          "fees": 0.0,
+          "drawdown": 0.04187399999999941,
+          "unaffordable": 10
+        },
+        "reversal": {
+          "ending": 10372.886,
+          "bps": 0.0,
+          "fills": 716,
+          "matches": 358,
+          "missed_shares": 8,
+          "turnover": 581176.084,
+          "fees": 0.0,
+          "drawdown": 0.04002649999999974,
+          "unaffordable": 4
+        },
+        "spy": {
+          "ending": 10384.080688476562,
+          "bps": 0.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 622763.4193115234,
+          "fees": 0.0,
+          "drawdown": 0.027089074707031258,
+          "unaffordable": 0
+        }
+      },
+      "1_5": {
+        "base": {
+          "ending": 9632.888985000025,
+          "bps": 5.0,
+          "fills": 708,
+          "matches": 354,
+          "missed_shares": 0,
+          "turnover": 536882.03,
+          "fees": 268.441015,
+          "drawdown": 0.05126275849999873,
+          "unaffordable": 9
+        },
+        "full": {
+          "ending": 9565.275555000027,
+          "bps": 5.0,
+          "fills": 706,
+          "matches": 353,
+          "missed_shares": 0,
+          "turnover": 534588.89,
+          "fees": 267.294445,
+          "drawdown": 0.05932055499999822,
+          "unaffordable": 10
+        },
+        "reversal": {
+          "ending": 10086.512155500022,
+          "bps": 5.0,
+          "fills": 716,
+          "matches": 358,
+          "missed_shares": 7,
+          "turnover": 571837.689,
+          "fees": 285.9188445,
+          "drawdown": 0.04602929624999974,
+          "unaffordable": 4
+        },
+        "spy": {
+          "ending": 10068.201130172763,
+          "bps": 5.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 612939.1092834473,
+          "fees": 306.4695546417236,
+          "drawdown": 0.039570754261778585,
+          "unaffordable": 0
+        }
+      },
+      "1_15": {
+        "base": {
+          "ending": 9126.287835,
+          "bps": 15.0,
+          "fills": 708,
+          "matches": 354,
+          "missed_shares": 0,
+          "turnover": 521268.11,
+          "fees": 781.902165,
+          "drawdown": 0.08737121650000013,
+          "unaffordable": 9
+        },
+        "full": {
+          "ending": 9037.453900000006,
+          "bps": 15.0,
+          "fills": 706,
+          "matches": 353,
+          "missed_shares": 0,
+          "turnover": 518457.4,
+          "fees": 777.6861,
+          "drawdown": 0.09674421299999958,
+          "unaffordable": 10
+        },
+        "reversal": {
+          "ending": 9498.024029,
+          "bps": 15.0,
+          "fills": 716,
+          "matches": 358,
+          "missed_shares": 7,
+          "turnover": 553601.314,
+          "fees": 830.401971,
+          "drawdown": 0.07176064509999958,
+          "unaffordable": 4
+        },
+        "spy": {
+          "ending": 9457.362101760864,
+          "bps": 15.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 595265.6992492676,
+          "fees": 892.8985488739014,
+          "drawdown": 0.07104943859100366,
+          "unaffordable": 0
+        }
+      },
+      "2_0": {
+        "base": {
+          "ending": 10079.734999999999,
+          "bps": 0.0,
+          "fills": 692,
+          "matches": 346,
+          "missed_shares": 54,
+          "turnover": 544841.085,
+          "fees": 0.0,
+          "drawdown": 0.021171499999999677,
+          "unaffordable": 9
+        },
+        "full": {
+          "ending": 10154.635,
+          "bps": 0.0,
+          "fills": 686,
+          "matches": 343,
+          "missed_shares": 71,
+          "turnover": 540853.465,
+          "fees": 0.0,
+          "drawdown": 0.017681587328661208,
+          "unaffordable": 10
+        },
+        "reversal": {
+          "ending": 10317.845399999995,
+          "bps": 0.0,
+          "fills": 658,
+          "matches": 329,
+          "missed_shares": 762,
+          "turnover": 542302.8946,
+          "fees": 0.0,
+          "drawdown": 0.03033796000000033,
+          "unaffordable": 4
+        },
+        "spy": {
+          "ending": 10449.161529541016,
+          "bps": 0.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 648668.5985412598,
+          "fees": 0.0,
+          "drawdown": 0.019654356586112587,
+          "unaffordable": 0
+        }
+      },
+      "2_5": {
+        "base": {
+          "ending": 9815.919812500035,
+          "bps": 5.0,
+          "fills": 692,
+          "matches": 346,
+          "missed_shares": 52,
+          "turnover": 536050.375,
+          "fees": 268.0251875,
+          "drawdown": 0.02723770356067723,
+          "unaffordable": 9
+        },
+        "full": {
+          "ending": 9878.882397500032,
+          "bps": 5.0,
+          "fills": 686,
+          "matches": 343,
+          "missed_shares": 69,
+          "turnover": 533105.205,
+          "fees": 266.5526025,
+          "drawdown": 0.026178592565321623,
+          "unaffordable": 10
+        },
+        "reversal": {
+          "ending": 10055.211847700026,
+          "bps": 5.0,
+          "fills": 658,
+          "matches": 329,
+          "missed_shares": 753,
+          "turnover": 536727.1046,
+          "fees": 268.3635523,
+          "drawdown": 0.03346078897999982,
+          "unaffordable": 4
+        },
+        "spy": {
+          "ending": 10123.414818649324,
+          "bps": 5.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 639793.3485412598,
+          "fees": 319.8966742706299,
+          "drawdown": 0.024703666217209985,
+          "unaffordable": 0
+        }
+      },
+      "2_15": {
+        "base": {
+          "ending": 9301.423720000006,
+          "bps": 15.0,
+          "fills": 692,
+          "matches": 346,
+          "missed_shares": 50,
+          "turnover": 525877.52,
+          "fees": 788.81628,
+          "drawdown": 0.0698576279999994,
+          "unaffordable": 9
+        },
+        "full": {
+          "ending": 9366.163487500018,
+          "bps": 15.0,
+          "fills": 686,
+          "matches": 343,
+          "missed_shares": 68,
+          "turnover": 522427.675,
+          "fees": 783.6415125,
+          "drawdown": 0.06582473774999831,
+          "unaffordable": 10
+        },
+        "reversal": {
+          "ending": 9512.7154773,
+          "bps": 15.0,
+          "fills": 658,
+          "matches": 329,
+          "missed_shares": 733,
+          "turnover": 517188.4818,
+          "fees": 775.7827227,
+          "drawdown": 0.05737751301999994,
+          "unaffordable": 4
+        },
+        "spy": {
+          "ending": 9510.3961171875,
+          "bps": 15.0,
+          "fills": 66,
+          "matches": 33,
+          "missed_shares": 0,
+          "turnover": 618563.55859375,
+          "fees": 927.845337890625,
+          "drawdown": 0.05320803046069311,
+          "unaffordable": 0
+        }
+      }
+    },
+    "execution": false
+  }
+}
