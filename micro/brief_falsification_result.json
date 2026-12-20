@@ -1,0 +1,53 @@
+[
+  {
+    "cycle": 1,
+    "job": 1747,
+    "pages": {
+      "one-month long gaps": [
+        14
+      ],
+      "consecutive trading months": [
+        14
+      ],
+      "first trade month": [
+        17
+      ]
+    },
+    "issue": "Child IDs used as timing. End of insider sequence requires two silent months plus disclosure lag.",
+    "decision": "Exclude retrospective endpoints from executable tests. Require insider identity and as-of filing availability."
+  },
+  {
+    "cycle": 2,
+    "job": 1775,
+    "pages": {
+      "nsf graduate": [
+        74
+      ],
+      "proprietary lists": [
+        5
+      ],
+      "proprietary version of trace": [
+        5
+      ],
+      "daily creation and redemption baskets": [
+        5
+      ]
+    },
+    "issue": "NSF is funding, not a required dataset.",
+    "decision": "Exact replication needs participant lists, identified dealer TRACE and daily baskets. Remains blocked."
+  },
+  {
+    "cycle": 3,
+    "job": 1725,
+    "pages": {
+      "whenever the mid-price": [
+        2
+      ],
+      "non-overlapping intervals": [
+        2
+      ]
+    },
+    "issue": "Clock-time samples cannot recover price-change event time.",
+    "decision": "Reject sparse quote snapshots for exact replication. Require full ordered midquote changes. Risk research only."
+  }
+]

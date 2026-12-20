@@ -327,3 +327,23 @@ selected family, no inference. 010 alternate gain .01390 but signed
 slope negative on all four alternates. Never reverse it on this sample.
 004 and 016 also changed sign. No promotion. Next check whether 018
 depends on a single ETF with a frozen leave-one-out diagnostic.
+
+Correction to feature schedule checkpoint. Trial 018 fails both timing
+and breadth diagnostics. With exact half-rank product ties, offset 2
+gain is -.000784 and original gain falls from .01854 to .01339.
+The nine-name design changed on 98-106 of 248 dates per phase. Do not
+rely on prior discovery interaction flags pending exact-rank replay.
+Removing IJR before fitting yielded mean gain -.000364 while omitting
+only at scoring yielded +.009944. Eight-name ranks are exactly binary
+representable and agreed across both implementations. No tuning.
+Next replay all discovery2 families with integer centered rank products,
+including nested interactions, under separate versioned evidence.
+Keep pinned worker tasks intact. No promotion from legacy output.
+
+Bounded five-cycle Codex review (brief_falsification.py and coverage_precision.py)
+1. Insider Trading Patterns. Child IDs were reported as timing. Never backdate an endpoint inferred from subsequent silence.
+2. ETF Arbitrage Under Liquidity Mismatch. Funding was mistaken for an input. Participant and dealer identifiers and baskets remain blocking.
+3. Extreme movement study. Sparse clock samples lose midquote change ordering. Checkpoint added two report flags. Preserve raw briefs and duplicate reviews.
+4. Filing-month transfer on the pinned purchase subset. Allow one intervening empty month within year, score March onward. Even pooling insiders per issuer yields 13 and 15 recurring issuers in 2022 and 2023, below 40. Filing dates differ from transaction dates. No inference about the full paper.
+5. Synthetic independent rank permutations, seed 1775. Floating products split ties in 1699/5000 nine-name trials, 0/5000 eight-name controls and 2749/5000 ten-name trials. This measures numerical exposure, not historical return impact. Require integer centered midrank products and paired replay of archived interactions before promotion. Preserve original scores.
+No outcome tests or promotions in this batch. No sealed observations.

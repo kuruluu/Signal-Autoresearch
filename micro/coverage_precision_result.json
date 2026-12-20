@@ -1,0 +1,38 @@
+{
+  "cycle4": {
+    "2022": {
+      "events": 46,
+      "issuers": 13,
+      "dates": 39,
+      "blocked": true
+    },
+    "2023": {
+      "events": 65,
+      "issuers": 15,
+      "dates": 56,
+      "blocked": true
+    }
+  },
+  "digest": "61c7217e30de71b2955d1b423da41c3493397c19ee23d59c254d83dc1b563058",
+  "cycle5": {
+    "8": {
+      "trials": 5000,
+      "affected": 0,
+      "cells": 0,
+      "max_rank_shift": 0.0
+    },
+    "9": {
+      "trials": 5000,
+      "affected": 1699,
+      "cells": 4135,
+      "max_rank_shift": 2.0
+    },
+    "10": {
+      "trials": 5000,
+      "affected": 2749,
+      "cells": 7428,
+      "max_rank_shift": 1.5
+    }
+  },
+  "promotion": false
+}

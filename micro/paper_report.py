@@ -52,6 +52,10 @@ def inspect(db,verify=False):
                     for field in ('timing','control','hypothesis'):
                         if val[field].strip(' .').lower() in ('unknown','none','other','n/a','na','insufficient'):
                             issues.append([row['id'],'unresolved '+field])
+                    if body and val['timing'].strip()==f"{body[0]}-{body[-1]}":
+                        issues.append([row['id'],'timing matches child IDs'])
+                    if row['id']==1775 and val.get('missing','').strip().lower()=='nsf data':
+                        issues.append([row['id'],'check funding acknowledgement on page 74 against inputs on page 5'])
                     cards['brief']=val
             if val.get('missing','').lower().strip(' .') in ('unknown','none','na','other','n/a'):
                 issues.append([row['id'],'unresolved missing inputs'])
