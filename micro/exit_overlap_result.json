@@ -1,0 +1,9 @@
+{
+  "eligible": 56,
+  "sector_flags_on_eligible": 13,
+  "style_flags": 23,
+  "observed": 7,
+  "expected": 5.339285714285714,
+  "upper": 0.2266444915983254,
+  "promotion": false
+}

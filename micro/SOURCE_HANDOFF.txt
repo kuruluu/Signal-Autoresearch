@@ -519,3 +519,15 @@ is post-view, unadjusted and assumes exchangeability. Same-day contrast
 only six dates, -.53 bp. Do not interpret as stock selection evidence.
 Test date exposure separately from cross-sectional choice. Do not tune
 to the stronger missed-sale scenario.
+
+Exit attribution checkpoint. Same-date total return contrast 56.70 bp
+between selected and other events, of which 53.48 SPY, 2.10 sector
+basket minus SPY and 1.12 fund minus basket. Event-weighted, dates
+differ between groups. All descriptive block intervals include zero.
+Equal-date flagged vs unflagged SPY within exit dates +51.28 sector,
++14.86 style, both negative first half then positive. Both gates fail.
+Seven shared flags vs 5.34 expected conditional on style exit eligibility,
+13 sector flags among 56 style exit dates and 23 style flags. Exact
+one-sided random subset tail .227 assumes exchangeability, ignores
+clustering and is descriptive only. Retire this timing rule. No
+adaptation to the later half. Prioritize evidence independent of exits.
