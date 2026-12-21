@@ -531,3 +531,14 @@ Seven shared flags vs 5.34 expected conditional on style exit eligibility,
 one-sided random subset tail .227 assumes exchangeability, ignores
 clustering and is descriptive only. Retire this timing rule. No
 adaptation to the later half. Prioritize evidence independent of exits.
+
+PC checkpoint. 535 earlier and 200 later SPY forecasts. Gains ordered
+zero, drift, MA10, MA50 for closes, zero and drift for open total
+returns. Raw level MSE and robust arrays put PC first. Forecast failed
+against both primary comparators in both periods. Later balanced
+direction accuracy .480 and realized correlation -.320. Every
+nonnegative expanding calibration slope was zero, including before
+2016. MAE, median and trimmed diagnostics also reject. Leave-one-year
+correlations stayed negative. Do not turn this into a profitable
+inversion claim. Future contrarian mechanisms require independent
+evidence, their own registrations and unseen validation. No promotion.

@@ -1,0 +1,37 @@
+{
+  "results": {
+    "earlier": {
+      "forecast_square": 0.0005472118019263633,
+      "double_product": -4.503207539320339e-05,
+      "corr": -0.04955736019807908,
+      "slope": -0.067664732277844,
+      "hit": 0.5289719626168224,
+      "always_long": 0.6,
+      "balanced": 0.49846430608573555,
+      "calibrated_n": 434,
+      "calibrated_gain": 0.0,
+      "halves": [
+        0.0,
+        0.0
+      ],
+      "zero_slope": 434
+    },
+    "later": {
+      "forecast_square": 0.0005229609996417944,
+      "double_product": -0.0004888841073193522,
+      "corr": -0.3197083983122142,
+      "slope": -0.4844157797224534,
+      "hit": 0.525,
+      "always_long": 0.655,
+      "balanced": 0.47964376590330793,
+      "calibrated_n": 200,
+      "calibrated_gain": 0.0,
+      "halves": [
+        0.0,
+        0.0
+      ],
+      "zero_slope": 200
+    }
+  },
+  "promotion": false
+}
