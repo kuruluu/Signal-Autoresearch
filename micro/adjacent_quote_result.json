@@ -1,0 +1,11 @@
+{
+  "plan": "3b34ba42875650d3865197ae16f9e69d7df10c335c15c56c4bc6eb8e12573034",
+  "quotes": "d883c7969f3d3cc226c1247d9987c2833517a0fcd6a03493f32fa138e75505d4",
+  "counts": {
+    "missing": 344,
+    "stale": 439,
+    "ok": 3616,
+    "locked_crossed": 1
+  },
+  "promotion": false
+}
