@@ -112,3 +112,11 @@ The descriptive volatility result did not specify an executable timing
 rule or comparator. One packet was marked other. P35 preview misclassified
 a result as a method. Both previews left data needs unresolved. Retain
 these limitations. Next automatic job began reading SSRN 2128127.
+
+Use verify_live_paper.py --wait-progress for a bounded two-hour wait for
+a newly verified result. The original --wait checks the first brief and
+can immediately return old receipts. A timeout does not imply a crash.
+The watchdog now reports the most recent successful model call separately
+from worker liveness. check_paper_recovery.py exercises the interrupted
+591 and 592 pair on an in-memory copy only. No synthetic calls are
+written to the live queue.

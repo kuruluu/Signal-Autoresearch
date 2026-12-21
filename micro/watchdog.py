@@ -7,6 +7,7 @@ import sqlite3
 import subprocess
 import sys
 import time
+import thermal
 
 HERE = Path(__file__).resolve().parent
 STATE = HERE / "state"
@@ -22,16 +23,32 @@ def alive():
         return False
 
 
+def health(db, state):
+    guard = thermal.Guard(state)
+    sensor, _, _ = guard.sample()
+    activity = db.execute("SELECT value FROM settings WHERE name='activity'").fetchone()
+    last = db.execute("SELECT rowid,at FROM calls WHERE success=1 ORDER BY rowid DESC LIMIT 1").fetchone()
+    stamp = time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(last[1])) if last else 'none'
+    message = "Worker alive | telemetry=%s | cooldown=%s | last_success=%s | call_id=%s | activity=%s" % (
+        sensor, guard.marker.exists(), stamp, last[0] if last else 'none',
+        activity[0] if activity else 'unknown')
+    if sensor == 'sensor unavailable':
+        message += " | sensor recovery required, inference unavailable"
+    return message
+
+
 def check():
     db = sqlite3.connect((STATE / "lab.db").as_uri() + "?mode=ro", uri=True)
     try:
         mode = db.execute("SELECT value FROM settings WHERE name='mode'").fetchone()
+        if mode == ("run",) and alive():
+            return health(db, STATE)
     finally:
         db.close()
     if mode != ("run",):
         return "Skipped: " + (mode[0] if mode else "unset")
     if alive():
-        return "Worker alive"
+        return "Worker started during check"
     with (STATE / "worker.log").open("ab") as out, (STATE / "worker.err").open("ab") as err:
         worker = subprocess.Popen(
             [sys.executable, "-u", str(HERE / "lab.py"), "worker"],
