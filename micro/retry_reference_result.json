@@ -1,0 +1,290 @@
+{
+  "control-buffered-15bp": {
+    "count": 452,
+    "matched": 414,
+    "coverage": 0.910015,
+    "usd": -128.86,
+    "bp": -6.69,
+    "unmatched_usd": 19039.55,
+    "offset_bp": 67.68
+  },
+  "control-buffered-5bp": {
+    "count": 460,
+    "matched": 424,
+    "coverage": 0.912485,
+    "usd": -250.83,
+    "bp": -12.54,
+    "unmatched_usd": 19164.31,
+    "offset_bp": 130.88
+  },
+  "control-rank-15bp": {
+    "count": 494,
+    "matched": 458,
+    "coverage": 0.903007,
+    "usd": -134.58,
+    "bp": -6.86,
+    "unmatched_usd": 21048.13,
+    "offset_bp": 63.94
+  },
+  "control-rank-5bp": {
+    "count": 488,
+    "matched": 452,
+    "coverage": 0.901526,
+    "usd": -201.16,
+    "bp": -10.03,
+    "unmatched_usd": 21875.12,
+    "offset_bp": 91.96
+  },
+  "control-retain4-15bp": {
+    "count": 143,
+    "matched": 143,
+    "coverage": 1.0,
+    "usd": -451.08,
+    "bp": -15.11,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "control-retain4-5bp": {
+    "count": 143,
+    "matched": 143,
+    "coverage": 1.0,
+    "usd": -430.54,
+    "bp": -14.06,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "control-top3-15bp": {
+    "count": 190,
+    "matched": 190,
+    "coverage": 1.0,
+    "usd": -16.46,
+    "bp": -0.33,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "control-top3-5bp": {
+    "count": 203,
+    "matched": 202,
+    "coverage": 0.99983,
+    "usd": 18.08,
+    "bp": 0.35,
+    "unmatched_usd": 87.73,
+    "offset_bp": -2060.3
+  },
+  "day_reversal-buffered-15bp": {
+    "count": 530,
+    "matched": 491,
+    "coverage": 0.93652,
+    "usd": 293.86,
+    "bp": 9.53,
+    "unmatched_usd": 20930.97,
+    "offset_bp": -140.39
+  },
+  "day_reversal-buffered-5bp": {
+    "count": 533,
+    "matched": 492,
+    "coverage": 0.934131,
+    "usd": 164.92,
+    "bp": 5.22,
+    "unmatched_usd": 22297.6,
+    "offset_bp": -73.96
+  },
+  "day_reversal-rank-15bp": {
+    "count": 545,
+    "matched": 507,
+    "coverage": 0.931465,
+    "usd": 298.46,
+    "bp": 9.83,
+    "unmatched_usd": 22365.31,
+    "offset_bp": -133.45
+  },
+  "day_reversal-rank-5bp": {
+    "count": 560,
+    "matched": 522,
+    "coverage": 0.931212,
+    "usd": 297.13,
+    "bp": 9.42,
+    "unmatched_usd": 23311.07,
+    "offset_bp": -127.46
+  },
+  "day_reversal-retain4-15bp": {
+    "count": 191,
+    "matched": 191,
+    "coverage": 1.0,
+    "usd": 1593.17,
+    "bp": 36.7,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "day_reversal-retain4-5bp": {
+    "count": 202,
+    "matched": 202,
+    "coverage": 1.0,
+    "usd": 1612.25,
+    "bp": 35.59,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "day_reversal-top3-15bp": {
+    "count": 291,
+    "matched": 291,
+    "coverage": 1.0,
+    "usd": -154.7,
+    "bp": -1.96,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "day_reversal-top3-5bp": {
+    "count": 292,
+    "matched": 292,
+    "coverage": 1.0,
+    "usd": -152.52,
+    "bp": -1.82,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "high-buffered-15bp": {
+    "count": 455,
+    "matched": 421,
+    "coverage": 0.921773,
+    "usd": 37.48,
+    "bp": 1.65,
+    "unmatched_usd": 19331.38,
+    "offset_bp": -19.39
+  },
+  "high-buffered-5bp": {
+    "count": 463,
+    "matched": 430,
+    "coverage": 0.927565,
+    "usd": 23.97,
+    "bp": 1.03,
+    "unmatched_usd": 18129.29,
+    "offset_bp": -13.22
+  },
+  "high-rank-15bp": {
+    "count": 477,
+    "matched": 438,
+    "coverage": 0.906763,
+    "usd": 39.88,
+    "bp": 1.82,
+    "unmatched_usd": 22518.12,
+    "offset_bp": -17.71
+  },
+  "high-rank-5bp": {
+    "count": 487,
+    "matched": 449,
+    "coverage": 0.908554,
+    "usd": 22.08,
+    "bp": 0.96,
+    "unmatched_usd": 23207.91,
+    "offset_bp": -9.52
+  },
+  "high-retain4-15bp": {
+    "count": 157,
+    "matched": 157,
+    "coverage": 1.0,
+    "usd": 1140.51,
+    "bp": 32.22,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "high-retain4-5bp": {
+    "count": 161,
+    "matched": 161,
+    "coverage": 1.0,
+    "usd": 1213.37,
+    "bp": 33.32,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "high-top3-15bp": {
+    "count": 226,
+    "matched": 226,
+    "coverage": 1.0,
+    "usd": 871.99,
+    "bp": 14.93,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "high-top3-5bp": {
+    "count": 229,
+    "matched": 229,
+    "coverage": 1.0,
+    "usd": 957.76,
+    "bp": 15.66,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "intermediate12-buffered-15bp": {
+    "count": 388,
+    "matched": 359,
+    "coverage": 0.913307,
+    "usd": 51.5,
+    "bp": 3.0,
+    "unmatched_usd": 16326.43,
+    "offset_bp": -31.55
+  },
+  "intermediate12-buffered-5bp": {
+    "count": 398,
+    "matched": 371,
+    "coverage": 0.917136,
+    "usd": 58.53,
+    "bp": 3.29,
+    "unmatched_usd": 16072.1,
+    "offset_bp": -36.42
+  },
+  "intermediate12-rank-15bp": {
+    "count": 431,
+    "matched": 394,
+    "coverage": 0.894902,
+    "usd": 130.68,
+    "bp": 7.52,
+    "unmatched_usd": 20433.68,
+    "offset_bp": -63.95
+  },
+  "intermediate12-rank-5bp": {
+    "count": 434,
+    "matched": 399,
+    "coverage": 0.895797,
+    "usd": 155.03,
+    "bp": 8.68,
+    "unmatched_usd": 20799.84,
+    "offset_bp": -74.53
+  },
+  "intermediate12-retain4-15bp": {
+    "count": 120,
+    "matched": 120,
+    "coverage": 1.0,
+    "usd": 276.63,
+    "bp": 10.45,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "intermediate12-retain4-5bp": {
+    "count": 134,
+    "matched": 134,
+    "coverage": 1.0,
+    "usd": 252.13,
+    "bp": 9.22,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "intermediate12-top3-15bp": {
+    "count": 184,
+    "matched": 184,
+    "coverage": 1.0,
+    "usd": 275.21,
+    "bp": 6.12,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  },
+  "intermediate12-top3-5bp": {
+    "count": 185,
+    "matched": 185,
+    "coverage": 1.0,
+    "usd": 274.76,
+    "bp": 5.84,
+    "unmatched_usd": 0,
+    "offset_bp": null
+  }
+}

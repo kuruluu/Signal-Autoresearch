@@ -6,6 +6,7 @@ import json,sqlite3,sys
 from types import FunctionType
 import numpy as np
 import translation as tr
+from purchase_intents import observe
 
 def engine(keep):
     assert len(keep) in (8,9) and list(keep)==sorted(set(keep)) and min(keep)>=0 and max(keep)<9
@@ -23,7 +24,9 @@ def engine(keep):
         return out
     # Isolate just the weight function. The caller owns ledger.capture.
     f=tr.simulate.__wrapped__
-    return allocate,FunctionType(f.__code__,dict(f.__globals__,weights=allocate),argdefs=f.__defaults__)
+    sim=FunctionType(f.__code__,dict(f.__globals__,weights=allocate),argdefs=f.__defaults__)
+    sim.__kwdefaults__=f.__kwdefaults__
+    return allocate,observe(sim)
 
 def predict(data,t,y,keep,regs,check):
     sub=list(data)

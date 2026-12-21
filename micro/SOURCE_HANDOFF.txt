@@ -410,3 +410,17 @@ measuring delay. Do not label all delayed purchases missed limits.
 Next quantify implementation shortfall against the scheduled opening
 reference using only matched same-symbol prices, with coverage disclosed.
 No changes to historical rules or eligibility.
+
+Three tasks completed. Scheduled-open price audit, independent FIFO
+coverage sensitivity, and omission ledger extension. See RETRY_PRICE.md.
+22 of 32 primary and 23 extended books showed adverse delayed buy
+prices on comparable quantities. Missing reference selection limits
+interpretation. Future omission runs add intents.csv for each book
+with buy demand. Only lag zero counts toward initial intended shares.
+Daily cash_limited counts outstanding demand beyond submitted size,
+including affordability and earlier reservations. rejected_at_limit
+counts unfilled submitted shares. Both may repeat on later retries.
+Only lag four counts expiry. Scheduled opens are joined after simulation
+and never affect sizing. All 72 synthetic books matched uninstrumented
+orders, FIFO lots and account results. Historical omission and timing
+tests pending fresh telemetry. Original worker and ledger pins unchanged.
