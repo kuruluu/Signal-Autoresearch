@@ -393,3 +393,20 @@ cash flows and FIFO before interpretation. Do not retrospectively pick
 retain4 or exclude XLE. Require a pre-fit omission sensitivity across
 all nine names, with weights and cash recomputed, before considering
 a forward strategy based on these additions. No tier changes.
+
+Three-task checkpoint. Pre-fit omission runner, synthetic ledger validation
+and archived purchase timing. All 72 invented books reconciled, including
+ex-date shares after a daily retry. No historical omission run yet.
+retry_breadth.py uses sales only at scheduled opens or final liquidation.
+Across 32 funded accounts, all 171 boundaries including first entry and
+liquidation were recovered. FIFO session lengths modulo five determine
+buy delay, cross-checked against the date sequence and order totals.
+73.52 to 96.86 percent of buy dollars filled after scheduled entry.
+At 15 bp buffered control, reversal, intermediate and high had 82.90,
+89.08, 83.81 and 86.06 percent delayed. Most filled two sessions late.
+This is consistent with T+2 cash constraints. Delay alone cannot identify
+cause or profit impact. Include unsubmitted cash-limited targets when
+measuring delay. Do not label all delayed purchases missed limits.
+Next quantify implementation shortfall against the scheduled opening
+reference using only matched same-symbol prices, with coverage disclosed.
+No changes to historical rules or eligibility.
