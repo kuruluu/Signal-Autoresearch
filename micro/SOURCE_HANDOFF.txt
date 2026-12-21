@@ -380,3 +380,16 @@ confirmatory families predeclare the draw count from a precision target,
 e.g. 200,000 under the same correction if resource constraints allow.
 No rerolling. More draws cannot create more independent trading dates.
 See RANK_RESOLUTION.md for limitations of the Gaussian sensitivity grid.
+
+Three-task checkpoint after rank resolution, cost attribution and
+fund breadth. Of 24 candidate-policy-cost comparisons 9 had positive
+terminal differences versus matched controls, 0 beat the previously
+identified reduced retain4 challenger. Eight positive differences
+became negative after removing their largest signed contribution.
+XLE led all eight positive momentum and high comparisons. Buffered
+momentum at 15 bp retained $93.59 of $490.51 without its XLE component.
+These are fixed ledger differences, not independent trials. Reconcile
+cash flows and FIFO before interpretation. Do not retrospectively pick
+retain4 or exclude XLE. Require a pre-fit omission sensitivity across
+all nine names, with weights and cash recomputed, before considering
+a forward strategy based on these additions. No tier changes.

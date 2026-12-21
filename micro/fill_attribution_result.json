@@ -1,0 +1,109 @@
+{
+  "usd_vs_control": {
+    "top3": {
+      "day_reversal": {
+        "low": 112.1098,
+        "high": -569.0674,
+        "direct": -621.8496,
+        "path": -59.3276
+      },
+      "intermediate12": {
+        "low": -1220.2166,
+        "high": -1169.9435,
+        "direct": 90.8248,
+        "path": -40.5517
+      },
+      "high": {
+        "low": -562.0948,
+        "high": -629.37,
+        "direct": -189.8079,
+        "path": 122.5326
+      },
+      "changed_fill_keys": {
+        "control": 410,
+        "day_reversal": 562,
+        "intermediate12": 438,
+        "high": 460
+      }
+    },
+    "retain4": {
+      "day_reversal": {
+        "low": -3094.3318,
+        "high": -3372.5427,
+        "direct": -282.3335,
+        "path": 4.1226
+      },
+      "intermediate12": {
+        "low": -1952.5677,
+        "high": -1963.3645,
+        "direct": 69.51,
+        "path": -80.3068
+      },
+      "high": {
+        "low": -514.0022,
+        "high": -647.4079,
+        "direct": -115.1985,
+        "path": -18.2071
+      },
+      "changed_fill_keys": {
+        "control": 334,
+        "day_reversal": 433,
+        "intermediate12": 367,
+        "high": 393
+      }
+    },
+    "rank": {
+      "day_reversal": {
+        "low": -268.784,
+        "high": -465.5535,
+        "direct": -229.0074,
+        "path": 32.2379
+      },
+      "intermediate12": {
+        "low": 314.1961,
+        "high": 373.8708,
+        "direct": 46.3269,
+        "path": 13.3478
+      },
+      "high": {
+        "low": 259.5259,
+        "high": 209.8147,
+        "direct": -55.6236,
+        "path": 5.9124
+      },
+      "changed_fill_keys": {
+        "control": 686,
+        "day_reversal": 810,
+        "intermediate12": 656,
+        "high": 727
+      }
+    },
+    "buffered": {
+      "day_reversal": {
+        "low": -422.3962,
+        "high": -619.6093,
+        "direct": -237.1947,
+        "path": 39.9816
+      },
+      "intermediate12": {
+        "low": 331.2801,
+        "high": 490.51,
+        "direct": 59.6573,
+        "path": 99.5726
+      },
+      "high": {
+        "low": 175.6625,
+        "high": 341.2206,
+        "direct": -64.4437,
+        "path": 230.0019
+      },
+      "changed_fill_keys": {
+        "control": 682,
+        "day_reversal": 801,
+        "intermediate12": 581,
+        "high": 697
+      }
+    }
+  },
+  "promotion": false
+}

@@ -1,0 +1,917 @@
+{
+  "results": {
+    "5-day_reversal-top3": {
+      "matched": {
+        "gap": 112.11,
+        "positive": 5,
+        "largest": "XLB",
+        "rest": -548.77,
+        "fragile": true,
+        "contributions": {
+          "XLB": 660.88,
+          "XLE": 106.28,
+          "XLF": -433.23,
+          "XLI": -152.84,
+          "XLK": -472.52,
+          "XLP": 60.44,
+          "XLU": 592.58,
+          "XLV": -652.02,
+          "XLY": 402.54
+        }
+      },
+      "challenger": {
+        "gap": -1211.57,
+        "positive": 4,
+        "largest": "XLU",
+        "rest": -1997.48,
+        "fragile": false,
+        "contributions": {
+          "XLB": 618.33,
+          "XLE": -515.57,
+          "XLF": -35.58,
+          "XLI": -327.61,
+          "XLK": -1183.23,
+          "XLP": 10.35,
+          "XLU": 785.91,
+          "XLV": -570.67,
+          "XLY": 6.51
+        }
+      }
+    },
+    "5-day_reversal-retain4": {
+      "matched": {
+        "gap": -3094.33,
+        "positive": 3,
+        "largest": "XLU",
+        "rest": -4031.11,
+        "fragile": false,
+        "contributions": {
+          "XLB": -530.41,
+          "XLE": -1305.5,
+          "XLF": -140.77,
+          "XLI": -415.61,
+          "XLK": -1912.63,
+          "XLP": 9.5,
+          "XLU": 936.77,
+          "XLV": -50.27,
+          "XLY": 314.59
+        }
+      },
+      "challenger": {
+        "gap": -3094.33,
+        "positive": 3,
+        "largest": "XLU",
+        "rest": -4031.11,
+        "fragile": false,
+        "contributions": {
+          "XLB": -530.41,
+          "XLE": -1305.5,
+          "XLF": -140.77,
+          "XLI": -415.61,
+          "XLK": -1912.63,
+          "XLP": 9.5,
+          "XLU": 936.77,
+          "XLV": -50.27,
+          "XLY": 314.59
+        }
+      }
+    },
+    "5-day_reversal-rank": {
+      "matched": {
+        "gap": -268.78,
+        "positive": 4,
+        "largest": "XLU",
+        "rest": -447.99,
+        "fragile": false,
+        "contributions": {
+          "XLB": 24.76,
+          "XLE": 131.75,
+          "XLF": -116.83,
+          "XLI": 111.23,
+          "XLK": -167.53,
+          "XLP": -65.75,
+          "XLU": 179.2,
+          "XLV": -91.86,
+          "XLY": -273.75
+        }
+      },
+      "challenger": {
+        "gap": -2632.08,
+        "positive": 5,
+        "largest": "XLI",
+        "rest": -3312.21,
+        "fragile": false,
+        "contributions": {
+          "XLB": -785.09,
+          "XLE": -1209.41,
+          "XLF": -486.07,
+          "XLI": 680.14,
+          "XLK": -1688.87,
+          "XLP": 66.05,
+          "XLU": 406.83,
+          "XLV": 173.51,
+          "XLY": 210.83
+        }
+      }
+    },
+    "5-day_reversal-buffered": {
+      "matched": {
+        "gap": -422.4,
+        "positive": 2,
+        "largest": "XLU",
+        "rest": -672.06,
+        "fragile": false,
+        "contributions": {
+          "XLB": -16.25,
+          "XLE": -9.41,
+          "XLF": -166.5,
+          "XLI": 151.28,
+          "XLK": -198.18,
+          "XLP": -39.3,
+          "XLU": 249.67,
+          "XLV": -133.02,
+          "XLY": -260.69
+        }
+      },
+      "challenger": {
+        "gap": -2476.05,
+        "positive": 5,
+        "largest": "XLI",
+        "rest": -3182.19,
+        "fragile": false,
+        "contributions": {
+          "XLB": -710.95,
+          "XLE": -1243.49,
+          "XLF": -538.95,
+          "XLI": 706.14,
+          "XLK": -1671.03,
+          "XLP": 96.44,
+          "XLU": 424.38,
+          "XLV": 186.89,
+          "XLY": 274.52
+        }
+      }
+    },
+    "5-intermediate12-top3": {
+      "matched": {
+        "gap": -1220.22,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2620.27,
+        "fragile": false,
+        "contributions": {
+          "XLB": -988.45,
+          "XLE": 665.34,
+          "XLF": -1403.11,
+          "XLI": 372.87,
+          "XLK": -1791.24,
+          "XLP": -335.11,
+          "XLU": 304.14,
+          "XLV": 555.28,
+          "XLY": 1400.06
+        }
+      },
+      "challenger": {
+        "gap": -2543.9,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -3547.92,
+        "fragile": false,
+        "contributions": {
+          "XLB": -1031.01,
+          "XLE": 43.49,
+          "XLF": -1005.45,
+          "XLI": 198.11,
+          "XLK": -2501.95,
+          "XLP": -385.21,
+          "XLU": 497.47,
+          "XLV": 636.62,
+          "XLY": 1004.03
+        }
+      }
+    },
+    "5-intermediate12-retain4": {
+      "matched": {
+        "gap": -1952.57,
+        "positive": 3,
+        "largest": "XLV",
+        "rest": -2908.44,
+        "fragile": false,
+        "contributions": {
+          "XLB": -27.44,
+          "XLE": -247.77,
+          "XLF": -1332.48,
+          "XLI": 348.28,
+          "XLK": -1680.72,
+          "XLP": -86.12,
+          "XLU": -22.62,
+          "XLV": 955.87,
+          "XLY": 140.42
+        }
+      },
+      "challenger": {
+        "gap": -1952.57,
+        "positive": 3,
+        "largest": "XLV",
+        "rest": -2908.44,
+        "fragile": false,
+        "contributions": {
+          "XLB": -27.44,
+          "XLE": -247.77,
+          "XLF": -1332.48,
+          "XLI": 348.28,
+          "XLK": -1680.72,
+          "XLP": -86.12,
+          "XLU": -22.62,
+          "XLV": 955.87,
+          "XLY": 140.42
+        }
+      }
+    },
+    "5-intermediate12-rank": {
+      "matched": {
+        "gap": 314.2,
+        "positive": 4,
+        "largest": "XLE",
+        "rest": -150.19,
+        "fragile": true,
+        "contributions": {
+          "XLB": -178.64,
+          "XLE": 464.38,
+          "XLF": -313.18,
+          "XLI": -126.72,
+          "XLK": -220.56,
+          "XLP": -53.23,
+          "XLU": 265.48,
+          "XLV": 295.1,
+          "XLY": 181.57
+        }
+      },
+      "challenger": {
+        "gap": -2049.1,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2715.24,
+        "fragile": false,
+        "contributions": {
+          "XLB": -988.49,
+          "XLE": -876.78,
+          "XLF": -682.42,
+          "XLI": 442.2,
+          "XLK": -1741.9,
+          "XLP": 78.57,
+          "XLU": 493.1,
+          "XLV": 560.47,
+          "XLY": 666.14
+        }
+      }
+    },
+    "5-intermediate12-buffered": {
+      "matched": {
+        "gap": 331.28,
+        "positive": 4,
+        "largest": "XLE",
+        "rest": -9.47,
+        "fragile": true,
+        "contributions": {
+          "XLB": -204.63,
+          "XLE": 340.75,
+          "XLF": -283.44,
+          "XLI": -75.87,
+          "XLK": -226.4,
+          "XLP": -12.52,
+          "XLU": 330.58,
+          "XLV": 259.38,
+          "XLY": 203.43
+        }
+      },
+      "challenger": {
+        "gap": -1722.37,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2461.01,
+        "fragile": false,
+        "contributions": {
+          "XLB": -899.33,
+          "XLE": -893.34,
+          "XLF": -655.89,
+          "XLI": 478.99,
+          "XLK": -1699.25,
+          "XLP": 123.23,
+          "XLU": 505.29,
+          "XLV": 579.29,
+          "XLY": 738.64
+        }
+      }
+    },
+    "5-high-top3": {
+      "matched": {
+        "gap": -562.09,
+        "positive": 4,
+        "largest": "XLY",
+        "rest": -1772.42,
+        "fragile": false,
+        "contributions": {
+          "XLB": -428.53,
+          "XLE": 464.62,
+          "XLF": 259.01,
+          "XLI": 23.61,
+          "XLK": -1147.35,
+          "XLP": -283.9,
+          "XLU": -479.36,
+          "XLV": -180.52,
+          "XLY": 1210.33
+        }
+      },
+      "challenger": {
+        "gap": -1885.77,
+        "positive": 2,
+        "largest": "XLY",
+        "rest": -2700.07,
+        "fragile": false,
+        "contributions": {
+          "XLB": -471.09,
+          "XLE": -157.23,
+          "XLF": 656.67,
+          "XLI": -151.16,
+          "XLK": -1858.06,
+          "XLP": -333.99,
+          "XLU": -286.03,
+          "XLV": -99.18,
+          "XLY": 814.3
+        }
+      }
+    },
+    "5-high-retain4": {
+      "matched": {
+        "gap": -514.0,
+        "positive": 3,
+        "largest": "XLY",
+        "rest": -1361.95,
+        "fragile": false,
+        "contributions": {
+          "XLB": -31.19,
+          "XLE": 210.94,
+          "XLF": -89.82,
+          "XLI": -4.24,
+          "XLK": -869.1,
+          "XLP": -196.81,
+          "XLU": -611.71,
+          "XLV": 229.98,
+          "XLY": 847.95
+        }
+      },
+      "challenger": {
+        "gap": -514.0,
+        "positive": 3,
+        "largest": "XLY",
+        "rest": -1361.95,
+        "fragile": false,
+        "contributions": {
+          "XLB": -31.19,
+          "XLE": 210.94,
+          "XLF": -89.82,
+          "XLI": -4.24,
+          "XLK": -869.1,
+          "XLP": -196.81,
+          "XLU": -611.71,
+          "XLV": 229.98,
+          "XLY": 847.95
+        }
+      }
+    },
+    "5-high-rank": {
+      "matched": {
+        "gap": 259.53,
+        "positive": 5,
+        "largest": "XLE",
+        "rest": -56.93,
+        "fragile": true,
+        "contributions": {
+          "XLB": 134.01,
+          "XLE": 316.46,
+          "XLF": 84.23,
+          "XLI": -83.02,
+          "XLK": -306.32,
+          "XLP": -40.08,
+          "XLU": -79.72,
+          "XLV": 71.51,
+          "XLY": 162.46
+        }
+      },
+      "challenger": {
+        "gap": -2103.77,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2750.8,
+        "fragile": false,
+        "contributions": {
+          "XLB": -675.83,
+          "XLE": -1024.7,
+          "XLF": -285.01,
+          "XLI": 485.89,
+          "XLK": -1827.66,
+          "XLP": 91.72,
+          "XLU": 147.9,
+          "XLV": 336.88,
+          "XLY": 647.04
+        }
+      }
+    },
+    "5-high-buffered": {
+      "matched": {
+        "gap": 175.66,
+        "positive": 5,
+        "largest": "XLE",
+        "rest": -180.6,
+        "fragile": true,
+        "contributions": {
+          "XLB": 24.52,
+          "XLE": 356.26,
+          "XLF": 4.21,
+          "XLI": -22.33,
+          "XLK": -268.59,
+          "XLP": -26.35,
+          "XLU": -19.81,
+          "XLV": 19.72,
+          "XLY": 108.03
+        }
+      },
+      "challenger": {
+        "gap": -1877.99,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2521.23,
+        "fragile": false,
+        "contributions": {
+          "XLB": -670.18,
+          "XLE": -877.82,
+          "XLF": -368.24,
+          "XLI": 532.53,
+          "XLK": -1741.44,
+          "XLP": 109.39,
+          "XLU": 154.9,
+          "XLV": 339.63,
+          "XLY": 643.24
+        }
+      }
+    },
+    "15-day_reversal-top3": {
+      "matched": {
+        "gap": -569.07,
+        "positive": 4,
+        "largest": "XLB",
+        "rest": -1138.66,
+        "fragile": false,
+        "contributions": {
+          "XLB": 569.59,
+          "XLE": -28.93,
+          "XLF": -506.61,
+          "XLI": -153.58,
+          "XLK": -560.51,
+          "XLP": 41.03,
+          "XLU": 469.13,
+          "XLV": -696.3,
+          "XLY": 297.11
+        }
+      },
+      "challenger": {
+        "gap": -2339.12,
+        "positive": 2,
+        "largest": "XLU",
+        "rest": -2944.83,
+        "fragile": false,
+        "contributions": {
+          "XLB": 424.85,
+          "XLE": -715.87,
+          "XLF": -147.13,
+          "XLI": -361.31,
+          "XLK": -1375.62,
+          "XLP": -0.97,
+          "XLU": 605.71,
+          "XLV": -620.06,
+          "XLY": -148.73
+        }
+      }
+    },
+    "15-day_reversal-retain4": {
+      "matched": {
+        "gap": -3372.54,
+        "positive": 2,
+        "largest": "XLU",
+        "rest": -4234.27,
+        "fragile": false,
+        "contributions": {
+          "XLB": -571.9,
+          "XLE": -1341.77,
+          "XLF": -167.48,
+          "XLI": -406.18,
+          "XLK": -1909.76,
+          "XLP": -6.11,
+          "XLU": 861.73,
+          "XLV": -77.21,
+          "XLY": 246.15
+        }
+      },
+      "challenger": {
+        "gap": -3372.54,
+        "positive": 2,
+        "largest": "XLU",
+        "rest": -4234.27,
+        "fragile": false,
+        "contributions": {
+          "XLB": -571.9,
+          "XLE": -1341.77,
+          "XLF": -167.48,
+          "XLI": -406.18,
+          "XLK": -1909.76,
+          "XLP": -6.11,
+          "XLU": 861.73,
+          "XLV": -77.21,
+          "XLY": 246.15
+        }
+      }
+    },
+    "15-day_reversal-rank": {
+      "matched": {
+        "gap": -465.55,
+        "positive": 4,
+        "largest": "XLU",
+        "rest": -611.57,
+        "fragile": false,
+        "contributions": {
+          "XLB": 0.02,
+          "XLE": 78.29,
+          "XLF": -122.71,
+          "XLI": 87.16,
+          "XLK": -200.97,
+          "XLP": -69.53,
+          "XLU": 146.02,
+          "XLV": -126.69,
+          "XLY": -257.15
+        }
+      },
+      "challenger": {
+        "gap": -2691.65,
+        "positive": 5,
+        "largest": "XLI",
+        "rest": -3331.04,
+        "fragile": false,
+        "contributions": {
+          "XLB": -782.87,
+          "XLE": -1199.96,
+          "XLF": -509.21,
+          "XLI": 639.39,
+          "XLK": -1598.16,
+          "XLP": 21.66,
+          "XLU": 347.37,
+          "XLV": 138.54,
+          "XLY": 251.59
+        }
+      }
+    },
+    "15-day_reversal-buffered": {
+      "matched": {
+        "gap": -619.61,
+        "positive": 2,
+        "largest": "XLI",
+        "rest": -848.69,
+        "fragile": false,
+        "contributions": {
+          "XLB": -56.0,
+          "XLE": -23.94,
+          "XLF": -98.27,
+          "XLI": 229.08,
+          "XLK": -267.08,
+          "XLP": -65.56,
+          "XLU": 188.4,
+          "XLV": -186.45,
+          "XLY": -339.79
+        }
+      },
+      "challenger": {
+        "gap": -2569.0,
+        "positive": 5,
+        "largest": "XLI",
+        "rest": -3297.2,
+        "fragile": false,
+        "contributions": {
+          "XLB": -732.98,
+          "XLE": -1235.44,
+          "XLF": -537.45,
+          "XLI": 728.21,
+          "XLK": -1598.86,
+          "XLP": 41.18,
+          "XLU": 375.2,
+          "XLV": 119.99,
+          "XLY": 271.15
+        }
+      }
+    },
+    "15-intermediate12-top3": {
+      "matched": {
+        "gap": -1169.94,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2585.44,
+        "fragile": false,
+        "contributions": {
+          "XLB": -990.82,
+          "XLE": 616.35,
+          "XLF": -1428.16,
+          "XLI": 368.5,
+          "XLK": -1622.48,
+          "XLP": -360.82,
+          "XLU": 331.74,
+          "XLV": 500.25,
+          "XLY": 1415.5
+        }
+      },
+      "challenger": {
+        "gap": -2940.0,
+        "positive": 4,
+        "largest": "XLY",
+        "rest": -3909.66,
+        "fragile": false,
+        "contributions": {
+          "XLB": -1135.56,
+          "XLE": -70.59,
+          "XLF": -1068.69,
+          "XLI": 160.77,
+          "XLK": -2437.58,
+          "XLP": -402.82,
+          "XLU": 468.32,
+          "XLV": 576.49,
+          "XLY": 969.66
+        }
+      }
+    },
+    "15-intermediate12-retain4": {
+      "matched": {
+        "gap": -1963.36,
+        "positive": 4,
+        "largest": "XLV",
+        "rest": -2866.93,
+        "fragile": false,
+        "contributions": {
+          "XLB": -64.13,
+          "XLE": -277.31,
+          "XLF": -1344.78,
+          "XLI": 352.15,
+          "XLK": -1625.99,
+          "XLP": -76.54,
+          "XLU": 15.28,
+          "XLV": 903.57,
+          "XLY": 154.38
+        }
+      },
+      "challenger": {
+        "gap": -1963.36,
+        "positive": 4,
+        "largest": "XLV",
+        "rest": -2866.93,
+        "fragile": false,
+        "contributions": {
+          "XLB": -64.13,
+          "XLE": -277.31,
+          "XLF": -1344.78,
+          "XLI": 352.15,
+          "XLK": -1625.99,
+          "XLP": -76.54,
+          "XLU": 15.28,
+          "XLV": 903.57,
+          "XLY": 154.38
+        }
+      }
+    },
+    "15-intermediate12-rank": {
+      "matched": {
+        "gap": 373.87,
+        "positive": 4,
+        "largest": "XLE",
+        "rest": -107.4,
+        "fragile": true,
+        "contributions": {
+          "XLB": -141.35,
+          "XLE": 481.27,
+          "XLF": -294.28,
+          "XLI": -124.39,
+          "XLK": -214.31,
+          "XLP": -59.88,
+          "XLU": 268.96,
+          "XLV": 250.44,
+          "XLY": 207.41
+        }
+      },
+      "challenger": {
+        "gap": -1852.23,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2568.38,
+        "fragile": false,
+        "contributions": {
+          "XLB": -924.25,
+          "XLE": -796.98,
+          "XLF": -680.77,
+          "XLI": 427.84,
+          "XLK": -1611.49,
+          "XLP": 31.3,
+          "XLU": 470.31,
+          "XLV": 515.68,
+          "XLY": 716.15
+        }
+      }
+    },
+    "15-intermediate12-buffered": {
+      "matched": {
+        "gap": 490.51,
+        "positive": 4,
+        "largest": "XLE",
+        "rest": 93.59,
+        "fragile": false,
+        "contributions": {
+          "XLB": -149.07,
+          "XLE": 396.92,
+          "XLF": -204.48,
+          "XLI": -10.36,
+          "XLK": -233.3,
+          "XLP": -21.15,
+          "XLU": 333.99,
+          "XLV": 223.62,
+          "XLY": 154.34
+        }
+      },
+      "challenger": {
+        "gap": -1458.88,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2224.16,
+        "fragile": false,
+        "contributions": {
+          "XLB": -826.05,
+          "XLE": -814.58,
+          "XLF": -643.66,
+          "XLI": 488.77,
+          "XLK": -1565.07,
+          "XLP": 85.59,
+          "XLU": 520.79,
+          "XLV": 530.06,
+          "XLY": 765.28
+        }
+      }
+    },
+    "15-high-top3": {
+      "matched": {
+        "gap": -629.37,
+        "positive": 4,
+        "largest": "XLY",
+        "rest": -1815.15,
+        "fragile": false,
+        "contributions": {
+          "XLB": -438.85,
+          "XLE": 436.24,
+          "XLF": 133.63,
+          "XLI": 42.4,
+          "XLK": -1062.24,
+          "XLP": -289.05,
+          "XLU": -449.64,
+          "XLV": -187.64,
+          "XLY": 1185.78
+        }
+      },
+      "challenger": {
+        "gap": -2399.43,
+        "positive": 2,
+        "largest": "XLY",
+        "rest": -3139.37,
+        "fragile": false,
+        "contributions": {
+          "XLB": -583.6,
+          "XLE": -250.7,
+          "XLF": 493.11,
+          "XLI": -165.33,
+          "XLK": -1877.34,
+          "XLP": -331.04,
+          "XLU": -313.06,
+          "XLV": -111.4,
+          "XLY": 739.94
+        }
+      }
+    },
+    "15-high-retain4": {
+      "matched": {
+        "gap": -647.41,
+        "positive": 3,
+        "largest": "XLY",
+        "rest": -1525.23,
+        "fragile": false,
+        "contributions": {
+          "XLB": -68.02,
+          "XLE": 149.23,
+          "XLF": -138.27,
+          "XLI": -10.01,
+          "XLK": -902.43,
+          "XLP": -188.74,
+          "XLU": -601.59,
+          "XLV": 234.6,
+          "XLY": 877.83
+        }
+      },
+      "challenger": {
+        "gap": -647.41,
+        "positive": 3,
+        "largest": "XLY",
+        "rest": -1525.23,
+        "fragile": false,
+        "contributions": {
+          "XLB": -68.02,
+          "XLE": 149.23,
+          "XLF": -138.27,
+          "XLI": -10.01,
+          "XLK": -902.43,
+          "XLP": -188.74,
+          "XLU": -601.59,
+          "XLV": 234.6,
+          "XLY": 877.83
+        }
+      }
+    },
+    "15-high-rank": {
+      "matched": {
+        "gap": 209.81,
+        "positive": 5,
+        "largest": "XLE",
+        "rest": -88.11,
+        "fragile": true,
+        "contributions": {
+          "XLB": 119.28,
+          "XLE": 297.93,
+          "XLF": 92.25,
+          "XLI": -77.92,
+          "XLK": -293.84,
+          "XLP": -49.79,
+          "XLU": -85.6,
+          "XLV": 37.79,
+          "XLY": 169.71
+        }
+      },
+      "challenger": {
+        "gap": -2016.28,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2694.73,
+        "fragile": false,
+        "contributions": {
+          "XLB": -663.62,
+          "XLE": -980.33,
+          "XLF": -294.24,
+          "XLI": 474.31,
+          "XLK": -1691.03,
+          "XLP": 41.4,
+          "XLU": 115.75,
+          "XLV": 303.03,
+          "XLY": 678.45
+        }
+      }
+    },
+    "15-high-buffered": {
+      "matched": {
+        "gap": 341.22,
+        "positive": 6,
+        "largest": "XLE",
+        "rest": -87.59,
+        "fragile": true,
+        "contributions": {
+          "XLB": 77.43,
+          "XLE": 428.81,
+          "XLF": 81.4,
+          "XLI": 8.34,
+          "XLK": -220.43,
+          "XLP": -36.35,
+          "XLU": -63.7,
+          "XLV": 12.51,
+          "XLY": 53.21
+        }
+      },
+      "challenger": {
+        "gap": -1608.17,
+        "positive": 5,
+        "largest": "XLY",
+        "rest": -2272.31,
+        "fragile": false,
+        "contributions": {
+          "XLB": -599.55,
+          "XLE": -782.69,
+          "XLF": -357.78,
+          "XLI": 507.48,
+          "XLK": -1552.21,
+          "XLP": 70.4,
+          "XLU": 123.1,
+          "XLV": 318.95,
+          "XLY": 664.15
+        }
+      }
+    }
+  },
+  "promotion": false
+}
