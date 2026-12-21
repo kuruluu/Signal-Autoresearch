@@ -498,3 +498,14 @@ added the previously pinned fourth quarter, 49 dates per year. Both
 years rejected, all four adjusted p values 1. 48618 observed outcomes,
 55 missing or disrupted, bounded per protocol. Never invert the sign
 on these viewed dates. No change to tier rankings. Resume paper work.
+
+Timing checkpoint. All three early versus late IC contrast tests failed.
+Day reversal ideal top three minus reduced model, 170 viewed windows:
++7.07 bp early, -6.15 bp later, +0.92 bp full. Post-view concentration
+diagnostic early minus late +13.22 bp, descriptive 95% [0.068,27.14],
+93 nonzero dates, +9.76 after trimming five largest absolute gaps.
+No selection-adjusted evidence. Full extra round trip would consume
+more than early incremental gain even at 5 bp. At 15 bp, additional
+turnover budget 0.471 NAV. Next test a funded low-turnover timing
+overlay on retained holdings, including missed exits and settlement,
+not a daily round trip. No admission.

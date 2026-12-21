@@ -1,0 +1,42 @@
+{
+  "nav": 10000,
+  "studies": {
+    "day_reversal": {
+      "5": {
+        "early_dollars": 7.068497413361514,
+        "extra_notional_nav": 1.4136994826723028,
+        "after_extra_roundtrip_bp": -2.9315025866384863
+      },
+      "15": {
+        "early_dollars": 7.068497413361514,
+        "extra_notional_nav": 0.47123316089076756,
+        "after_extra_roundtrip_bp": -22.931502586638487
+      }
+    },
+    "intermediate12": {
+      "5": {
+        "early_dollars": -1.5977951342044927,
+        "extra_notional_nav": 0.0,
+        "after_extra_roundtrip_bp": -11.597795134204492
+      },
+      "15": {
+        "early_dollars": -1.5977951342044927,
+        "extra_notional_nav": 0.0,
+        "after_extra_roundtrip_bp": -31.597795134204492
+      }
+    },
+    "high": {
+      "5": {
+        "early_dollars": 1.9648888838456762,
+        "extra_notional_nav": 0.39297777676913526,
+        "after_extra_roundtrip_bp": -8.035111116154324
+      },
+      "15": {
+        "early_dollars": 1.9648888838456762,
+        "extra_notional_nav": 0.1309925922563784,
+        "after_extra_roundtrip_bp": -28.035111116154322
+      }
+    }
+  },
+  "promotion": false
+}
