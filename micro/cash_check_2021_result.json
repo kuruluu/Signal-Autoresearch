@@ -1,0 +1,18 @@
+{
+  "source": "2fcb8bb5cd939c531db3fb1322aee0f2c8948a3bb009a7b6cd9aab9b4a4631b7",
+  "names": {
+    "same": 52,
+    "suffix": 29,
+    "other": 13,
+    "absent": 2
+  },
+  "cash_groups": 2151,
+  "duplicate_groups": 28,
+  "affected": 9,
+  "classes": {
+    "same_rate_same_payment": 23,
+    "different_rate_same_payment": 5
+  },
+  "during_2021": 22,
+  "promotion": false
+}

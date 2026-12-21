@@ -1,0 +1,20 @@
+{
+  "names": {
+    "different": 42,
+    "same": 52,
+    "absent": 2
+  },
+  "transitions": {
+    "reversion": 4,
+    "one_way": 3
+  },
+  "successor_usable": 106,
+  "successor_in_october": true,
+  "pins": [
+    "2fcb8bb5cd939c531db3fb1322aee0f2c8948a3bb009a7b6cd9aab9b4a4631b7",
+    "0c1d18b9700c9b580815ffba9e2fdad461a414cc36d4bea7e340e3a096169ca1",
+    "bd5beb9c51685008410d0523f992d8ba6eb789f1e24fef3d8c298279b6efab19",
+    "275217d6155a7b2a80e496ac5b4801b423059f3256ce13507d843f2ba850f899"
+  ],
+  "promotion": false
+}

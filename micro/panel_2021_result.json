@@ -1,0 +1,13 @@
+{
+  "dates": 50,
+  "minimum_sector": 23,
+  "observations": 24699,
+  "counts": {
+    "structural": 88,
+    "history": 456,
+    "missing_price": 10,
+    "liquidity": 7,
+    "cross_event": 24
+  },
+  "promotion": false
+}
