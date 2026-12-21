@@ -130,7 +130,5 @@ if __name__=='__main__':
     if sys.argv[1:]==['--replay']:
         result=replay(rows)
         dest=tr.HERE/'exact_replay_result.json'
-        if dest.exists():
-            assert json.loads(dest.read_text())==result
-        else:
-            dest.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
+        from publish_result import publish
+        publish(dest,result)

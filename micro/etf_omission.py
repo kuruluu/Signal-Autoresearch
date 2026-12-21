@@ -137,11 +137,8 @@ def run():
         result[f'{k}-{p}-{b}-{a}']['positive']==9 for b in (5,15) for a in ('matched','challenger'))]
     check()
     dest=tr.HERE/'etf_omission_result.json'
-    out=json.dumps(dict(results=result,robust=robust,promotion=False),indent=2,allow_nan=False)+'\n'
-    if dest.exists():
-        assert dest.read_text()==out
-    else:
-        dest.write_text(out)
+    from publish_result import publish
+    publish(dest,dict(results=result,robust=robust,promotion=False))
 
 if __name__=='__main__':
     if not __debug__:

@@ -436,3 +436,16 @@ Require both normalized and raw measures with residual volatility in
 the baseline. Do not interpret statistical asymmetry as investor intent.
 Historical ETF evidence pending. Chinese share replication still lacks
 RESSET and CSMAR. No trading or promotion.
+
+Operations checkpoint. research_queue.py is an on-demand serial runner
+for the four frozen tests. Only use after Nemotron has cleared its
+cooldown and acknowledged an intentional idle window. Runner never
+changes worker mode. Each job uses one BLAS thread and a thermal
+watcher. Do not launch concurrent standalone scripts. The runner
+stops on lost idle status and leaves cooldown recovery to the worker.
+Atomic publication preserves earlier results. Local completion receipts
+cover script and Markdown contents in micro and result bytes. They
+track prior execution, not fresh source-data audits. A failed job
+restarts from its beginning. No receipts for existing unverified files.
+Synthetic supervisor interruption, altered-result, code-change and
+worker resume checks passed. No real jobs launched during stale readings.

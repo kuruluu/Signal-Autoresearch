@@ -79,10 +79,8 @@ def historical():
     check()
     dest=Path(__file__).with_name('framing_transfer_result.json')
     body=dict(scores=out,screen=all(v['passed'] for g in out.values() for v in g.values()),promotion=False)
-    if dest.exists():
-        assert json.loads(dest.read_text())==body
-    else:
-        dest.write_text(json.dumps(body,indent=2,allow_nan=False)+'\n')
+    from publish_result import publish
+    publish(dest,body)
 
 if __name__=='__main__':
     if not __debug__:

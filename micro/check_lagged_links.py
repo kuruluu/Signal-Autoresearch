@@ -66,10 +66,8 @@ def run():
     check()
     out=dict(scores=results,screen=all(s['passed'] for s in results.values()),promotion=False)
     path=ROOT/'lagged_links_result.json'
-    if path.exists():
-        assert json.loads(path.read_text())==out
-    else:
-        path.write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
+    from publish_result import publish
+    publish(path,out)
     print(out)
 
 if __name__=='__main__':
