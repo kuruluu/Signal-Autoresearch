@@ -359,3 +359,24 @@ versus 2/sqrt(6) with Kendall tau-b against strict predictions. Avoid substituti
 this metric for the registered rank correlation. If studying pairwise comparisons,
 report both tie counts and tie-adjusted agreement as secondary diagnostics only.
 Next prioritize point-in-time peer definitions and lagged liquidity controls.
+
+Checkpoint after relational paper review, integrated peer controls and
+archived gate audit. Synthetic positive passed, negative slope failed
+despite gain +0.31824, null gain 0. This checks implementation only.
+Historical replay remains pending. rank_attrition.py uses the 33 frozen
+pairs. Sector counts 5 positive, 0 at .01. Style 19 positive, 3 at .01,
+1 through halves and direction, 0 adjusted. Only 008 and 009 positive
+on both. Legacy ranks are provisional. Neither dropping adjusted p nor
+relaxing direction alone rescues a joint candidate. Retain all gates.
+Report panel-specific attrition alongside replay and flag sign reversals
+separately from absent predictive value. No post-hoc inversion.
+
+Rank resolution diagnostic. With the frozen 264 multiplier and 20,000
+draws, at most two tail hits pass. At an ideal bootstrap probability
+half the threshold the pass chance over independent seeds is 70.54%.
+This is a design issue for future borderline tests, not a rescue for
+archived adjusted p values of 1. Keep current replay frozen. For new
+confirmatory families predeclare the draw count from a precision target,
+e.g. 200,000 under the same correction if resource constraints allow.
+No rerolling. More draws cannot create more independent trading dates.
+See RANK_RESOLUTION.md for limitations of the Gaussian sensitivity grid.
