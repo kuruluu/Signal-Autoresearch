@@ -13,7 +13,7 @@ JOBS=(
     ('check_lagged_links','--historical','lagged_links_result.json'),
     ('framing_transfer','--historical','framing_transfer_result.json'),
     ('etf_omission','--historical','etf_omission_result.json'),
-    ('dollar_transfer','--historical','dollar_transfer_result.json'),
+    ('dollar_transfer_02','--historical','dollar_transfer_02_result.json'),
 )
 
 @contextmanager

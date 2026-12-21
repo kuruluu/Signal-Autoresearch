@@ -1,0 +1,1945 @@
+{
+  "books": {
+    "all": {
+      "control-top3-5bp": {
+        "diff": 17.23,
+        "bp": 0.33,
+        "expired": 16,
+        "intended": 6390
+      },
+      "control-top3-15bp": {
+        "diff": -16.46,
+        "bp": -0.33,
+        "expired": 14,
+        "intended": 6124
+      },
+      "control-retain4-5bp": {
+        "diff": -430.54,
+        "bp": -14.06,
+        "expired": 9,
+        "intended": 4077
+      },
+      "control-retain4-15bp": {
+        "diff": -451.08,
+        "bp": -15.11,
+        "expired": 12,
+        "intended": 3977
+      },
+      "control-rank-5bp": {
+        "diff": -162.95,
+        "bp": -7.33,
+        "expired": 0,
+        "intended": 3849
+      },
+      "control-rank-15bp": {
+        "diff": -99.44,
+        "bp": -4.58,
+        "expired": 0,
+        "intended": 3759
+      },
+      "control-buffered-5bp": {
+        "diff": -210.83,
+        "bp": -9.62,
+        "expired": 161,
+        "intended": 3609
+      },
+      "control-buffered-15bp": {
+        "diff": -97.35,
+        "bp": -4.6,
+        "expired": 135,
+        "intended": 3505
+      },
+      "day_reversal-top3-5bp": {
+        "diff": -152.52,
+        "bp": -1.82,
+        "expired": 24,
+        "intended": 10432
+      },
+      "day_reversal-top3-15bp": {
+        "diff": -154.7,
+        "bp": -1.96,
+        "expired": 26,
+        "intended": 9818
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": 1612.25,
+        "bp": 35.59,
+        "expired": 16,
+        "intended": 5831
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": 1593.17,
+        "bp": 36.7,
+        "expired": 16,
+        "intended": 5607
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 273.49,
+        "bp": 8.08,
+        "expired": 0,
+        "intended": 5327
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 272.07,
+        "bp": 8.34,
+        "expired": 0,
+        "intended": 5166
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 134.82,
+        "bp": 3.98,
+        "expired": 107,
+        "intended": 5099
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 278.77,
+        "bp": 8.46,
+        "expired": 89,
+        "intended": 4934
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 274.76,
+        "bp": 5.84,
+        "expired": 12,
+        "intended": 6536
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 275.21,
+        "bp": 6.12,
+        "expired": 9,
+        "intended": 6270
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": 252.13,
+        "bp": 9.22,
+        "expired": 7,
+        "intended": 3930
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": 276.63,
+        "bp": 10.45,
+        "expired": 12,
+        "intended": 3832
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 139.03,
+        "bp": 6.97,
+        "expired": 0,
+        "intended": 3546
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 112.43,
+        "bp": 5.79,
+        "expired": 0,
+        "intended": 3465
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 59.7,
+        "bp": 3.08,
+        "expired": 169,
+        "intended": 3242
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 57.74,
+        "bp": 3.07,
+        "expired": 180,
+        "intended": 3201
+      },
+      "high-top3-5bp": {
+        "diff": 957.76,
+        "bp": 15.66,
+        "expired": 20,
+        "intended": 8596
+      },
+      "high-top3-15bp": {
+        "diff": 871.99,
+        "bp": 14.93,
+        "expired": 19,
+        "intended": 8206
+      },
+      "high-retain4-5bp": {
+        "diff": 1213.37,
+        "bp": 33.32,
+        "expired": 12,
+        "intended": 5285
+      },
+      "high-retain4-15bp": {
+        "diff": 1140.51,
+        "bp": 32.22,
+        "expired": 16,
+        "intended": 5120
+      },
+      "high-rank-5bp": {
+        "diff": 48.68,
+        "bp": 1.92,
+        "expired": 0,
+        "intended": 4269
+      },
+      "high-rank-15bp": {
+        "diff": 64.51,
+        "bp": 2.67,
+        "expired": 0,
+        "intended": 4142
+      },
+      "high-buffered-5bp": {
+        "diff": 53.04,
+        "bp": 2.12,
+        "expired": 157,
+        "intended": 4045
+      },
+      "high-buffered-15bp": {
+        "diff": 65.78,
+        "bp": 2.66,
+        "expired": 164,
+        "intended": 4002
+      }
+    },
+    "XLB": {
+      "control-top3-5bp": {
+        "diff": 322.26,
+        "bp": 4.68,
+        "expired": 12,
+        "intended": 8657
+      },
+      "control-top3-15bp": {
+        "diff": 271.49,
+        "bp": 4.16,
+        "expired": 14,
+        "intended": 8211
+      },
+      "control-retain4-5bp": {
+        "diff": -582.62,
+        "bp": -14.53,
+        "expired": 4,
+        "intended": 5090
+      },
+      "control-retain4-15bp": {
+        "diff": -553.33,
+        "bp": -14.4,
+        "expired": 11,
+        "intended": 4910
+      },
+      "control-rank-5bp": {
+        "diff": -57.1,
+        "bp": -1.77,
+        "expired": 0,
+        "intended": 5143
+      },
+      "control-rank-15bp": {
+        "diff": -95.37,
+        "bp": -3.04,
+        "expired": 0,
+        "intended": 5005
+      },
+      "control-buffered-5bp": {
+        "diff": -38.23,
+        "bp": -1.21,
+        "expired": 26,
+        "intended": 5010
+      },
+      "control-buffered-15bp": {
+        "diff": -50.42,
+        "bp": -1.62,
+        "expired": 25,
+        "intended": 4882
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 2448.53,
+        "bp": 28.49,
+        "expired": 25,
+        "intended": 11174
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 2248.95,
+        "bp": 28.22,
+        "expired": 24,
+        "intended": 10393
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": 1452.11,
+        "bp": 25.84,
+        "expired": 16,
+        "intended": 7414
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": 1422.63,
+        "bp": 26.86,
+        "expired": 17,
+        "intended": 7007
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 943.88,
+        "bp": 22.06,
+        "expired": 0,
+        "intended": 6417
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 974.58,
+        "bp": 23.94,
+        "expired": 0,
+        "intended": 6164
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 929.03,
+        "bp": 21.74,
+        "expired": 10,
+        "intended": 6315
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 958.86,
+        "bp": 23.57,
+        "expired": 9,
+        "intended": 6072
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 194.4,
+        "bp": 3.6,
+        "expired": 12,
+        "intended": 7563
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 154.2,
+        "bp": 3.01,
+        "expired": 11,
+        "intended": 7215
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": 228.13,
+        "bp": 7.55,
+        "expired": 9,
+        "intended": 4339
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": 242.08,
+        "bp": 8.21,
+        "expired": 8,
+        "intended": 4240
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 286.08,
+        "bp": 10.81,
+        "expired": 0,
+        "intended": 4490
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 316.63,
+        "bp": 12.4,
+        "expired": 0,
+        "intended": 4367
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 269.82,
+        "bp": 10.19,
+        "expired": 38,
+        "intended": 4373
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 383.74,
+        "bp": 15.25,
+        "expired": 34,
+        "intended": 4234
+      },
+      "high-top3-5bp": {
+        "diff": 812.37,
+        "bp": 12.21,
+        "expired": 19,
+        "intended": 9309
+      },
+      "high-top3-15bp": {
+        "diff": 729.2,
+        "bp": 11.6,
+        "expired": 23,
+        "intended": 8800
+      },
+      "high-retain4-5bp": {
+        "diff": 571.02,
+        "bp": 12.39,
+        "expired": 12,
+        "intended": 6751
+      },
+      "high-retain4-15bp": {
+        "diff": 532.41,
+        "bp": 12.0,
+        "expired": 17,
+        "intended": 6482
+      },
+      "high-rank-5bp": {
+        "diff": 242.34,
+        "bp": 7.06,
+        "expired": 0,
+        "intended": 5429
+      },
+      "high-rank-15bp": {
+        "diff": 195.98,
+        "bp": 5.9,
+        "expired": 0,
+        "intended": 5292
+      },
+      "high-buffered-5bp": {
+        "diff": 182.21,
+        "bp": 5.32,
+        "expired": 13,
+        "intended": 5352
+      },
+      "high-buffered-15bp": {
+        "diff": 193.44,
+        "bp": 5.9,
+        "expired": 20,
+        "intended": 5170
+      }
+    },
+    "XLE": {
+      "control-top3-5bp": {
+        "diff": 2008.13,
+        "bp": 19.06,
+        "expired": 34,
+        "intended": 14663
+      },
+      "control-top3-15bp": {
+        "diff": 1897.46,
+        "bp": 19.7,
+        "expired": 37,
+        "intended": 13455
+      },
+      "control-retain4-5bp": {
+        "diff": 1954.84,
+        "bp": 23.98,
+        "expired": 30,
+        "intended": 11695
+      },
+      "control-retain4-15bp": {
+        "diff": 1824.59,
+        "bp": 24.02,
+        "expired": 34,
+        "intended": 10933
+      },
+      "control-rank-5bp": {
+        "diff": 698.82,
+        "bp": 14.8,
+        "expired": 0,
+        "intended": 7146
+      },
+      "control-rank-15bp": {
+        "diff": 649.56,
+        "bp": 14.36,
+        "expired": 0,
+        "intended": 6882
+      },
+      "control-buffered-5bp": {
+        "diff": 676.13,
+        "bp": 14.3,
+        "expired": 8,
+        "intended": 7119
+      },
+      "control-buffered-15bp": {
+        "diff": 663.94,
+        "bp": 14.67,
+        "expired": 13,
+        "intended": 6845
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 2876.95,
+        "bp": 28.01,
+        "expired": 35,
+        "intended": 14157
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 2658.27,
+        "bp": 28.36,
+        "expired": 33,
+        "intended": 13002
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": 2981.75,
+        "bp": 35.78,
+        "expired": 32,
+        "intended": 11607
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": 2800.81,
+        "bp": 36.32,
+        "expired": 33,
+        "intended": 10807
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 1172.93,
+        "bp": 23.44,
+        "expired": 0,
+        "intended": 7302
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 1127.74,
+        "bp": 23.64,
+        "expired": 0,
+        "intended": 6991
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 1123.48,
+        "bp": 22.36,
+        "expired": 9,
+        "intended": 7285
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 1133.39,
+        "bp": 23.69,
+        "expired": 4,
+        "intended": 6940
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 1052.25,
+        "bp": 11.1,
+        "expired": 23,
+        "intended": 12597
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 991.48,
+        "bp": 11.44,
+        "expired": 17,
+        "intended": 11491
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": 1859.89,
+        "bp": 27.71,
+        "expired": 12,
+        "intended": 9305
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": 1746.76,
+        "bp": 27.49,
+        "expired": 21,
+        "intended": 8803
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 605.39,
+        "bp": 14.15,
+        "expired": 0,
+        "intended": 6521
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 586.46,
+        "bp": 14.38,
+        "expired": 0,
+        "intended": 6256
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 645.99,
+        "bp": 15.08,
+        "expired": 7,
+        "intended": 6458
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 577.77,
+        "bp": 14.01,
+        "expired": 13,
+        "intended": 6226
+      },
+      "high-top3-5bp": {
+        "diff": 2531.55,
+        "bp": 31.86,
+        "expired": 29,
+        "intended": 11763
+      },
+      "high-top3-15bp": {
+        "diff": 2411.77,
+        "bp": 32.73,
+        "expired": 31,
+        "intended": 10930
+      },
+      "high-retain4-5bp": {
+        "diff": 1380.01,
+        "bp": 21.97,
+        "expired": 17,
+        "intended": 9249
+      },
+      "high-retain4-15bp": {
+        "diff": 1302.57,
+        "bp": 21.84,
+        "expired": 15,
+        "intended": 8801
+      },
+      "high-rank-5bp": {
+        "diff": 616.81,
+        "bp": 15.51,
+        "expired": 0,
+        "intended": 6175
+      },
+      "high-rank-15bp": {
+        "diff": 560.68,
+        "bp": 14.81,
+        "expired": 0,
+        "intended": 5950
+      },
+      "high-buffered-5bp": {
+        "diff": 569.5,
+        "bp": 14.27,
+        "expired": 14,
+        "intended": 6153
+      },
+      "high-buffered-15bp": {
+        "diff": 541.73,
+        "bp": 14.42,
+        "expired": 19,
+        "intended": 5874
+      }
+    },
+    "XLF": {
+      "control-top3-5bp": {
+        "diff": 1441.5,
+        "bp": 28.81,
+        "expired": 17,
+        "intended": 5479
+      },
+      "control-top3-15bp": {
+        "diff": 1405.27,
+        "bp": 29.48,
+        "expired": 15,
+        "intended": 5252
+      },
+      "control-retain4-5bp": {
+        "diff": 488.49,
+        "bp": 22.02,
+        "expired": 6,
+        "intended": 2665
+      },
+      "control-retain4-15bp": {
+        "diff": 485.91,
+        "bp": 22.36,
+        "expired": 10,
+        "intended": 2627
+      },
+      "control-rank-5bp": {
+        "diff": 77.37,
+        "bp": 3.98,
+        "expired": 0,
+        "intended": 3020
+      },
+      "control-rank-15bp": {
+        "diff": 87.42,
+        "bp": 4.58,
+        "expired": 0,
+        "intended": 2967
+      },
+      "control-buffered-5bp": {
+        "diff": 41.13,
+        "bp": 2.09,
+        "expired": 50,
+        "intended": 2923
+      },
+      "control-buffered-15bp": {
+        "diff": 37.51,
+        "bp": 1.95,
+        "expired": 56,
+        "intended": 2863
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 1020.44,
+        "bp": 17.72,
+        "expired": 19,
+        "intended": 6399
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 925.5,
+        "bp": 16.78,
+        "expired": 13,
+        "intended": 6104
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": -8.22,
+        "bp": -0.29,
+        "expired": 9,
+        "intended": 3386
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": -38.32,
+        "bp": -1.38,
+        "expired": 9,
+        "intended": 3312
+      },
+      "day_reversal-rank-5bp": {
+        "diff": -147.95,
+        "bp": -6.13,
+        "expired": 0,
+        "intended": 3511
+      },
+      "day_reversal-rank-15bp": {
+        "diff": -152.06,
+        "bp": -6.52,
+        "expired": 0,
+        "intended": 3445
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": -160.53,
+        "bp": -6.6,
+        "expired": 26,
+        "intended": 3410
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": -119.71,
+        "bp": -5.07,
+        "expired": 47,
+        "intended": 3347
+      },
+      "intermediate12-top3-5bp": {
+        "diff": -412.47,
+        "bp": -11.47,
+        "expired": 4,
+        "intended": 4166
+      },
+      "intermediate12-top3-15bp": {
+        "diff": -426.4,
+        "bp": -12.26,
+        "expired": 5,
+        "intended": 4033
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": 388.48,
+        "bp": 17.8,
+        "expired": 7,
+        "intended": 2511
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": 375.23,
+        "bp": 17.55,
+        "expired": 4,
+        "intended": 2457
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 118.85,
+        "bp": 7.27,
+        "expired": 0,
+        "intended": 2522
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 160.79,
+        "bp": 10.34,
+        "expired": 0,
+        "intended": 2482
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 142.39,
+        "bp": 8.92,
+        "expired": 12,
+        "intended": 2401
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 146.11,
+        "bp": 9.26,
+        "expired": 24,
+        "intended": 2351
+      },
+      "high-top3-5bp": {
+        "diff": 1382.35,
+        "bp": 26.69,
+        "expired": 15,
+        "intended": 5971
+      },
+      "high-top3-15bp": {
+        "diff": 1306.09,
+        "bp": 26.42,
+        "expired": 14,
+        "intended": 5699
+      },
+      "high-retain4-5bp": {
+        "diff": 564.69,
+        "bp": 21.25,
+        "expired": 11,
+        "intended": 3183
+      },
+      "high-retain4-15bp": {
+        "diff": 534.37,
+        "bp": 20.49,
+        "expired": 10,
+        "intended": 3120
+      },
+      "high-rank-5bp": {
+        "diff": 66.74,
+        "bp": 3.1,
+        "expired": 0,
+        "intended": 3263
+      },
+      "high-rank-15bp": {
+        "diff": 101.68,
+        "bp": 4.79,
+        "expired": 0,
+        "intended": 3200
+      },
+      "high-buffered-5bp": {
+        "diff": 116.31,
+        "bp": 5.4,
+        "expired": 23,
+        "intended": 3181
+      },
+      "high-buffered-15bp": {
+        "diff": 98.16,
+        "bp": 4.63,
+        "expired": 11,
+        "intended": 3095
+      }
+    },
+    "XLI": {
+      "control-top3-5bp": {
+        "diff": 532.19,
+        "bp": 11.06,
+        "expired": 13,
+        "intended": 6367
+      },
+      "control-top3-15bp": {
+        "diff": 519.96,
+        "bp": 11.24,
+        "expired": 22,
+        "intended": 6145
+      },
+      "control-retain4-5bp": {
+        "diff": -644.03,
+        "bp": -30.85,
+        "expired": 5,
+        "intended": 2783
+      },
+      "control-retain4-15bp": {
+        "diff": -614.66,
+        "bp": -30.02,
+        "expired": 4,
+        "intended": 2730
+      },
+      "control-rank-5bp": {
+        "diff": 164.27,
+        "bp": 8.74,
+        "expired": 0,
+        "intended": 3440
+      },
+      "control-rank-15bp": {
+        "diff": 210.9,
+        "bp": 11.58,
+        "expired": 0,
+        "intended": 3369
+      },
+      "control-buffered-5bp": {
+        "diff": 82.21,
+        "bp": 4.32,
+        "expired": 67,
+        "intended": 3348
+      },
+      "control-buffered-15bp": {
+        "diff": 125.67,
+        "bp": 6.92,
+        "expired": 52,
+        "intended": 3278
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 605.93,
+        "bp": 11.48,
+        "expired": 13,
+        "intended": 7066
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 577.12,
+        "bp": 11.41,
+        "expired": 15,
+        "intended": 6771
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": -389.78,
+        "bp": -15.74,
+        "expired": 12,
+        "intended": 3638
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": -378.58,
+        "bp": -15.59,
+        "expired": 14,
+        "intended": 3582
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 169.63,
+        "bp": 7.79,
+        "expired": 0,
+        "intended": 3896
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 225.16,
+        "bp": 10.47,
+        "expired": 0,
+        "intended": 3840
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 130.55,
+        "bp": 5.92,
+        "expired": 63,
+        "intended": 3829
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 98.62,
+        "bp": 4.6,
+        "expired": 49,
+        "intended": 3767
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 828.08,
+        "bp": 18.06,
+        "expired": 11,
+        "intended": 6569
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 779.34,
+        "bp": 17.61,
+        "expired": 11,
+        "intended": 6341
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": -19.66,
+        "bp": -0.69,
+        "expired": 5,
+        "intended": 4276
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": -21.76,
+        "bp": -0.78,
+        "expired": 8,
+        "intended": 4166
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 182.48,
+        "bp": 9.37,
+        "expired": 0,
+        "intended": 3489
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 177.37,
+        "bp": 9.35,
+        "expired": 0,
+        "intended": 3420
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 198.29,
+        "bp": 10.25,
+        "expired": 38,
+        "intended": 3370
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 187.92,
+        "bp": 9.85,
+        "expired": 32,
+        "intended": 3315
+      },
+      "high-top3-5bp": {
+        "diff": 171.01,
+        "bp": 3.23,
+        "expired": 16,
+        "intended": 7452
+      },
+      "high-top3-15bp": {
+        "diff": 118.96,
+        "bp": 2.33,
+        "expired": 20,
+        "intended": 7172
+      },
+      "high-retain4-5bp": {
+        "diff": -60.54,
+        "bp": -2.62,
+        "expired": 9,
+        "intended": 3476
+      },
+      "high-retain4-15bp": {
+        "diff": -74.59,
+        "bp": -3.25,
+        "expired": 7,
+        "intended": 3429
+      },
+      "high-rank-5bp": {
+        "diff": 159.86,
+        "bp": 7.7,
+        "expired": 0,
+        "intended": 3732
+      },
+      "high-rank-15bp": {
+        "diff": 118.64,
+        "bp": 5.85,
+        "expired": 0,
+        "intended": 3672
+      },
+      "high-buffered-5bp": {
+        "diff": 72.13,
+        "bp": 3.45,
+        "expired": 72,
+        "intended": 3648
+      },
+      "high-buffered-15bp": {
+        "diff": 154.01,
+        "bp": 7.67,
+        "expired": 66,
+        "intended": 3568
+      }
+    },
+    "XLK": {
+      "control-top3-5bp": {
+        "diff": 470.88,
+        "bp": 11.25,
+        "expired": 7,
+        "intended": 6050
+      },
+      "control-top3-15bp": {
+        "diff": 450.45,
+        "bp": 11.19,
+        "expired": 14,
+        "intended": 5833
+      },
+      "control-retain4-5bp": {
+        "diff": 192.22,
+        "bp": 7.96,
+        "expired": 2,
+        "intended": 3627
+      },
+      "control-retain4-15bp": {
+        "diff": 209.09,
+        "bp": 8.82,
+        "expired": 5,
+        "intended": 3542
+      },
+      "control-rank-5bp": {
+        "diff": 253.98,
+        "bp": 11.63,
+        "expired": 0,
+        "intended": 4074
+      },
+      "control-rank-15bp": {
+        "diff": 288.74,
+        "bp": 13.44,
+        "expired": 0,
+        "intended": 3975
+      },
+      "control-buffered-5bp": {
+        "diff": 214.32,
+        "bp": 9.75,
+        "expired": 33,
+        "intended": 3978
+      },
+      "control-buffered-15bp": {
+        "diff": 271.34,
+        "bp": 12.73,
+        "expired": 22,
+        "intended": 3891
+      },
+      "day_reversal-top3-5bp": {
+        "diff": -615.96,
+        "bp": -7.09,
+        "expired": 22,
+        "intended": 12115
+      },
+      "day_reversal-top3-15bp": {
+        "diff": -517.82,
+        "bp": -6.43,
+        "expired": 23,
+        "intended": 11254
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": -851.97,
+        "bp": -14.92,
+        "expired": 12,
+        "intended": 7848
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": -803.39,
+        "bp": -14.75,
+        "expired": 14,
+        "intended": 7477
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 224.48,
+        "bp": 5.79,
+        "expired": 0,
+        "intended": 6300
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 275.13,
+        "bp": 7.35,
+        "expired": 0,
+        "intended": 6098
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 177.06,
+        "bp": 4.57,
+        "expired": 9,
+        "intended": 6210
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 214.27,
+        "bp": 5.77,
+        "expired": 20,
+        "intended": 5998
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 388.41,
+        "bp": 9.84,
+        "expired": 7,
+        "intended": 5249
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 373.23,
+        "bp": 9.82,
+        "expired": 6,
+        "intended": 5057
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": 1086.82,
+        "bp": 42.45,
+        "expired": 7,
+        "intended": 3407
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": 1061.37,
+        "bp": 42.46,
+        "expired": 10,
+        "intended": 3330
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 228.1,
+        "bp": 11.41,
+        "expired": 0,
+        "intended": 3622
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 253.0,
+        "bp": 12.9,
+        "expired": 0,
+        "intended": 3552
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 204.54,
+        "bp": 10.34,
+        "expired": 43,
+        "intended": 3523
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 229.57,
+        "bp": 11.58,
+        "expired": 35,
+        "intended": 3446
+      },
+      "high-top3-5bp": {
+        "diff": -351.59,
+        "bp": -7.29,
+        "expired": 10,
+        "intended": 7316
+      },
+      "high-top3-15bp": {
+        "diff": -360.71,
+        "bp": -7.84,
+        "expired": 9,
+        "intended": 6999
+      },
+      "high-retain4-5bp": {
+        "diff": -402.33,
+        "bp": -13.12,
+        "expired": 6,
+        "intended": 4794
+      },
+      "high-retain4-15bp": {
+        "diff": -392.87,
+        "bp": -13.15,
+        "expired": 4,
+        "intended": 4661
+      },
+      "high-rank-5bp": {
+        "diff": 188.64,
+        "bp": 7.54,
+        "expired": 0,
+        "intended": 4474
+      },
+      "high-rank-15bp": {
+        "diff": 241.3,
+        "bp": 9.93,
+        "expired": 0,
+        "intended": 4368
+      },
+      "high-buffered-5bp": {
+        "diff": 216.95,
+        "bp": 8.72,
+        "expired": 32,
+        "intended": 4372
+      },
+      "high-buffered-15bp": {
+        "diff": 315.41,
+        "bp": 13.04,
+        "expired": 38,
+        "intended": 4244
+      }
+    },
+    "XLP": {
+      "control-top3-5bp": {
+        "diff": 1309.31,
+        "bp": 32.16,
+        "expired": 14,
+        "intended": 5191
+      },
+      "control-top3-15bp": {
+        "diff": 1229.5,
+        "bp": 31.35,
+        "expired": 22,
+        "intended": 5013
+      },
+      "control-retain4-5bp": {
+        "diff": 449.49,
+        "bp": 17.25,
+        "expired": 9,
+        "intended": 3380
+      },
+      "control-retain4-15bp": {
+        "diff": 416.49,
+        "bp": 16.32,
+        "expired": 12,
+        "intended": 3316
+      },
+      "control-rank-5bp": {
+        "diff": 325.8,
+        "bp": 17.9,
+        "expired": 0,
+        "intended": 3153
+      },
+      "control-rank-15bp": {
+        "diff": 369.55,
+        "bp": 20.86,
+        "expired": 0,
+        "intended": 3101
+      },
+      "control-buffered-5bp": {
+        "diff": 298.34,
+        "bp": 16.63,
+        "expired": 67,
+        "intended": 3042
+      },
+      "control-buffered-15bp": {
+        "diff": 368.14,
+        "bp": 21.12,
+        "expired": 75,
+        "intended": 2949
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 928.78,
+        "bp": 19.54,
+        "expired": 13,
+        "intended": 6125
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 916.86,
+        "bp": 20.1,
+        "expired": 14,
+        "intended": 5877
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": -112.97,
+        "bp": -3.72,
+        "expired": 14,
+        "intended": 4017
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": -111.18,
+        "bp": -3.73,
+        "expired": 17,
+        "intended": 3919
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 149.58,
+        "bp": 6.66,
+        "expired": 0,
+        "intended": 3790
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 179.28,
+        "bp": 8.21,
+        "expired": 0,
+        "intended": 3696
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 123.33,
+        "bp": 5.55,
+        "expired": 64,
+        "intended": 3645
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 115.54,
+        "bp": 5.29,
+        "expired": 49,
+        "intended": 3595
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 1142.44,
+        "bp": 27.35,
+        "expired": 13,
+        "intended": 5916
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 1110.82,
+        "bp": 27.6,
+        "expired": 10,
+        "intended": 5711
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": 498.13,
+        "bp": 19.61,
+        "expired": 13,
+        "intended": 3715
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": 479.37,
+        "bp": 19.35,
+        "expired": 8,
+        "intended": 3643
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 360.4,
+        "bp": 22.25,
+        "expired": 0,
+        "intended": 3041
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 339.72,
+        "bp": 20.96,
+        "expired": 0,
+        "intended": 3012
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 265.91,
+        "bp": 16.22,
+        "expired": 76,
+        "intended": 2940
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 279.11,
+        "bp": 17.37,
+        "expired": 66,
+        "intended": 2890
+      },
+      "high-top3-5bp": {
+        "diff": 126.51,
+        "bp": 2.4,
+        "expired": 15,
+        "intended": 7229
+      },
+      "high-top3-15bp": {
+        "diff": 119.22,
+        "bp": 2.35,
+        "expired": 15,
+        "intended": 6906
+      },
+      "high-retain4-5bp": {
+        "diff": -926.04,
+        "bp": -29.66,
+        "expired": 11,
+        "intended": 4425
+      },
+      "high-retain4-15bp": {
+        "diff": -926.16,
+        "bp": -30.53,
+        "expired": 16,
+        "intended": 4304
+      },
+      "high-rank-5bp": {
+        "diff": -142.58,
+        "bp": -6.23,
+        "expired": 0,
+        "intended": 3784
+      },
+      "high-rank-15bp": {
+        "diff": -124.53,
+        "bp": -5.6,
+        "expired": 0,
+        "intended": 3707
+      },
+      "high-buffered-5bp": {
+        "diff": -171.92,
+        "bp": -7.63,
+        "expired": 28,
+        "intended": 3656
+      },
+      "high-buffered-15bp": {
+        "diff": -108.54,
+        "bp": -4.94,
+        "expired": 26,
+        "intended": 3571
+      }
+    },
+    "XLU": {
+      "control-top3-5bp": {
+        "diff": -689.73,
+        "bp": -12.9,
+        "expired": 19,
+        "intended": 6812
+      },
+      "control-top3-15bp": {
+        "diff": -589.73,
+        "bp": -11.46,
+        "expired": 15,
+        "intended": 6537
+      },
+      "control-retain4-5bp": {
+        "diff": -144.36,
+        "bp": -4.96,
+        "expired": 8,
+        "intended": 3779
+      },
+      "control-retain4-15bp": {
+        "diff": -181.35,
+        "bp": -6.41,
+        "expired": 11,
+        "intended": 3683
+      },
+      "control-rank-5bp": {
+        "diff": -8.81,
+        "bp": -0.38,
+        "expired": 0,
+        "intended": 3900
+      },
+      "control-rank-15bp": {
+        "diff": -36.61,
+        "bp": -1.62,
+        "expired": 0,
+        "intended": 3803
+      },
+      "control-buffered-5bp": {
+        "diff": 43.91,
+        "bp": 1.94,
+        "expired": 50,
+        "intended": 3736
+      },
+      "control-buffered-15bp": {
+        "diff": 15.72,
+        "bp": 0.71,
+        "expired": 30,
+        "intended": 3659
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 585.23,
+        "bp": 7.93,
+        "expired": 26,
+        "intended": 9623
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 546.92,
+        "bp": 7.87,
+        "expired": 28,
+        "intended": 9094
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": 1894.96,
+        "bp": 45.81,
+        "expired": 17,
+        "intended": 5330
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": 1827.42,
+        "bp": 45.86,
+        "expired": 16,
+        "intended": 5142
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 521.88,
+        "bp": 15.28,
+        "expired": 0,
+        "intended": 5357
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 504.94,
+        "bp": 15.43,
+        "expired": 0,
+        "intended": 5197
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 554.79,
+        "bp": 16.56,
+        "expired": 12,
+        "intended": 5212
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 541.4,
+        "bp": 16.52,
+        "expired": 18,
+        "intended": 5125
+      },
+      "intermediate12-top3-5bp": {
+        "diff": -236.07,
+        "bp": -4.35,
+        "expired": 13,
+        "intended": 7349
+      },
+      "intermediate12-top3-15bp": {
+        "diff": -175.49,
+        "bp": -3.37,
+        "expired": 13,
+        "intended": 7049
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": -96.39,
+        "bp": -3.45,
+        "expired": 6,
+        "intended": 4029
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": -93.49,
+        "bp": -3.44,
+        "expired": 7,
+        "intended": 3924
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 94.67,
+        "bp": 4.25,
+        "expired": 0,
+        "intended": 3807
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 133.19,
+        "bp": 6.13,
+        "expired": 0,
+        "intended": 3731
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 133.62,
+        "bp": 6.16,
+        "expired": 8,
+        "intended": 3674
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 168.14,
+        "bp": 7.88,
+        "expired": 17,
+        "intended": 3595
+      },
+      "high-top3-5bp": {
+        "diff": 760.15,
+        "bp": 14.22,
+        "expired": 13,
+        "intended": 6652
+      },
+      "high-top3-15bp": {
+        "diff": 714.25,
+        "bp": 13.92,
+        "expired": 16,
+        "intended": 6398
+      },
+      "high-retain4-5bp": {
+        "diff": 50.69,
+        "bp": 1.56,
+        "expired": 10,
+        "intended": 4155
+      },
+      "high-retain4-15bp": {
+        "diff": 45.11,
+        "bp": 1.43,
+        "expired": 12,
+        "intended": 4053
+      },
+      "high-rank-5bp": {
+        "diff": 128.14,
+        "bp": 5.39,
+        "expired": 0,
+        "intended": 3930
+      },
+      "high-rank-15bp": {
+        "diff": 130.49,
+        "bp": 5.69,
+        "expired": 0,
+        "intended": 3832
+      },
+      "high-buffered-5bp": {
+        "diff": 155.22,
+        "bp": 6.81,
+        "expired": 32,
+        "intended": 3777
+      },
+      "high-buffered-15bp": {
+        "diff": 137.59,
+        "bp": 6.07,
+        "expired": 55,
+        "intended": 3712
+      }
+    },
+    "XLV": {
+      "control-top3-5bp": {
+        "diff": 2547.56,
+        "bp": 49.53,
+        "expired": 22,
+        "intended": 6829
+      },
+      "control-top3-15bp": {
+        "diff": 2423.87,
+        "bp": 49.34,
+        "expired": 22,
+        "intended": 6547
+      },
+      "control-retain4-5bp": {
+        "diff": 1164.16,
+        "bp": 38.53,
+        "expired": 17,
+        "intended": 4456
+      },
+      "control-retain4-15bp": {
+        "diff": 1127.14,
+        "bp": 38.24,
+        "expired": 16,
+        "intended": 4359
+      },
+      "control-rank-5bp": {
+        "diff": 236.02,
+        "bp": 10.05,
+        "expired": 0,
+        "intended": 4066
+      },
+      "control-rank-15bp": {
+        "diff": 192.99,
+        "bp": 8.53,
+        "expired": 0,
+        "intended": 3971
+      },
+      "control-buffered-5bp": {
+        "diff": 213.03,
+        "bp": 9.03,
+        "expired": 34,
+        "intended": 3973
+      },
+      "control-buffered-15bp": {
+        "diff": 216.02,
+        "bp": 9.48,
+        "expired": 49,
+        "intended": 3873
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 1289.39,
+        "bp": 19.64,
+        "expired": 22,
+        "intended": 8999
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 1236.9,
+        "bp": 20.06,
+        "expired": 24,
+        "intended": 8483
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": 539.64,
+        "bp": 13.64,
+        "expired": 17,
+        "intended": 5681
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": 521.88,
+        "bp": 13.65,
+        "expired": 18,
+        "intended": 5480
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 301.36,
+        "bp": 10.38,
+        "expired": 0,
+        "intended": 4973
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 264.01,
+        "bp": 9.39,
+        "expired": 0,
+        "intended": 4837
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 326.62,
+        "bp": 11.29,
+        "expired": 28,
+        "intended": 4848
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 286.97,
+        "bp": 10.16,
+        "expired": 18,
+        "intended": 4736
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 118.2,
+        "bp": 2.66,
+        "expired": 15,
+        "intended": 6231
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 157.85,
+        "bp": 3.68,
+        "expired": 16,
+        "intended": 6028
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": -5.57,
+        "bp": -0.26,
+        "expired": 2,
+        "intended": 3129
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": -6.73,
+        "bp": -0.32,
+        "expired": 5,
+        "intended": 3083
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 217.26,
+        "bp": 13.85,
+        "expired": 0,
+        "intended": 2915
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 201.79,
+        "bp": 13.1,
+        "expired": 0,
+        "intended": 2867
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 199.29,
+        "bp": 13.63,
+        "expired": 22,
+        "intended": 2739
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 181.27,
+        "bp": 12.37,
+        "expired": 38,
+        "intended": 2685
+      },
+      "high-top3-5bp": {
+        "diff": 1749.43,
+        "bp": 33.22,
+        "expired": 17,
+        "intended": 7187
+      },
+      "high-top3-15bp": {
+        "diff": 1702.02,
+        "bp": 33.76,
+        "expired": 21,
+        "intended": 6889
+      },
+      "high-retain4-5bp": {
+        "diff": 524.67,
+        "bp": 17.19,
+        "expired": 13,
+        "intended": 4330
+      },
+      "high-retain4-15bp": {
+        "diff": 521.48,
+        "bp": 17.46,
+        "expired": 10,
+        "intended": 4224
+      },
+      "high-rank-5bp": {
+        "diff": 56.9,
+        "bp": 2.24,
+        "expired": 0,
+        "intended": 4317
+      },
+      "high-rank-15bp": {
+        "diff": 35.31,
+        "bp": 1.42,
+        "expired": 0,
+        "intended": 4233
+      },
+      "high-buffered-5bp": {
+        "diff": -15.48,
+        "bp": -0.62,
+        "expired": 18,
+        "intended": 4227
+      },
+      "high-buffered-15bp": {
+        "diff": -4.76,
+        "bp": -0.2,
+        "expired": 30,
+        "intended": 4141
+      }
+    },
+    "XLY": {
+      "control-top3-5bp": {
+        "diff": -635.65,
+        "bp": -9.62,
+        "expired": 18,
+        "intended": 9371
+      },
+      "control-top3-15bp": {
+        "diff": -568.22,
+        "bp": -9.05,
+        "expired": 21,
+        "intended": 8909
+      },
+      "control-retain4-5bp": {
+        "diff": -267.16,
+        "bp": -6.43,
+        "expired": 15,
+        "intended": 6051
+      },
+      "control-retain4-15bp": {
+        "diff": -260.98,
+        "bp": -6.48,
+        "expired": 13,
+        "intended": 5853
+      },
+      "control-rank-5bp": {
+        "diff": -150.66,
+        "bp": -5.04,
+        "expired": 0,
+        "intended": 5052
+      },
+      "control-rank-15bp": {
+        "diff": -63.16,
+        "bp": -2.17,
+        "expired": 0,
+        "intended": 4930
+      },
+      "control-buffered-5bp": {
+        "diff": -69.18,
+        "bp": -2.4,
+        "expired": 32,
+        "intended": 4869
+      },
+      "control-buffered-15bp": {
+        "diff": -41.73,
+        "bp": -1.47,
+        "expired": 26,
+        "intended": 4789
+      },
+      "day_reversal-top3-5bp": {
+        "diff": 1334.53,
+        "bp": 17.25,
+        "expired": 32,
+        "intended": 10966
+      },
+      "day_reversal-top3-15bp": {
+        "diff": 1232.92,
+        "bp": 16.88,
+        "expired": 37,
+        "intended": 10398
+      },
+      "day_reversal-retain4-5bp": {
+        "diff": 1463.35,
+        "bp": 28.34,
+        "expired": 26,
+        "intended": 7437
+      },
+      "day_reversal-retain4-15bp": {
+        "diff": 1416.93,
+        "bp": 28.47,
+        "expired": 28,
+        "intended": 7172
+      },
+      "day_reversal-rank-5bp": {
+        "diff": 436.75,
+        "bp": 12.38,
+        "expired": 0,
+        "intended": 5810
+      },
+      "day_reversal-rank-15bp": {
+        "diff": 413.36,
+        "bp": 12.16,
+        "expired": 0,
+        "intended": 5638
+      },
+      "day_reversal-buffered-5bp": {
+        "diff": 444.3,
+        "bp": 12.66,
+        "expired": 14,
+        "intended": 5710
+      },
+      "day_reversal-buffered-15bp": {
+        "diff": 486.73,
+        "bp": 14.55,
+        "expired": 33,
+        "intended": 5518
+      },
+      "intermediate12-top3-5bp": {
+        "diff": 522.92,
+        "bp": 9.03,
+        "expired": 22,
+        "intended": 8558
+      },
+      "intermediate12-top3-15bp": {
+        "diff": 540.02,
+        "bp": 9.82,
+        "expired": 16,
+        "intended": 8159
+      },
+      "intermediate12-retain4-5bp": {
+        "diff": -237.01,
+        "bp": -8.41,
+        "expired": 6,
+        "intended": 4281
+      },
+      "intermediate12-retain4-15bp": {
+        "diff": -246.18,
+        "bp": -8.98,
+        "expired": 13,
+        "intended": 4176
+      },
+      "intermediate12-rank-5bp": {
+        "diff": 72.66,
+        "bp": 2.9,
+        "expired": 0,
+        "intended": 4352
+      },
+      "intermediate12-rank-15bp": {
+        "diff": 70.2,
+        "bp": 2.88,
+        "expired": 0,
+        "intended": 4267
+      },
+      "intermediate12-buffered-5bp": {
+        "diff": 88.46,
+        "bp": 3.59,
+        "expired": 38,
+        "intended": 4227
+      },
+      "intermediate12-buffered-15bp": {
+        "diff": 109.74,
+        "bp": 4.5,
+        "expired": 34,
+        "intended": 4156
+      },
+      "high-top3-5bp": {
+        "diff": -91.08,
+        "bp": -1.3,
+        "expired": 36,
+        "intended": 10489
+      },
+      "high-top3-15bp": {
+        "diff": -80.38,
+        "bp": -1.21,
+        "expired": 34,
+        "intended": 9948
+      },
+      "high-retain4-5bp": {
+        "diff": -42.2,
+        "bp": -0.94,
+        "expired": 24,
+        "intended": 6978
+      },
+      "high-retain4-15bp": {
+        "diff": -70.01,
+        "bp": -1.62,
+        "expired": 32,
+        "intended": 6728
+      },
+      "high-rank-5bp": {
+        "diff": -102.4,
+        "bp": -3.26,
+        "expired": 0,
+        "intended": 5309
+      },
+      "high-rank-15bp": {
+        "diff": -113.81,
+        "bp": -3.73,
+        "expired": 0,
+        "intended": 5152
+      },
+      "high-buffered-5bp": {
+        "diff": -140.81,
+        "bp": -4.55,
+        "expired": 17,
+        "intended": 5192
+      },
+      "high-buffered-15bp": {
+        "diff": -175.05,
+        "bp": -5.83,
+        "expired": 18,
+        "intended": 5070
+      }
+    }
+  },
+  "promotion": false
+}

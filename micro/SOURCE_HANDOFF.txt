@@ -469,3 +469,32 @@ agreed on the first path. Unknown future prices were excluded.
 For any market transfer require return-level improvement over both
 persistence and expanding drift. Never select dimensions by test MSE.
 No inference about real signal strength from these synthetic paths.
+
+Historical checkpoint after telemetry recovery. Worker completed PDF.591.
+All 66 archived interaction scores reproduced before exact integer
+midrank correction. Both panels changed for all 33 pairs. Two sector
+and three style gain signs flipped, one median slope sign per panel.
+No gate changes. Sector positive/floor/halves/direction/pass counts
+7/2/1/0/0. Style 20/3/1/1/0. Pairs 008, 009 and 024 showed positive
+gain in both panels, but none had both signed slopes positive.
+Use exact products in future tests. Preserve historical worker scores.
+Lagged links IC gains sector -.01039, style -.00147. Reject.
+Framing raw/scaled gains sector -.00882/-.00941, style +.00658/+.00996.
+All four adjusted p values 1. Do not round .00996 to the .01 floor.
+These are screens on viewed data. Preserve cross-panel disagreement
+as a failure of transfer. No portfolio admission, no sign searches.
+
+Historical checkpoint two. All 320 ETF books captured. No addition
+passed all pre-fit omissions. For buffered 15 bp relative to matched
+control, positive omissions were 2/9 reversal, 5/9 intermediate, 6/9
+high. Without XLE, respective USD gaps -429.30, -434.70 and +28.10.
+Scheduled prices now available for all actual delayed buys in these
+books. In the original nine-name buffered 15 bp case paid above
+scheduled open in USD was -97.35 control, +278.77 reversal, +57.74
+intermediate, +65.78 high. Fixed shares only, not causal P&L. Preserve
+the incomplete-reference results as separate estimates.
+Dollar transfer 01 stopped at 37 eligible dates in 2023. Version 02
+added the previously pinned fourth quarter, 49 dates per year. Both
+years rejected, all four adjusted p values 1. 48618 observed outcomes,
+55 missing or disrupted, bounded per protocol. Never invert the sign
+on these viewed dates. No change to tier rankings. Resume paper work.
