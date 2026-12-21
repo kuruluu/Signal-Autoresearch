@@ -594,3 +594,7 @@ Checkpoint weekday_screen.json five academic leads and five eligible static meth
 WEEKDAY_COUNT.md and weekday_count_result.json. Same 73367 observations, seven unknown. Activity recurrence lower IC .00054/.01502/.01260, shifted comparison negative 2021. No corrected test passed. No activity conditioning of returns justified. Next distinguish timing from changing participation using separate mechanisms. Worker PDF.671 cool.
 
 Checkpoint WEEKDAY_COUNT and SIZE_DIRECTION persistence and return tests. Same-day trade size and price correlation persistence lower IC .0203/.0170/.0260, positive vs shifted each year but only 2023 primary adjusted p below .05. Return bounds straddle zero then negative then positive. Reject directional application. Do not infer buyer intent from daily counts. Seek independent evidence on execution or liquidity targets. Worker PDF.672 cool.
+
+SIZE_SPREAD.md, size_spread_result.json. Raw size-direction association fails incremental 09:35 spread prediction. Test 1023/1309 observations, gain -0.94%/+0.067%, sign reversed. No execution rule. Worker PDF.673 cool.
+
+Checkpoint SIZE_SPREAD, DAILY_QUOTE forecast and choice. Adding four daily terms to prior quotes reduced log half-spread MSE 22.22/20.39 percent in 2022/23, both passed. Choice saves .034/.128 bp, 2022 stress -.102 and fails. No deployment. Next separate stable cross-stock differences from timing via issuer training means and test stronger recent quote baseline. Worker PDF.674 cool.
