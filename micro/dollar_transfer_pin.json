@@ -1,0 +1,13 @@
+{
+  "source": "29abd22b3d6be8e64c0df988f20b3b0ac9acade45116dd9138096899450d744e",
+  "files": {
+    "DOLLAR_TRANSFER.md": "7c8c7e1a965e1a48908a882c719cbaac8a0ff963d5ef1613a55348fee3c2e43a",
+    "DOLLAR_RANGE.md": "898837d491b504f9e6ce3e5f0ee5a0a087d329e08d6b2c55a990e9c840c44698",
+    "dollar_transfer.py": "df96e428ce61c0a0c3aa725596b997fb377f44ab225dbf5594289aa8a4ca5930",
+    "dollar_range.py": "b6c7f8b065df435423df6e4c0aa31194cba04bac11d7c7eb44e96cbeb6c8bbf5",
+    "stock_reversal.py": "9b9feb6f27d1b4569512f639f19447fe7dfa85f354267f8ac46492360144adee",
+    "stock_coverage.py": "df5662152e8b102b8c2542056a671d32491aa538848650cff9a80ea986c48425",
+    "range_2022_panel.py": "d8a79a6398a6a597e2953a5b98f3893a779fdfabdaa1ea802d2efbc2698e21bd",
+    "range_2022_source.py": "92188425cea67eb65d6a57fbded2462c398923f65d6d6013e075c215a470a184"
+  }
+}

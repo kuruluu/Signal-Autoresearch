@@ -1,0 +1,11 @@
+{
+  "trials": 500,
+  "mean_slopes": {
+    "price_only_naive": -0.008640109136558523,
+    "price_only_adjusted": -0.0004809096394606355,
+    "range_interaction_adjusted": -0.019874042385884638,
+    "price_interaction_partial": -0.01733175079716429,
+    "price_interaction_adjusted": 0.00012595761411537764
+  },
+  "promotion": false
+}

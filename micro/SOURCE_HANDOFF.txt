@@ -449,3 +449,13 @@ track prior execution, not fresh source-data audits. A failed job
 restarts from its beginning. No receipts for existing unverified files.
 Synthetic supervisor interruption, altered-result, code-change and
 worker resume checks passed. No real jobs launched during stale readings.
+
+Dollar-range checkpoint. Source 2 differs from earlier absolute move
+research. Unit confounding diagnostic, 2022 and 2023 stock transfer
+and independent coefficient checks are complete on synthetic inputs.
+Price times the high-maximum-return indicator is required as a control.
+Full paper digest checked against inbox. Eight LF-normalized hashes
+pinned before historical use. Fifth supervised job is dollar_transfer.
+Require both negative high-group slope and more negative slope relative
+to others, separately in both years, under missing outcome bounds.
+No historical score, portfolio or promotion.
