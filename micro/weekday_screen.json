@@ -1,0 +1,328 @@
+{
+  "search": [
+    {
+      "utc": "2026-12-21T10:26:56.969549+00:00",
+      "queries": {
+        "seasonality time series language:Python": [
+          "meta/prophet",
+          "wwrechard/pydlm",
+          "stitsyuk/xPatch"
+        ],
+        "seasonal decomposition language:Python": [
+          "stitsyuk/xPatch"
+        ],
+        "stock return seasonality same calendar month": [
+          "10.2139/ssrn.3180992",
+          "10.1016/0304-405x(83)90025-9",
+          "10.1111/j.1475-6803.1998.tb00682.x",
+          "10.1086/296396",
+          "10.2139/ssrn.1914629",
+          "10.1109/tr.2009.2019673",
+          "10.2139/ssrn.7685359",
+          "10.1007/978-3-540-69387-1_57",
+          "10.2139/ssrn.3447100",
+          "10.17492/mudra.v4i01.9780"
+        ],
+        "Day of the week momentum individual stock returns": [
+          "10.1016/0304-405x(86)90011-5",
+          "10.1111/j.1468-5957.1987.tb00536.x",
+          "10.1080/0003684032000050586",
+          "10.1111/j.1936-4490.1998.tb00168.x",
+          "10.1111/j.1936-4490.1988.tb00494.x",
+          "10.1177/031289620302800202",
+          "10.4038/kjm.v1i2.6451",
+          "10.1080/10599230903094786",
+          "10.1002/9781119197935.app12",
+          "10.1016/s1058-3300(99)00008-7"
+        ]
+      },
+      "blocked": {}
+    },
+    {
+      "utc": "2026-12-21T10:27:11.786327+00:00",
+      "queries": {
+        "time series forecasting language:Python": [
+          "google-research/timesfm",
+          "sktime/pytorch-forecasting",
+          "amazon-science/chronos-forecasting",
+          "winedarksea/AutoTS",
+          "Jenniferz28/Time-Series-ARIMA-XGBOOST-RNN",
+          "unit8co/darts",
+          "kwuking/TimeMixer",
+          "meta/prophet",
+          "KimMeen/Time-LLM",
+          "yangwohenmai/TimeSeriesForecasting",
+          "natashaklingenbrunn/Transformer-Time-Series-Forecasting",
+          "Nixtla/mlforecast",
+          "shunyaoshih/TPA-LSTM",
+          "GestaltCogTeam/BasicTS",
+          "AIStream-Peelout/flow-forecast"
+        ],
+        "Same-weekday momentum": [
+          "10.2139/ssrn.4806275",
+          "10.1016/j.iref.2026.105819",
+          "10.2139/ssrn.7424518",
+          "10.2139/ssrn.7766358",
+          "10.32388/m3hmlp",
+          "10.5840/listening1971619",
+          "10.2307/j.ctv102bdsk.8",
+          "10.1093/oed/3955837954",
+          "10.2307/jj.35679057.11",
+          "10.2307/jj.35679057.8"
+        ],
+        "Seasonalities in the cross-section of stock returns": [
+          "10.1016/j.jfineco.2020.02.003",
+          "10.2139/ssrn.2880257",
+          "10.3386/w24676",
+          "10.1016/j.jbankfin.2022.106623",
+          "10.3126/sj.v16i1.91837",
+          "10.1561/104.00000024",
+          "10.1111/j.1540-6261.1992.tb04398.x",
+          "10.2307/2329112",
+          "10.3126/jrj.v2i1.57485",
+          "10.2139/ssrn.2511246"
+        ]
+      },
+      "blocked": {}
+    }
+  ],
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.4806275",
+      "url": "https://doi.org/10.2139/ssrn.4806275",
+      "title": "Same-Weekday Momentum",
+      "authors": [
+        "Zhi Da",
+        "Xiao Zhang"
+      ],
+      "published": [
+        2024
+      ],
+      "version": "posted-content",
+      "utc": "2026-12-21T10:27:55.335241+00:00",
+      "source_hash": "24e7de7b5efd823fa49a6d01e3ae64aa266675a0c8e18b269d1684ba9becaf3e",
+      "status": "formation and motivation reviewed, conference paper"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1016/j.iref.2026.105819",
+      "url": "https://doi.org/10.1016/j.iref.2026.105819",
+      "title": "Same-weekday momentum: New evidence from China's A-share market",
+      "authors": [
+        "Siu Kai Choy",
+        "Dan Luo",
+        "Buqing Yang"
+      ],
+      "published": [
+        2026,
+        12
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T10:27:55.498314+00:00",
+      "source_hash": "f2c2c0a2575c4a1e38978df53ff05f4adb8b4b7d5e84ab912a2a89fb8a7d3109",
+      "status": "metadata lead"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1016/j.jfineco.2020.02.003",
+      "url": "https://doi.org/10.1016/j.jfineco.2020.02.003",
+      "title": "Mood beta and seasonalities in stock returns",
+      "authors": [
+        "David Hirshleifer",
+        "Danling Jiang",
+        "Yuting Meng DiGiovanni"
+      ],
+      "published": [
+        2020,
+        7
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T10:27:55.816257+00:00",
+      "source_hash": "3c28016f9685be9457a954034f12106913c9bad1db53d73f02f6cc87f6179699",
+      "status": "metadata lead"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1016/j.jbankfin.2022.106623",
+      "url": "https://doi.org/10.1016/j.jbankfin.2022.106623",
+      "title": "Mutual fund flows and seasonalities in stock returns",
+      "authors": [
+        "Moritz Wagner",
+        "John Byong-Tek Lee",
+        "Dimitris Margaritis"
+      ],
+      "published": [
+        2022,
+        11
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T10:27:56.019484+00:00",
+      "source_hash": "596248f7271a8af7faf2b8ae9414f231b593249f842d4b82928800b340441b43",
+      "status": "metadata lead"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.3180992",
+      "url": "https://doi.org/10.2139/ssrn.3180992",
+      "title": "Stock Return Predictability and Seasonality",
+      "authors": [
+        "Keunsoo Kim",
+        "Jinho Byun"
+      ],
+      "published": [
+        2018
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T10:27:56.178578+00:00",
+      "source_hash": "c4a1b465a347c5d9319f10a5c7e2ac8753df8132f3a1ef011989892ea60b6bd8",
+      "status": "metadata lead"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 20566,
+        "utc": "2026-12-21T10:27:44.502783+00:00",
+        "id": 73872834,
+        "name": "meta/prophet",
+        "url": "https://github.com/meta/prophet",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "sha": "91cd07b80b6cd28e5a1a7b2661c5fff16d4d4d1a",
+      "file": "python/prophet/forecaster.py",
+      "source_hash": "89e8a20ba94767901a82a4b1a199290a26bd9d4fa250226ab0730531b65e4c49",
+      "permalink": "https://github.com/meta/prophet/blob/91cd07b80b6cd28e5a1a7b2661c5fff16d4d4d1a/python/prophet/forecaster.py",
+      "file_update": "2026-12-05T08:56:23Z",
+      "change": "fix: cap the auto yearly seasonality order at what the sampling rate supports (#2774)",
+      "admission": {
+        "stars": 20566,
+        "utc": "2026-12-21T10:27:45.137493+00:00",
+        "id": 73872834,
+        "name": "meta/prophet",
+        "url": "https://github.com/meta/prophet",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "role": "weekly seasonality",
+      "status": "method reference only"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 496,
+        "utc": "2026-12-21T10:27:45.276404+00:00",
+        "id": 62207281,
+        "name": "wwrechard/pydlm",
+        "url": "https://github.com/wwrechard/pydlm",
+        "branch": "master",
+        "license": "NOASSERTION"
+      },
+      "sha": "b283a84e879c9a687af96cf94151443eea02e5ba",
+      "file": "pydlm/modeler/seasonality.py",
+      "source_hash": "ad2d6b933df8f250ec24803c9b8d5a71458b014de6a56717e379886d64885ded",
+      "permalink": "https://github.com/wwrechard/pydlm/blob/b283a84e879c9a687af96cf94151443eea02e5ba/pydlm/modeler/seasonality.py",
+      "file_update": "2024-09-07T07:05:06Z",
+      "change": "format python code using ruff (#83)",
+      "admission": {
+        "stars": 496,
+        "utc": "2026-12-21T10:27:45.886471+00:00",
+        "id": 62207281,
+        "name": "wwrechard/pydlm",
+        "url": "https://github.com/wwrechard/pydlm",
+        "branch": "master",
+        "license": "NOASSERTION"
+      },
+      "role": "periodic state",
+      "status": "method reference only"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 1436,
+        "utc": "2026-12-21T10:27:46.017231+00:00",
+        "id": 224208127,
+        "name": "winedarksea/AutoTS",
+        "url": "https://github.com/winedarksea/AutoTS",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "sha": "2398b68b85947d601599ea5d8bdc1da02999cbaa",
+      "file": "autots/tools/seasonal.py",
+      "source_hash": "d961a978f685a1bc5a118f2c933a6d30b777e1a3eae22602bb93ddc4c959b911",
+      "permalink": "https://github.com/winedarksea/AutoTS/blob/2398b68b85947d601599ea5d8bdc1da02999cbaa/autots/tools/seasonal.py",
+      "file_update": "2026-10-22T18:33:21Z",
+      "change": "1.0.5 a39",
+      "admission": {
+        "stars": 1436,
+        "utc": "2026-12-21T10:27:46.775612+00:00",
+        "id": 224208127,
+        "name": "winedarksea/AutoTS",
+        "url": "https://github.com/winedarksea/AutoTS",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "role": "calendar cycles",
+      "status": "method reference only"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 2001,
+        "utc": "2026-12-21T10:27:46.900233+00:00",
+        "id": 767358941,
+        "name": "kwuking/TimeMixer",
+        "url": "https://github.com/kwuking/TimeMixer",
+        "branch": "main",
+        "license": "Apache-2.0"
+      },
+      "sha": "1dc7b25d61bd4bc78ca5e3244c3058af906231c5",
+      "file": "utils/timefeatures.py",
+      "source_hash": "2414683a009c1bc0ffe8306aeca00800f95f76dc485db8121c1fc36ae87a7971",
+      "permalink": "https://github.com/kwuking/TimeMixer/blob/1dc7b25d61bd4bc78ca5e3244c3058af906231c5/utils/timefeatures.py",
+      "file_update": "2024-09-12T04:12:49Z",
+      "change": "add freq parameter  ms",
+      "admission": {
+        "stars": 2001,
+        "utc": "2026-12-21T10:27:47.482292+00:00",
+        "id": 767358941,
+        "name": "kwuking/TimeMixer",
+        "url": "https://github.com/kwuking/TimeMixer",
+        "branch": "main",
+        "license": "Apache-2.0"
+      },
+      "role": "day of week encoding",
+      "status": "method reference only"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 1322,
+        "utc": "2026-12-21T10:27:47.596564+00:00",
+        "id": 361892304,
+        "name": "Nixtla/mlforecast",
+        "url": "https://github.com/Nixtla/mlforecast",
+        "branch": "main",
+        "license": "Apache-2.0"
+      },
+      "sha": "440945b813f27f3512b9f25e786a894d6cb5ca8b",
+      "file": "mlforecast/date_features.py",
+      "source_hash": "ac16ea02aec197e73d699bce52913066433e55d5cc2f0a1d7ed1bdba593dffd9",
+      "permalink": "https://github.com/Nixtla/mlforecast/blob/440945b813f27f3512b9f25e786a894d6cb5ca8b/mlforecast/date_features.py",
+      "file_update": "2026-10-06T02:16:45Z",
+      "change": "feat: add backend-agnostic calendar date features (#750)",
+      "admission": {
+        "stars": 1322,
+        "utc": "2026-12-21T10:27:48.226274+00:00",
+        "id": 361892304,
+        "name": "Nixtla/mlforecast",
+        "url": "https://github.com/Nixtla/mlforecast",
+        "branch": "main",
+        "license": "Apache-2.0"
+      },
+      "role": "weekday indexing",
+      "status": "method reference only"
+    }
+  ],
+  "promotion": false
+}
