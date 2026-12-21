@@ -1,0 +1,73 @@
+{
+  "books": {
+    "5": {
+      "select": {
+        "n": 27,
+        "positive": 16,
+        "mean_bp": 48.37149212557841,
+        "median_bp": 17.792376650926634,
+        "net_sale_difference": 625.8155356999985,
+        "without_best": 434.9823999999983
+      },
+      "blanket": {
+        "n": 111,
+        "positive": 59,
+        "mean_bp": 7.748527173530749,
+        "median_bp": 17.45606889328424,
+        "net_sale_difference": 511.4227606999957,
+        "without_best": 320.5896249999955
+      },
+      "miss": {
+        "n": 26,
+        "positive": 15,
+        "mean_bp": 52.7634619001267,
+        "median_bp": 37.20490257166607,
+        "net_sale_difference": 766.7151506499989,
+        "without_best": 494.2714406499992
+      },
+      "unselected": {
+        "n": 84,
+        "positive": 43,
+        "mean_bp": -5.308854418198858,
+        "median_bp": 16.787550875656095,
+        "net_sale_difference": -78.52072000000281,
+        "without_best": -240.61963000000293
+      }
+    },
+    "15": {
+      "select": {
+        "n": 27,
+        "positive": 16,
+        "mean_bp": 48.37149212557841,
+        "median_bp": 17.792376650926634,
+        "net_sale_difference": 590.0520922499985,
+        "without_best": 401.6266549999983
+      },
+      "blanket": {
+        "n": 111,
+        "positive": 59,
+        "mean_bp": 7.748527173530749,
+        "median_bp": 17.45606889328424,
+        "net_sale_difference": 509.50309724999596,
+        "without_best": 321.0776599999958
+      },
+      "miss": {
+        "n": 26,
+        "positive": 15,
+        "mean_bp": 52.7634619001267,
+        "median_bp": 37.20490257166607,
+        "net_sale_difference": 744.5301270999988,
+        "without_best": 484.7304120999991
+      },
+      "unselected": {
+        "n": 84,
+        "positive": 43,
+        "mean_bp": -5.308854418198858,
+        "median_bp": 16.787550875656095,
+        "net_sale_difference": -46.330400000002626,
+        "without_best": -205.21172000000274
+      }
+    }
+  },
+  "promotion": false
+}

@@ -509,3 +509,13 @@ more than early incremental gain even at 5 bp. At 15 bp, additional
 turnover budget 0.471 NAV. Next test a funded low-turnover timing
 overlay on retained holdings, including missed exits and settlement,
 not a daily round trip. No admission.
+
+Three-task exit checkpoint. Selective delay improved stressed CAGR
+13.67 to 15.17 percent vs unchanged, but retain4 reached 17.40 percent.
+Paired adjusted p .191 and .439. No promotion. The 27 selected exits
+gained $590.05 on fixed shares net of sell cost only, excluding dividend
+and subsequent cash effects. Quarter-count-matched placebo tail .02825
+is post-view, unadjusted and assumes exchangeability. Same-day contrast
+only six dates, -.53 bp. Do not interpret as stock selection evidence.
+Test date exposure separately from cross-sectional choice. Do not tune
+to the stronger missed-sale scenario.
