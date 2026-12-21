@@ -424,3 +424,15 @@ Only lag four counts expiry. Scheduled opens are joined after simulation
 and never affect sizing. All 72 synthetic books matched uninstrumented
 orders, FIFO lots and account results. Historical omission and timing
 tests pending fresh telemetry. Original worker and ledger pins unchanged.
+
+Market framing checkpoint after measurement audit, controlled transfer
+and independent latent-direction challenge. Under identical betas, raw
+gap correlated .455 with residual noise across 997 synthetic windows.
+The normalized measure yielded .008. Both variants rejected a pure
+volatility target. In a separate strong latent slope experiment, both
+accepted the registered sign and rejected its reverse despite positive
+rank improvements in both directions. Controls validate mechanics only.
+Require both normalized and raw measures with residual volatility in
+the baseline. Do not interpret statistical asymmetry as investor intent.
+Historical ETF evidence pending. Chinese share replication still lacks
+RESSET and CSMAR. No trading or promotion.
