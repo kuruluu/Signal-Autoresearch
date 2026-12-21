@@ -1,0 +1,93 @@
+{
+  "before": {
+    "stars": 677,
+    "utc": "2026-12-21T08:11:08.430722+00:00",
+    "id": 7343894,
+    "name": "datasets/s-and-p-500-companies",
+    "url": "https://github.com/datasets/s-and-p-500-companies",
+    "branch": "main",
+    "license": "unknown"
+  },
+  "years": {
+    "2017": {
+      "sha": "27bf0673d183f39fde0bfc83d55bd1f18ca25321",
+      "stamp": "2016-07-06T13:07:48Z",
+      "digest": "3bd357b893dd1024e8914c45d59b60c5aee86d50323a1a0680c341dcfef01110",
+      "count": 504,
+      "fields": [
+        "Symbol",
+        "Name",
+        "Sector"
+      ],
+      "unique": 504,
+      "sectors": 10,
+      "compatible": false
+    },
+    "2018": {
+      "sha": "5bfe9b141ffee903c741b7f2c16ce050cb1cb324",
+      "stamp": "2017-03-08T06:08:39Z",
+      "digest": "e08294269ee0f1b05d6ec3f0cae5747da2c2c1adadee42a4a0c09a3c0fdce169",
+      "count": 505,
+      "fields": [
+        "Symbol",
+        "Name",
+        "Sector"
+      ],
+      "unique": 505,
+      "sectors": 11,
+      "compatible": true
+    },
+    "2019": {
+      "sha": "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6",
+      "stamp": "2018-04-02T20:58:25Z",
+      "digest": "188659fc8b5d8bed325ee906dab17e53df357789707baa97e89f612172f2269d",
+      "count": 505,
+      "fields": [
+        "Symbol",
+        "Name",
+        "Sector"
+      ],
+      "unique": 505,
+      "sectors": 11,
+      "compatible": true
+    },
+    "2020": {
+      "sha": "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6",
+      "stamp": "2018-04-02T20:58:25Z",
+      "digest": "188659fc8b5d8bed325ee906dab17e53df357789707baa97e89f612172f2269d",
+      "count": 505,
+      "fields": [
+        "Symbol",
+        "Name",
+        "Sector"
+      ],
+      "unique": 505,
+      "sectors": 11,
+      "compatible": true
+    },
+    "2021": {
+      "sha": "aacdeb1d38dfc572aeadfc1a15980edadfe6a4df",
+      "stamp": "2020-08-22T01:04:23Z",
+      "digest": "c5e3c62c6bb6dcad62d8b2292e40aa025f21656b3acc888f1788afb19259b377",
+      "count": 505,
+      "fields": [
+        "Symbol",
+        "Name",
+        "Sector"
+      ],
+      "unique": 505,
+      "sectors": 11,
+      "compatible": true
+    }
+  },
+  "promotion": false,
+  "admission": {
+    "stars": 677,
+    "utc": "2026-12-21T08:11:11.112494+00:00",
+    "id": 7343894,
+    "name": "datasets/s-and-p-500-companies",
+    "url": "https://github.com/datasets/s-and-p-500-companies",
+    "branch": "main",
+    "license": "unknown"
+  }
+}
