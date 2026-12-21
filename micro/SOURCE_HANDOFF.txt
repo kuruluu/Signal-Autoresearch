@@ -598,3 +598,9 @@ Checkpoint WEEKDAY_COUNT and SIZE_DIRECTION persistence and return tests. Same-d
 SIZE_SPREAD.md, size_spread_result.json. Raw size-direction association fails incremental 09:35 spread prediction. Test 1023/1309 observations, gain -0.94%/+0.067%, sign reversed. No execution rule. Worker PDF.673 cool.
 
 Checkpoint SIZE_SPREAD, DAILY_QUOTE forecast and choice. Adding four daily terms to prior quotes reduced log half-spread MSE 22.22/20.39 percent in 2022/23, both passed. Choice saves .034/.128 bp, 2022 stress -.102 and fails. No deployment. Next separate stable cross-stock differences from timing via issuer training means and test stronger recent quote baseline. Worker PDF.674 cool.
+
+SPREAD_TIMING.md. Matched stock repeat subset preserves pooled 20.11/20.45% gains, but fixed effects +0.92/+1.30% only later passed. Consecutive observation changes +1.67/-1.03%, neither passed. Pooled residual decomposition improves both within and between, so avoid claiming solely identity. Next compare absolute loss levels against stock-specific history and test shrinkage. PDF.675 cool.
+
+SPREAD_SHRINK.md. Partial pooling reduces log spread MSE vs issuer-only mean 14.23/12.96%, fixed effects 11.93/10.48%, all passed. Versus pooled full model +2.42/-1.26%, neither passed. Sparse subset also inconsistent. Retain simple pooled model for research, no execution. Next assess whether daily inputs improve raw basis-point error, not just log loss. Worker PDF.676 cool.
+
+Checkpoint SPREAD_TIMING, SPREAD_SHRINK and SPREAD_BP. Pooled daily features improve quoted half-spread MAE 2.927 to 2.615 bp and 3.669 to 3.322 bp, robust to trimming and date omission. MSE 2022 adjusted p .05039 misses, 2023 passes. No verified incremental timing benefit or realized savings. Keep pooled forecast as cost estimate candidate. Next seek independent schedule and recent quote baseline. PDF.677 cool.
