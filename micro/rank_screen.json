@@ -1,0 +1,452 @@
+{
+  "status": "screened leads only, no model or experiment admission",
+  "searches": [
+    {
+      "utc": "2026-12-21T05:47:21.784628+00:00",
+      "queries": {
+        "learning to rank stocks": [],
+        "portfolio turnover": [],
+        "factor analysis quantitative trading": [],
+        "stock ranking learning to rank cross sectional returns": [
+          "10.2139/ssrn.4083935",
+          "10.2139/ssrn.3654376",
+          "10.1108/s0196-382120170000033005",
+          "10.1016/j.jempfin.2023.04.001",
+          "10.2139/ssrn.1928883",
+          "10.5353/th_991044046694203414",
+          "10.2139/ssrn.2018666",
+          "10.1007/s10690-019-09279-z",
+          "10.2139/ssrn.3907264",
+          "10.2139/ssrn.5907346"
+        ],
+        "transaction costs anomalies turnover buy hold spread": [
+          "10.1177/0275074007305606",
+          "10.2307/976654",
+          "10.2139/ssrn.3949547",
+          "10.14264/f4d45ae",
+          "10.2469/dig.v41.n2.39",
+          "10.1080/09537329208524105",
+          "10.4324/9781003286950-5",
+          "10.1002/9781119204022.ch16",
+          "10.1162/bflr.2006.17.41",
+          "10.2139/ssrn.5006169"
+        ]
+      },
+      "blocked": {}
+    },
+    {
+      "utc": "2026-12-21T05:47:30.826931+00:00",
+      "queries": {
+        "learning-to-rank language:Python": [
+          "jiangnanboy/learning_to_rank",
+          "jma127/pyltr",
+          "wildltr/ptranking",
+          "shiba24/learning2rank",
+          "ULTR-Community/ULTRA",
+          "ChenglongChen/tensorflow-LTR",
+          "allegro/allRank",
+          "o19s/hello-ltr",
+          "zhangzibin/PairCNN-Ranking",
+          "lyst/lightfm",
+          "google/rax",
+          "maciejkula/spotlight",
+          "guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising",
+          "mandiant/stringsifter",
+          "airalcorn2/RankNet"
+        ],
+        "factor investing": [
+          "shokru/mlfactor.github.io",
+          "fire-institute/fire",
+          "hawerjamon/ai-stock-picker",
+          "vunokfertoas/ai-stocks",
+          "yyexee/ai-stock-screener",
+          "zeeekh35k/ai-trading-agent"
+        ],
+        "portfolio optimization language:Python": [
+          "cvxgrp/cvxportfolio",
+          "jankrepl/deepdow",
+          "skfolio/skfolio",
+          "czielinski/portfolioopt",
+          "shashankvemuri/Finance",
+          "areed1192/portfolio-optimization",
+          "kvsnoufal/portfolio-optimization",
+          "convexfi/riskparity.py",
+          "linsumaxwl/3.0-Financial-Ai-Systems",
+          "fortitudo-tech/fortitudo.tech",
+          "initial-d/ml-quant-trading",
+          "SilvioBaratto/optimizer",
+          "bshaw2019/Crypto_Trader",
+          "manujajay/portfolio-optimize",
+          "bqth29/simulated-bifurcation-algorithm"
+        ],
+        "trading costs asset pricing anomalies": [
+          "10.2139/ssrn.2294498",
+          "10.2139/ssrn.3380239",
+          "10.1016/j.ememar.2024.101165",
+          "10.2139/ssrn.4702435",
+          "10.2139/ssrn.3921785",
+          "10.2139/ssrn.242548",
+          "10.1093/rfs/14.4.905",
+          "10.1177/0019466220951978",
+          "10.3905/jot.2013.8.4.069",
+          "10.70675/37998675zc311z4349z9cb9z584ebdc1daf4"
+        ],
+        "rank stock prediction stock ranking": [
+          "10.1145/3309547",
+          "10.1016/j.ins.2023.119236",
+          "10.1109/iccit.2009.5407149",
+          "10.1007/978-1-4842-5124-9_10",
+          "10.1007/978-1-4842-7912-0_10",
+          "10.1109/access.2022.3181999",
+          "10.1109/icde55515.2023.00017",
+          "10.61137/ijsret.vol.11.issue2.433",
+          "10.3390/math13050845",
+          "10.1016/j.ins.2009.07.007"
+        ]
+      },
+      "blocked": {}
+    }
+  ],
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.4083935",
+      "url": "https://doi.org/10.2139/ssrn.4083935",
+      "title": "Efficient modeling of cross-sectional stock returns via Reduced Rank (Seemingly Unrelated) Regression",
+      "authors": [
+        "Luca Pezzo",
+        "Raja Velu",
+        "Zhaoque Zhou",
+        "Lei Wang"
+      ],
+      "published": [
+        2022
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T05:47:58.915139+00:00",
+      "source_hash": "b8782f8381e5405f2c185ca5e0ed8efc6044521558f7c199466fcb3f03c76cc3",
+      "references": [],
+      "review": "Crossref metadata only",
+      "question": "Reduced-rank regression as a control for shared variation. Matrix rank differs from ordinal ranking.",
+      "replication": "pending full text, sample, controls, costs and timing verification"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.2294498",
+      "url": "https://doi.org/10.2139/ssrn.2294498",
+      "title": "Trading Costs of Asset Pricing Anomalies",
+      "authors": [
+        "Andrea Frazzini",
+        "Ronen Israel",
+        "Tobias J. Moskowitz"
+      ],
+      "published": [
+        2012
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T05:47:59.415077+00:00",
+      "source_hash": "92d67bf0139432bff37dddd7e6f4f336c909e8e4527011f2b0530164be50b520",
+      "references": [],
+      "review": "Crossref metadata only",
+      "question": "Test whether a no-trade band preserves net return after implementation costs.",
+      "replication": "pending full text, sample, controls, costs and timing verification"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.3380239",
+      "url": "https://doi.org/10.2139/ssrn.3380239",
+      "title": "Stock Market Liquidity and the Trading Costs of Asset Pricing Anomalies",
+      "authors": [
+        "Marie Briere",
+        "Charles\u2010Albert Lehalle",
+        "Tamara Nefedova",
+        "Amine Raboun"
+      ],
+      "published": [
+        2019
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T05:47:59.562972+00:00",
+      "source_hash": "46452111fc52a17d24270ca83d8b5fbd0b2bf6f5b6bca90a06e1c160b060bb21",
+      "references": [
+        "10.1093/rfs/hhr110",
+        "10.1016/j.jfineco.2013.01.007",
+        "10.1142/s2382626615500094",
+        "10.1287/mnsc.48.4.470.210",
+        "10.2139/ssrn.3446239",
+        "10.1111/j.1540-6261.1997.tb03808.x",
+        "10.2139/ssrn.3073681",
+        "10.2139/ssrn.2912819",
+        "10.1016/j.jfineco.2018.12.005",
+        "10.21236/ada437103"
+      ],
+      "review": "Crossref metadata only",
+      "question": "Stratify execution shortfall by lagged liquidity.",
+      "replication": "pending full text, sample, controls, costs and timing verification"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1145/3309547",
+      "url": "https://doi.org/10.1145/3309547",
+      "title": "Temporal Relational Ranking for Stock Prediction",
+      "authors": [
+        "Fuli Feng",
+        "Xiangnan He",
+        "Xiang Wang",
+        "Cheng Luo",
+        "Yiqun Liu",
+        "Tat-Seng Chua"
+      ],
+      "published": [
+        2019,
+        3,
+        5
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T05:47:59.731706+00:00",
+      "source_hash": "d04693e9609822bd402958025589f9dedd6cfc5ab64d412696af3efb84963ef8",
+      "references": [
+        "10.1371/journal.pone.0180944",
+        "10.3115/v1/d14-1179",
+        "10.3115/v1/d14-1148",
+        "10.1145/3178876.3186064",
+        "10.1145/3077136.3080773",
+        "10.1109/icnn.1996.548916",
+        "10.1109/icassp.2013.6638947",
+        "10.1016/j.acha.2010.04.005",
+        "10.1145/3038912.3052569",
+        "10.1162/neco.1997.9.8.1735",
+        "10.1145/3159652.3159690",
+        "10.1145/2911451.2911531",
+        "10.1016/j.knosys.2016.10.003",
+        "10.1145/2838731",
+        "10.1109/tkde.2017.2763144",
+        "10.1145/2536798",
+        "10.1016/j.eswa.2014.06.009",
+        "10.1145/2911451.2911506",
+        "10.5555/1331268.1331274",
+        "10.1145/1462198.1462204",
+        "10.1016/s0304-3932(01)00099-x",
+        "10.1145/3123266.3123314",
+        "10.1145/2911451.2914699",
+        "10.1145/2629489",
+        "10.1145/2911451.2911542",
+        "10.1145/2980765.2980767",
+        "10.1145/3097983.3098117",
+        "10.1145/3132847.3132918",
+        "10.1145/3018661.3018707",
+        "10.1145/1277741.1277792",
+        "10.7551/mitpress/7503.003.0205"
+      ],
+      "review": "abstract https://arxiv.org/abs/1809.09441",
+      "question": "Relational Stock Ranking. Test lagged peer information versus own-history forecasts. Require point-in-time links.",
+      "replication": "pending full text, sample, controls, costs and timing verification"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.1016/j.ins.2023.119236",
+      "url": "https://doi.org/10.1016/j.ins.2023.119236",
+      "title": "Stock ranking prediction using a graph aggregation network based on stock price and stock relationship information",
+      "authors": [
+        "Guowei Song",
+        "Tianlong Zhao",
+        "Suwei Wang",
+        "Hua Wang",
+        "Xuemei Li"
+      ],
+      "published": [
+        2023,
+        9
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T05:47:59.896091+00:00",
+      "source_hash": "b337b35aa2d4975a6b1c2edf34d6e7ace3af52e54290165c24fea4b9e3bd39af",
+      "references": [
+        "10.1016/j.eswa.2021.115716",
+        "10.1016/j.ins.2022.11.136",
+        "10.1016/j.ins.2022.05.088",
+        "10.1016/j.eswa.2022.117986",
+        "10.1016/j.ins.2020.05.066",
+        "10.1016/j.ejor.2017.11.054",
+        "10.1016/j.ins.2020.12.068",
+        "10.1016/j.procs.2022.11.240",
+        "10.1145/3309547",
+        "10.1093/revfin/hhm003",
+        "10.2307/2325486",
+        "10.1007/s00500-019-03972-x",
+        "10.1016/j.rineng.2022.100847",
+        "10.1016/j.eswa.2023.119549",
+        "10.1016/j.eswa.2022.116506",
+        "10.1016/j.ipm.2022.102916",
+        "10.1007/s10115-017-1119-0",
+        "10.1007/s10115-018-1163-4",
+        "10.1007/s00500-019-04495-1",
+        "10.1016/j.asoc.2019.105524",
+        "10.1016/j.eswa.2020.114332",
+        "10.1016/j.patcog.2021.108119",
+        "10.1016/j.neucom.2021.03.091",
+        "10.1371/journal.pone.0180944",
+        "10.1007/s00500-020-04905-9",
+        "10.1016/j.eswa.2020.113988"
+      ],
+      "review": "Crossref metadata only",
+      "question": "Compare lagged price similarity with independently dated graph links.",
+      "replication": "pending full text, sample, controls, costs and timing verification"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 463,
+        "utc": "2026-12-21T05:48:24.500643+00:00",
+        "id": 40867333,
+        "name": "jma127/pyltr",
+        "url": "https://github.com/jma127/pyltr",
+        "branch": "main",
+        "license": "BSD-3-Clause"
+      },
+      "sha": "0a2b900a8ed430bf9be481e80ced136152b2128e",
+      "file": "pyltr/metrics/kendall.py",
+      "source_hash": "21ba18588513e4b63866f17864772a0cdd6cb894a3f8570f2e2cb65ae959f475",
+      "permalink": "https://github.com/jma127/pyltr/blob/0a2b900a8ed430bf9be481e80ced136152b2128e/pyltr/metrics/kendall.py",
+      "file_update": "2020-09-23T02:27:33Z",
+      "change": "import six dirrectly instead of via sklearn",
+      "admission": {
+        "stars": 463,
+        "utc": "2026-12-21T05:48:54.387900+00:00",
+        "id": 40867333,
+        "name": "jma127/pyltr",
+        "url": "https://github.com/jma127/pyltr",
+        "branch": "main",
+        "license": "BSD-3-Clause"
+      },
+      "role": "Kendall metric candidate. Verify tie semantics before use.",
+      "lines": "https://github.com/jma127/pyltr/blob/0a2b900a8ed430bf9be481e80ced136152b2128e/pyltr/metrics/kendall.py#L17",
+      "classification": "method only",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 1014,
+        "utc": "2026-12-21T05:47:46.812599+00:00",
+        "id": 214192712,
+        "name": "allegro/allRank",
+        "url": "https://github.com/allegro/allRank",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "sha": "a8962f1b9d4f4f60938228b3a1fd5d5d8346580c",
+      "file": "allrank/models/losses/listNet.py",
+      "source_hash": "5f936cccd59222bc62d7324f89ee552be57c9f997cfd20a9c309cbaf56fcb7d0",
+      "permalink": "https://github.com/allegro/allRank/blob/a8962f1b9d4f4f60938228b3a1fd5d5d8346580c/allrank/models/losses/listNet.py",
+      "file_update": "2019-11-20T11:40:21Z",
+      "change": "minor changes to docstrings",
+      "admission": {
+        "stars": 1014,
+        "utc": "2026-12-21T05:48:54.542594+00:00",
+        "id": 214192712,
+        "name": "allegro/allRank",
+        "url": "https://github.com/allegro/allRank",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "role": "ListNet softmax transformation. Freeze label scaling.",
+      "lines": "https://github.com/allegro/allRank/blob/a8962f1b9d4f4f60938228b3a1fd5d5d8346580c/allrank/models/losses/listNet.py#L24",
+      "classification": "method only",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 493,
+        "utc": "2026-12-21T05:47:47.568791+00:00",
+        "id": 148860881,
+        "name": "wildltr/ptranking",
+        "url": "https://github.com/wildltr/ptranking",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "sha": "5f026103d53dd02f94beffb3183b67068a970a7a",
+      "file": "ptranking/ltr_adhoc/listwise/listmle.py",
+      "source_hash": "f2c9c8fe68710d695efb301039c785ebe756c3a1e234700d64576eb2e29f66c4",
+      "permalink": "https://github.com/wildltr/ptranking/blob/5f026103d53dd02f94beffb3183b67068a970a7a/ptranking/ltr_adhoc/listwise/listmle.py",
+      "file_update": "2022-02-21T12:11:55Z",
+      "change": "added point_sf and list_sf",
+      "admission": {
+        "stars": 493,
+        "utc": "2026-12-21T05:48:54.665757+00:00",
+        "id": 148860881,
+        "name": "wildltr/ptranking",
+        "url": "https://github.com/wildltr/ptranking",
+        "branch": "master",
+        "license": "MIT"
+      },
+      "role": "ListMLE numerical implementation. Check tie randomization.",
+      "lines": "https://github.com/wildltr/ptranking/blob/5f026103d53dd02f94beffb3183b67068a970a7a/ptranking/ltr_adhoc/listwise/listmle.py#L62",
+      "classification": "method only",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 1207,
+        "utc": "2026-12-21T05:47:48.333944+00:00",
+        "id": 237742797,
+        "name": "jankrepl/deepdow",
+        "url": "https://github.com/jankrepl/deepdow",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "sha": "341b34d324cf8054f2f59f092b3afcdd031bc828",
+      "file": "deepdow/losses.py",
+      "source_hash": "00a8f216bdfcf3be48b8a935e37ebddd8791f64c4c2996ca03ba251d90ee1e76",
+      "permalink": "https://github.com/jankrepl/deepdow/blob/341b34d324cf8054f2f59f092b3afcdd031bc828/deepdow/losses.py",
+      "file_update": "2022-08-02T15:05:25Z",
+      "change": "Add black to linting (#138)",
+      "admission": {
+        "stars": 1207,
+        "utc": "2026-12-21T05:48:54.803247+00:00",
+        "id": 237742797,
+        "name": "jankrepl/deepdow",
+        "url": "https://github.com/jankrepl/deepdow",
+        "branch": "master",
+        "license": "Apache-2.0"
+      },
+      "role": "Drawdown loss reference. Independently reconcile against ledger.",
+      "lines": "https://github.com/jankrepl/deepdow/blob/341b34d324cf8054f2f59f092b3afcdd031bc828/deepdow/losses.py#L594",
+      "classification": "method only",
+      "related": []
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 327,
+        "utc": "2026-12-21T05:47:49.126358+00:00",
+        "id": 196768103,
+        "name": "convexfi/riskparity.py",
+        "url": "https://github.com/convexfi/riskparity.py",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "sha": "e3d9c5838054392317043e27decf15c2dd5d400a",
+      "file": "src/riskparityportfolio/rpp.py",
+      "source_hash": "b1353013c127b46882e8011d0d841f1e9cb62d4ef5377bfc399302ec4f9b22a8",
+      "permalink": "https://github.com/convexfi/riskparity.py/blob/e3d9c5838054392317043e27decf15c2dd5d400a/src/riskparityportfolio/rpp.py",
+      "file_update": "2026-08-31T13:47:23Z",
+      "change": "Change risk_concentration setter to use RiskContribOverBudgetDoubleIndex as default",
+      "admission": {
+        "stars": 327,
+        "utc": "2026-12-21T05:48:54.939470+00:00",
+        "id": 196768103,
+        "name": "convexfi/riskparity.py",
+        "url": "https://github.com/convexfi/riskparity.py",
+        "branch": "main",
+        "license": "MIT"
+      },
+      "role": "Risk parity comparator. Estimate covariance strictly before decisions.",
+      "lines": "https://github.com/convexfi/riskparity.py/blob/e3d9c5838054392317043e27decf15c2dd5d400a/src/riskparityportfolio/rpp.py#L197",
+      "classification": "method only",
+      "related": []
+    }
+  ]
+}

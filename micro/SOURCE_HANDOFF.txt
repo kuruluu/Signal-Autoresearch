@@ -347,3 +347,15 @@ Bounded five-cycle Codex review (brief_falsification.py and coverage_precision.p
 4. Filing-month transfer on the pinned purchase subset. Allow one intervening empty month within year, score March onward. Even pooling insiders per issuer yields 13 and 15 recurring issuers in 2022 and 2023, below 40. Filing dates differ from transaction dates. No inference about the full paper.
 5. Synthetic independent rank permutations, seed 1775. Floating products split ties in 1699/5000 nine-name trials, 0/5000 eight-name controls and 2749/5000 ten-name trials. This measures numerical exposure, not historical return impact. Require integer centered midrank products and paired replay of archived interactions before promotion. Preserve original scores.
 No outcome tests or promotions in this batch. No sealed observations.
+
+Three-task checkpoint after exact numerator tests, replay integration and rank_screen.json.
+33 archived registrations reconciled. Thermal guard prevented historical scoring.
+Five new DOI leads and five independently rechecked method repositories versus prior
+source_wave cards. No direct paper implementation linkage established. Four metadata
+leads and one abstract only. Do not enqueue these as replications.
+Adaptation from pinned pyltr Kendall implementation. Its target ties skip the numerator
+but all pairs remain in the denominator. For ordered targets [2,2,1] this gives 2/3
+versus 2/sqrt(6) with Kendall tau-b against strict predictions. Avoid substituting
+this metric for the registered rank correlation. If studying pairwise comparisons,
+report both tie counts and tie-adjusted agreement as secondary diagnostics only.
+Next prioritize point-in-time peer definitions and lagged liquidity controls.
