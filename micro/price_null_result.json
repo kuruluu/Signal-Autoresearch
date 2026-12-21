@@ -1,0 +1,26 @@
+{
+  "source": "7026cdee736ecbc6e8fdf8a4b2ed73bf13e047e95af348cde420973538c43fc4",
+  "metrics": {
+    "1": {
+      "day10": 10.0,
+      "sum_mse": 55.0,
+      "simulated_day10": 9.914978431018294,
+      "persistence_reduction": 0.0
+    },
+    "10": {
+      "day10": 12.85,
+      "sum_mse": 83.49999999999999,
+      "simulated_day10": 12.788143346057634,
+      "persistence_reduction": 0.22178988326848248
+    },
+    "50": {
+      "day10": 26.17,
+      "sum_mse": 216.70000000000005,
+      "simulated_day10": 25.879072303608922,
+      "persistence_reduction": 0.6178830722200994
+    }
+  },
+  "se_multiplier": 2.5868417036997067,
+  "equivalent_independent_squared_errors": 298.8754810027272,
+  "promotion": false
+}

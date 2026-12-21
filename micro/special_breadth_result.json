@@ -1,0 +1,28 @@
+{
+  "source": "37c465d8a90c0768b45a8da0b51caae0faeca96dab6253cdc8d8d17a458e9d39",
+  "crash": {
+    "n": 21,
+    "events": 3126,
+    "issues": 4558,
+    "rho": 0.09176712439964912,
+    "leave_one": [
+      -0.04824735293053404,
+      0.19291657178305466
+    ],
+    "outside_2008": 7,
+    "outside_rho": -0.17857142857142858
+  },
+  "rebound": {
+    "n": 11,
+    "events": 1600,
+    "issues": 2375,
+    "rho": 0.15596986672623442,
+    "leave_one": [
+      -0.12884405501936824,
+      0.3129069907613229
+    ],
+    "outside_2008": 2,
+    "outside_rho": null
+  },
+  "promotion": false
+}

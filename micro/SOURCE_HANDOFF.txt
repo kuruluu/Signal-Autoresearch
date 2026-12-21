@@ -459,3 +459,13 @@ pinned before historical use. Fifth supervised job is dollar_transfer.
 Require both negative high-group slope and more negative slope relative
 to others, separately in both years, under missing outcome bounds.
 No historical score, portfolio or promotion.
+
+Three-task checkpoint. Maskawa event breadth was weak and sign fragile,
+not a test of the order-level logistic mechanism. The price-level
+null audit shows a random walk can defeat lagging averages. The fixed
+PC variant beat the 50-day average in pooled simulated MSE but beat
+persistence in only four of 32 null paths. SVD and covariance predictions
+agreed on the first path. Unknown future prices were excluded.
+For any market transfer require return-level improvement over both
+persistence and expanding drift. Never select dimensions by test MSE.
+No inference about real signal strength from these synthetic paths.
