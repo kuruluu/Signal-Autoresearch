@@ -1,0 +1,14 @@
+{
+  "source": "2fcb8bb5cd939c531db3fb1322aee0f2c8948a3bb009a7b6cd9aab9b4a4631b7",
+  "literal": "65ed3fc1c3efb01301c1ef0a5b83ec3ba17f61ebbe1d4b10743e6a9335c1fa54",
+  "counts": {
+    "terminal_merger": 9,
+    "invalid_bars": 107,
+    "review_gap": 3,
+    "with_id": 409,
+    "multiple": 7,
+    "shared": 0,
+    "renames": 2
+  },
+  "promotion": false
+}

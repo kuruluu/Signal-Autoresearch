@@ -1,0 +1,33 @@
+{
+  "pin": "2fcb8bb5cd939c531db3fb1322aee0f2c8948a3bb009a7b6cd9aab9b4a4631b7",
+  "years": {
+    "2020": {
+      "days": 253,
+      "full": 498,
+      "absent": 0,
+      "at_least_95pct": 499,
+      "usable": 127418
+    },
+    "2021": {
+      "days": 252,
+      "full": 494,
+      "absent": 3,
+      "at_least_95pct": 494,
+      "usable": 125347
+    }
+  },
+  "roster": 505,
+  "actions": {
+    "cash_dividends": 3480,
+    "cash_mergers": 27,
+    "forward_splits": 17,
+    "reverse_splits": 5,
+    "spin_offs": 6,
+    "stock_and_cash_mergers": 9,
+    "stock_mergers": 21,
+    "name_changes": 13
+  },
+  "renames": 2,
+  "same_identifier": 2,
+  "promotion": false
+}
