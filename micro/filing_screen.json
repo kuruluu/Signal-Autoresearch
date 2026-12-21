@@ -1,0 +1,300 @@
+{
+  "search": {
+    "utc": "2026-12-21T07:40:44.439133+00:00",
+    "queries": {
+      "SEC EDGAR language:Python": [
+        "sec-edgar/sec-edgar",
+        "dgunning/edgartools",
+        "jadchaar/sec-edgar-downloader",
+        "stefanoamorelli/sec-edgar-mcp",
+        "edgarminers/python-edgar",
+        "joeyism/py-edgar",
+        "tooksoi/ScraXBRL",
+        "lukerosiak/pysec",
+        "lefterisloukas/edgar-crawler",
+        "alions7000/SEC-EDGAR-text",
+        "bellingcat/EDGAR",
+        "farhadab/sec-edgar-financials",
+        "eddmpython/dartlab",
+        "jadchaar/sec-edgar-api",
+        "eliangcs/pystock-crawler"
+      ],
+      "SEC filings parser": [
+        "lukerosiak/pysec",
+        "Pierre-Bouquet/pibou-filings",
+        "rsljr/edgarParser",
+        "areed1192/python-sec",
+        "ryansmccoy/py-sec-edgar"
+      ],
+      "strategic timing Friday SEC filings returns": [
+        "10.1002/cir.3880060314",
+        "10.1002/9781118268377.ch19",
+        "10.1007/978-3-031-23387-6_1",
+        "10.2139/ssrn.4263876",
+        "10.2139/ssrn.4182236",
+        "10.2139/ssrn.4263889",
+        "10.32614/cran.package.edgarwebr",
+        "10.5860/choice.42-1952",
+        "10.5860/choice.42sup-0454",
+        "10.2308/issues-2024-047"
+      ],
+      "late filing financial statements stock returns": [
+        "10.1002/9781119283393.ch25",
+        "10.1007/978-1-349-15081-6_4",
+        "10.2139/ssrn.3432446",
+        "10.25148/etd.fidc009717",
+        "10.2139/ssrn.2395267",
+        "10.1016/j.intfin.2019.101139",
+        "10.2139/ssrn.113336",
+        "10.17762/turcomat.v12i10.5628",
+        "10.1093/rfs/14.2.529",
+        "10.3386/w6210"
+      ]
+    },
+    "blocked": {},
+    "followup_queries": [
+      "Filing delays and stock returns 10-Q",
+      "market reaction to late filings form 12b-25",
+      "Friday earnings announcements investor inattention"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.3432446",
+      "url": "https://doi.org/10.2139/ssrn.3432446",
+      "title": "Filing, Fast and Slow: Reporting Lag and Stock Returns",
+      "authors": [
+        "Karim Bannouh",
+        "Jiewei Geng",
+        "Bas Peeters"
+      ],
+      "published": [
+        2019
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T07:42:13.796936+00:00",
+      "source_hash": "0aa8f2bb02538d380dc1b86fc97f8bbf7052735a2dc98b0f1f98d74ab0978480",
+      "status": "metadata only, verify definitions and historical event coverage before testing"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.4182236",
+      "url": "https://doi.org/10.2139/ssrn.4182236",
+      "title": "Forecasting Stock Excess Returns With SEC 8-K Filings",
+      "authors": [
+        "Henry Han",
+        "Yi Wu",
+        "Jie Ren"
+      ],
+      "published": [
+        2022
+      ],
+      "version": "posted-content",
+      "utc": "2026-12-21T07:42:13.962267+00:00",
+      "source_hash": "8f838f0dc5c062ad88f3b8620b2e586311ca2dfce44dd3745cf42ac92f574ce7",
+      "status": "metadata only, verify definitions and historical event coverage before testing"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.7536681",
+      "url": "https://doi.org/10.2139/ssrn.7536681",
+      "title": "Filing Discipline: Regulatory Disclosure Behavior and the Cross-Section of Stock Returns",
+      "authors": [
+        "Lyuge Zhu"
+      ],
+      "published": [
+        2026
+      ],
+      "version": "posted-content",
+      "utc": "2026-12-21T07:42:14.110025+00:00",
+      "source_hash": "2217e4174001c422b610f80c3dba573795b25bf18cdf55db6b8d07584e5932af",
+      "status": "metadata only, verify definitions and historical event coverage before testing"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.2547579",
+      "url": "https://doi.org/10.2139/ssrn.2547579",
+      "title": "Market Reaction to XBRL Filings",
+      "authors": [
+        "Alex Dontoh",
+        "Samir Trabelsi"
+      ],
+      "published": [
+        2015
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T07:42:14.268658+00:00",
+      "source_hash": "4273e9fffe498ac39538695198bcc6be0fa4b3def04412c5c39f3dee4c72897c",
+      "status": "metadata only, verify definitions and historical event coverage before testing"
+    },
+    {
+      "kind": "paper",
+      "doi": "10.2139/ssrn.2164789",
+      "url": "https://doi.org/10.2139/ssrn.2164789",
+      "title": "Firm Heterogeneity and Investor Inattention to Friday Earnings Announcements",
+      "authors": [
+        "Roni Michaely",
+        "Amir Rubin",
+        "Alexander Vedrashko"
+      ],
+      "published": [
+        2012
+      ],
+      "version": "journal-article",
+      "utc": "2026-12-21T07:42:14.460270+00:00",
+      "source_hash": "c5391265b0f2efe6dd1c40762b1b72cd3b545247fa9916b768993fc626a0a0f3",
+      "status": "metadata only, verify definitions and historical event coverage before testing"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 240,
+        "utc": "2026-12-21T07:41:48.900953+00:00",
+        "id": 95830088,
+        "name": "joeyism/py-edgar",
+        "url": "https://github.com/joeyism/py-edgar",
+        "branch": "master",
+        "license": "GPL-3.0"
+      },
+      "sha": "01e779f1aeaace76751803d76843cb08fe09d2d6",
+      "file": "edgar/company.py",
+      "source_hash": "03dd54e87d86d14c59d559050a0e3cd703f9edc84274a7934f1836fa337238a2",
+      "permalink": "https://github.com/joeyism/py-edgar/blob/01e779f1aeaace76751803d76843cb08fe09d2d6/edgar/company.py",
+      "file_update": "2024-10-12T23:58:22Z",
+      "change": "Fixed so it works better",
+      "admission": {
+        "stars": 240,
+        "utc": "2026-12-21T07:42:14.614730+00:00",
+        "id": 95830088,
+        "name": "joeyism/py-edgar",
+        "url": "https://github.com/joeyism/py-edgar",
+        "branch": "master",
+        "license": "GPL-3.0"
+      },
+      "role": "company query",
+      "status": "infrastructure only, inspected file does not establish public availability time"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 344,
+        "utc": "2026-12-21T07:41:49.658085+00:00",
+        "id": 9861504,
+        "name": "lukerosiak/pysec",
+        "url": "https://github.com/lukerosiak/pysec",
+        "branch": "master",
+        "license": "unknown"
+      },
+      "sha": "b9ea1ca3e52d9656f01b1b2fa61b27a7ed0493f6",
+      "file": "pysec/models.py",
+      "source_hash": "4bc459a32b638b1b59679eb10016e633c050ad5cffd4ff0291dbf290cb7eb820",
+      "permalink": "https://github.com/lukerosiak/pysec/blob/b9ea1ca3e52d9656f01b1b2fa61b27a7ed0493f6/pysec/models.py",
+      "file_update": "2014-01-22T21:15:22Z",
+      "change": "Update models.py",
+      "admission": {
+        "stars": 344,
+        "utc": "2026-12-21T07:42:14.729199+00:00",
+        "id": 9861504,
+        "name": "lukerosiak/pysec",
+        "url": "https://github.com/lukerosiak/pysec",
+        "branch": "master",
+        "license": "unknown"
+      },
+      "role": "period fields",
+      "status": "infrastructure only, inspected file does not establish public availability time"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 557,
+        "utc": "2026-12-21T07:41:50.383876+00:00",
+        "id": 409915827,
+        "name": "lefterisloukas/edgar-crawler",
+        "url": "https://github.com/lefterisloukas/edgar-crawler",
+        "branch": "main",
+        "license": "GPL-3.0"
+      },
+      "sha": "25f9da0d3699b3383f71c17a1fcd6d8ec20b9a09",
+      "file": "download_filings.py",
+      "source_hash": "cffb3b228cbd3529d09ff39e07040294ee32e49382b4d0278ea27de7024d8fbc",
+      "permalink": "https://github.com/lefterisloukas/edgar-crawler/blob/25f9da0d3699b3383f71c17a1fcd6d8ec20b9a09/download_filings.py",
+      "file_update": "2024-12-23T14:07:59Z",
+      "change": "Rename edgar_crawler to download_filings and update configuration references",
+      "admission": {
+        "stars": 557,
+        "utc": "2026-12-21T07:42:14.844051+00:00",
+        "id": 409915827,
+        "name": "lefterisloukas/edgar-crawler",
+        "url": "https://github.com/lefterisloukas/edgar-crawler",
+        "branch": "main",
+        "license": "GPL-3.0"
+      },
+      "role": "index downloads",
+      "status": "infrastructure only, inspected file does not establish public availability time"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 110,
+        "utc": "2026-12-21T07:41:51.219167+00:00",
+        "id": 92099811,
+        "name": "alions7000/SEC-EDGAR-text",
+        "url": "https://github.com/alions7000/SEC-EDGAR-text",
+        "branch": "master",
+        "license": "GPL-3.0"
+      },
+      "sha": "53d65f7fe52dd3846805eaece48537ab8c2e5fb7",
+      "file": "src/document.py",
+      "source_hash": "296a712532cf998938ce027d8b5a4bb48177545eb54183516a6af8b6b0fd49e0",
+      "permalink": "https://github.com/alions7000/SEC-EDGAR-text/blob/53d65f7fe52dd3846805eaece48537ab8c2e5fb7/src/document.py",
+      "file_update": "2020-08-01T13:37:03Z",
+      "change": "Make readme clearer; add help for command line arguments; Python 3.8 compatibility",
+      "admission": {
+        "stars": 110,
+        "utc": "2026-12-21T07:42:14.967690+00:00",
+        "id": 92099811,
+        "name": "alions7000/SEC-EDGAR-text",
+        "url": "https://github.com/alions7000/SEC-EDGAR-text",
+        "branch": "master",
+        "license": "GPL-3.0"
+      },
+      "role": "document processing time",
+      "status": "infrastructure only, inspected file does not establish public availability time"
+    },
+    {
+      "kind": "repo",
+      "before": {
+        "stars": 219,
+        "utc": "2026-12-21T07:41:52.000820+00:00",
+        "id": 709959354,
+        "name": "bellingcat/EDGAR",
+        "url": "https://github.com/bellingcat/EDGAR",
+        "branch": "main",
+        "license": "GPL-3.0"
+      },
+      "sha": "533d5e03e6e847309ff9d6164cac944c6884999a",
+      "file": "src/edgar_tool/cli.py",
+      "source_hash": "663650c8455270112e4ea35737db4e61abc998bf70ad58abea7fbac3933d0118",
+      "permalink": "https://github.com/bellingcat/EDGAR/blob/533d5e03e6e847309ff9d6164cac944c6884999a/src/edgar_tool/cli.py",
+      "file_update": "2025-05-05T00:01:19Z",
+      "change": "feat: Add max_results flag to edgar text-search",
+      "admission": {
+        "stars": 219,
+        "utc": "2026-12-21T07:42:15.111297+00:00",
+        "id": 709959354,
+        "name": "bellingcat/EDGAR",
+        "url": "https://github.com/bellingcat/EDGAR",
+        "branch": "main",
+        "license": "GPL-3.0"
+      },
+      "role": "search date filters",
+      "status": "infrastructure only, inspected file does not establish public availability time"
+    }
+  ],
+  "duplicate_leads": [
+    "10.2139/ssrn.4263876",
+    "10.2139/ssrn.4263889"
+  ],
+  "promotion": false
+}
