@@ -145,6 +145,9 @@ def compact(facts):
 
 def run(db,key,p,ask):
     stage,source=p["stage"],p["source"]
+    if stage=="pair1":
+        import pair_translation
+        return pair_translation.execute(db,key,p,ask)
     if stage=="sources1":
         if source=="w05b":
             import source_five_b
@@ -334,7 +337,7 @@ def record(db,key,p,r):
     if not key.startswith("N."):
         return
     stage=p["stage"]
-    if stage in ("direction1","discovery1","discovery2","sources1"):
+    if stage in ("pair1","direction1","discovery1","discovery2","sources1"):
         return
     if stage in ("stock_pair","preopen","common_spreads","activity2","friday1","interpret1","calvol1","stockquote1","stockquote2","quotechoice1","downbeta1","active1","spytail1"):
         return

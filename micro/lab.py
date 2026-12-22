@@ -263,6 +263,8 @@ def register():
             friday_queue.refill(db,pathway.add)
             import direction_pipeline
             direction_pipeline.refill(db,pathway.add)
+            import pair_translation
+            pair_translation.refill(db,pathway.add)
         for size in (1,2):
             for names in itertools.combinations(engine.RULES,size):
                 enqueue("S1."+"+".join(names),10+size,dict(names=names,definitions=[engine.RULES[n] for n in names],
@@ -282,6 +284,11 @@ def review_evidence(rows):
                 subset.update(correct=result["correct"],synthetic=result["synthetic"],promotion=False)
             if key.startswith("N.direction1."):
                 subset.update({k:result[k] for k in ("metrics","correct","advice","reproduced","followup") if k in result})
+            if key.startswith("N.pair1."):
+                subset.update({k:result[k] for k in ("correlation","reproduced","advice","promotion") if k in result})
+                if "comparisons" in result:
+                    subset["screen"]={k:v["screen"] for k,v in result["comparisons"].items()}
+                    subset["buffered_net"]={k:round(v["buffered"]["15"]["cagr"],5) for k,v in result["books"].items()}
             if key.startswith("N.sources1.") and "proposal" in result:
                 proposal=result["proposal"]
                 subset.update(sign=proposal["direction"],criterion=("signed peer wins >=.05 each year plus robustness gates" if key.startswith(("N.sources1.w05.","N.sources1.w05b.")) else "conditional rank IC >=.01 per year plus robustness gates" if key.startswith(("N.sources1.w03.","N.sources1.w04.")) else ">=1% lower MSE per period plus registered robustness gates"),model_check=proposal["falsification"][:110])
